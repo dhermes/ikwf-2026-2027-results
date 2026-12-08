@@ -1,0 +1,192 @@
+import json
+import pathlib
+import random
+import time
+import urllib.parse
+
+import pydantic
+import requests
+
+_HERE = pathlib.Path(__file__).resolve().parent
+
+
+class _ForbidExtra(pydantic.BaseModel):
+    model_config = pydantic.ConfigDict(
+        extra="forbid", validate_by_name=True, validate_by_alias=True
+    )
+
+
+class Participant(_ForbidExtra):
+    id_: str = pydantic.Field(alias="id")
+    person_id: str | None = pydantic.Field(alias="personId")
+    image_url: str | None = pydantic.Field(alias="imageUrl")
+    first_name: str = pydantic.Field(alias="firstName")
+    last_name: str | None = pydantic.Field(alias="lastName")
+    grade: str | None
+    division: str
+    weight_class: str | None = pydantic.Field(alias="weightClass")
+    state: str | None
+    team_id: str | None = pydantic.Field(alias="teamId")
+    team_name: str | None = pydantic.Field(alias="teamName")
+    team_abbreviation: str | None = pydantic.Field(alias="teamAbbreviation")
+    is_unattached: bool = pydantic.Field(alias="isUnattached")
+    current_placement: str | None = pydantic.Field(alias="currentPlacement")
+    current_placement_status: str | None = pydantic.Field(
+        alias="currentPlacementStatus"
+    )
+    actual_weight: float | None = pydantic.Field(alias="actualWeight")
+    arena_wrestler_id: str = pydantic.Field(alias="arenaWrestlerId")
+    sub_event_name: str | None = pydantic.Field(alias="subEventName")
+    arena_division_ids: list[str] = pydantic.Field(alias="arenaDivisionIds")
+    bracket_ids: list[str] = pydantic.Field(alias="bracketIds")
+    bracket_name: str | None = pydantic.Field(alias="bracketName")
+    legacy_core_person_id: str | None = pydantic.Field(alias="legacyCorePersonId")
+    is_bracket_available: bool = pydantic.Field(alias="isBracketAvailable")
+    claimed_by_user_id: str | None = pydantic.Field(alias="claimedByUserId")
+
+
+class _AppliedFilter(_ForbidExtra):
+    pass
+
+
+class _ParticipantsPage(_ForbidExtra):
+    items: list[Participant]
+    total: int
+    applied_filters: list[_AppliedFilter] = pydantic.Field(alias="appliedFilters")
+
+
+class _Participants(pydantic.RootModel[list[Participant]]):
+    pass
+
+
+def _get_participants_page(
+    session: requests.Session, event_id: str, offset: int
+) -> tuple[list[Participant], int]:
+    quoted_event_id = urllib.parse.quote(event_id)
+    url = f"https://www.flowrestling.org/events/{quoted_event_id}/participants"
+    headers = {
+        "Accept": "text/x-component",
+        "Content-Type": "text/plain;charset=UTF-8",
+        "Next-Action": "7fcdd0fe3acc636ac5ec1e9df36341c1cc585549ac",
+        "User-Agent": "node",
+        "Referer": url,
+    }
+    json_body = [
+        {
+            "site": 2,
+            "slug": "flowrestling",
+            "gates": {
+                "matCenter": True,
+                "scoutingReports": True,
+                "freeScoutingReports": False,
+                "scoutingReportTour": True,
+                "scoutingReportMatchStyle": True,
+                "scoutingReportCollapsibleSections": True,
+                "bracketOneBoard": True,
+                "hsRankingsPage": True,
+                "claimLine": True,
+                "dualTracker": False,
+                "dualResultsTableText": True,
+                "resultsGroupPicker": True,
+                "boutScheduleBigScreen": True,
+                "teamPanel": True,
+                "varsityNextGen": False,
+                "varsityResultsContinuousNav": False,
+                "vodPlayer": False,
+            },
+        },
+        event_id,
+        {"filters": []},
+        offset,
+    ]
+
+    json_body_str = json.dumps(json_body)
+    response = session.post(url, data=json_body_str, headers=headers)
+    if response.status_code != 200:
+        raise ValueError("Unexpected response status", event_id, response.status_code)
+    content_type = response.headers.get("Content-Type")
+    if content_type != "text/x-component":
+        raise ValueError("Unexpected content type", event_id, content_type)
+
+    response_bytes = response.content
+    parts = response_bytes.split(b"\n")
+    if not (len(parts) >= 2 and parts[1].startswith(b"1:{")):
+        raise ValueError("Unexpected format", event_id, len(parts))
+
+    json_participants = parts[1][2:]
+    participants_page = _ParticipantsPage.model_validate_json(json_participants)
+    return participants_page.items, participants_page.total
+
+
+def get_all_participants(session: requests.Session, event_id: str) -> list[Participant]:
+    offset = 0
+    all_participants: list[Participant] = []
+    total_participants = None
+
+    # NOTE: Choose a bounded `for` loop over a `while` loop.
+    fetched_all = False
+    for _ in range(10000):
+        participants, total = _get_participants_page(session, event_id, offset)
+        if offset == 0:
+            total_participants = total
+        else:
+            if total_participants != total:
+                raise ValueError(
+                    "Mismatched total", event_id, total, total_participants
+                )
+
+        all_participants.extend(participants)
+        if len(all_participants) == total_participants:
+            fetched_all = True
+            break
+        if len(all_participants) > total_participants:
+            raise ValueError(
+                "Too many participants",
+                event_id,
+                len(all_participants),
+                total_participants,
+            )
+
+        # Prepare for next iteration
+        sleep_time = 0.1 + 0.1 * random.random()
+        time.sleep(sleep_time)
+        offset += 100
+
+    if not fetched_all:
+        raise ValueError("Exceeded maximum number of iterations")
+
+    return all_participants
+
+
+def save_all_participants(
+    session: requests.Session, event_id: str, event_date: str
+) -> None:
+    filename = _HERE / "_raw-data" / event_date / f"{event_id}.json"
+    if filename.exists():
+        return
+
+    all_participants = get_all_participants(session, event_id)
+    to_serialize = _Participants(root=all_participants)
+    as_json = to_serialize.model_dump_json(indent=2)
+
+    with open(filename, "w") as file_obj:
+        file_obj.write(as_json)
+
+
+def main() -> None:
+    session = requests.Session()
+    event_ids = (
+        "2qdBO57fZBD6dGNa",
+        "2zp4eg9XWhv9xjy5",
+        "2Ae7hSb1Lj7AQlvi",
+        "2yWflIDS1P1Zxtz5",
+        "2Gnic3VWuywyNy1B",
+        "2EI8aEvo0RSDNnLN",
+        "2L2p69DTiIkEM0nD",
+    )
+    for event_id in event_ids:
+        save_all_participants(session, event_id, "2026-12-06")
+
+
+if __name__ == "__main__":
+    main()

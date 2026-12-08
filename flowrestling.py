@@ -1,3 +1,4 @@
+import datetime
 import json
 import pathlib
 import random
@@ -18,15 +19,28 @@ class _ForbidExtra(pydantic.BaseModel):
     )
 
 
-def get_events() -> dict[str, str]:
+class Event(_ForbidExtra):
+    name: str
+    event_date: datetime.date
+
+
+def get_events() -> dict[str, Event]:
     return {
-        "2qdBO57fZBD6dGNa": "2026-12-06",
-        "2zp4eg9XWhv9xjy5": "2026-12-06",
-        "2Ae7hSb1Lj7AQlvi": "2026-12-06",
-        "2yWflIDS1P1Zxtz5": "2026-12-06",
-        "2Gnic3VWuywyNy1B": "2026-12-06",
-        "2EI8aEvo0RSDNnLN": "2026-12-06",
-        "2L2p69DTiIkEM0nD": "2026-12-06",
+        "2qdBO57fZBD6dGNa": Event(
+            name="Lawrence County Terry Hoke Youth Tournament", event_date="2026-12-06"
+        ),
+        "2zp4eg9XWhv9xjy5": Event(name="Xtreme Challenge", event_date="2026-12-06"),
+        "2Ae7hSb1Lj7AQlvi": Event(
+            name="Mick Ruettiger Invitational", event_date="2026-12-06"
+        ),
+        "2yWflIDS1P1Zxtz5": Event(
+            name="2026 Oak Forest Green & White Tournament", event_date="2026-12-06"
+        ),
+        "2Gnic3VWuywyNy1B": Event(
+            name="Elias George Memorial", event_date="2026-12-06"
+        ),
+        "2EI8aEvo0RSDNnLN": Event(name="Lil Coalers Clash", event_date="2026-12-06"),
+        "2L2p69DTiIkEM0nD": Event(name="Tiger Takedown", event_date="2026-12-06"),
     }
 
 

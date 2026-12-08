@@ -8,6 +8,8 @@ import pydantic
 import requests
 
 _HERE = pathlib.Path(__file__).resolve().parent
+_CONTENT_TYPE_PLAINTEXT = "text/plain;charset=UTF-8"
+_CONTENT_TYPE_XCOMPONENT = "text/x-component"
 
 
 class _ForbidExtra(pydantic.BaseModel):
@@ -77,8 +79,8 @@ def _get_participants_page(
     quoted_event_id = urllib.parse.quote(event_id)
     url = f"https://www.flowrestling.org/events/{quoted_event_id}/participants"
     headers = {
-        "Accept": "text/x-component",
-        "Content-Type": "text/plain;charset=UTF-8",
+        "Accept": _CONTENT_TYPE_XCOMPONENT,
+        "Content-Type": _CONTENT_TYPE_PLAINTEXT,
         "Next-Action": "7fcdd0fe3acc636ac5ec1e9df36341c1cc585549ac",
         "User-Agent": "node",
         "Referer": url,
@@ -117,12 +119,12 @@ def _get_participants_page(
     if response.status_code != 200:
         raise ValueError("Unexpected response status", event_id, response.status_code)
     content_type = response.headers.get("Content-Type")
-    if content_type != "text/x-component":
+    if content_type != _CONTENT_TYPE_XCOMPONENT:
         raise ValueError("Unexpected content type", event_id, content_type)
 
     response_bytes = response.content
-    parts = response_bytes.split(b"\n")
-    if not (len(parts) >= 2 and parts[1].startswith(b"1:{")):
+    parts = response_bytes.split(b"\n", 1)
+    if not (len(parts) == 2 and parts[1].startswith(b"1:{")):
         raise ValueError("Unexpected format", event_id, len(parts))
 
     json_participants = parts[1][2:]
@@ -186,4 +188,78 @@ def save_all_participants(
 
     with open(filename, "w") as file_obj:
         file_obj.write(as_json)
+    print(f"Saved ./{filename_relative}")
+
+
+def get_results_csv(session: requests.Session, event_id: str) -> bytes:
+    quoted_event_id = urllib.parse.quote(event_id)
+    url = f"https://www.flowrestling.org/events/{quoted_event_id}/results"
+    headers = {
+        "Accept": _CONTENT_TYPE_XCOMPONENT,
+        "Content-Type": _CONTENT_TYPE_PLAINTEXT,
+        "Next-Action": "7fa93ca38285564ea0ebc1b105712fdf9e8971b8c1",
+        "User-Agent": "node",
+        "Referer": url,
+    }
+    json_body = [
+        {
+            "site": 2,
+            "slug": "flowrestling",
+            "gates": {
+                "matCenter": True,
+                "scoutingReports": True,
+                "freeScoutingReports": False,
+                "scoutingReportTour": True,
+                "scoutingReportMatchStyle": True,
+                "scoutingReportCollapsibleSections": True,
+                "bracketOneBoard": True,
+                "hsRankingsPage": True,
+                "claimLine": True,
+                "dualTracker": False,
+                "dualResultsTableText": True,
+                "resultsGroupPicker": True,
+                "boutScheduleBigScreen": True,
+                "teamPanel": True,
+                "varsityNextGen": False,
+                "varsityResultsContinuousNav": False,
+                "vodPlayer": False,
+            },
+        },
+        event_id,
+    ]
+    json_body_str = json.dumps(json_body)
+    response = session.post(url, data=json_body_str, headers=headers)
+    if response.status_code != 200:
+        raise ValueError("Unexpected response status", event_id, response.status_code)
+    content_type = response.headers.get("Content-Type")
+    if content_type != _CONTENT_TYPE_XCOMPONENT:
+        raise ValueError("Unexpected content type", event_id, content_type)
+
+    response_bytes = response.content
+    parts = response_bytes.split(b"\n", 1)
+    if not (len(parts) == 2 and parts[1].startswith(b"2:")):
+        raise ValueError("Unexpected format", event_id, len(parts))
+
+    csv_results_with_extra = parts[1][2:]
+    extra, csv_results = csv_results_with_extra.split(b",", 1)
+    if not (extra.startswith(b"T") and len(extra) == 6):
+        raise ValueError("Unexpected data header", event_id, extra)
+
+    if not csv_results.endswith(b'1:"$2"\n'):
+        raise ValueError("Unexpected trailing content", event_id, csv_results[-7:])
+
+    return csv_results[:-7]
+
+
+def save_results_csv(session: requests.Session, event_id: str, event_date: str) -> None:
+    filename = _HERE / "_raw-data" / event_date / f"{event_id}.csv"
+    filename_relative = filename.relative_to(_HERE)
+    if filename.exists():
+        print(f"./{filename_relative} already exists")
+        return
+
+    print(f"Fetching ./{filename_relative} ...")
+    csv_results = get_results_csv(session, event_id)
+    with open(filename, "wb") as file_obj:
+        file_obj.write(csv_results)
     print(f"Saved ./{filename_relative}")

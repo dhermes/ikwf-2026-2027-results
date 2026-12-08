@@ -16,6 +16,18 @@ class _ForbidExtra(pydantic.BaseModel):
     )
 
 
+def get_events() -> dict[str, str]:
+    return {
+        "2qdBO57fZBD6dGNa": "2026-12-06",
+        "2zp4eg9XWhv9xjy5": "2026-12-06",
+        "2Ae7hSb1Lj7AQlvi": "2026-12-06",
+        "2yWflIDS1P1Zxtz5": "2026-12-06",
+        "2Gnic3VWuywyNy1B": "2026-12-06",
+        "2EI8aEvo0RSDNnLN": "2026-12-06",
+        "2L2p69DTiIkEM0nD": "2026-12-06",
+    }
+
+
 class Participant(_ForbidExtra):
     id_: str = pydantic.Field(alias="id")
     person_id: str | None = pydantic.Field(alias="personId")
@@ -175,15 +187,3 @@ def save_all_participants(
     with open(filename, "w") as file_obj:
         file_obj.write(as_json)
     print(f"Saved ./{filename_relative}")
-
-
-def get_events() -> dict[str, str]:
-    return {
-        "2qdBO57fZBD6dGNa": "2026-12-06",
-        "2zp4eg9XWhv9xjy5": "2026-12-06",
-        "2Ae7hSb1Lj7AQlvi": "2026-12-06",
-        "2yWflIDS1P1Zxtz5": "2026-12-06",
-        "2Gnic3VWuywyNy1B": "2026-12-06",
-        "2EI8aEvo0RSDNnLN": "2026-12-06",
-        "2L2p69DTiIkEM0nD": "2026-12-06",
-    }

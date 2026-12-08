@@ -6,8 +6,8 @@ import flowrestling
 def main() -> None:
     session = requests.Session()
     events_map = flowrestling.get_events()
-    for event_id, event_date in events_map.items():
-        flowrestling.save_results_csv(session, event_id, event_date)
+    for event_id in events_map:
+        flowrestling.save_results_csv(session, event_id)
 
 
 if __name__ == "__main__":

@@ -172,10 +172,8 @@ def get_all_participants(session: requests.Session, event_id: str) -> list[Parti
     return all_participants
 
 
-def save_all_participants(
-    session: requests.Session, event_id: str, event_date: str
-) -> None:
-    filename = _HERE / "_raw-data" / event_date / f"{event_id}.json"
+def save_all_participants(session: requests.Session, event_id: str) -> None:
+    filename = _HERE / "_raw-data" / "flowrestling" / f"{event_id}.json"
     filename_relative = filename.relative_to(_HERE)
     if filename.exists():
         print(f"./{filename_relative} already exists")
@@ -251,8 +249,8 @@ def get_results_csv(session: requests.Session, event_id: str) -> bytes:
     return csv_results[:-7]
 
 
-def save_results_csv(session: requests.Session, event_id: str, event_date: str) -> None:
-    filename = _HERE / "_raw-data" / event_date / f"{event_id}.csv"
+def save_results_csv(session: requests.Session, event_id: str) -> None:
+    filename = _HERE / "_raw-data" / "flowrestling" / f"{event_id}.csv"
     filename_relative = filename.relative_to(_HERE)
     if filename.exists():
         print(f"./{filename_relative} already exists")

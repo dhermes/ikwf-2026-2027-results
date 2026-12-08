@@ -1,6 +1,7 @@
 ```
 uv run python -m entrypoints.rosters_raw_html
 uv run python -m entrypoints.parse_rosters
+uv run python -m entrypoints.save_flowrestling_participants
 ```
 
 Supporting data:

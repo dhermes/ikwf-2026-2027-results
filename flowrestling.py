@@ -162,31 +162,28 @@ def save_all_participants(
     session: requests.Session, event_id: str, event_date: str
 ) -> None:
     filename = _HERE / "_raw-data" / event_date / f"{event_id}.json"
+    filename_relative = filename.relative_to(_HERE)
     if filename.exists():
+        print(f"./{filename_relative} already exists")
         return
 
+    print(f"Fetching ./{filename_relative} ...")
     all_participants = get_all_participants(session, event_id)
     to_serialize = _Participants(root=all_participants)
     as_json = to_serialize.model_dump_json(indent=2)
 
     with open(filename, "w") as file_obj:
         file_obj.write(as_json)
+    print(f"Saved ./{filename_relative}")
 
 
-def main() -> None:
-    session = requests.Session()
-    event_ids = (
-        "2qdBO57fZBD6dGNa",
-        "2zp4eg9XWhv9xjy5",
-        "2Ae7hSb1Lj7AQlvi",
-        "2yWflIDS1P1Zxtz5",
-        "2Gnic3VWuywyNy1B",
-        "2EI8aEvo0RSDNnLN",
-        "2L2p69DTiIkEM0nD",
-    )
-    for event_id in event_ids:
-        save_all_participants(session, event_id, "2026-12-06")
-
-
-if __name__ == "__main__":
-    main()
+def get_events() -> dict[str, str]:
+    return {
+        "2qdBO57fZBD6dGNa": "2026-12-06",
+        "2zp4eg9XWhv9xjy5": "2026-12-06",
+        "2Ae7hSb1Lj7AQlvi": "2026-12-06",
+        "2yWflIDS1P1Zxtz5": "2026-12-06",
+        "2Gnic3VWuywyNy1B": "2026-12-06",
+        "2EI8aEvo0RSDNnLN": "2026-12-06",
+        "2L2p69DTiIkEM0nD": "2026-12-06",
+    }

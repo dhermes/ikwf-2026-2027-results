@@ -3,6 +3,7 @@ uv run python -m entrypoints.rosters_raw_html
 uv run python -m entrypoints.parse_rosters
 uv run python -m entrypoints.save_flowrestling_participants
 uv run python -m entrypoints.save_flowrestling_result_csvs
+uv run python -m entrypoints.save_usabracketing_participants
 ```
 
 Supporting data:
@@ -19,7 +20,7 @@ Supporting data:
 | Raw                | Date       | Tournament                                                          | URL                                                                                                                                          |
 | ------------------ | ---------- | ------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
 |                    | 2026-12-05 | Falcon Funfrawl                                                     | https://www.flowrestling.org/events/2rNsh5qAhlIqQ86P/information                                                                             |
-| :white_check_mark: | 2026-12-05 | Edwardsville Beginners/Girls Tournament                             | https://www.usabracketing.com/events/4fa1b4ba-5f02-4899-bd38-56cde9a63cce                                                                    |
+| :white_check_mark: | 2026-12-05 | 2026 EWC Beginners and Girls Tournament Sponsored by Koibito Poke   | https://www.usabracketing.com/events/4fa1b4ba-5f02-4899-bd38-56cde9a63cce                                                                    |
 | :white_check_mark: | 2026-12-05 | Southern Illinois Bulldogs Tot Bash                                 | https://www.usabracketing.com/events/5452735b-da0a-448c-8800-8b3db9d89055                                                                    |
 | :white_check_mark: | 2026-12-06 | Lawrence County Terry Hoke Youth Tournament                         | https://www.flowrestling.org/events/2qdBO57fZBD6dGNa/information                                                                             |
 | :white_check_mark: | 2026-12-06 | Xtreme Challenge                                                    | https://www.flowrestling.org/events/2zp4eg9XWhv9xjy5/information                                                                             |
@@ -28,7 +29,7 @@ Supporting data:
 | :white_check_mark: | 2026-12-06 | Elias George Memorial                                               | https://www.flowrestling.org/events/2Gnic3VWuywyNy1B/information                                                                             |
 | :white_check_mark: | 2026-12-06 | Lil Coalers Clash                                                   | https://www.flowrestling.org/events/2EI8aEvo0RSDNnLN/information                                                                             |
 | :white_check_mark: | 2026-12-06 | Tiger Takedown                                                      | https://www.flowrestling.org/events/2L2p69DTiIkEM0nD/information                                                                             |
-| :white_check_mark: | 2026-12-06 | Warrensburg-Latham Cardinal Cradle Classic                          | https://www.usabracketing.com/events/fe8065dc-b62b-489e-a265-d3783da92b18                                                                    |
+| :white_check_mark: | 2026-12-06 | Warrensburg-Latham Cardinal Cradle Classic / Tim Wittmer Memorial   | https://www.usabracketing.com/events/fe8065dc-b62b-489e-a265-d3783da92b18                                                                    |
 | :white_check_mark: | 2026-12-06 | 43rd Annual Bulls Wrestling Tournament                              | https://www.usabracketing.com/events/a3492131-d6a4-4a2a-940d-dc5463639547                                                                    |
 | :white_check_mark: | 2026-12-06 | Fox Lake Beginners Tournament                                       | https://www.usabracketing.com/events/5b1c55e8-dc00-4e0a-a425-ef7103e8a644                                                                    |
 | :white_check_mark: | 2026-12-06 | Peoria Razorback Season Opener                                      | https://www.usabracketing.com/events/5d2c96c9-683e-4adc-bba2-92c8f6b1292d                                                                    |

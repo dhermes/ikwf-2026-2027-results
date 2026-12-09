@@ -4,6 +4,7 @@ uv run python -m entrypoints.parse_rosters
 uv run python -m entrypoints.save_flowrestling_participants
 uv run python -m entrypoints.save_flowrestling_result_csvs
 uv run python -m entrypoints.save_usabracketing_participants
+uv run python -m entrypoints.save_usabracketing_result_html
 ```
 
 Supporting data:

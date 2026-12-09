@@ -14,6 +14,7 @@ from selenium.webdriver.support.ui import Select, WebDriverWait
 
 _HERE = pathlib.Path(__file__).resolve().parent
 _WAIT_TIME = 3
+_LONG_CONTENT_WAIT_TIME = 15
 _ENV_USERNAME = "USA_BRACKETING_USERNAME"
 _ENV_PASSWORD = "USA_BRACKETING_PASSWORD"
 
@@ -294,6 +295,181 @@ def save_all_participants(event: Event, login_info: LoginInfo) -> None:
 
     print(f"Fetching ./{filename_relative} ...")
     captured_html = fetch_athlete_weights(event, login_info)
+    as_json = json.dumps(captured_html, indent=2, sort_keys=True)
+
+    with open(filename, "w") as file_obj:
+        file_obj.write(as_json)
+    print(f"Saved ./{filename_relative}")
+
+
+def _click_results(driver: webdriver.Chrome) -> None:
+    reports_link = WebDriverWait(driver, _WAIT_TIME).until(
+        EC.element_to_be_clickable(
+            (By.XPATH, "//a[.//div[contains(text(),'Reports')]]")
+        )
+    )
+
+    reports_link.click()
+
+
+def _choose_ap_bouts(driver: webdriver.Chrome) -> None:
+    # Wait until the report <select> is clickable
+    report_select_element = WebDriverWait(driver, _WAIT_TIME).until(
+        EC.element_to_be_clickable((By.ID, "report"))
+    )
+
+    # Wrap it in Selenium's Select
+    report_select = Select(report_select_element)
+
+    # Select the option by value
+    report_select.select_by_value("ap_bouts")
+
+
+def _allow_all_predicate(driver: webdriver.Chrome) -> None:
+    all_my_wrestlers = driver.find_elements(By.ID, "my_wrestlers")
+    all_my_teams = driver.find_elements(By.ID, "my_teams")
+
+    my_wrestlers = None
+    if len(all_my_wrestlers) > 1:
+        raise RuntimeError("Unexpected `my_wrestlers` count")
+    elif len(all_my_wrestlers) == 1:
+        my_wrestlers = all_my_wrestlers[0]
+
+    my_teams = None
+    if len(all_my_teams) > 1:
+        raise RuntimeError("Unexpected `my_teams` count")
+    elif len(all_my_teams) == 1:
+        my_teams = all_my_teams[0]
+
+    if my_teams is not None and my_wrestlers is not None:
+        raise RuntimeError("Unexpected both `my_teams` and `my_wrestlers` present")
+
+    return my_teams or my_wrestlers
+
+
+def _allow_all(driver: webdriver.Chrome) -> None:
+    # Wait until the "My Wrestlers Only" or "My Teams Only" <select> is clickable
+    my_only_select_element = WebDriverWait(driver, _WAIT_TIME).until(
+        _allow_all_predicate
+    )
+
+    my_only_select = Select(my_only_select_element)
+
+    # Select the option by value
+    time.sleep(2.0)
+    my_only_select.select_by_value("")
+
+
+class _OptionInfo(_ForbidExtra):
+    value: str
+    label: str
+
+
+def _all_round_option_values(driver: webdriver.Chrome) -> list[_OptionInfo]:
+    select_element = WebDriverWait(driver, _WAIT_TIME).until(
+        EC.presence_of_element_located((By.ID, "round_ids"))
+    )
+
+    select = Select(select_element)
+
+    options: list[_OptionInfo] = []
+    for opt in select.options:
+        options.append(
+            _OptionInfo(value=opt.get_attribute("value"), label=opt.text.strip())
+        )
+
+    return options
+
+
+def _has_multiple_tabs(driver: webdriver.Chrome):
+    return len(driver.window_handles) > 1
+
+
+def _capture_round_html(
+    driver: webdriver.Chrome, option_info: _OptionInfo, original_window: str
+) -> str | None:
+    # Clear old rounds and pick round ID
+    round_select_outer = WebDriverWait(driver, _WAIT_TIME).until(
+        EC.presence_of_element_located((By.ID, "round_ids"))
+    )
+    round_select = Select(round_select_outer)
+    round_select.deselect_all()
+    time.sleep(0.05)
+    round_select.select_by_value(option_info.value)
+    time.sleep(0.05)
+
+    # Click "Submit"
+    submit_xpath = "//button[normalize-space()='Submit']"
+    submit_button = WebDriverWait(driver, _WAIT_TIME).until(
+        EC.element_to_be_clickable((By.XPATH, submit_xpath))
+    )
+    submit_button.click()
+
+    # Wait until the new tab exists
+    WebDriverWait(driver, _WAIT_TIME).until(_has_multiple_tabs)
+
+    # Switch to the new tab
+    new_handles = [
+        handle for handle in driver.window_handles if handle != original_window
+    ]
+    (new_window,) = new_handles
+    driver.switch_to.window(new_window)
+
+    # Wait until content finishes loading
+    WebDriverWait(driver, _LONG_CONTENT_WAIT_TIME).until(
+        EC.url_contains("/printing/matches")
+    )
+
+    # Grab the full HTML for the bracket once loaded
+    root_div_element = WebDriverWait(driver, _WAIT_TIME).until(
+        EC.presence_of_element_located(
+            (By.CSS_SELECTOR, "body > div[style='font-size:12pt;']")
+        )
+    )
+    round_html = root_div_element.get_attribute("outerHTML")
+
+    # Close the current tab
+    driver.close()
+
+    # Back to original tab
+    driver.switch_to.window(original_window)
+
+    return round_html
+
+
+def fetch_tournament_rounds(event: Event, login_info: LoginInfo) -> dict[str, str]:
+    driver = _open_event(event, login_info)
+    _click_results(driver)
+    _choose_ap_bouts(driver)
+    _allow_all(driver)
+    all_rounds = _all_round_option_values(driver)
+
+    original_window = driver.current_window_handle
+    captured_html: dict[str, str] = {}
+    for option in all_rounds:
+        key = option.label
+        if key in captured_html:
+            raise KeyError("Duplicate key", key)
+
+        html = _capture_round_html(driver, option, original_window)
+        if html is not None:
+            captured_html[key] = html
+
+    driver.quit()
+
+    return captured_html
+
+
+def save_result_html(event: Event, login_info: LoginInfo) -> None:
+    event_id = event.event_id
+    filename = _HERE / "_raw-data" / "usabracketing" / f"{event_id}.results.json"
+    filename_relative = filename.relative_to(_HERE)
+    if filename.exists():
+        print(f"./{filename_relative} already exists")
+        return
+
+    print(f"Fetching ./{filename_relative} ...")
+    captured_html = fetch_tournament_rounds(event, login_info)
     as_json = json.dumps(captured_html, indent=2, sort_keys=True)
 
     with open(filename, "w") as file_obj:

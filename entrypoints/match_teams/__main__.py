@@ -5,6 +5,7 @@ import usabracketing
 _OUT_OF_STATE = {
     "chesterton wrestling club": "Indiana",
     "howe wrestling school": "Indiana",
+    "kenosha christian life": "Wisconsin",
     "region wrestling academy": "Indiana",
     "vincennes grapplers": "Indiana",
 }
@@ -18,22 +19,35 @@ _CUSTOM_MATCHES = {
     "dupec wrestling club": "du-pec wrestling club",
     "eptc / midway": "eptc midway wc",
     "fit and fight": "fit and fight gym wc",
+    "ggt": "greg gomez trained wrestling",
+    "grayslake wrestling club": "grayslake youth wrestling club",
+    "highland bulldogs junior": "highland bulldog junior wrestling club",
+    "iguanas wrestling club": "iguana athletics wrestling club",
     "impact wrestling": "impact wrestling academy, llc",
     "junior bulldogs - riverside brookfield": "junior bulldog wrestling club",
     "junior cougars wrestling club": "junior cougar wrestling club",
+    "junior kahok wrestling": "junior kahoks-tribe fellowship",
+    "junior kahoks": "junior kahoks-tribe fellowship",
     "kaneland knights wc": "knights wrestling club",
     "lake zurich cubs wrestling clu": "lake zurich cubs wrestling club",
     "lawrence county wrestling club": "lawrence county wrestling club inc.",
+    "leroy panther youth wrestling club": "panther youth wc",
     "leyden wolfpack": "wolfpak wrestling club",
     "lwwc": "lincoln-way wrestling club",
     "mustangs wc": "mustang wrestling club",
+    "nya junior rebels": "n.y.a junior rebels wrestling club",
     "oak forest warriors": "oak forest park district warriors wrestling",
     "pinckneyville powerhouse": "panther powerhouse wrestling",
     "saint charles wrestling club": "st. charles wc",
+    "shelbyville junior rams": "shelbyville junior wrestling rams",
     "sjo spartan youth wc": "sjo spartan ywc",
     "st. charles east": "st. charles wc",
     "streator bulldogs": "streator wrestling club",
     "the island city misfits": "the island city misfits elite wrestling",
+    "triad wrestling club": "triad knights wrestling club",
+    "vandalia junior vandals": "vandalia junior wrestling club",
+    "w-l cardinals": "warrensburg-latham junior cardinals wrestling club",
+    "wheeling wildcats": "wheeling wildcat wc",
 }
 
 
@@ -85,6 +99,10 @@ def _match_team_name(
 
     if normalized.endswith(" wrestling"):
         alternate_key = f"{normalized} club"
+        if alternate_key in club_names:
+            return club_names[alternate_key], None
+
+        alternate_key = f"{normalized} team"
         if alternate_key in club_names:
             return club_names[alternate_key], None
 
@@ -182,7 +200,8 @@ def _handle_usabracketing_event(
         info = f"{event_id}::{key}"
         page_weights = usabracketing.parse_athlete_weights(html, info)
         for athlete_weight in page_weights.values():
-            team_names_set.add(athlete_weight.team)
+            if athlete_weight.team != "":
+                team_names_set.add(athlete_weight.team)
 
     team_names = sorted(team_names_set, key=_normalize_name)
     event_mapped_teams = mapped_teams[prefixed_event_id]

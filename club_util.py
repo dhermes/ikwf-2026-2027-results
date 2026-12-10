@@ -36,8 +36,27 @@ class ClubInfo(_ForbidExtra):
     athletes: list[Athlete]
 
 
-class Clubs(pydantic.RootModel[list[ClubInfo]]):
+class _Clubs(pydantic.RootModel[list[ClubInfo]]):
     pass
+
+
+def load_rosters() -> list[ClubInfo]:
+    filename = _HERE / "_parsed-data" / "rosters.json"
+    with open(filename, "rb") as file_obj:
+        as_json = file_obj.read()
+
+    validated = _Clubs.model_validate_json(as_json)
+    return validated.root
+
+
+def save_rosters(rosters: list[ClubInfo]) -> None:
+    validated = _Clubs(root=rosters)
+    as_json = validated.model_dump_json(indent=2)
+
+    filename = _HERE / "_parsed-data" / "rosters.json"
+    with open(filename, "w") as file_obj:
+        file_obj.write(as_json)
+        file_obj.write("\n")
 
 
 class MappedTeam(_ForbidExtra):

@@ -71,13 +71,7 @@ def main() -> None:
         club_infos.append(club_info)
 
     club_infos.sort(key=_sort_func)
-
-    root = club_util.Clubs(root=club_infos)
-    as_json = root.model_dump_json(indent=2)
-    rosters_file = _ROOT / "_parsed-data" / "rosters.json"
-    with open(rosters_file, "w") as file_obj:
-        file_obj.write(as_json)
-        file_obj.write("\n")
+    club_util.save_rosters(club_infos)
 
 
 if __name__ == "__main__":

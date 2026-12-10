@@ -1,885 +1,885 @@
 {
-  "flowrestling::2qdBO57fZBD6dGNa": [
-    {
+  "flowrestling::2qdBO57fZBD6dGNa": {
+    "Aces WC": {
       "event_team_name": "Aces WC",
       "club_name": "Aces Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Carmi Bulldog WC": {
       "event_team_name": "Carmi Bulldog WC",
       "club_name": "Carmi Bulldog WC",
       "unmatched_reason": null
     },
-    {
+    "Crawford County Wrestling Club": {
       "event_team_name": "Crawford County Wrestling Club",
       "club_name": "Crawford County Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Cumberland youth wrestling": {
       "event_team_name": "Cumberland youth wrestling",
       "club_name": "Cumberland Youth Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Effingham Youth WC": {
       "event_team_name": "Effingham Youth WC",
       "club_name": "Effingham Youth Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Jr Maroons WC": {
       "event_team_name": "Jr Maroons WC",
       "club_name": "Junior Maroons WC",
       "unmatched_reason": null
     },
-    {
+    "Lawrence County Knights WC": {
       "event_team_name": "Lawrence County Knights WC",
       "club_name": "Lawrence County Knights WC",
       "unmatched_reason": null
     },
-    {
+    "Lawrence County Wrestling Club": {
       "event_team_name": "Lawrence County Wrestling Club",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Marshall Red Rush WC": {
       "event_team_name": "Marshall Red Rush WC",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "MCWC": {
       "event_team_name": "MCWC",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Memorial Tiger Wrestling Club": {
       "event_team_name": "Memorial Tiger Wrestling Club",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Oakwood Youth Wrestling Club": {
       "event_team_name": "Oakwood Youth Wrestling Club",
       "club_name": "Oakwood Youth Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Olney Cubs Wrestling": {
       "event_team_name": "Olney Cubs Wrestling",
       "club_name": "Olney Cubs Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Princeton": {
       "event_team_name": "Princeton",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Salem Youth Wrestling": {
       "event_team_name": "Salem Youth Wrestling",
       "club_name": "Salem Youth Wrestling",
       "unmatched_reason": null
     },
-    {
+    "South Gibson": {
       "event_team_name": "South Gibson",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Storm Youth WC": {
       "event_team_name": "Storm Youth WC",
       "club_name": "Storm Youth Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Vincennes Grapplers": {
       "event_team_name": "Vincennes Grapplers",
       "club_name": null,
       "unmatched_reason": null
     }
-  ],
-  "flowrestling::2zp4eg9XWhv9xjy5": [
-    {
+  },
+  "flowrestling::2zp4eg9XWhv9xjy5": {
+    "Alber Athletics Wrestling Club": {
       "event_team_name": "Alber Athletics Wrestling Club",
       "club_name": "Alber Athletics Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Belvidere Bandits": {
       "event_team_name": "Belvidere Bandits",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Clipper wrestling club": {
       "event_team_name": "Clipper wrestling club",
       "club_name": "Clipper Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Cogs Wrestling Club": {
       "event_team_name": "Cogs Wrestling Club",
       "club_name": "Cogs Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Dakota Wrestling Club": {
       "event_team_name": "Dakota Wrestling Club",
       "club_name": "Dakota Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Dixon wrestling club": {
       "event_team_name": "Dixon wrestling club",
       "club_name": "Dixon Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "DuPec Wrestling Club": {
       "event_team_name": "DuPec Wrestling Club",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Fox Valley Wrestling Club": {
       "event_team_name": "Fox Valley Wrestling Club",
       "club_name": "Fox Valley Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Greg Gomez Trained": {
       "event_team_name": "Greg Gomez Trained",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Harlem Huskies WC": {
       "event_team_name": "Harlem Huskies WC",
       "club_name": "Harlem Huskies WC",
       "unmatched_reason": null
     },
-    {
+    "Hawk Wrestling Club": {
       "event_team_name": "Hawk Wrestling Club",
       "club_name": "Hawk Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Hononegah Wrestling Club": {
       "event_team_name": "Hononegah Wrestling Club",
       "club_name": "Hononegah Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Mendota Mat Masters WC": {
       "event_team_name": "Mendota Mat Masters WC",
       "club_name": "Mendota Mat Masters WC",
       "unmatched_reason": null
     },
-    {
+    "Moline Wrestling Club": {
       "event_team_name": "Moline Wrestling Club",
       "club_name": "Moline Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Morrison wrestling club": {
       "event_team_name": "Morrison wrestling club",
       "club_name": "Morrison Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Polo": {
       "event_team_name": "Polo",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Riot Room": {
       "event_team_name": "Riot Room",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "River Bend Wrestling Club": {
       "event_team_name": "River Bend Wrestling Club",
       "club_name": "River Bend Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Rochelle Wrestling Club": {
       "event_team_name": "Rochelle Wrestling Club",
       "club_name": "Rochelle Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Rockford Wrestling Club": {
       "event_team_name": "Rockford Wrestling Club",
       "club_name": "Rockford Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Sandwich wrestling club": {
       "event_team_name": "Sandwich wrestling club",
       "club_name": "Sandwich Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Sauk valley wrestling club": {
       "event_team_name": "Sauk valley wrestling club",
       "club_name": "Sauk Valley Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "SCN Youth Wrestling": {
       "event_team_name": "SCN Youth Wrestling",
       "club_name": "SCN Youth Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "St. Charles East": {
       "event_team_name": "St. Charles East",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Stillman Valley Wrestling Club": {
       "event_team_name": "Stillman Valley Wrestling Club",
       "club_name": "Stillman Valley Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Stockton Renegades": {
       "event_team_name": "Stockton Renegades",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Sycamore Wrestling Club": {
       "event_team_name": "Sycamore Wrestling Club",
       "club_name": "Sycamore Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "TCS WC": {
       "event_team_name": "TCS WC",
       "club_name": "TCS Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "The LAW": {
       "event_team_name": "The LAW",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Tiger Town Tanglers Wrestling": {
       "event_team_name": "Tiger Town Tanglers Wrestling",
       "club_name": "Tiger Town Tanglers Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Xtreme Wrestling Club": {
       "event_team_name": "Xtreme Wrestling Club",
       "club_name": "Xtreme Wrestling Club",
       "unmatched_reason": null
     }
-  ],
-  "flowrestling::2Ae7hSb1Lj7AQlvi": [
-    {
+  },
+  "flowrestling::2Ae7hSb1Lj7AQlvi": {
+    "1006 Legacy Elite WC": {
       "event_team_name": "1006 Legacy Elite WC",
       "club_name": "1006 Legacy Elite WC",
       "unmatched_reason": null
     },
-    {
+    "Antioch Predators WC": {
       "event_team_name": "Antioch Predators WC",
       "club_name": "Antioch Predators Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Arlington Cardinals Wrestling": {
       "event_team_name": "Arlington Cardinals Wrestling",
       "club_name": "Arlington Cardinals Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Aurora Tomcat Wrestling Club": {
       "event_team_name": "Aurora Tomcat Wrestling Club",
       "club_name": "Aurora Tomcat Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Batavia Wrestling Club": {
       "event_team_name": "Batavia Wrestling Club",
       "club_name": "Batavia Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Beat the Streets Chicago-Avondale": {
       "event_team_name": "Beat the Streets Chicago-Avondale",
       "club_name": "Beat the Streets Chicago-Avondale",
       "unmatched_reason": null
     },
-    {
+    "Beat the Streets Chicago-Tri Taylor": {
       "event_team_name": "Beat the Streets Chicago-Tri Taylor",
       "club_name": "Beat the Streets Chicago-Tri Taylor",
       "unmatched_reason": null
     },
-    {
+    "Blackhawk Wrestling Club": {
       "event_team_name": "Blackhawk Wrestling Club",
       "club_name": "Blackhawk Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Bolingbrook Junior Raiders": {
       "event_team_name": "Bolingbrook Junior Raiders",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "BTS-Roseland": {
       "event_team_name": "BTS-Roseland",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Built by Brunson": {
       "event_team_name": "Built by Brunson",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Bulldog Wrestling Club": {
       "event_team_name": "Bulldog Wrestling Club",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Celtic Wrestling Academy": {
       "event_team_name": "Celtic Wrestling Academy",
       "club_name": "Celtic Wrestling Academy",
       "unmatched_reason": null
     },
-    {
+    "Chesterton Wrestling Club": {
       "event_team_name": "Chesterton Wrestling Club",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Cory Clark Wrestling": {
       "event_team_name": "Cory Clark Wrestling",
       "club_name": "Cory Clark Wrestling",
       "unmatched_reason": null
     },
-    {
+    "Crystal Lake Wizards": {
       "event_team_name": "Crystal Lake Wizards",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "DeKalb WC": {
       "event_team_name": "DeKalb WC",
       "club_name": "DeKalb Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Dundee Highlanders WC": {
       "event_team_name": "Dundee Highlanders WC",
       "club_name": "Dundee Highlanders WC",
       "unmatched_reason": null
     },
-    {
+    "ETWA": {
       "event_team_name": "ETWA",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "FCA Force Wrestling Club": {
       "event_team_name": "FCA Force Wrestling Club",
       "club_name": "FCA Force Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Fox Lake Wrestling Club": {
       "event_team_name": "Fox Lake Wrestling Club",
       "club_name": "Fox Lake Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Fox Valley WC": {
       "event_team_name": "Fox Valley WC",
       "club_name": "Fox Valley Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Greg Gomez Trained": {
       "event_team_name": "Greg Gomez Trained",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Howe Wrestling school": {
       "event_team_name": "Howe Wrestling school",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Huskie Wrestling Club": {
       "event_team_name": "Huskie Wrestling Club",
       "club_name": "Huskie Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Junior Cougars Wrestling Club": {
       "event_team_name": "Junior Cougars Wrestling Club",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Kaneland Knights WC": {
       "event_team_name": "Kaneland Knights WC",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Lake Zurich Cubs Wrestling Clu": {
       "event_team_name": "Lake Zurich Cubs Wrestling Clu",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Lemont Bears": {
       "event_team_name": "Lemont Bears",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Lil Reaper Wrestling Club": {
       "event_team_name": "Lil Reaper Wrestling Club",
       "club_name": "Lil Reaper Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Lockport Jr Porters": {
       "event_team_name": "Lockport Jr Porters",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Mat Rat WC": {
       "event_team_name": "Mat Rat WC",
       "club_name": "Mat Rat Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Minooka Wrestling Club": {
       "event_team_name": "Minooka Wrestling Club",
       "club_name": "Minooka Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Mission Wrestling": {
       "event_team_name": "Mission Wrestling",
       "club_name": "Mission Wrestling",
       "unmatched_reason": null
     },
-    {
+    "Morris Wrestling Club": {
       "event_team_name": "Morris Wrestling Club",
       "club_name": "Morris Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Naperville WC": {
       "event_team_name": "Naperville WC",
       "club_name": "Naperville Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "NwO": {
       "event_team_name": "NwO",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Oswego Wrestling Club": {
       "event_team_name": "Oswego Wrestling Club",
       "club_name": "Oswego Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Region Wrestling Academy": {
       "event_team_name": "Region Wrestling Academy",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Saint Charles Wrestling Club": {
       "event_team_name": "Saint Charles Wrestling Club",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "SCN Youth WC": {
       "event_team_name": "SCN Youth WC",
       "club_name": "SCN Youth Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "SJO Spartan Youth WC": {
       "event_team_name": "SJO Spartan Youth WC",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "SOT-C WC": {
       "event_team_name": "SOT-C WC",
       "club_name": "SOT-C WC",
       "unmatched_reason": null
     },
-    {
+    "Springs Elite": {
       "event_team_name": "Springs Elite",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "St Gertrude": {
       "event_team_name": "St Gertrude",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "TEAM EL1TE": {
       "event_team_name": "TEAM EL1TE",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Top Dog Wrestling Club": {
       "event_team_name": "Top Dog Wrestling Club",
       "club_name": "Top Dog Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Toss Em Up": {
       "event_team_name": "Toss Em Up",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Unity Youth Wrestling": {
       "event_team_name": "Unity Youth Wrestling",
       "club_name": "Unity Youth Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Wheaton Wrestling Club": {
       "event_team_name": "Wheaton Wrestling Club",
       "club_name": "Wheaton Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Wheeling Wildcat WC": {
       "event_team_name": "Wheeling Wildcat WC",
       "club_name": "Wheeling Wildcat WC",
       "unmatched_reason": null
     },
-    {
+    "Yorkville Wrestling Club": {
       "event_team_name": "Yorkville Wrestling Club",
       "club_name": "Yorkville Wrestling Club",
       "unmatched_reason": null
     }
-  ],
-  "flowrestling::2yWflIDS1P1Zxtz5": [
-    {
+  },
+  "flowrestling::2yWflIDS1P1Zxtz5": {
+    "Astro Wrestling Club": {
       "event_team_name": "Astro Wrestling Club",
       "club_name": "Astro Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Badger Wrestling Club": {
       "event_team_name": "Badger Wrestling Club",
       "club_name": "Badger Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Beat the Streets Chicago-Midway": {
       "event_team_name": "Beat the Streets Chicago-Midway",
       "club_name": "Beat the Streets Chicago-Midway",
       "unmatched_reason": null
     },
-    {
+    "Beat the Streets Chicago-Roseland": {
       "event_team_name": "Beat the Streets Chicago-Roseland",
       "club_name": "Beat the Streets Chicago-Roseland",
       "unmatched_reason": null
     },
-    {
+    "Celtic Wrestling Academy": {
       "event_team_name": "Celtic Wrestling Academy",
       "club_name": "Celtic Wrestling Academy",
       "unmatched_reason": null
     },
-    {
+    "Crosstown Spartan Elite WC": {
       "event_team_name": "Crosstown Spartan Elite WC",
       "club_name": "Crosstown Spartan Elite Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Demolition Wrestling Club": {
       "event_team_name": "Demolition Wrestling Club",
       "club_name": "Demolition Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Englewood Live Wire": {
       "event_team_name": "Englewood Live Wire",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "EPTC / Midway": {
       "event_team_name": "EPTC / Midway",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Force Elite WC": {
       "event_team_name": "Force Elite WC",
       "club_name": "Force Elite Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Frankfort Wildcats Wrestling": {
       "event_team_name": "Frankfort Wildcats Wrestling",
       "club_name": "Frankfort Wildcats Wrestling",
       "unmatched_reason": null
     },
-    {
+    "HF Vikings Wrestling Club": {
       "event_team_name": "HF Vikings Wrestling Club",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Impact Wrestling": {
       "event_team_name": "Impact Wrestling",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Lockport Junior Porters WC": {
       "event_team_name": "Lockport Junior Porters WC",
       "club_name": "Lockport Junior Porters WC",
       "unmatched_reason": null
     },
-    {
+    "LWWC": {
       "event_team_name": "LWWC",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Mustangs WC": {
       "event_team_name": "Mustangs WC",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Oak Forest Warriors": {
       "event_team_name": "Oak Forest Warriors",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Oak Lawn Acorns": {
       "event_team_name": "Oak Lawn Acorns",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Orland Park Pioneers": {
       "event_team_name": "Orland Park Pioneers",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Panther Wrestling Club": {
       "event_team_name": "Panther Wrestling Club",
       "club_name": "Panther Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Reed-Custer Wrestling Club": {
       "event_team_name": "Reed-Custer Wrestling Club",
       "club_name": "Reed-Custer Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "The Island City Misfits": {
       "event_team_name": "The Island City Misfits",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Thunder Wrestling Club": {
       "event_team_name": "Thunder Wrestling Club",
       "club_name": "Thunder Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Tinley Park Bulldogs": {
       "event_team_name": "Tinley Park Bulldogs",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Vittum Cats": {
       "event_team_name": "Vittum Cats",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Will County Warriors": {
       "event_team_name": "Will County Warriors",
       "club_name": null,
       "unmatched_reason": null
     }
-  ],
-  "flowrestling::2Gnic3VWuywyNy1B": [
-    {
+  },
+  "flowrestling::2Gnic3VWuywyNy1B": {
+    "Arlington Cardinals": {
       "event_team_name": "Arlington Cardinals",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Beat the Streets - Austin": {
       "event_team_name": "Beat the Streets - Austin",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Beat the Streets - Midway": {
       "event_team_name": "Beat the Streets - Midway",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Built By Brunson": {
       "event_team_name": "Built By Brunson",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Caravan": {
       "event_team_name": "Caravan",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Evanston School of Wrestling": {
       "event_team_name": "Evanston School of Wrestling",
       "club_name": "Evanston School of Wrestling",
       "unmatched_reason": null
     },
-    {
+    "Fit & Fight": {
       "event_team_name": "Fit & Fight",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Harvey Twisters": {
       "event_team_name": "Harvey Twisters",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Jr Bulldogs - Riverside Brookfield": {
       "event_team_name": "Jr Bulldogs - Riverside Brookfield",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Junior Titans": {
       "event_team_name": "Junior Titans",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Leyden Wolfpack": {
       "event_team_name": "Leyden Wolfpack",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Lions Wrestilng Club": {
       "event_team_name": "Lions Wrestilng Club",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Maine Eagles": {
       "event_team_name": "Maine Eagles",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "ND Wrestling Clulb": {
       "event_team_name": "ND Wrestling Clulb",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Sharks WC": {
       "event_team_name": "Sharks WC",
       "club_name": "Sharks Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Team 312": {
       "event_team_name": "Team 312",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Trevian Wrestling Club": {
       "event_team_name": "Trevian Wrestling Club",
       "club_name": "Trevian Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Villa Park Young Warriors": {
       "event_team_name": "Villa Park Young Warriors",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Wolverine Wrestling Club": {
       "event_team_name": "Wolverine Wrestling Club",
       "club_name": "Wolverine Wrestling Club",
       "unmatched_reason": null
     }
-  ],
-  "flowrestling::2EI8aEvo0RSDNnLN": [
-    {
+  },
+  "flowrestling::2EI8aEvo0RSDNnLN": {
+    "Built by Bruson": {
       "event_team_name": "Built by Bruson",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Callan": {
       "event_team_name": "Callan",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Dwight Wrestling Club": {
       "event_team_name": "Dwight Wrestling Club",
       "club_name": "Dwight Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Frankfort Gladiator Wrestling": {
       "event_team_name": "Frankfort Gladiator Wrestling",
       "club_name": "Frankfort Gladiator Wrestling",
       "unmatched_reason": null
     },
-    {
+    "Illinois Valley Wrestling Club": {
       "event_team_name": "Illinois Valley Wrestling Club",
       "club_name": "Illinois Valley Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Lil` Coalers": {
       "event_team_name": "Lil` Coalers",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Lockport Jr. Porters": {
       "event_team_name": "Lockport Jr. Porters",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Metamora Kids Wrestling Club": {
       "event_team_name": "Metamora Kids Wrestling Club",
       "club_name": "Metamora Kids Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Morris Wrestling Club": {
       "event_team_name": "Morris Wrestling Club",
       "club_name": "Morris Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Ottawa Wolfpack Wrestling Club": {
       "event_team_name": "Ottawa Wolfpack Wrestling Club",
       "club_name": "Ottawa Wolfpack Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Peotone Little Devils": {
       "event_team_name": "Peotone Little Devils",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Streator bulldogs": {
       "event_team_name": "Streator bulldogs",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Wilmington Wrestling Club": {
       "event_team_name": "Wilmington Wrestling Club",
       "club_name": "Wilmington Wrestling Club",
       "unmatched_reason": null
     }
-  ],
-  "flowrestling::2L2p69DTiIkEM0nD": [
-    {
+  },
+  "flowrestling::2L2p69DTiIkEM0nD": {
+    "AJ Jr. Wildcats Wrestling Club": {
       "event_team_name": "AJ Jr. Wildcats Wrestling Club",
       "club_name": "AJ Jr. Wildcats Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Benton Wrestling Club": {
       "event_team_name": "Benton Wrestling Club",
       "club_name": "Benton Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Carbondale Wrestling Club": {
       "event_team_name": "Carbondale Wrestling Club",
       "club_name": "Carbondale Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Harrisburg Jr Bulldogs": {
       "event_team_name": "Harrisburg Jr Bulldogs",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Herrin Tiger Wrestling": {
       "event_team_name": "Herrin Tiger Wrestling",
       "club_name": "Herrin Tiger Wrestling",
       "unmatched_reason": null
     },
-    {
+    "Jackson Indians Wrestling Club": {
       "event_team_name": "Jackson Indians Wrestling Club",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "Murphysboro Wrestling": {
       "event_team_name": "Murphysboro Wrestling",
       "club_name": "Murphysboro Wrestling",
       "unmatched_reason": null
     },
-    {
+    "Pinckneyville powerhouse": {
       "event_team_name": "Pinckneyville powerhouse",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "PSF Wrestling Academy": {
       "event_team_name": "PSF Wrestling Academy",
       "club_name": "PSF Wrestling Academy",
       "unmatched_reason": null
     },
-    {
+    "Road Warriors Wrestling Club": {
       "event_team_name": "Road Warriors Wrestling Club",
       "club_name": "Road Warriors Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Roughnecks Wrestling Club": {
       "event_team_name": "Roughnecks Wrestling Club",
       "club_name": "Roughnecks Wrestling Club",
       "unmatched_reason": null
     },
-    {
+    "Trico": {
       "event_team_name": "Trico",
       "club_name": null,
       "unmatched_reason": null
     },
-    {
+    "West Frankfort Jr. Redbirds WC": {
       "event_team_name": "West Frankfort Jr. Redbirds WC",
       "club_name": "West Frankfort Jr. Redbirds WC",
       "unmatched_reason": null
     }
-  ],
-  "usabracketing::4fa1b4ba-5f02-4899-bd38-56cde9a63cce": [],
-  "usabracketing::5452735b-da0a-448c-8800-8b3db9d89055": [],
-  "usabracketing::fe8065dc-b62b-489e-a265-d3783da92b18": [],
-  "usabracketing::a3492131-d6a4-4a2a-940d-dc5463639547": [],
-  "usabracketing::5b1c55e8-dc00-4e0a-a425-ef7103e8a644": [],
-  "usabracketing::5d2c96c9-683e-4adc-bba2-92c8f6b1292d": [],
-  "usabracketing::4e4e9a9c-36cb-4aa1-8d45-1b5aac1cc18a": [],
-  "usabracketing::9c6f682e-9d13-4c07-9d2f-1f2cc6ea9770": [],
-  "usabracketing::ead3e15d-232c-41d4-a3d9-9a75197b9ca1": []
+  },
+  "usabracketing::4fa1b4ba-5f02-4899-bd38-56cde9a63cce": {},
+  "usabracketing::5452735b-da0a-448c-8800-8b3db9d89055": {},
+  "usabracketing::fe8065dc-b62b-489e-a265-d3783da92b18": {},
+  "usabracketing::a3492131-d6a4-4a2a-940d-dc5463639547": {},
+  "usabracketing::5b1c55e8-dc00-4e0a-a425-ef7103e8a644": {},
+  "usabracketing::5d2c96c9-683e-4adc-bba2-92c8f6b1292d": {},
+  "usabracketing::4e4e9a9c-36cb-4aa1-8d45-1b5aac1cc18a": {},
+  "usabracketing::9c6f682e-9d13-4c07-9d2f-1f2cc6ea9770": {},
+  "usabracketing::ead3e15d-232c-41d4-a3d9-9a75197b9ca1": {}
 }

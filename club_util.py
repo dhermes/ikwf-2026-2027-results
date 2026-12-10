@@ -65,11 +65,11 @@ class MappedTeam(_ForbidExtra):
     unmatched_reason: str | None
 
 
-class _MappedTeams(pydantic.RootModel[dict[str, list[MappedTeam]]]):
+class _MappedTeams(pydantic.RootModel[dict[str, dict[str, MappedTeam]]]):
     pass
 
 
-def load_mapped_teams() -> dict[str, list[MappedTeam]]:
+def load_mapped_teams() -> dict[str, dict[str, MappedTeam]]:
     filename = _HERE / "_parsed-data" / "event-teams.json"
     with open(filename, "rb") as file_obj:
         as_json = file_obj.read()
@@ -78,7 +78,7 @@ def load_mapped_teams() -> dict[str, list[MappedTeam]]:
     return validated.root
 
 
-def save_mapped_teams(mapped_teams: dict[str, list[MappedTeam]]) -> None:
+def save_mapped_teams(mapped_teams: dict[str, dict[str, MappedTeam]]) -> None:
     validated = _MappedTeams(root=mapped_teams)
     as_json = validated.model_dump_json(indent=2)
 

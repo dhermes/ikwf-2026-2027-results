@@ -36,7 +36,7 @@ def _match_team_name(event_team_name: str, club_names: dict[str, str]) -> str | 
 
 def _handle_flowrestling_event(
     event: flowrestling.Event,
-    mapped_teams: dict[str, list[club_util.MappedTeam]],
+    mapped_teams: dict[str, dict[str, club_util.MappedTeam]],
     club_names: dict[str, str],
 ) -> None:
     event_id = event.event_id
@@ -50,19 +50,19 @@ def _handle_flowrestling_event(
             team_names_set.add(team_name)
 
     team_names = sorted(team_names_set, key=_normalize_name)
-    event_mapped_teams = []
+    event_mapped_teams: dict[str, club_util.MappedTeam] = {}
     for team_name in team_names:
         club_name = _match_team_name(team_name, club_names)
         mapped_team = club_util.MappedTeam(
             event_team_name=team_name, club_name=club_name, unmatched_reason=None
         )
-        event_mapped_teams.append(mapped_team)
+        event_mapped_teams[team_name] = mapped_team
 
     mapped_teams[prefixed_event_id] = event_mapped_teams
 
 
 def _handle_flowrestling_events(
-    mapped_teams: dict[str, list[club_util.MappedTeam]], club_names: dict[str, str]
+    mapped_teams: dict[str, dict[str, club_util.MappedTeam]], club_names: dict[str, str]
 ) -> None:
     events = flowrestling.get_events()
     for event in events:
@@ -71,16 +71,16 @@ def _handle_flowrestling_events(
 
 def _handle_usabracketing_event(
     event: usabracketing.Event,
-    mapped_teams: dict[str, list[club_util.MappedTeam]],
+    mapped_teams: dict[str, dict[str, club_util.MappedTeam]],
     club_names: dict[str, str],
 ) -> None:
     event_id = event.event_id
     prefixed_event_id = f"usabracketing::{event_id}"
-    mapped_teams[prefixed_event_id] = []
+    mapped_teams[prefixed_event_id] = {}
 
 
 def _handle_usabracketing_events(
-    mapped_teams: dict[str, list[club_util.MappedTeam]], club_names: dict[str, str]
+    mapped_teams: dict[str, dict[str, club_util.MappedTeam]], club_names: dict[str, str]
 ) -> None:
     events = usabracketing.get_events()
     for event in events:

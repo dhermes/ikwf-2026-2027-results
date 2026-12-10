@@ -5,10 +5,12 @@ import random
 import time
 import urllib.parse
 
+import bs4
 import pydantic
 import requests
 
 _HERE = pathlib.Path(__file__).resolve().parent
+_CONTENT_TYPE_HTML = "text/html; charset=utf-8"
 _CONTENT_TYPE_PLAINTEXT = "text/plain;charset=UTF-8"
 _CONTENT_TYPE_XCOMPONENT = "text/x-component"
 
@@ -29,22 +31,22 @@ def get_events() -> list[Event]:
     return [
         Event(
             event_id="2qdBO57fZBD6dGNa",
-            name="Lawrence County Terry Hoke Youth Tournament",
+            name="Lawrence County Terry Hoke Tournament",
             event_date="2026-12-06",
         ),
         Event(
             event_id="2zp4eg9XWhv9xjy5",
-            name="Xtreme Challenge",
+            name="2026 Xtreme Challenge",
             event_date="2026-12-06",
         ),
         Event(
             event_id="2Ae7hSb1Lj7AQlvi",
-            name="Mick Ruettiger Invitational",
+            name="2026 Mick Ruettiger Invitational",
             event_date="2026-12-06",
         ),
         Event(
             event_id="2yWflIDS1P1Zxtz5",
-            name="2026 Oak Forest Green & White Tournament",
+            name="2026 Oak Forest Green and White",
             event_date="2026-12-06",
         ),
         Event(
@@ -54,13 +56,40 @@ def get_events() -> list[Event]:
         ),
         Event(
             event_id="2EI8aEvo0RSDNnLN",
-            name="Lil Coalers Clash",
+            name="Lil` Coalers Clash",
             event_date="2026-12-06",
         ),
         Event(
             event_id="2L2p69DTiIkEM0nD", name="Tiger Takedown", event_date="2026-12-06"
         ),
     ]
+
+
+def _get_landing_page_html(session: requests.Session, event_id: str) -> bytes:
+    quoted_event_id = urllib.parse.quote(event_id)
+    url = f"https://www.flowrestling.org/events/{quoted_event_id}/information"
+    headers = {"User-Agent": "node"}
+    response = session.get(url, headers=headers)
+
+    if response.status_code != 200:
+        raise ValueError("Unexpected response status", event_id, response.status_code)
+    content_type = response.headers.get("Content-Type")
+    if content_type != _CONTENT_TYPE_HTML:
+        raise ValueError("Unexpected content type", event_id, content_type)
+
+    return response.content
+
+
+def _get_event_name(session: requests.Session, event_id: str) -> str:
+    html = _get_landing_page_html(session, event_id)
+    soup = bs4.BeautifulSoup(html, features="html.parser")
+
+    all_h2 = soup.find_all("h2")
+    if len(all_h2) != 1:
+        raise ValueError("Expected exactly one <h2>", event_id, len(all_h2))
+
+    h2 = all_h2[0]
+    return h2.text.strip()
 
 
 class Participant(_ForbidExtra):
@@ -205,15 +234,19 @@ def get_all_participants(session: requests.Session, event_id: str) -> list[Parti
     return all_participants
 
 
-def save_all_participants(session: requests.Session, event_id: str) -> None:
-    filename = _HERE / "_raw-data" / "flowrestling" / f"{event_id}.json"
+def save_all_participants(session: requests.Session, event: Event) -> None:
+    filename = _HERE / "_raw-data" / "flowrestling" / f"{event.event_id}.json"
     filename_relative = filename.relative_to(_HERE)
     if filename.exists():
         print(f"./{filename_relative} already exists")
         return
 
+    event_name = _get_event_name(session, event.event_id)
+    if event_name != event.name:
+        raise ValueError("Mismatched event name", event_name, event.event_id)
+
     print(f"Fetching ./{filename_relative} ...")
-    all_participants = get_all_participants(session, event_id)
+    all_participants = get_all_participants(session, event.event_id)
     to_serialize = _Participants(root=all_participants)
     as_json = to_serialize.model_dump_json(indent=2)
 

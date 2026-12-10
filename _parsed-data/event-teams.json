@@ -982,7 +982,7 @@
     "Not on roster/No USA Card/Not Beginner": {
       "event_team_name": "Not on roster/No USA Card/Not Beginner",
       "club_name": null,
-      "unmatched_reason": null
+      "unmatched_reason": "Invalid"
     },
     "O’Fallon Little Panthers WC": {
       "event_team_name": "O’Fallon Little Panthers WC",

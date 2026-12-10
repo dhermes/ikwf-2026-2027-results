@@ -14,6 +14,7 @@ class AthleteWeight(_ForbidExtra):
     name: str
     group: str
     team: str
+    team_state: str | None
     weight: float | None
 
     def to_key(self) -> AthleteWeightKey:

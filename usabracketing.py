@@ -20,15 +20,15 @@ _WAIT_TIME = 3
 _LONG_CONTENT_WAIT_TIME = 15
 _ENV_USERNAME = "USA_BRACKETING_USERNAME"
 _ENV_PASSWORD = "USA_BRACKETING_PASSWORD"
-_ALLOWED_TEAM_EXTRA = (
-    "IL",
-    "IL - Male",
-    "IN",
-    "MO",
-    "MO - Female",
-    "TN",
-    "WI",
-)
+_ALLOWED_TEAM_EXTRA = {
+    "IL": "Illinois",
+    "IL - Male": "Illinois",
+    "IN": "Indiana",
+    "MO": "Missouri",
+    "MO - Female": "Missouri",
+    "TN": "Tennessee",
+    "WI": "Wisconsin",
+}
 _WEIGHTS_HEADERS1 = (
     "First Name",
     "Last Name",
@@ -603,16 +603,17 @@ def _parse_weight_value(weight_str: str, info: str) -> float | None:
         raise ValueError("Invalid weight", weight_str, info) from exc
 
 
-def _parse_team_full(team_full: str) -> str:
+def _parse_team_full(team_full: str) -> tuple[str, str | None]:
     parts = team_full.rsplit(", ", 1)
     if len(parts) == 1:
-        return team_full
+        return team_full, None
 
     team, extra = parts
-    if extra not in _ALLOWED_TEAM_EXTRA:
+    team_state = _ALLOWED_TEAM_EXTRA.get(extra)
+    if team_state is None:
         raise RuntimeError("Unexpected team line extra", extra, team_full)
 
-    return team.strip()
+    return team.strip(), team_state
 
 
 def parse_athlete_weights(
@@ -650,10 +651,10 @@ def parse_athlete_weights(
         first_name, last_name, team_full, group, weight_str = extract_func(columns)
         name = f"{first_name} {last_name}"
         weight = _parse_weight_value(weight_str, info)
-        team = _parse_team_full(team_full)
+        team, team_state = _parse_team_full(team_full)
 
         athlete_weight = bracket_util.AthleteWeight(
-            name=name, group=group, team=team, weight=weight
+            name=name, group=group, team=team, team_state=team_state, weight=weight
         )
         key = athlete_weight.to_key()
         if key in all_weights:

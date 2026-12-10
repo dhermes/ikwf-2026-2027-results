@@ -195,27 +195,47 @@ def _handle_usabracketing_event(
         mapped_teams[prefixed_event_id] = {}
 
     captured_html = usabracketing.load_all_participants(event_id)
-    team_names_set: set[str] = set()
+    team_names_map: dict[str, str | None] = {}
     for key, html in captured_html.items():
         info = f"{event_id}::{key}"
         page_weights = usabracketing.parse_athlete_weights(html, info)
         for athlete_weight in page_weights.values():
-            if athlete_weight.team != "":
-                team_names_set.add(athlete_weight.team)
+            if athlete_weight.team == "":
+                continue
+            team_state = athlete_weight.team_state
+            if athlete_weight.team not in team_names_map:
+                team_names_map[athlete_weight.team] = team_state
 
-    team_names = sorted(team_names_set, key=_normalize_name)
+            if team_names_map[athlete_weight.team] != team_state:
+                raise ValueError(
+                    "Same team has duplicate state",
+                    athlete_weight.team,
+                    team_state,
+                    team_names_map[athlete_weight.team],
+                )
+
+    team_names = sorted(team_names_map.keys(), key=_normalize_name)
     event_mapped_teams = mapped_teams[prefixed_event_id]
     for team_name in team_names:
+        team_state = team_names_map[team_name]
         existing = event_mapped_teams.get(team_name)
         if existing is not None and not existing.match_needed():
             continue
 
         club_name, unmatched_reason = _match_team_name(team_name, club_names)
+        if (
+            club_name is None
+            and unmatched_reason is None
+            and team_state not in (None, "Illinois")
+        ):
+            unmatched_reason = f"Out of State - {team_state}"
+
         mapped_team = club_util.MappedTeam(
             event_team_name=team_name,
             club_name=club_name,
             unmatched_reason=unmatched_reason,
         )
+
         event_mapped_teams[team_name] = mapped_team
 
     mapped_teams[prefixed_event_id] = event_mapped_teams

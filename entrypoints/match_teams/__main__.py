@@ -50,6 +50,7 @@ def _normalize_part(name_part: str) -> str:
 def _normalize_name(team_name: str) -> str:
     normalized = team_name.lower()
     normalized = normalized.replace("`", "'")
+    normalized = normalized.replace("\u2019", "'")
     parts = [_normalize_part(part) for part in normalized.split()]
     return " ".join(parts)
 

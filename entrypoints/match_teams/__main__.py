@@ -41,6 +41,9 @@ def _normalize_part(name_part: str) -> str:
     if name_part in ("jr", "jr."):
         return "junior"
 
+    if name_part in ("mt", "mt."):
+        return "mount"
+
     if name_part == "&":
         return "and"
 
@@ -82,6 +85,12 @@ def _match_team_name(
 
     if normalized.endswith(" wrestling"):
         alternate_key = f"{normalized} club"
+        if alternate_key in club_names:
+            return club_names[alternate_key], None
+
+    if normalized.endswith(" club"):
+        without_club = normalized[:-5]
+        alternate_key = f"{without_club} wrestling club"
         if alternate_key in club_names:
             return club_names[alternate_key], None
 

@@ -222,6 +222,15 @@ def save_all_participants(session: requests.Session, event_id: str) -> None:
     print(f"Saved ./{filename_relative}")
 
 
+def load_all_participants(event_id: str) -> list[Participant]:
+    filename = _HERE / "_raw-data" / "flowrestling" / f"{event_id}.json"
+    with open(filename, "rb") as file_obj:
+        as_json = file_obj.read()
+
+    validated = _Participants.model_validate_json(as_json)
+    return validated.root
+
+
 def get_results_csv(session: requests.Session, event_id: str) -> bytes:
     quoted_event_id = urllib.parse.quote(event_id)
     url = f"https://www.flowrestling.org/events/{quoted_event_id}/results"

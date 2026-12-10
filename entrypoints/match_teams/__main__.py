@@ -163,7 +163,10 @@ def _handle_usabracketing_event(
 ) -> None:
     event_id = event.event_id
     prefixed_event_id = f"usabracketing::{event_id}"
-    mapped_teams[prefixed_event_id] = {}
+    if prefixed_event_id not in mapped_teams:
+        mapped_teams[prefixed_event_id] = {}
+
+    captured_html = usabracketing.load_all_participants(event_id)
 
 
 def _handle_usabracketing_events(

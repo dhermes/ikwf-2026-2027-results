@@ -302,6 +302,19 @@ def save_all_participants(event: Event, login_info: LoginInfo) -> None:
     print(f"Saved ./{filename_relative}")
 
 
+class _DictStrStr(pydantic.RootModel[dict[str, str]]):
+    pass
+
+
+def load_all_participants(event_id: str) -> dict[str, str]:
+    filename = _HERE / "_raw-data" / "usabracketing" / f"{event_id}.participants.json"
+    with open(filename, "rb") as file_obj:
+        as_json = file_obj.read()
+
+    validated = _DictStrStr.model_validate_json(as_json)
+    return validated.root
+
+
 def _click_results(driver: webdriver.Chrome) -> None:
     reports_link = WebDriverWait(driver, _WAIT_TIME).until(
         EC.element_to_be_clickable(

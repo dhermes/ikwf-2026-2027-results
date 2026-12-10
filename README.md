@@ -5,6 +5,7 @@ uv run python -m entrypoints.save_flowrestling_participants
 uv run python -m entrypoints.save_flowrestling_result_csvs
 uv run python -m entrypoints.save_usabracketing_participants
 uv run python -m entrypoints.save_usabracketing_result_html
+uv run python -m entrypoints.match_teams
 ```
 
 Supporting data:

@@ -1,10 +1,15 @@
+import pathlib
 from typing import Literal
 
 import pydantic
 
+_HERE = pathlib.Path(__file__).resolve().parent
+
 
 class _ForbidExtra(pydantic.BaseModel):
-    model_config = pydantic.ConfigDict(extra="forbid")
+    model_config = pydantic.ConfigDict(
+        extra="forbid", validate_by_name=True, validate_by_alias=True
+    )
 
 
 class Athlete(_ForbidExtra):
@@ -33,3 +38,32 @@ class ClubInfo(_ForbidExtra):
 
 class Clubs(pydantic.RootModel[list[ClubInfo]]):
     pass
+
+
+class MappedTeam(_ForbidExtra):
+    event_team_name: str
+    club_name: str | None
+    unmatched_reason: str | None
+
+
+class _MappedTeams(pydantic.RootModel[dict[str, list[MappedTeam]]]):
+    pass
+
+
+def load_mapped_teams() -> dict[str, list[MappedTeam]]:
+    filename = _HERE / "_parsed-data" / "event-teams.json"
+    with open(filename, "rb") as file_obj:
+        as_json = file_obj.read()
+
+    validated = _MappedTeams.model_validate_json(as_json)
+    return validated.root
+
+
+def save_mapped_teams(mapped_teams: dict[str, list[MappedTeam]]) -> None:
+    validated = _MappedTeams(root=mapped_teams)
+    as_json = validated.model_dump_json(indent=2)
+
+    filename = _HERE / "_parsed-data" / "event-teams.json"
+    with open(filename, "w") as file_obj:
+        file_obj.write(as_json)
+        file_obj.write("\n")

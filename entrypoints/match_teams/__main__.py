@@ -167,9 +167,29 @@ def _handle_usabracketing_event(
         mapped_teams[prefixed_event_id] = {}
 
     captured_html = usabracketing.load_all_participants(event_id)
+    team_names_set: set[str] = set()
     for key, html in captured_html.items():
         info = f"{event_id}::{key}"
-        usabracketing.parse_athlete_weights(html, info)
+        page_weights = usabracketing.parse_athlete_weights(html, info)
+        for athlete_weight in page_weights.values():
+            team_names_set.add(athlete_weight.team)
+
+    team_names = sorted(team_names_set, key=_normalize_name)
+    event_mapped_teams = mapped_teams[prefixed_event_id]
+    for team_name in team_names:
+        existing = event_mapped_teams.get(team_name)
+        if existing is not None and not existing.match_needed():
+            continue
+
+        club_name, unmatched_reason = _match_team_name(team_name, club_names)
+        mapped_team = club_util.MappedTeam(
+            event_team_name=team_name,
+            club_name=club_name,
+            unmatched_reason=unmatched_reason,
+        )
+        event_mapped_teams[team_name] = mapped_team
+
+    mapped_teams[prefixed_event_id] = event_mapped_teams
 
 
 def _handle_usabracketing_events(

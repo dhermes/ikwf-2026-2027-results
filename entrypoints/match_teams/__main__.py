@@ -2,36 +2,115 @@ import club_util
 import flowrestling
 import usabracketing
 
+_OUT_OF_STATE = {
+    "chesterton wrestling club": "Indiana",
+    "howe wrestling school": "Indiana",
+    "region wrestling academy": "Indiana",
+    "vincennes grapplers": "Indiana",
+}
+_CUSTOM_MATCHES = {
+    "beat the streets - austin": "beat the streets chicago-austin",
+    "beat the streets - midway": "beat the streets chicago-midway",
+    "belvidere bandits": "belvidere bandits wrestling club",
+    "bts-roseland": "beat the streets chicago-roseland",
+    "built by bruson": "built by brunson wrestling",
+    "caravan": "caravan kids wrestling club",
+    "dupec wrestling club": "du-pec wrestling club",
+    "eptc / midway": "eptc midway wc",
+    "fit and fight": "fit and fight gym wc",
+    "impact wrestling": "impact wrestling academy, llc",
+    "junior bulldogs - riverside brookfield": "junior bulldog wrestling club",
+    "junior cougars wrestling club": "junior cougar wrestling club",
+    "kaneland knights wc": "knights wrestling club",
+    "lake zurich cubs wrestling clu": "lake zurich cubs wrestling club",
+    "lawrence county wrestling club": "lawrence county wrestling club inc.",
+    "leyden wolfpack": "wolfpak wrestling club",
+    "lwwc": "lincoln-way wrestling club",
+    "mustangs wc": "mustang wrestling club",
+    "oak forest warriors": "oak forest park district warriors wrestling",
+    "pinckneyville powerhouse": "panther powerhouse wrestling",
+    "saint charles wrestling club": "st. charles wc",
+    "sjo spartan youth wc": "sjo spartan ywc",
+    "st. charles east": "st. charles wc",
+    "streator bulldogs": "streator wrestling club",
+    "the island city misfits": "the island city misfits elite wrestling",
+}
+
+
+def _normalize_part(name_part: str) -> str:
+    if name_part in ("jr", "jr."):
+        return "junior"
+
+    if name_part == "&":
+        return "and"
+
+    return name_part
+
 
 def _normalize_name(team_name: str) -> str:
     normalized = team_name.lower()
-    parts = normalized.split()
+    normalized = normalized.replace("`", "'")
+    parts = [_normalize_part(part) for part in normalized.split()]
     return " ".join(parts)
 
 
-def _match_team_name(event_team_name: str, club_names: dict[str, str]) -> str | None:
+def _match_team_name(
+    event_team_name: str, club_names: dict[str, str]
+) -> tuple[str | None, str | None]:
     normalized = _normalize_name(event_team_name)
+    if normalized in _OUT_OF_STATE:
+        state = _OUT_OF_STATE[normalized]
+        return None, f"Out of State - {state}"
+
     if normalized in club_names:
-        return club_names[normalized]
+        return club_names[normalized], None
+
+    if normalized in _CUSTOM_MATCHES:
+        alternate_key = _CUSTOM_MATCHES[normalized]
+        return club_names[alternate_key], None
 
     if normalized.endswith(" wc"):
         without_wc = normalized[:-3]
         alternate_key = f"{without_wc} wrestling club"
         if alternate_key in club_names:
-            return club_names[alternate_key]
+            return club_names[alternate_key], None
+
+        alternate_key = f"{without_wc} wrestling"
+        if alternate_key in club_names:
+            return club_names[alternate_key], None
 
     if normalized.endswith(" wrestling"):
         alternate_key = f"{normalized} club"
         if alternate_key in club_names:
-            return club_names[alternate_key]
+            return club_names[alternate_key], None
 
-    if normalized.startswith("jr "):
-        without_jr = normalized[3:]
-        alternate_key = f"junior {without_jr}"
+    if normalized.endswith(" wrestling club"):
+        without_wrestling_club = normalized[:-15]
+        alternate_key = f"{without_wrestling_club} wrestling"
         if alternate_key in club_names:
-            return club_names[alternate_key]
+            return club_names[alternate_key], None
 
-    return None
+        alternate_key = f"{without_wrestling_club} wc"
+        if alternate_key in club_names:
+            return club_names[alternate_key], None
+
+    alternate_key = f"{normalized} wrestling"
+    if alternate_key in club_names:
+        return club_names[alternate_key], None
+
+    alternate_key = f"{normalized} wrestling club"
+    if alternate_key in club_names:
+        return club_names[alternate_key], None
+
+    alternate_key = f"{normalized} wrestling academy"
+    if alternate_key in club_names:
+        return club_names[alternate_key], None
+
+    alternate_key = f"{normalized} wc"
+    if alternate_key in club_names:
+        return club_names[alternate_key], None
+
+    return None, None
 
 
 def _handle_flowrestling_event(
@@ -41,6 +120,8 @@ def _handle_flowrestling_event(
 ) -> None:
     event_id = event.event_id
     prefixed_event_id = f"flowrestling::{event_id}"
+    if prefixed_event_id not in mapped_teams:
+        mapped_teams[prefixed_event_id] = {}
 
     all_participants = flowrestling.load_all_participants(event_id)
     team_names_set: set[str] = set()
@@ -50,11 +131,19 @@ def _handle_flowrestling_event(
             team_names_set.add(team_name)
 
     team_names = sorted(team_names_set, key=_normalize_name)
-    event_mapped_teams: dict[str, club_util.MappedTeam] = {}
+    event_mapped_teams = mapped_teams[prefixed_event_id]
     for team_name in team_names:
-        club_name = _match_team_name(team_name, club_names)
+        existing = event_mapped_teams.get(team_name)
+        if existing is not None and (
+            existing.club_name is not None or existing.unmatched_reason is not None
+        ):
+            continue
+
+        club_name, unmatched_reason = _match_team_name(team_name, club_names)
         mapped_team = club_util.MappedTeam(
-            event_team_name=team_name, club_name=club_name, unmatched_reason=None
+            event_team_name=team_name,
+            club_name=club_name,
+            unmatched_reason=unmatched_reason,
         )
         event_mapped_teams[team_name] = mapped_team
 
@@ -87,6 +176,18 @@ def _handle_usabracketing_events(
         _handle_usabracketing_event(event, mapped_teams, club_names)
 
 
+def _report_unmatched(mapped_teams: dict[str, dict[str, club_util.MappedTeam]]) -> None:
+    for event_id, event_mapped_teams in mapped_teams.items():
+        for mapped_team in event_mapped_teams.values():
+            if (
+                mapped_team.club_name is not None
+                or mapped_team.unmatched_reason is not None
+            ):
+                continue
+
+            print(f"Unmatched: {mapped_team.event_team_name} ({event_id})")
+
+
 def main() -> None:
     mapped_teams = club_util.load_mapped_teams()
     rosters = club_util.load_rosters()
@@ -97,6 +198,8 @@ def main() -> None:
 
     _handle_flowrestling_events(mapped_teams, club_names)
     _handle_usabracketing_events(mapped_teams, club_names)
+
+    _report_unmatched(mapped_teams)
 
     club_util.save_mapped_teams(mapped_teams)
 

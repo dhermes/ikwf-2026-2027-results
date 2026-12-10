@@ -49,7 +49,7 @@ def get_events() -> list[Event]:
         ),
         Event(
             event_id="2Gnic3VWuywyNy1B",
-            name="Elias George Memorial",
+            name="Elias George Kids Club Tournament",
             event_date="2026-12-06",
         ),
         Event(

@@ -167,6 +167,9 @@ def _handle_usabracketing_event(
         mapped_teams[prefixed_event_id] = {}
 
     captured_html = usabracketing.load_all_participants(event_id)
+    for key, html in captured_html.items():
+        info = f"{event_id}::{key}"
+        usabracketing.parse_athlete_weights(html, info)
 
 
 def _handle_usabracketing_events(

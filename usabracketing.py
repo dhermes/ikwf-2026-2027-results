@@ -6,17 +6,77 @@ import time
 import urllib.parse
 from collections.abc import Callable
 
+import bs4
 import pydantic
 from selenium import webdriver
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support import expected_conditions as EC  # noqa: N812
 from selenium.webdriver.support.ui import Select, WebDriverWait
 
+import bracket_util
+
 _HERE = pathlib.Path(__file__).resolve().parent
 _WAIT_TIME = 3
 _LONG_CONTENT_WAIT_TIME = 15
 _ENV_USERNAME = "USA_BRACKETING_USERNAME"
 _ENV_PASSWORD = "USA_BRACKETING_PASSWORD"
+_ALLOWED_TEAM_EXTRA = (
+    "IL",
+    "IL - Male",
+    "IN",
+    "MO",
+    "MO - Female",
+    "TN",
+    "WI",
+)
+_WEIGHTS_HEADERS1 = (
+    "First Name",
+    "Last Name",
+    "Team",
+    "Divisions",
+    "Weights",
+    "Actual Weight",
+)
+_WEIGHTS_HEADERS2 = (
+    "",  # Heart emoji
+    "First Name",
+    "Last Name",
+    "Team",
+    "Divisions",
+    "Weights",
+    "Actual Weight",
+    "Skill",
+    "Grade",
+)
+_WEIGHTS_HEADERS3 = (
+    "",  # Heart emoji
+    "First Name",
+    "Last Name",
+    "Team",
+    "Divisions",
+    "Weights",
+    "Skill",
+    "State",
+)
+_WEIGHTS_HEADERS4 = (
+    "",  # Heart emoji
+    "First Name",
+    "Last Name",
+    "Team",
+    "Divisions",
+    "Weights",
+    "Actual Weight",
+)
+_WEIGHTS_HEADERS5 = (
+    "",  # Heart emoji
+    "First Name",
+    "Last Name",
+    "Team",
+    "Divisions",
+    "Weights",
+    "Actual Weight",
+    "Skill",
+)
 
 
 class _ForbidExtra(pydantic.BaseModel):
@@ -488,3 +548,123 @@ def save_result_html(event: Event, login_info: LoginInfo) -> None:
     with open(filename, "w") as file_obj:
         file_obj.write(as_json)
     print(f"Saved ./{filename_relative}")
+
+
+def _extract_wrestlers_columns1(
+    columns: tuple[str, ...],
+) -> tuple[str, str, str, str, str]:
+    """Extract values for `_WEIGHTS_HEADERS1`"""
+    first_name, last_name, team, _, group, weight_str = columns
+    return first_name, last_name, team, group, weight_str
+
+
+def _extract_wrestlers_columns2(
+    columns: tuple[str, ...],
+) -> tuple[str, str, str, str, str]:
+    """Extract values for `_WEIGHTS_HEADERS2`"""
+    _, first_name, last_name, team, _, group, weight_str, _, _ = columns
+    return first_name, last_name, team, group, weight_str
+
+
+def _extract_wrestlers_columns3(
+    columns: tuple[str, ...],
+) -> tuple[str, str, str, str, str]:
+    """Extract values for `_WEIGHTS_HEADERS3`"""
+    _, first_name, last_name, team, _, group, _, _ = columns
+    weight_str = ""
+    return first_name, last_name, team, group, weight_str
+
+
+def _extract_wrestlers_columns4(
+    columns: tuple[str, ...],
+) -> tuple[str, str, str, str, str]:
+    """Extract values for `_WEIGHTS_HEADERS4`"""
+    _, first_name, last_name, team, _, group, weight_str = columns
+    return first_name, last_name, team, group, weight_str
+
+
+def _extract_wrestlers_columns5(
+    columns: tuple[str, ...],
+) -> tuple[str, str, str, str, str]:
+    """Extract values for `_WEIGHTS_HEADERS5`"""
+    _, first_name, last_name, team, _, group, weight_str, _ = columns
+    return first_name, last_name, team, group, weight_str
+
+
+def _parse_weight_value(weight_str: str, info: str) -> float | None:
+    if weight_str == "":
+        return None
+    if weight_str == "Log":
+        return None
+
+    try:
+        return float(weight_str)
+    except ValueError as exc:
+        raise ValueError("Invalid weight", weight_str, info) from exc
+
+
+def _parse_team_full(team_full: str) -> str:
+    parts = team_full.rsplit(", ", 1)
+    if len(parts) == 1:
+        return team_full
+
+    team, extra = parts
+    if extra not in _ALLOWED_TEAM_EXTRA:
+        raise RuntimeError("Unexpected team line extra", extra, team_full)
+
+    return team.strip()
+
+
+def parse_athlete_weights(
+    html: str, info: str
+) -> dict[bracket_util.AthleteWeightKey, bracket_util.AthleteWeight]:
+    """Parse weights from "Wrestlers" page from an event on USA Bracketing."""
+    all_weights: dict[bracket_util.AthleteWeightKey, bracket_util.AthleteWeight] = {}
+    soup = bs4.BeautifulSoup(html, features="html.parser")
+
+    (table,) = soup.find_all("table")
+    rows = table.find_all("tr")
+
+    all_th = rows[0].find_all("th")
+    headers = tuple(
+        th.find("span", class_="flex items-center").text.strip() for th in all_th
+    )
+
+    if headers == _WEIGHTS_HEADERS1:
+        extract_func = _extract_wrestlers_columns1
+    elif headers == _WEIGHTS_HEADERS2:
+        extract_func = _extract_wrestlers_columns2
+    elif headers == _WEIGHTS_HEADERS3:
+        extract_func = _extract_wrestlers_columns3
+    elif headers == _WEIGHTS_HEADERS4:
+        extract_func = _extract_wrestlers_columns4
+    elif headers == _WEIGHTS_HEADERS5:
+        extract_func = _extract_wrestlers_columns5
+    else:
+        raise RuntimeError("Unexpected headers for table", info, headers)
+
+    for row in rows[1:]:
+        columns = tuple(
+            td.text.strip().strip("\xa0").strip() for td in row.find_all("td")
+        )
+        first_name, last_name, team_full, group, weight_str = extract_func(columns)
+        name = f"{first_name} {last_name}"
+        weight = _parse_weight_value(weight_str, info)
+        team = _parse_team_full(team_full)
+
+        athlete_weight = bracket_util.AthleteWeight(
+            name=name, group=group, team=team, weight=weight
+        )
+        key = athlete_weight.to_key()
+        if key in all_weights:
+            if all_weights[key] != athlete_weight:
+                raise ValueError(
+                    "Unexpected non-matching rows",
+                    key,
+                    athlete_weight,
+                    all_weights[key],
+                )
+        else:
+            all_weights[key] = athlete_weight
+
+    return all_weights

@@ -64,6 +64,9 @@ class MappedTeam(_ForbidExtra):
     club_name: str | None
     unmatched_reason: str | None
 
+    def match_needed(self) -> bool:
+        return self.club_name is None and self.unmatched_reason is None
+
 
 class _MappedTeams(pydantic.RootModel[dict[str, dict[str, MappedTeam]]]):
     pass

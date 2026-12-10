@@ -134,9 +134,7 @@ def _handle_flowrestling_event(
     event_mapped_teams = mapped_teams[prefixed_event_id]
     for team_name in team_names:
         existing = event_mapped_teams.get(team_name)
-        if existing is not None and (
-            existing.club_name is not None or existing.unmatched_reason is not None
-        ):
+        if existing is not None and not existing.match_needed():
             continue
 
         club_name, unmatched_reason = _match_team_name(team_name, club_names)
@@ -179,10 +177,7 @@ def _handle_usabracketing_events(
 def _report_unmatched(mapped_teams: dict[str, dict[str, club_util.MappedTeam]]) -> None:
     for event_id, event_mapped_teams in mapped_teams.items():
         for mapped_team in event_mapped_teams.values():
-            if (
-                mapped_team.club_name is not None
-                or mapped_team.unmatched_reason is not None
-            ):
+            if not mapped_team.match_needed():
                 continue
 
             print(f"Unmatched: {mapped_team.event_team_name} ({event_id})")

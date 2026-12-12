@@ -1,3 +1,4 @@
+import json
 import pathlib
 from typing import Literal
 
@@ -96,12 +97,19 @@ class _IntList(pydantic.RootModel[list[int]]):
 
 
 def load_club_ids() -> list[int]:
-    # NOTE: To determine the club IDs, visit https://www.ikwf.org/showClub.php
-    #       and go through all of the `<option>` values in the
-    #       `<select name="club_id">`.
     filename = _HERE / "_parsed-data" / "club-ids.json"
     with open(filename, "rb") as file_obj:
         as_json = file_obj.read()
 
     validated = _IntList.model_validate_json(as_json)
     return validated.root
+
+
+def save_club_ids(club_ids: list[int]) -> None:
+    club_ids = sorted(club_ids)
+
+    filename = _HERE / "_parsed-data" / "club-ids.json"
+    as_json = json.dumps(club_ids, indent=4)
+    with open(filename, "w") as file_obj:
+        file_obj.write(as_json)
+        file_obj.write("\n")

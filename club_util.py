@@ -120,13 +120,12 @@ class ClubAthlete(Athlete):
 
 
 class MappedAthlete(_ForbidExtra):
-    event_team_name: str
-    event_athlete_name: str
-    athletes: ClubAthlete | None
+    participant_key: str
+    athlete: ClubAthlete | None
     unmatched_reason: str | None
 
     def match_needed(self) -> bool:
-        raise NotImplementedError
+        return self.athlete is None and self.unmatched_reason is None
 
 
 class _MappedAthletes(pydantic.RootModel[dict[str, dict[str, MappedAthlete]]]):

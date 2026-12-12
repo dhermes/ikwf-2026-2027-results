@@ -120,6 +120,19 @@ class Participant(_ForbidExtra):
     is_bracket_available: bool = pydantic.Field(alias="isBracketAvailable")
     claimed_by_user_id: str | None = pydantic.Field(alias="claimedByUserId")
 
+    def full_name(self) -> str:
+        name_parts = [self.first_name]
+        if self.last_name is not None:
+            name_parts.append(self.last_name)
+
+        name = " ".join(name_parts)
+        return name.strip()
+
+    def key(self) -> str:
+        athlete_name = self.full_name()
+        team_name = self.team_name or ""
+        return f"{athlete_name}::{team_name}"
+
 
 class _AppliedFilter(_ForbidExtra):
     pass

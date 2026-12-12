@@ -2,7 +2,17 @@ import club_util
 import flowrestling
 import usabracketing
 
-_CUSTOM_MATCHES = {"darvin lu": "guanda darvin lu"}
+_OUT_OF_STATE = {
+    "Alber Athletics Wrestling Club": {
+        "ellie treuthardt": "Wisconsin",
+    },
+}
+_CUSTOM_MATCHES = {
+    "christopher dublinski": "christopher duke dublinski",
+    "darvin lu": "guanda darvin lu",
+    "john jp pieper": "john pieper",
+    "macsen reaver": "mac reaver",
+}
 
 
 def _get_participant_key(full_name: str, team_name: str) -> str:
@@ -17,7 +27,54 @@ def _normalize_name(athlete_name: str) -> str:
     normalized = normalized.replace("(", "")
     normalized = normalized.replace(")", "")
     normalized = normalized.replace(".", "")
+    normalized = normalized.replace(",", "")
+    normalized = normalized.replace("-", " ")
     parts = normalized.split()
+    return " ".join(parts)
+
+
+def _expand_part(part: str) -> str:
+    if part == "tony":
+        return "anthony"
+
+    if part == "archie":
+        return "archer"
+
+    if part == "augie":
+        return "august"
+
+    if part in ("chuck", "charlie", "charley"):
+        return "charles"
+
+    if part in ("doug", "dougie", "douglass"):
+        return "douglas"
+
+    if part in ("jon", "john", "jonathon", "johnathan", "johnathon"):
+        return "jonathan"
+
+    if part in ("joe", "joey"):
+        return "joseph"
+
+    if part in ("mike", "mikey"):
+        return "michael"
+
+    if part == "nick":
+        return "nicholas"
+
+    if part == "scotty":
+        return "scott"
+
+    if part == "theo":
+        return "theodore"
+
+    if part in ("bill", "billy", "will"):
+        return "william"
+
+    return part
+
+
+def _expand_short(normalized_name: str) -> str:
+    parts = [_expand_part(part) for part in normalized_name.split()]
     return " ".join(parts)
 
 
@@ -25,22 +82,42 @@ def _name_matches(normalized_name1: str, normalized_name2: str) -> bool:
     if normalized_name1 == normalized_name2:
         return True
 
-    if normalized_name1 in _CUSTOM_MATCHES:
-        alternate_name = _CUSTOM_MATCHES[normalized_name1]
-        if alternate_name == normalized_name2:
-            return True
+    if _CUSTOM_MATCHES.get(normalized_name1) == normalized_name2:
+        return True
+
+    if normalized_name1 == _CUSTOM_MATCHES.get(normalized_name2):
+        return True
 
     if normalized_name1 == f"{normalized_name2} jr":
         return True
 
-    return f"{normalized_name1} jr" == normalized_name2
+    if f"{normalized_name1} jr" == normalized_name2:
+        return True
+
+    if normalized_name1 == f"{normalized_name2} ii":
+        return True
+
+    if f"{normalized_name1} ii" == normalized_name2:
+        return True
+
+    if normalized_name1 == f"{normalized_name2} iii":
+        return True
+
+    if f"{normalized_name1} iii" == normalized_name2:
+        return True
+
+    if normalized_name1 == f"{normalized_name2} iv":
+        return True
+
+    if f"{normalized_name1} iv" == normalized_name2:
+        return True
+
+    return _expand_short(normalized_name1) == _expand_short(normalized_name2)
 
 
 def _match_athletes(
-    event_athlete_name: str, athletes: list[club_util.Athlete]
+    normalized: str, athletes: list[club_util.Athlete]
 ) -> list[club_util.Athlete]:
-    normalized = _normalize_name(event_athlete_name)
-
     matched: list[club_util.Athlete] = []
     for athlete in athletes:
         athlete_name = _normalize_name(athlete.name)
@@ -55,7 +132,19 @@ def _map_from_matched_team(
     event_team_name: str,
     club_info: club_util.ClubInfo,
 ) -> club_util.MappedAthlete:
-    matched = _match_athletes(event_athlete_name, club_info.athletes)
+    club_out_of_state = _OUT_OF_STATE.get(club_info.club_name, {})
+    normalized = _normalize_name(event_athlete_name)
+    if normalized in club_out_of_state:
+        wrong_state = club_out_of_state[normalized]
+        return club_util.MappedAthlete(
+            event_athlete_name=event_athlete_name,
+            event_team_name=event_team_name,
+            club_name=club_info.club_name,
+            athlete=None,
+            unmatched_reason=f"[ATHLETE]: Out of State - {wrong_state}",
+        )
+
+    matched = _match_athletes(normalized, club_info.athletes)
     if len(matched) == 0:
         club_athlete = None
     elif len(matched) == 1:

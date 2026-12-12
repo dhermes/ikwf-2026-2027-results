@@ -7,14 +7,61 @@ def _get_participant_key(full_name: str, team_name: str) -> str:
     return f"{full_name}::{team_name}"
 
 
+def _normalize_name(athlete_name: str) -> str:
+    normalized = athlete_name.lower()
+    normalized = normalized.replace("`", "'")
+    normalized = normalized.replace("\u2019", "'")
+    parts = normalized.split()
+    return " ".join(parts)
+
+
+def _name_matches(normalized_name1: str, normalized_name2: str) -> bool:
+    return normalized_name1 == normalized_name2
+
+
+def _match_athletes(
+    event_athlete_name: str, athletes: list[club_util.Athlete]
+) -> list[club_util.Athlete]:
+    normalized = _normalize_name(event_athlete_name)
+
+    matched: list[club_util.Athlete] = []
+    for athlete in athletes:
+        athlete_name = _normalize_name(athlete.name)
+        if _name_matches(normalized, athlete_name):
+            matched.append(athlete)
+
+    return matched
+
+
 def _map_from_matched_team(
-    event_athlete_name: str, event_team_name: str, club_name: str
+    event_athlete_name: str,
+    event_team_name: str,
+    club_info: club_util.ClubInfo,
 ) -> club_util.MappedAthlete:
+    matched = _match_athletes(event_athlete_name, club_info.athletes)
+    if len(matched) == 0:
+        club_athlete = None
+    elif len(matched) == 1:
+        athlete = matched[0]
+        club_athlete = club_util.ClubAthlete(
+            usaw_number=athlete.usaw_number,
+            name=athlete.name,
+            ikwf_age=athlete.ikwf_age,
+            club_name=club_info.club_name,
+        )
+    else:
+        raise ValueError(
+            "Multiple athletes match the same name",
+            event_athlete_name,
+            event_team_name,
+            matched,
+        )
+
     return club_util.MappedAthlete(
         event_athlete_name=event_athlete_name,
         event_team_name=event_team_name,
-        club_name=club_name,
-        athlete=None,
+        club_name=club_info.club_name,
+        athlete=club_athlete,
         unmatched_reason=None,
     )
 
@@ -57,9 +104,8 @@ def _handle_flowrestling_event(
             raise ValueError("Athlete team name not mapped", team_name)
 
         if mapped_team.club_name is not None:
-            mapped_athlete = _map_from_matched_team(
-                full_name, team_name, mapped_team.club_name
-            )
+            club_info = roster_map[mapped_team.club_name]
+            mapped_athlete = _map_from_matched_team(full_name, team_name, club_info)
         elif mapped_team.unmatched_reason is not None:
             mapped_athlete = club_util.MappedAthlete(
                 event_athlete_name=full_name,

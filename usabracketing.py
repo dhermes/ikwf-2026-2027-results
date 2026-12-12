@@ -369,7 +369,9 @@ class _DictStrStr(pydantic.RootModel[dict[str, str]]):
 
 
 def load_all_participants(event_id: str) -> dict[str, str]:
-    filename = _HERE / "_raw-data" / "usabracketing" / f"{event_id}.participants.json"
+    filename = (
+        _HERE / "_raw-data" / "usabracketing" / f"{event_id}.participants-html.json"
+    )
     with open(filename, "rb") as file_obj:
         as_json = file_obj.read()
 
@@ -537,7 +539,7 @@ def fetch_tournament_rounds(event: Event, login_info: LoginInfo) -> dict[str, st
 
 def save_result_html(event: Event, login_info: LoginInfo) -> None:
     event_id = event.event_id
-    filename = _HERE / "_raw-data" / "usabracketing" / f"{event_id}.results.json"
+    filename = _HERE / "_raw-data" / "usabracketing" / f"{event_id}.results-html.json"
     filename_relative = filename.relative_to(_HERE)
     if filename.exists():
         print(f"./{filename_relative} already exists")

@@ -8,6 +8,23 @@ _OUT_OF_STATE = {
     },
 }
 _CUSTOM_MATCHES = {
+    "carlos jr lopez": "carlos lopez jr",
+    "ernest pescatore": "ernest ernie pescatore",
+    "everetteverett ryan": "everett ryan",
+    "ioanna kokkinos": "ioanna jojo kokkinos",
+    "mack mowinski": "cormack mowinski",
+    "logan santacaterina": "logan santacantarina",
+    "martin groark": "martin mj groark",
+    "nolan rodriguez": "nolan rodriquez",
+    "pamela salazar": "pamella salazar",
+    "bransyn von behren": "bransyn vonbehren",
+    "arlo engelman": "arlo engelmann",
+    "victor wyttenbach": "victor levi wyttenbach",
+    "danielle wilson": "danni wilson",
+    "aaron deavila": "aaron de avila",
+    "breckan tanner": "brecken tanner",
+    "brooklyn sharwarko": "brookyln sharwarko",
+    "wyatt witvoet": "wyattt witvoet",
     "anthony losurdo": "anthony lorusdo",
     "austin curlott": "austin curlot",
     "blakley richards": "blakely richards",
@@ -92,7 +109,7 @@ def _expand_part(part: str) -> str:
     if part == "archie":
         return "archer"
 
-    if part == "augie":
+    if part in ("augie", "augustus"):
         return "august"
 
     if part in ("ben", "benny"):
@@ -119,11 +136,14 @@ def _expand_part(part: str) -> str:
     if part == ("finnegan", "fin", "finley"):
         return "finn"
 
-    if part in ("francis", "franky", "frankie"):
+    if part in ("francis", "franky", "frankie", "francesco"):
         return "frank"
 
     if part in ("frederick", "freddie"):
         return "fred"
+
+    if part == "gabe":
+        return "gabriel"
 
     if part in ("grey", "gray", "greyson"):
         return "grayson"
@@ -134,7 +154,10 @@ def _expand_part(part: str) -> str:
     if part in ("jim", "jimmy"):
         return "james"
 
-    if part in ("jon", "john", "jonathon", "johnathan", "johnathon"):
+    if part in ("jeff", "jeffery"):
+        return "jeffrey"
+
+    if part in ("jon", "john", "johnny", "jonathon", "johnathan", "johnathon"):
         return "jonathan"
 
     if part in ("joe", "joey"):
@@ -145,6 +168,9 @@ def _expand_part(part: str) -> str:
 
     if part == "leonardo":
         return "leo"
+
+    if part == "maddie":
+        return "madeline"
 
     if part == "marty":
         return "martin"
@@ -181,6 +207,12 @@ def _expand_part(part: str) -> str:
 
     if part in ("tom", "tommy"):
         return "thomas"
+
+    if part in ("tim", "timmy"):
+        return "timothy"
+
+    if part in ("weston", "wesley"):
+        return "wes"
 
     if part in ("bill", "billy", "will"):
         return "william"

@@ -34087,7 +34087,12 @@
       "event_athlete_name": "Calvin Preston",
       "event_team_name": "Tinley Park Bulldogs",
       "club_name": "Tinley Park Bulldogs Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2403753501",
+        "name": "Calvin Preston ll",
+        "ikwf_age": 13,
+        "club_name": "Tinley Park Bulldogs Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Chelsea Price::Demolition Wrestling Club": {

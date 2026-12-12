@@ -170,6 +170,12 @@ def _name_matches(normalized_name1: str, normalized_name2: str) -> bool:
     if f"{normalized_name1} ii" == normalized_name2:
         return True
 
+    if normalized_name1 == f"{normalized_name2} ll":
+        return True
+
+    if f"{normalized_name1} ll" == normalized_name2:
+        return True
+
     if normalized_name1 == f"{normalized_name2} iii":
         return True
 

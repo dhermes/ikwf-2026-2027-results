@@ -8,10 +8,30 @@ _OUT_OF_STATE = {
     },
 }
 _CUSTOM_MATCHES = {
+    "charlie buche": "charles buche iii",
     "christopher dublinski": "christopher duke dublinski",
+    "colt bebout": "coltcolt bebout",
     "darvin lu": "guanda darvin lu",
+    "everett james saks": "everett saks",
+    "iacovos christou": "jack christou",
+    "john everson gruben": "everson gruben",
     "john jp pieper": "john pieper",
+    "krew marrello": "krew marello",
+    "leonidas leo christou": "leonidas christou",
+    "liam amedio": "liam amedeo",
+    "liam gallagher": "william gallagher",
+    "lilianna perez": "liliana perez",
+    "luis corey": "louie corey",
     "macsen reaver": "mac reaver",
+    "maliek heath": "maleik heath jr",
+    "max nickiele": "max nickele",
+    "michaelangelo estrada": "michealangelo estrada",
+    "neo negron": "nehemiah negron",
+    "patrick barzso": "patrick barzo",
+    "peyton register geshwilm": "peyton geshwilm",
+    "tate ramsey": "tatum ramsey",
+    "william will shemberger": "william shemberger",
+    "x chitl fortiz": "xochitl fortiz",
 }
 
 
@@ -24,16 +44,21 @@ def _normalize_name(athlete_name: str) -> str:
     normalized = normalized.replace("`", "")
     normalized = normalized.replace("\u2019", "")
     normalized = normalized.replace("?", "")
+    normalized = normalized.replace("'", "")
     normalized = normalized.replace("(", "")
     normalized = normalized.replace(")", "")
     normalized = normalized.replace(".", "")
     normalized = normalized.replace(",", "")
     normalized = normalized.replace("-", " ")
+    normalized = normalized.replace("/", " ")
     parts = normalized.split()
     return " ".join(parts)
 
 
 def _expand_part(part: str) -> str:
+    if part in ("drew", "andy"):
+        return "andrew"
+
     if part == "tony":
         return "anthony"
 
@@ -43,11 +68,38 @@ def _expand_part(part: str) -> str:
     if part == "augie":
         return "august"
 
+    if part == "ben":
+        return "benjamin"
+
+    if part == "bently":
+        return "bentley"
+
+    if part == "cam":
+        return "cameron"
+
     if part in ("chuck", "charlie", "charley"):
         return "charles"
 
+    if part == "collin":
+        return "colin"
+
+    if part in ("dan", "danny"):
+        return "daniel"
+
     if part in ("doug", "dougie", "douglass"):
         return "douglas"
+
+    if part in ("francis", "franky", "frankie"):
+        return "frank"
+
+    if part in ("frederick", "freddie"):
+        return "fred"
+
+    if part == "bella":
+        return "isabella"
+
+    if part in ("jim", "jimmy"):
+        return "james"
 
     if part in ("jon", "john", "jonathon", "johnathan", "johnathon"):
         return "jonathan"
@@ -55,11 +107,26 @@ def _expand_part(part: str) -> str:
     if part in ("joe", "joey"):
         return "joseph"
 
+    if part == "leonardo":
+        return "leo"
+
+    if part == "marty":
+        return "martin"
+
+    if part in ("max", "maximus"):
+        return "maxwell"
+
     if part in ("mike", "mikey"):
         return "michael"
 
-    if part == "nick":
+    if part == "mick":
+        return "mickey"
+
+    if part in ("nick", "nikolas"):
         return "nicholas"
+
+    if part in ("bob", "bobby", "rob", "robby"):
+        return "robert"
 
     if part == "scotty":
         return "scott"

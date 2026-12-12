@@ -8,6 +8,7 @@ uv run python -m entrypoints.save_usabracketing_participants
 uv run python -m entrypoints.transform_usabracketing_participants
 uv run python -m entrypoints.save_usabracketing_result_html
 uv run python -m entrypoints.match_teams
+uv run python -m entrypoints.match_athletes
 ```
 
 Supporting data:

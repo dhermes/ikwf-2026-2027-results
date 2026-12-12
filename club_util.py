@@ -89,3 +89,19 @@ def save_mapped_teams(mapped_teams: dict[str, dict[str, MappedTeam]]) -> None:
     with open(filename, "w") as file_obj:
         file_obj.write(as_json)
         file_obj.write("\n")
+
+
+class _IntList(pydantic.RootModel[list[int]]):
+    pass
+
+
+def load_club_ids() -> list[int]:
+    # NOTE: To determine the club IDs, visit https://www.ikwf.org/showClub.php
+    #       and go through all of the `<option>` values in the
+    #       `<select name="club_id">`.
+    filename = _HERE / "_parsed-data" / "club-ids.json"
+    with open(filename, "rb") as file_obj:
+        as_json = file_obj.read()
+
+    validated = _IntList.model_validate_json(as_json)
+    return validated.root

@@ -6922,7 +6922,12 @@
       "event_athlete_name": "Steven Hardt Jr",
       "event_team_name": "TCS WC",
       "club_name": "TCS Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2502092501",
+        "name": "Steven Hardt Jr.",
+        "ikwf_age": 9,
+        "club_name": "TCS Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Grady Harper::Rochelle Wrestling Club": {
@@ -8285,7 +8290,12 @@
       "event_athlete_name": "Cody Latino Jr.",
       "event_team_name": "Dixon wrestling club",
       "club_name": "Dixon Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2703078701",
+        "name": "Cody Latino Jr",
+        "ikwf_age": 5,
+        "club_name": "Dixon Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Gianna Latta::Dixon wrestling club": {
@@ -9223,7 +9233,12 @@
       "event_athlete_name": "Marc Mota Jr",
       "event_team_name": "Cogs Wrestling Club",
       "club_name": "Cogs Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2502248101",
+        "name": "Marc Mota Jr.",
+        "ikwf_age": 11,
+        "club_name": "Cogs Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Trace Mueller::Belvidere Bandits": {
@@ -16647,7 +16662,12 @@
       "event_athlete_name": "Jason Goodes",
       "event_team_name": "Fox Valley WC",
       "club_name": "Fox Valley Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2701903701",
+        "name": "Jason Goodes jr",
+        "ikwf_age": 9,
+        "club_name": "Fox Valley Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Jordan Goodes::Fox Valley WC": {
@@ -18977,7 +18997,12 @@
       "event_athlete_name": "Michael Ksiazek",
       "event_team_name": "Lemont Bears",
       "club_name": "Lemont Bears WC",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2202098901",
+        "name": "Michael Ksiazek Jr",
+        "ikwf_age": 10,
+        "club_name": "Lemont Bears WC"
+      },
       "unmatched_reason": null
     },
     "Knox Kucala::Celtic Wrestling Academy": {
@@ -20462,7 +20487,12 @@
       "event_athlete_name": "Robert Meyer",
       "event_team_name": "Crystal Lake Wizards",
       "club_name": "Crystal Lake Wizards Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2301305401",
+        "name": "Robert Meyer jr.",
+        "ikwf_age": 12,
+        "club_name": "Crystal Lake Wizards Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Salahuddin Mian::Fox Valley WC": {
@@ -23045,7 +23075,12 @@
       "event_athlete_name": "Jordan Romo Jr",
       "event_team_name": "SJO Spartan Youth WC",
       "club_name": "SJO Spartan YWC",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2605236501",
+        "name": "Jordan Romo Jr.",
+        "ikwf_age": 9,
+        "club_name": "SJO Spartan YWC"
+      },
       "unmatched_reason": null
     },
     "Alexander Ronzhin::Naperville WC": {
@@ -25019,7 +25054,12 @@
       "event_athlete_name": "P.j. Valdez",
       "event_team_name": "Mat Rat WC",
       "club_name": "Mat Rat Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2304967001",
+        "name": "PJ Valdez",
+        "ikwf_age": 9,
+        "club_name": "Mat Rat Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "John Valente::Cory Clark Wrestling": {
@@ -25981,7 +26021,12 @@
       "event_athlete_name": "Dion Wilson Jr",
       "event_team_name": "Cory Clark Wrestling",
       "club_name": "Cory Clark Wrestling",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2207414501",
+        "name": "Dion Wilson",
+        "ikwf_age": 11,
+        "club_name": "Cory Clark Wrestling"
+      },
       "unmatched_reason": null
     },
     "Beau Windley::Naperville WC": {
@@ -27165,7 +27210,12 @@
       "event_athlete_name": "Marcus Bonner",
       "event_team_name": "Thunder Wrestling Club",
       "club_name": "Thunder Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2608335301",
+        "name": "Marcus Bonner Jr.",
+        "ikwf_age": 7,
+        "club_name": "Thunder Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Blaine Borg::Tinley Park Bulldogs": {
@@ -30291,7 +30341,12 @@
       "event_athlete_name": "Christopher Hilliard Jr",
       "event_team_name": "Englewood Live Wire",
       "club_name": "Englewood Live Wire Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2408118901",
+        "name": "Christopher Hilliard Jr.",
+        "ikwf_age": 11,
+        "club_name": "Englewood Live Wire Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Jahari Hines::Beat the Streets Chicago-Midway": {
@@ -30521,7 +30576,12 @@
       "event_athlete_name": "Andre Ivy Jr.",
       "event_team_name": "Thunder Wrestling Club",
       "club_name": "Thunder Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2305890401",
+        "name": "Andre Ivy",
+        "ikwf_age": 9,
+        "club_name": "Thunder Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Adam Jaber::Orland Park Pioneers": {
@@ -31447,7 +31507,12 @@
       "event_athlete_name": "Jamarr Lee",
       "event_team_name": "Will County Warriors",
       "club_name": "Will County Warriors Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2005610601",
+        "name": "Jamarr Lee Jr",
+        "ikwf_age": 13,
+        "club_name": "Will County Warriors Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Joseph Lee::Beat the Streets Chicago-Roseland": {
@@ -31840,7 +31905,12 @@
       "event_athlete_name": "Murphy Mahalik Jr",
       "event_team_name": "Astro Wrestling Club",
       "club_name": "Astro Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2703499401",
+        "name": "Murphy Mahalik Jr.",
+        "ikwf_age": 6,
+        "club_name": "Astro Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Luca Maheras::Vittum Cats": {
@@ -37438,7 +37508,12 @@
       "event_athlete_name": "Demetrius Drayton",
       "event_team_name": "Harvey Twisters",
       "club_name": "Harvey Twisters WC",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2006587301",
+        "name": "Demetrius Drayton Jr.",
+        "ikwf_age": 11,
+        "club_name": "Harvey Twisters WC"
+      },
       "unmatched_reason": null
     },
     "Teddy Ducommun::Trevian Wrestling Club": {
@@ -38111,7 +38186,12 @@
       "event_athlete_name": "Jessie Jakes Jr.",
       "event_team_name": "Beat the Streets - Austin",
       "club_name": "Beat the Streets Chicago-Austin",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2705238301",
+        "name": "Jessie Jakes Jr",
+        "ikwf_age": 6,
+        "club_name": "Beat the Streets Chicago-Austin"
+      },
       "unmatched_reason": null
     },
     "Josh Kause::Leyden Wolfpack": {
@@ -44606,7 +44686,12 @@
       "event_athlete_name": "James Hayes Jr",
       "event_team_name": "Harrisburg Jr Bulldogs",
       "club_name": "Harrisburg Jr. Bulldogs Wrestling ",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2709221201",
+        "name": "James Hayes Jr.",
+        "ikwf_age": 11,
+        "club_name": "Harrisburg Jr. Bulldogs Wrestling "
+      },
       "unmatched_reason": null
     },
     "Bodhi Head::Benton Wrestling Club": {
@@ -45021,7 +45106,12 @@
       "event_athlete_name": "Darvin Lu",
       "event_team_name": "Carbondale Wrestling Club",
       "club_name": "Carbondale Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2710222901",
+        "name": "Guanda (Darvin) Lu",
+        "ikwf_age": 11,
+        "club_name": "Carbondale Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Kamden Lucas::Herrin Tiger Wrestling": {

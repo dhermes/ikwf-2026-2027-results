@@ -2,6 +2,8 @@ import club_util
 import flowrestling
 import usabracketing
 
+_CUSTOM_MATCHES = {"darvin lu": "guanda darvin lu"}
+
 
 def _get_participant_key(full_name: str, team_name: str) -> str:
     return f"{full_name}::{team_name}"
@@ -12,12 +14,26 @@ def _normalize_name(athlete_name: str) -> str:
     normalized = normalized.replace("`", "")
     normalized = normalized.replace("\u2019", "")
     normalized = normalized.replace("?", "")
+    normalized = normalized.replace("(", "")
+    normalized = normalized.replace(")", "")
+    normalized = normalized.replace(".", "")
     parts = normalized.split()
     return " ".join(parts)
 
 
 def _name_matches(normalized_name1: str, normalized_name2: str) -> bool:
-    return normalized_name1 == normalized_name2
+    if normalized_name1 == normalized_name2:
+        return True
+
+    if normalized_name1 in _CUSTOM_MATCHES:
+        alternate_name = _CUSTOM_MATCHES[normalized_name1]
+        if alternate_name == normalized_name2:
+            return True
+
+    if normalized_name1 == f"{normalized_name2} jr":
+        return True
+
+    return f"{normalized_name1} jr" == normalized_name2
 
 
 def _match_athletes(

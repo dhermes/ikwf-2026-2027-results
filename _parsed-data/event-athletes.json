@@ -43197,7 +43197,12 @@
       "event_athlete_name": "Cal Thonpson",
       "event_team_name": "Dwight Wrestling Club",
       "club_name": "Dwight Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2606074401",
+        "name": "Cal Thompson",
+        "ikwf_age": 6,
+        "club_name": "Dwight Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Cade Thorson::Lil` Coalers": {

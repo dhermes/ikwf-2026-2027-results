@@ -347,7 +347,9 @@ def fetch_athlete_weights(event: Event, login_info: LoginInfo) -> dict[str, str]
 
 def save_all_participants(event: Event, login_info: LoginInfo) -> None:
     event_id = event.event_id
-    filename = _HERE / "_raw-data" / "usabracketing" / f"{event_id}.participants.json"
+    filename = (
+        _HERE / "_raw-data" / "usabracketing" / f"{event_id}.participants-html.json"
+    )
     filename_relative = filename.relative_to(_HERE)
     if filename.exists():
         print(f"./{filename_relative} already exists")

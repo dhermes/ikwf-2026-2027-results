@@ -50153,14 +50153,24 @@
       "event_athlete_name": "Blaise Womas",
       "event_team_name": "",
       "club_name": null,
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2702623801",
+        "name": "Blaise Womas",
+        "ikwf_age": 5,
+        "club_name": "Carlinville Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Colin Burk::": {
       "event_athlete_name": "Colin Burk",
       "event_team_name": "",
       "club_name": null,
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2603230501",
+        "name": "Colin Burk",
+        "ikwf_age": 6,
+        "club_name": "Team Piasa Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Amira Osorio::Sparta jr bulldogs": {
@@ -84068,35 +84078,60 @@
       "event_athlete_name": "Anastasia Aschbrenner",
       "event_team_name": "",
       "club_name": null,
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2501549001",
+        "name": "Anastasia Aschbrenner",
+        "ikwf_age": 9,
+        "club_name": "SOT-C WC"
+      },
       "unmatched_reason": null
     },
     "Ariana Aschbrenner::": {
       "event_athlete_name": "Ariana Aschbrenner",
       "event_team_name": "",
       "club_name": null,
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2501546901",
+        "name": "Ariana Aschbrenner",
+        "ikwf_age": 13,
+        "club_name": "SOT-C WC"
+      },
       "unmatched_reason": null
     },
     "Marley Aschbrenner::": {
       "event_athlete_name": "Marley Aschbrenner",
       "event_team_name": "",
       "club_name": null,
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2501549201",
+        "name": "Marley Aschbrenner",
+        "ikwf_age": 6,
+        "club_name": "SOT-C WC"
+      },
       "unmatched_reason": null
     },
     "Michael Philp::": {
       "event_athlete_name": "Michael Philp",
       "event_team_name": "",
       "club_name": null,
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2707220001",
+        "name": "Michael Philp",
+        "ikwf_age": 6,
+        "club_name": "Ridgeview Youth Wrestling"
+      },
       "unmatched_reason": null
     },
     "Sage Aschbrenner::": {
       "event_athlete_name": "Sage Aschbrenner",
       "event_team_name": "",
       "club_name": null,
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2501549101",
+        "name": "Sage Aschbrenner",
+        "ikwf_age": 8,
+        "club_name": "SOT-C WC"
+      },
       "unmatched_reason": null
     },
     "Aceton Clark::Twin City Tigers": {

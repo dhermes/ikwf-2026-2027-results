@@ -137,6 +137,9 @@ def _expand_part(part: str) -> str:
     if part in ("bill", "billy", "will"):
         return "william"
 
+    if part in ("zach", "zack", "zackary", "zachery"):
+        return "zachary"
+
     return part
 
 

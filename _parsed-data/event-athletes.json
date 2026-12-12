@@ -79339,7 +79339,12 @@
       "event_athlete_name": "Zach Hovey",
       "event_team_name": "Martinez Fox Valley Elite WC",
       "club_name": "Martinez Fox Valley Elite Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2301434101",
+        "name": "Zachary Hovey",
+        "ikwf_age": 8,
+        "club_name": "Martinez Fox Valley Elite Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Zachary Loebbaka::Harvard Wrestling Club": {

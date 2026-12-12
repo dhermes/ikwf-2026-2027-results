@@ -3,11 +3,17 @@ import flowrestling
 import usabracketing
 
 
+def _get_participant_key(full_name: str, team_name: str) -> str:
+    return f"{full_name}::{team_name}"
+
+
 def _add_mapped_athlete(
     mapped_athlete: club_util.MappedAthlete,
     event_mapped_athletes: dict[str, club_util.MappedAthlete],
 ) -> None:
-    participant_key = mapped_athlete.participant_key
+    participant_key = _get_participant_key(
+        mapped_athlete.event_athlete_name, mapped_athlete.event_team_name
+    )
     if participant_key in event_mapped_athletes:
         raise KeyError("Repeat athlete", participant_key)
 
@@ -29,21 +35,23 @@ def _handle_flowrestling_event(
     event_mapped_athletes = mapped_athletes[prefixed_event_id]
     all_participants = flowrestling.load_all_participants(event_id)
     for participant in all_participants:
-        participant_key = participant.key()
-        existing = event_mapped_athletes.get(participant_key)
+        full_name = participant.full_name()
+        team_name = participant.team_name or ""
+        existing = event_mapped_athletes.get(_get_participant_key(full_name, team_name))
         if existing is not None and not existing.match_needed():
             continue
 
-        if participant_key == "Forfeit::":
+        if full_name == "Forfeit":
             mapped_athlete = club_util.MappedAthlete(
-                participant_key=participant_key,
+                event_athlete_name=full_name,
+                event_team_name=team_name,
+                club_name=None,
                 athlete=None,
                 unmatched_reason="Invalid: Forfeit",
             )
             _add_mapped_athlete(mapped_athlete, event_mapped_athletes)
             continue
 
-        team_name = participant.team_name
         mapped_team = event_mapped_teams.get(team_name)
         if mapped_team is None:
             raise ValueError("Athlete team name not mapped", team_name)
@@ -52,14 +60,20 @@ def _handle_flowrestling_event(
             pass
         elif mapped_team.unmatched_reason is not None:
             mapped_athlete = club_util.MappedAthlete(
-                participant_key=participant_key,
+                event_athlete_name=full_name,
+                event_team_name=team_name,
+                club_name=None,
                 athlete=None,
                 unmatched_reason=f"[TEAM]: {mapped_team.unmatched_reason}",
             )
             _add_mapped_athlete(mapped_athlete, event_mapped_athletes)
         else:
             mapped_athlete = club_util.MappedAthlete(
-                participant_key=participant_key, athlete=None, unmatched_reason=None
+                event_athlete_name=full_name,
+                event_team_name=team_name,
+                club_name=None,
+                athlete=None,
+                unmatched_reason=None,
             )
             _add_mapped_athlete(mapped_athlete, event_mapped_athletes)
 

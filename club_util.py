@@ -120,7 +120,9 @@ class ClubAthlete(Athlete):
 
 
 class MappedAthlete(_ForbidExtra):
-    participant_key: str
+    event_athlete_name: str
+    event_team_name: str
+    club_name: str | None
     athlete: ClubAthlete | None
     unmatched_reason: str | None
 

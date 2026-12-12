@@ -128,11 +128,6 @@ class Participant(_ForbidExtra):
         name = " ".join(name_parts)
         return name.strip()
 
-    def key(self) -> str:
-        athlete_name = self.full_name()
-        team_name = self.team_name or ""
-        return f"{athlete_name}::{team_name}"
-
 
 class _AppliedFilter(_ForbidExtra):
     pass

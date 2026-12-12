@@ -113,3 +113,30 @@ def save_club_ids(club_ids: list[int]) -> None:
     with open(filename, "w") as file_obj:
         file_obj.write(as_json)
         file_obj.write("\n")
+
+
+class ClubAthlete(Athlete):
+    club_name: str
+
+
+class MappedAthlete(_ForbidExtra):
+    event_team_name: str
+    event_athlete_name: str
+    athletes: ClubAthlete | None
+    unmatched_reason: str | None
+
+    def match_needed(self) -> bool:
+        raise NotImplementedError
+
+
+class _MappedAthletes(pydantic.RootModel[dict[str, dict[str, MappedAthlete]]]):
+    pass
+
+
+def load_mapped_athletes() -> dict[str, dict[str, MappedAthlete]]:
+    filename = _HERE / "_parsed-data" / "event-athletes.json"
+    with open(filename, "rb") as file_obj:
+        as_json = file_obj.read()
+
+    validated = _MappedAthletes.model_validate_json(as_json)
+    return validated.root

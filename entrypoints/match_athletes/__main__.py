@@ -7,17 +7,16 @@ def _get_participant_key(full_name: str, team_name: str) -> str:
     return f"{full_name}::{team_name}"
 
 
-def _add_mapped_athlete(
-    mapped_athlete: club_util.MappedAthlete,
-    event_mapped_athletes: dict[str, club_util.MappedAthlete],
-) -> None:
-    participant_key = _get_participant_key(
-        mapped_athlete.event_athlete_name, mapped_athlete.event_team_name
+def _map_from_matched_team(
+    event_athlete_name: str, event_team_name: str, club_name: str
+) -> club_util.MappedAthlete:
+    return club_util.MappedAthlete(
+        event_athlete_name=event_athlete_name,
+        event_team_name=event_team_name,
+        club_name=club_name,
+        athlete=None,
+        unmatched_reason=None,
     )
-    if participant_key in event_mapped_athletes:
-        raise KeyError("Repeat athlete", participant_key)
-
-    event_mapped_athletes[participant_key] = mapped_athlete
 
 
 def _handle_flowrestling_event(
@@ -37,7 +36,8 @@ def _handle_flowrestling_event(
     for participant in all_participants:
         full_name = participant.full_name()
         team_name = participant.team_name or ""
-        existing = event_mapped_athletes.get(_get_participant_key(full_name, team_name))
+        participant_key = _get_participant_key(full_name, team_name)
+        existing = event_mapped_athletes.get(participant_key)
         if existing is not None and not existing.match_needed():
             continue
 
@@ -49,7 +49,7 @@ def _handle_flowrestling_event(
                 athlete=None,
                 unmatched_reason="Invalid: Forfeit",
             )
-            _add_mapped_athlete(mapped_athlete, event_mapped_athletes)
+            event_mapped_athletes[participant_key] = mapped_athlete
             continue
 
         mapped_team = event_mapped_teams.get(team_name)
@@ -57,7 +57,9 @@ def _handle_flowrestling_event(
             raise ValueError("Athlete team name not mapped", team_name)
 
         if mapped_team.club_name is not None:
-            pass
+            mapped_athlete = _map_from_matched_team(
+                full_name, team_name, mapped_team.club_name
+            )
         elif mapped_team.unmatched_reason is not None:
             mapped_athlete = club_util.MappedAthlete(
                 event_athlete_name=full_name,
@@ -66,7 +68,6 @@ def _handle_flowrestling_event(
                 athlete=None,
                 unmatched_reason=f"[TEAM]: {mapped_team.unmatched_reason}",
             )
-            _add_mapped_athlete(mapped_athlete, event_mapped_athletes)
         else:
             mapped_athlete = club_util.MappedAthlete(
                 event_athlete_name=full_name,
@@ -75,7 +76,8 @@ def _handle_flowrestling_event(
                 athlete=None,
                 unmatched_reason=None,
             )
-            _add_mapped_athlete(mapped_athlete, event_mapped_athletes)
+
+        event_mapped_athletes[participant_key] = mapped_athlete
 
 
 def _handle_flowrestling_events(

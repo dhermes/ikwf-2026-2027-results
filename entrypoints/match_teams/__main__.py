@@ -200,9 +200,9 @@ def _handle_usabracketing_event(
     if prefixed_event_id not in mapped_teams:
         mapped_teams[prefixed_event_id] = {}
 
-    athlete_weights = usabracketing.load_all_participants(event_id)
+    all_participants = usabracketing.load_all_participants(event_id)
     team_names_map: dict[str, str | None] = {}
-    for athlete_weight in athlete_weights.values():
+    for athlete_weight in all_participants:
         if athlete_weight.team == "":
             continue
         team_state = athlete_weight.team_state

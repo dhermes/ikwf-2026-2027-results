@@ -713,21 +713,10 @@ def transform_all_participants(event: Event) -> None:
     print(f"Saved ./{filename_relative}")
 
 
-def load_all_participants(
-    event_id: str,
-) -> dict[bracket_util.AthleteWeightKey, bracket_util.AthleteWeight]:
+def load_all_participants(event_id: str) -> list[bracket_util.AthleteWeight]:
     filename = _HERE / "_raw-data" / "usabracketing" / f"{event_id}.participants.json"
     with open(filename, "rb") as file_obj:
         as_json = file_obj.read()
 
     validated = _AthleteWeights.model_validate_json(as_json)
-    as_list = validated.root
-    result: dict[bracket_util.AthleteWeightKey, bracket_util.AthleteWeight] = {}
-    for value in as_list:
-        key = value.to_key()
-        if key in result:
-            raise KeyError("Athlete duplicate key", key)
-
-        result[key] = value
-
-    return result
+    return validated.root

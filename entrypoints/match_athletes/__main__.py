@@ -165,6 +165,52 @@ def _handle_usabracketing_event(
         mapped_athletes[prefixed_event_id] = {}
 
     event_mapped_teams = mapped_teams[prefixed_event_id]
+    event_mapped_athletes = mapped_athletes[prefixed_event_id]
+    all_participants = usabracketing.load_all_participants(event_id)
+    for athlete_weight in all_participants:
+        full_name = athlete_weight.name
+        team_name = athlete_weight.team
+        participant_key = _get_participant_key(full_name, team_name)
+        existing = event_mapped_athletes.get(participant_key)
+        if existing is not None and not existing.match_needed():
+            continue
+
+        if team_name == "":
+            mapped_athlete = club_util.MappedAthlete(
+                event_athlete_name=full_name,
+                event_team_name=team_name,
+                club_name=None,
+                athlete=None,
+                unmatched_reason=None,
+            )
+            event_mapped_athletes[participant_key] = mapped_athlete
+            continue
+
+        mapped_team = event_mapped_teams.get(team_name)
+        if mapped_team is None:
+            raise ValueError("Athlete team name not mapped", team_name)
+
+        if mapped_team.club_name is not None:
+            club_info = roster_map[mapped_team.club_name]
+            mapped_athlete = _map_from_matched_team(full_name, team_name, club_info)
+        elif mapped_team.unmatched_reason is not None:
+            mapped_athlete = club_util.MappedAthlete(
+                event_athlete_name=full_name,
+                event_team_name=team_name,
+                club_name=None,
+                athlete=None,
+                unmatched_reason=f"[TEAM]: {mapped_team.unmatched_reason}",
+            )
+        else:
+            mapped_athlete = club_util.MappedAthlete(
+                event_athlete_name=full_name,
+                event_team_name=team_name,
+                club_name=None,
+                athlete=None,
+                unmatched_reason=None,
+            )
+
+        event_mapped_athletes[participant_key] = mapped_athlete
 
 
 def _handle_usabracketing_events(

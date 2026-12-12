@@ -140,3 +140,13 @@ def load_mapped_athletes() -> dict[str, dict[str, MappedAthlete]]:
 
     validated = _MappedAthletes.model_validate_json(as_json)
     return validated.root
+
+
+def save_mapped_athletes(mapped_athletes: dict[str, dict[str, MappedAthlete]]) -> None:
+    validated = _MappedAthletes(root=mapped_athletes)
+    as_json = validated.model_dump_json(indent=2)
+
+    filename = _HERE / "_parsed-data" / "event-athletes.json"
+    with open(filename, "w") as file_obj:
+        file_obj.write(as_json)
+        file_obj.write("\n")

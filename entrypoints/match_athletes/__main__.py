@@ -9,7 +9,12 @@ def _handle_flowrestling_event(
     mapped_teams: dict[str, dict[str, club_util.MappedTeam]],
     mapped_athletes: dict[str, dict[str, club_util.MappedAthlete]],
 ) -> None:
-    pass
+    event_id = event.event_id
+    prefixed_event_id = f"flowrestling::{event_id}"
+    if prefixed_event_id not in mapped_athletes:
+        mapped_athletes[prefixed_event_id] = {}
+
+    event_mapped_teams = mapped_teams[prefixed_event_id]
 
 
 def _handle_flowrestling_events(
@@ -28,7 +33,12 @@ def _handle_usabracketing_event(
     mapped_teams: dict[str, dict[str, club_util.MappedTeam]],
     mapped_athletes: dict[str, dict[str, club_util.MappedAthlete]],
 ) -> None:
-    pass
+    event_id = event.event_id
+    prefixed_event_id = f"usabracketing::{event_id}"
+    if prefixed_event_id not in mapped_athletes:
+        mapped_athletes[prefixed_event_id] = {}
+
+    event_mapped_teams = mapped_teams[prefixed_event_id]
 
 
 def _handle_usabracketing_events(
@@ -52,6 +62,10 @@ def main() -> None:
 
     _handle_flowrestling_events(roster_map, mapped_teams, mapped_athletes)
     _handle_usabracketing_events(roster_map, mapped_teams, mapped_athletes)
+
+    # TODO: _report_unmatched()
+
+    club_util.save_mapped_athletes(mapped_athletes)
 
 
 if __name__ == "__main__":

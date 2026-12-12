@@ -368,7 +368,7 @@ class _DictStrStr(pydantic.RootModel[dict[str, str]]):
     pass
 
 
-def load_all_participants(event_id: str) -> dict[str, str]:
+def _load_all_html_participants(event_id: str) -> dict[str, str]:
     filename = (
         _HERE / "_raw-data" / "usabracketing" / f"{event_id}.participants-html.json"
     )
@@ -620,7 +620,7 @@ def _parse_team_full(team_full: str) -> tuple[str, str | None]:
     return team.strip(), team_state
 
 
-def parse_athlete_weights(
+def _parse_athlete_weights(
     html: str, info: str
 ) -> dict[bracket_util.AthleteWeightKey, bracket_util.AthleteWeight]:
     """Parse weights from "Wrestlers" page from an event on USA Bracketing."""
@@ -673,3 +673,61 @@ def parse_athlete_weights(
             all_weights[key] = athlete_weight
 
     return all_weights
+
+
+def _athlete_weight_sort(
+    athlete_weight: bracket_util.AthleteWeight,
+) -> bracket_util.AthleteWeightKey:
+    return athlete_weight.to_key()
+
+
+class _AthleteWeights(pydantic.RootModel[list[bracket_util.AthleteWeight]]):
+    pass
+
+
+def transform_all_participants(event: Event) -> None:
+    event_id = event.event_id
+    filename = _HERE / "_raw-data" / "usabracketing" / f"{event_id}.participants.json"
+    filename_relative = filename.relative_to(_HERE)
+    if filename.exists():
+        print(f"./{filename_relative} already exists")
+        return
+
+    print(f"Transforming ./{filename_relative} ...")
+    captured_html = _load_all_html_participants(event_id)
+
+    all_weights: dict[bracket_util.AthleteWeightKey, bracket_util.AthleteWeight] = {}
+    for key, html in captured_html.items():
+        info = f"{event_id}::{key}"
+        page_weights = _parse_athlete_weights(html, info)
+        for weight_key, weight_value in page_weights.items():
+            if weight_key in all_weights:
+                raise KeyError("Athlete already parsed", weight_key)
+            all_weights[weight_key] = weight_value
+
+    weights_list = sorted(all_weights.values(), key=_athlete_weight_sort)
+    to_serialize = _AthleteWeights(root=weights_list)
+    as_json = to_serialize.model_dump_json(indent=2)
+    with open(filename, "w") as file_obj:
+        file_obj.write(as_json)
+    print(f"Saved ./{filename_relative}")
+
+
+def load_all_participants(
+    event_id: str,
+) -> dict[bracket_util.AthleteWeightKey, bracket_util.AthleteWeight]:
+    filename = _HERE / "_raw-data" / "usabracketing" / f"{event_id}.participants.json"
+    with open(filename, "rb") as file_obj:
+        as_json = file_obj.read()
+
+    validated = _AthleteWeights.model_validate_json(as_json)
+    as_list = validated.root
+    result: dict[bracket_util.AthleteWeightKey, bracket_util.AthleteWeight] = {}
+    for value in as_list:
+        key = value.to_key()
+        if key in result:
+            raise KeyError("Athlete duplicate key", key)
+
+        result[key] = value
+
+    return result

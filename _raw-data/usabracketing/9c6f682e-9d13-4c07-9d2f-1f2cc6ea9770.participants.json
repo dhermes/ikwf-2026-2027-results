@@ -1,0 +1,2956 @@
+[
+  {
+    "name": "Abel Westcott",
+    "group": "BTOT - 44-44.6",
+    "team": "Lincoln Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": 44.3
+  },
+  {
+    "name": "Abigail Ellinger",
+    "group": "GBAN - 42.7-44.1",
+    "team": "Williamsville WC",
+    "team_state": "Illinois",
+    "weight": 44.1
+  },
+  {
+    "name": "Abraham Thomas",
+    "group": "BNOV - 128.7-140.4",
+    "team": "Li'L Trojan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 140.4
+  },
+  {
+    "name": "Abram Schrand",
+    "group": "",
+    "team": "Champions Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Adam Glause",
+    "group": "BNOV - 122.1-127",
+    "team": "Decatur Lakers Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 127.0
+  },
+  {
+    "name": "Addy Knous",
+    "group": "GTOT - 58.5-63.1",
+    "team": "CICC WC",
+    "team_state": "Illinois",
+    "weight": 63.1
+  },
+  {
+    "name": "Ah'Siah Black-Waite",
+    "group": "BBAN - 77.1-84.3",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 84.3
+  },
+  {
+    "name": "Ahzele Prince",
+    "group": "BBAN - 106.5-117.2",
+    "team": "CICC WC",
+    "team_state": "Illinois",
+    "weight": 106.6
+  },
+  {
+    "name": "Aiden Smith",
+    "group": "BSEN - 141.3-155.3",
+    "team": "Pekin Boys & Girls Club WC",
+    "team_state": "Illinois",
+    "weight": 155.3
+  },
+  {
+    "name": "Alaric Harder",
+    "group": "BINT - 82.5-90.8",
+    "team": "Jr. Cyclones",
+    "team_state": "Illinois",
+    "weight": 84.4
+  },
+  {
+    "name": "Alaric Rankin",
+    "group": "",
+    "team": "Olympia wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Alec Sprenger",
+    "group": "BTOT - 38.6-42",
+    "team": "Katana",
+    "team_state": "Illinois",
+    "weight": 40.6
+  },
+  {
+    "name": "Aleerah Snow",
+    "group": "",
+    "team": "Champions Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Alfred Koren",
+    "group": "BINT - 58.9-65.5",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 65.5
+  },
+  {
+    "name": "Amaya Franklin",
+    "group": "GTOT - 73.9-81.4",
+    "team": "CICC WC",
+    "team_state": "Illinois",
+    "weight": 81.4
+  },
+  {
+    "name": "Ameir Black-Waite",
+    "group": "BINT - 61.8-69.2",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 69.2
+  },
+  {
+    "name": "Archer Atwood",
+    "group": "BTOT - 46.2-49.5",
+    "team": "Williamsville WC",
+    "team_state": "Illinois",
+    "weight": 49.5
+  },
+  {
+    "name": "Archer Day",
+    "group": "BTOT - 53.5-59.8",
+    "team": "CICC WC",
+    "team_state": "Illinois",
+    "weight": 59.8
+  },
+  {
+    "name": "Archer Nation",
+    "group": "",
+    "team": "RWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Arlington Jones",
+    "group": "BBAN - 65.6-73.3",
+    "team": "Li'L Trojan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 73.3
+  },
+  {
+    "name": "Arlo Engelmann",
+    "group": "BINT - 57.7-63.1",
+    "team": "Chatham Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 62.5
+  },
+  {
+    "name": "Arnett Nobles",
+    "group": "BNOV - 62.7-64.2",
+    "team": "Chatham Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 64.2
+  },
+  {
+    "name": "Aryana Resendez",
+    "group": "BNOV - 100.1-108.3",
+    "team": "Chatham Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 108.3
+  },
+  {
+    "name": "Asher Brown",
+    "group": "BBAN - 44.1-46.9",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": 46.7
+  },
+  {
+    "name": "Asher Shaffer",
+    "group": "",
+    "team": "RWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Atticus Whittington",
+    "group": "BINT - 67.8-71.4",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 71.0
+  },
+  {
+    "name": "Audree Oldridge",
+    "group": "GINT - 90-94.6",
+    "team": "Cardinal wrestling club",
+    "team_state": "Illinois",
+    "weight": 90.0
+  },
+  {
+    "name": "August Allen",
+    "group": "BINT - 66.8-73.4",
+    "team": "Williamsville WC",
+    "team_state": "Illinois",
+    "weight": 73.4
+  },
+  {
+    "name": "August Wright",
+    "group": "BNOV - 171.9-185.9",
+    "team": "Chatham Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 185.9
+  },
+  {
+    "name": "Averie Baum",
+    "group": "GTOT - 58.5-63.1",
+    "team": "Petersburg Youth Wreslting",
+    "team_state": "Illinois",
+    "weight": 58.5
+  },
+  {
+    "name": "Avery Nobles",
+    "group": "BSEN - 107.7-114.8",
+    "team": "Chatham Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 114.8
+  },
+  {
+    "name": "Avery Wallis",
+    "group": "GINT - 74.4-82.8",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 80.8
+  },
+  {
+    "name": "Bane Cole",
+    "group": "BINT - 57.7-63.1",
+    "team": "Li'L Trojan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 57.7
+  },
+  {
+    "name": "Barrick Dietrich",
+    "group": "BINT - 67.8-71.4",
+    "team": "Olympia wrestling club",
+    "team_state": "Illinois",
+    "weight": 70.7
+  },
+  {
+    "name": "Beau Huffman",
+    "group": "BINT - 51.6-56.9",
+    "team": "Pekin Boys & Girls Club WC",
+    "team_state": "Illinois",
+    "weight": 56.9
+  },
+  {
+    "name": "Beauden Baker",
+    "group": "BTOT - 37.3-38.9",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 38.9
+  },
+  {
+    "name": "Beckett Cole",
+    "group": "GBAN - 49-55",
+    "team": "Li'L Trojan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 49.0
+  },
+  {
+    "name": "Beckham Hammers",
+    "group": "BBAN - 88.4-97.9",
+    "team": "RWC",
+    "team_state": "Illinois",
+    "weight": 88.4
+  },
+  {
+    "name": "Benjamin Sinner",
+    "group": "BINT - 82-91.1",
+    "team": "Li'L Trojan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 91.1
+  },
+  {
+    "name": "Benjamin Twitty",
+    "group": "BTOT - 46.5-51.9",
+    "team": "Chatham Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 51.9
+  },
+  {
+    "name": "Bennett Mattox",
+    "group": "BINT - 73.1-77.3",
+    "team": "Williamsville WC",
+    "team_state": "Illinois",
+    "weight": 74.9
+  },
+  {
+    "name": "Bentley Gibson",
+    "group": "BSEN - 186.8-187.2",
+    "team": "East peoria river bandits",
+    "team_state": "Illinois",
+    "weight": 186.8
+  },
+  {
+    "name": "Bethany Schroer",
+    "group": "",
+    "team": "East peoria river bandits",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Blake Constant",
+    "group": "BBAN - 51.6-54.5",
+    "team": "Williamsville WC",
+    "team_state": "Illinois",
+    "weight": 54.5
+  },
+  {
+    "name": "Bo Brandenburg",
+    "group": "BINT - 95.1-104.5",
+    "team": "Cardinal wrestling club",
+    "team_state": "Illinois",
+    "weight": 102.2
+  },
+  {
+    "name": "Boone Scattergood",
+    "group": "BBAN - 62.1-64.6",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 63.2
+  },
+  {
+    "name": "Bowen Barber",
+    "group": "BINT - 84.9-91.2",
+    "team": "Petersburg Youth Wreslting",
+    "team_state": "Illinois",
+    "weight": 88.6
+  },
+  {
+    "name": "Bowen Smith",
+    "group": "BTOT - 38.6-42",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 38.6
+  },
+  {
+    "name": "Brady Rockwood",
+    "group": "BBAN - 77.1-84.3",
+    "team": "RWC",
+    "team_state": "Illinois",
+    "weight": 79.7
+  },
+  {
+    "name": "Brandon Woods",
+    "group": "BTOT - 41.7-43.6",
+    "team": "Lincoln Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": 43.6
+  },
+  {
+    "name": "Bransyn Von Behren",
+    "group": "BSEN - 194.5-217.9",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": 217.9
+  },
+  {
+    "name": "Brantlee Sinclair",
+    "group": "BNOV - 75.3-79.6",
+    "team": "Petersburg Youth Wreslting",
+    "team_state": "Illinois",
+    "weight": 75.3
+  },
+  {
+    "name": "Brayden Dreyer",
+    "group": "BINT - 47.9-53.6",
+    "team": "Champions Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 52.3
+  },
+  {
+    "name": "Brayden Dyer",
+    "group": "BSEN - 122.2-133.9",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 133.9
+  },
+  {
+    "name": "Brayden Hudson",
+    "group": "BINT - 83.9-92.5",
+    "team": "Li'L Trojan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 83.9
+  },
+  {
+    "name": "Brayden McLinden",
+    "group": "BINT - 77.2-83.6",
+    "team": "East peoria river bandits",
+    "team_state": "Illinois",
+    "weight": 83.6
+  },
+  {
+    "name": "Brier Barnhill",
+    "group": "BTOT - 46.5-49.9",
+    "team": "RWC",
+    "team_state": "Illinois",
+    "weight": 49.9
+  },
+  {
+    "name": "Brody Crumly",
+    "group": "BNOV - 91.1-98.4",
+    "team": "Petersburg Youth Wreslting",
+    "team_state": "Illinois",
+    "weight": 98.4
+  },
+  {
+    "name": "Brody Schultz",
+    "group": "BTOT - 37.3-38.9",
+    "team": "Pekin Boys & Girls Club WC",
+    "team_state": "Illinois",
+    "weight": 37.5
+  },
+  {
+    "name": "Bronson Fink",
+    "group": "BNOV - 75.3-79.6",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": 79.6
+  },
+  {
+    "name": "Brooklyn Herigodt",
+    "group": "GNOV - 112.5-142.5",
+    "team": "Chatham Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 130.8
+  },
+  {
+    "name": "Brooklyn Ruepke",
+    "group": "BNOV - 147.1-163.5",
+    "team": "Decatur Lakers Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 163.5
+  },
+  {
+    "name": "Brooks Bauer",
+    "group": "BNOV - 86.1-91.4",
+    "team": "Olympia wrestling club",
+    "team_state": "Illinois",
+    "weight": 91.4
+  },
+  {
+    "name": "Brooks Faires",
+    "group": "BTOT - 45.5-47.6",
+    "team": "Williamsville WC",
+    "team_state": "Illinois",
+    "weight": 47.6
+  },
+  {
+    "name": "Bryce Bauer",
+    "group": "BINT - 106.8-119.2",
+    "team": "Katana",
+    "team_state": "Illinois",
+    "weight": 106.8
+  },
+  {
+    "name": "Cael Anfinson",
+    "group": "BBAN - 80.8-88.1",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 83.9
+  },
+  {
+    "name": "Caleb Fehring",
+    "group": "BNOV - 64.2-71.5",
+    "team": "Chatham Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 64.2
+  },
+  {
+    "name": "Caleb Horn",
+    "group": "BNOV - 116.2-125.8",
+    "team": "Olympia wrestling club",
+    "team_state": "Illinois",
+    "weight": 116.2
+  },
+  {
+    "name": "Caleb Pratt",
+    "group": "BBAN - 65.2-73",
+    "team": "East peoria river bandits",
+    "team_state": "Illinois",
+    "weight": 69.8
+  },
+  {
+    "name": "Caleb Runge",
+    "group": "BTOT - 55-60.6",
+    "team": "Olympia wrestling club",
+    "team_state": "Illinois",
+    "weight": 60.6
+  },
+  {
+    "name": "Camdyn Sherren",
+    "group": "BBAN - 59.1-65.3",
+    "team": "Petersburg Youth Wreslting",
+    "team_state": "Illinois",
+    "weight": 65.2
+  },
+  {
+    "name": "Cameron Coakley",
+    "group": "BBAN - 44.1-46.9",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 46.9
+  },
+  {
+    "name": "Carlton Vaughn",
+    "group": "BNOV - 96.8-107.8",
+    "team": "East peoria river bandits",
+    "team_state": "Illinois",
+    "weight": 99.8
+  },
+  {
+    "name": "Carter Johnson",
+    "group": "BSEN - 95.8-100.9",
+    "team": "Lincoln Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": 97.3
+  },
+  {
+    "name": "Carter Mattison",
+    "group": "BBAN - 49.7-51.1",
+    "team": "RWC",
+    "team_state": "Illinois",
+    "weight": 49.7
+  },
+  {
+    "name": "Carter Vicary",
+    "group": "BTOT - 43.8-46",
+    "team": "Pekin Boys & Girls Club WC",
+    "team_state": "Illinois",
+    "weight": 43.8
+  },
+  {
+    "name": "Case Secrist",
+    "group": "",
+    "team": "Chatham Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Casey Knous",
+    "group": "BINT - 92.5-95.6",
+    "team": "CICC WC",
+    "team_state": "Illinois",
+    "weight": 92.5
+  },
+  {
+    "name": "Castiel Trumpy",
+    "group": "BINT - 65.7-72.2",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 70.2
+  },
+  {
+    "name": "Castyn Hill",
+    "group": "BBAN - 44.9-48.1",
+    "team": "East peoria river bandits",
+    "team_state": "Illinois",
+    "weight": 47.2
+  },
+  {
+    "name": "Caysen Owen",
+    "group": "BBAN - 106.5-117.2",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": 117.2
+  },
+  {
+    "name": "Cecil McKinley",
+    "group": "BINT - 61.4-67.1",
+    "team": "Pekin Boys & Girls Club WC",
+    "team_state": "Illinois",
+    "weight": 67.1
+  },
+  {
+    "name": "Chaisley Breder",
+    "group": "GINT - 90-94.6",
+    "team": "Champions Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 90.9
+  },
+  {
+    "name": "Channing Breder",
+    "group": "BTOT - 53.3-54.5",
+    "team": "Champions Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 54.5
+  },
+  {
+    "name": "Chariley Breder",
+    "group": "GBAN - 61.5-67.9",
+    "team": "Champions Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 63.9
+  },
+  {
+    "name": "Chrystopher Vaughn",
+    "group": "BINT - 129.5-150.7",
+    "team": "East peoria river bandits",
+    "team_state": "Illinois",
+    "weight": 136.3
+  },
+  {
+    "name": "Clara Lauer",
+    "group": "GNOV - 104.3-106",
+    "team": "Petersburg Youth Wreslting",
+    "team_state": "Illinois",
+    "weight": 104.3
+  },
+  {
+    "name": "Clayton Coakley",
+    "group": "BINT - 60.6-63.1",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 60.8
+  },
+  {
+    "name": "Clayton Vaughn",
+    "group": "BBAN - 106.5-117.2",
+    "team": "East peoria river bandits",
+    "team_state": "Illinois",
+    "weight": 113.1
+  },
+  {
+    "name": "Cobain Goff",
+    "group": "BINT - 129.5-150.7",
+    "team": "CICC WC",
+    "team_state": "Illinois",
+    "weight": 129.5
+  },
+  {
+    "name": "Cohen Browne",
+    "group": "BINT - 60.6-63.1",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": 60.6
+  },
+  {
+    "name": "Cohen Dyson",
+    "group": "BBAN - 44.9-48.1",
+    "team": "Chatham Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 44.9
+  },
+  {
+    "name": "Colin Barber",
+    "group": "BBAN - 59.6-65.3",
+    "team": "Li'L Trojan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 59.6
+  },
+  {
+    "name": "Colin Kirr",
+    "group": "BBAN - 57-63.3",
+    "team": "Williamsville WC",
+    "team_state": "Illinois",
+    "weight": 63.3
+  },
+  {
+    "name": "Colt Gordon",
+    "group": "BBAN - 49.7-51.1",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 51.1
+  },
+  {
+    "name": "Colton Bopp",
+    "group": "BBAN - 56.2-61.3",
+    "team": "Katana",
+    "team_state": "Illinois",
+    "weight": 56.2
+  },
+  {
+    "name": "Colton Bruess",
+    "group": "BBAN - 88.4-97.9",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 89.8
+  },
+  {
+    "name": "Coltyn Edwards",
+    "group": "BNOV - 93.9-103.1",
+    "team": "Lincoln Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": 94.6
+  },
+  {
+    "name": "Cooper DeWitt",
+    "group": "BTOT - 63.9-71.3",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 71.3
+  },
+  {
+    "name": "Cooper Johnson",
+    "group": "BINT - 63.9-66.9",
+    "team": "Lincoln Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": 66.3
+  },
+  {
+    "name": "Cooper Quinn",
+    "group": "BINT - 56.8-63.6",
+    "team": "Olympia wrestling club",
+    "team_state": "Illinois",
+    "weight": 59.8
+  },
+  {
+    "name": "Corbin Combs",
+    "group": "BTOT - 46.2-49.5",
+    "team": "Olympia wrestling club",
+    "team_state": "Illinois",
+    "weight": 47.5
+  },
+  {
+    "name": "Dakoda Jackson-Lutes",
+    "group": "BBAN - 77.1-84.3",
+    "team": "Pekin Boys & Girls Club WC",
+    "team_state": "Illinois",
+    "weight": 77.1
+  },
+  {
+    "name": "Dallas Clayton",
+    "group": "BINT - 73.1-77.3",
+    "team": "Li'L Trojan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 74.8
+  },
+  {
+    "name": "Damien Elston",
+    "group": "BBAN - 77.1-84.3",
+    "team": "Williamsville WC",
+    "team_state": "Illinois",
+    "weight": 78.6
+  },
+  {
+    "name": "Daniel Price",
+    "group": "BINT - 61.4-67.1",
+    "team": "Chatham Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 62.8
+  },
+  {
+    "name": "David Spinner",
+    "group": "BSEN - 95.8-100.9",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 95.8
+  },
+  {
+    "name": "Dawson Hamblen",
+    "group": "BBAN - 51.6-54.5",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 54.4
+  },
+  {
+    "name": "Dawson Hicks",
+    "group": "BINT - 129.5-150.7",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": 150.7
+  },
+  {
+    "name": "Daxson Everly",
+    "group": "BTOT - 41.7-43.6",
+    "team": "Pekin Boys & Girls Club WC",
+    "team_state": "Illinois",
+    "weight": 42.0
+  },
+  {
+    "name": "Daylen Meade",
+    "group": "BINT - 66.8-74.5",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 74.5
+  },
+  {
+    "name": "Derrek Thomas",
+    "group": "BNOV - 75.8-86.5",
+    "team": "Jr. Cyclones",
+    "team_state": "Illinois",
+    "weight": 75.8
+  },
+  {
+    "name": "Diondre Jackson",
+    "group": "BBAN - 88.4-97.9",
+    "team": "Chatham Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 90.9
+  },
+  {
+    "name": "Dominic KELSO",
+    "group": "BINT - 84.9-91.2",
+    "team": "CICC WC",
+    "team_state": "Illinois",
+    "weight": 91.2
+  },
+  {
+    "name": "Dominic Sidwell",
+    "group": "BINT - 55.4-61.8",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 58.5
+  },
+  {
+    "name": "Dominic Vespa",
+    "group": "",
+    "team": "Cardinal wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Drake Pierce",
+    "group": "BTOT - 46.5-49.9",
+    "team": "Li'L Trojan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 48.8
+  },
+  {
+    "name": "Drake Pumphrey",
+    "group": "BTOT - 38.4-43",
+    "team": "East peoria river bandits",
+    "team_state": "Illinois",
+    "weight": 42.3
+  },
+  {
+    "name": "Drake Scattergood",
+    "group": "BNOV - 75.3-79.6",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 79.2
+  },
+  {
+    "name": "Drew Gross",
+    "group": "BSEN - 107.7-114.8",
+    "team": "Cardinal wrestling club",
+    "team_state": "Illinois",
+    "weight": 112.1
+  },
+  {
+    "name": "Duncan MacGibbon",
+    "group": "BINT - 106.8-119.2",
+    "team": "Chatham Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 107.5
+  },
+  {
+    "name": "Easton Hankins",
+    "group": "BBAN - 44.9-48.1",
+    "team": "Olympia wrestling club",
+    "team_state": "Illinois",
+    "weight": 48.1
+  },
+  {
+    "name": "Edthao Crumb Jr.",
+    "group": "BTOT - 55-60.6",
+    "team": "CICC WC",
+    "team_state": "Illinois",
+    "weight": 55.0
+  },
+  {
+    "name": "Eli Fitzpatrick",
+    "group": "BBAN - 59.9-64.5",
+    "team": "Williamsville WC",
+    "team_state": "Illinois",
+    "weight": 64.5
+  },
+  {
+    "name": "Eli Ross",
+    "group": "BINT - 54.8-60.8",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": 59.8
+  },
+  {
+    "name": "Elijah Carr",
+    "group": "",
+    "team": "Petersburg Youth Wreslting",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Elijah Harvey",
+    "group": "BTOT - 63.9-71.3",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 66.0
+  },
+  {
+    "name": "Ella Anderson",
+    "group": "GSEN - 117.2-120.1",
+    "team": "RWC",
+    "team_state": "Illinois",
+    "weight": 117.2
+  },
+  {
+    "name": "Ella Reynolds",
+    "group": "BINT - 122.5-127.5",
+    "team": "Li'L Trojan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 124.3
+  },
+  {
+    "name": "Elliott Crawford",
+    "group": "BBAN - 56.4-62.4",
+    "team": "Lincoln Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": 62.4
+  },
+  {
+    "name": "Eloise Little",
+    "group": "GBAN - 61.5-67.9",
+    "team": "Pekin Boys & Girls Club WC",
+    "team_state": "Illinois",
+    "weight": 61.5
+  },
+  {
+    "name": "Emeree Eimer",
+    "group": "BINT - 47.9-53.6",
+    "team": "Olympia wrestling club",
+    "team_state": "Illinois",
+    "weight": 47.9
+  },
+  {
+    "name": "Emerson Shepke",
+    "group": "BTOT - 38.6-42",
+    "team": "Olympia wrestling club",
+    "team_state": "Illinois",
+    "weight": 42.0
+  },
+  {
+    "name": "Emma Molitoris",
+    "group": "GBAN - 55-58.7",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 58.7
+  },
+  {
+    "name": "Emmett Brown",
+    "group": "BBAN - 51.6-54.5",
+    "team": "RWC",
+    "team_state": "Illinois",
+    "weight": 51.8
+  },
+  {
+    "name": "Emmett Bruner",
+    "group": "BNOV - 128.7-140.4",
+    "team": "Chatham Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 139.9
+  },
+  {
+    "name": "Emmett Gleason",
+    "group": "BBAN - 59.6-65.3",
+    "team": "Williamsville WC",
+    "team_state": "Illinois",
+    "weight": 65.3
+  },
+  {
+    "name": "Ethan Anderson",
+    "group": "BNOV - 116.2-125.8",
+    "team": "RWC",
+    "team_state": "Illinois",
+    "weight": 121.9
+  },
+  {
+    "name": "Ethan Ushman",
+    "group": "BINT - 106.8-119.2",
+    "team": "Li'L Trojan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 119.2
+  },
+  {
+    "name": "Eva Welch",
+    "group": "BBAN - 80.8-88.1",
+    "team": "Lincoln Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": 80.8
+  },
+  {
+    "name": "Evan Scrimager",
+    "group": "BNOV - 147.1-163.5",
+    "team": "Iguana Athletics Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 153.9
+  },
+  {
+    "name": "Everett Fehring",
+    "group": "BINT - 66.8-73.4",
+    "team": "Chatham Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 66.8
+  },
+  {
+    "name": "Everett Oakley",
+    "group": "",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Everett Smith",
+    "group": "BBAN - 59.9-64.5",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 61.4
+  },
+  {
+    "name": "Ezekiel Everly",
+    "group": "BSEN - 89.9-94.6",
+    "team": "Pekin Boys & Girls Club WC",
+    "team_state": "Illinois",
+    "weight": 89.9
+  },
+  {
+    "name": "Ezra Raymer",
+    "group": "BINT - 83.9-92.5",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 88.5
+  },
+  {
+    "name": "Fallyn Dallas",
+    "group": "GTOT - 41.4-51.6",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 41.4
+  },
+  {
+    "name": "Felipe Ramirez",
+    "group": "BSEN - 141.3-155.3",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 141.3
+  },
+  {
+    "name": "Finley Biggs",
+    "group": "BBAN - 51.6-54.5",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": 51.6
+  },
+  {
+    "name": "Finnegan Holcomb",
+    "group": "BSEN - 186.8-187.2",
+    "team": "Cardinal wrestling club",
+    "team_state": "Illinois",
+    "weight": 187.2
+  },
+  {
+    "name": "Fox Mitchell",
+    "group": "BBAN - 72.6-80.4",
+    "team": "RWC",
+    "team_state": "Illinois",
+    "weight": 74.6
+  },
+  {
+    "name": "Frankie Boyd",
+    "group": "BBAN - 59.1-65.3",
+    "team": "Olympia wrestling club",
+    "team_state": "Illinois",
+    "weight": 64.0
+  },
+  {
+    "name": "Freedom Megginson",
+    "group": "BINT - 67.8-71.4",
+    "team": "Li'L Trojan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 71.4
+  },
+  {
+    "name": "Gable Ladd",
+    "group": "BBAN - 65.6-73.3",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 69.5
+  },
+  {
+    "name": "Gabriel Davis",
+    "group": "BBAN - 56.4-62.4",
+    "team": "Champions Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 56.4
+  },
+  {
+    "name": "Garrett Graham",
+    "group": "BNOV - 70.6-74.3",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 74.3
+  },
+  {
+    "name": "Gavin Chitwood",
+    "group": "BTOT - 46.5-49.9",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": 47.6
+  },
+  {
+    "name": "Gavin Sinclair",
+    "group": "BINT - 51.6-56.9",
+    "team": "Petersburg Youth Wreslting",
+    "team_state": "Illinois",
+    "weight": 55.9
+  },
+  {
+    "name": "Georgia Blayney",
+    "group": "BINT - 51.6-56.9",
+    "team": "DC Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 53.2
+  },
+  {
+    "name": "Grace Sinks",
+    "group": "",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Grayson Slee",
+    "group": "",
+    "team": "Champions Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Gregory Sprenger",
+    "group": "BINT - 61.8-69.2",
+    "team": "Katana",
+    "team_state": "Illinois",
+    "weight": 64.7
+  },
+  {
+    "name": "Griffin Sturts",
+    "group": "BBAN - 52.4-54.8",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": 54.8
+  },
+  {
+    "name": "Gunner Watts",
+    "group": "BSEN - 103.7-113.6",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 103.7
+  },
+  {
+    "name": "Gunther Lovelace",
+    "group": "BINT - 77.2-83.6",
+    "team": "Li'L Trojan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 77.2
+  },
+  {
+    "name": "Hank Pennington",
+    "group": "BSEN - 103.7-113.6",
+    "team": "Pekin Boys & Girls Club WC",
+    "team_state": "Illinois",
+    "weight": 113.6
+  },
+  {
+    "name": "Harper Blayney",
+    "group": "BBAN - 49.6-55.3",
+    "team": "DC Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 49.6
+  },
+  {
+    "name": "Harrison Crawford",
+    "group": "BINT - 73.1-77.3",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 77.3
+  },
+  {
+    "name": "Harte Burrell",
+    "group": "BNOV - 70.6-74.3",
+    "team": "Olympia wrestling club",
+    "team_state": "Illinois",
+    "weight": 73.5
+  },
+  {
+    "name": "Hayden Hicks",
+    "group": "BNOV - 128.7-140.4",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": 137.8
+  },
+  {
+    "name": "Hayden Wegrich",
+    "group": "BINT - 79.5-86.6",
+    "team": "Lincoln Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": 81.8
+  },
+  {
+    "name": "Henry Dunker",
+    "group": "",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Houston Manus",
+    "group": "BINT - 58.9-65.5",
+    "team": "Lincoln Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": 64.7
+  },
+  {
+    "name": "Hudson Barnewolt",
+    "group": "BNOV - 86.1-91.4",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 86.1
+  },
+  {
+    "name": "Hudson Beeler",
+    "group": "BBAN - 62.1-64.6",
+    "team": "Cardinal wrestling club",
+    "team_state": "Illinois",
+    "weight": 62.1
+  },
+  {
+    "name": "Hudson Blackburn",
+    "group": "BINT - 82-91.1",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": 90.8
+  },
+  {
+    "name": "Hudson Dietrich",
+    "group": "BNOV - 75.3-79.6",
+    "team": "Olympia wrestling club",
+    "team_state": "Illinois",
+    "weight": 77.3
+  },
+  {
+    "name": "Hudson Gibbs",
+    "group": "BNOV - 122.1-127",
+    "team": "Chatham Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 125.3
+  },
+  {
+    "name": "Hunter Pratt",
+    "group": "BSEN - 141.3-155.3",
+    "team": "East peoria river bandits",
+    "team_state": "Illinois",
+    "weight": 151.8
+  },
+  {
+    "name": "Hunter Reed",
+    "group": "BINT - 54.8-60.8",
+    "team": "Katana",
+    "team_state": "Illinois",
+    "weight": 54.8
+  },
+  {
+    "name": "Irene Buzick",
+    "group": "GSEN - 93.5-111.8",
+    "team": "Pekin Boys & Girls Club WC",
+    "team_state": "Illinois",
+    "weight": 111.8
+  },
+  {
+    "name": "Isaac Glause",
+    "group": "BINT - 68.1-75",
+    "team": "Decatur Lakers Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 70.8
+  },
+  {
+    "name": "Isaiah Osborn",
+    "group": "BINT - 79.5-86.6",
+    "team": "Pekin Boys & Girls Club WC",
+    "team_state": "Illinois",
+    "weight": 79.5
+  },
+  {
+    "name": "J.d. Kent",
+    "group": "BINT - 82-91.1",
+    "team": "Williamsville WC",
+    "team_state": "Illinois",
+    "weight": 82.0
+  },
+  {
+    "name": "Jace Gilliam",
+    "group": "BINT - 95.1-104.5",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 104.5
+  },
+  {
+    "name": "Jace Jones",
+    "group": "BINT - 51.6-56.9",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 51.6
+  },
+  {
+    "name": "Jace Snare",
+    "group": "BINT - 79.5-86.6",
+    "team": "East peoria river bandits",
+    "team_state": "Illinois",
+    "weight": 86.6
+  },
+  {
+    "name": "Jack Twitty",
+    "group": "BSEN - 113.4-118.6",
+    "team": "Chatham Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 115.6
+  },
+  {
+    "name": "Jackson Brown",
+    "group": "BBAN - 72.6-80.4",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 80.4
+  },
+  {
+    "name": "Jacob Spinner",
+    "group": "BNOV - 81.7-89.5",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 84.5
+  },
+  {
+    "name": "Jagger Burrell",
+    "group": "BNOV - 64.2-71.5",
+    "team": "Olympia wrestling club",
+    "team_state": "Illinois",
+    "weight": 68.9
+  },
+  {
+    "name": "Jaivin Holeman",
+    "group": "BSEN - 194.5-217.9",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 194.5
+  },
+  {
+    "name": "Jalen Davis",
+    "group": "BTOT - 43.8-46",
+    "team": "Lincoln Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": 44.1
+  },
+  {
+    "name": "James Bodine III",
+    "group": "BTOT - 38.4-43",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 43.0
+  },
+  {
+    "name": "James Jenkins",
+    "group": "BINT - 66.8-74.5",
+    "team": "Chatham Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 72.0
+  },
+  {
+    "name": "James Van",
+    "group": "",
+    "team": "Katana",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "James Whitley",
+    "group": "BINT - 61.4-67.1",
+    "team": "Cardinal wrestling club",
+    "team_state": "Illinois",
+    "weight": 61.4
+  },
+  {
+    "name": "Jameson Cuba",
+    "group": "BINT - 79.5-86.6",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 84.6
+  },
+  {
+    "name": "Jamison Tewell",
+    "group": "BBAN - 62.1-64.6",
+    "team": "Chatham Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 64.6
+  },
+  {
+    "name": "Jase Trotter",
+    "group": "BTOT - 53.3-54.5",
+    "team": "Pekin Boys & Girls Club WC",
+    "team_state": "Illinois",
+    "weight": 53.5
+  },
+  {
+    "name": "Jaxon Byrd",
+    "group": "",
+    "team": "Lincoln Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jaxon Scattergood",
+    "group": "BSEN - 116.5-122.7",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 116.5
+  },
+  {
+    "name": "Jaxon Warren",
+    "group": "BINT - 66.8-73.4",
+    "team": "Katana",
+    "team_state": "Illinois",
+    "weight": 70.5
+  },
+  {
+    "name": "Jaxton Trumpy",
+    "group": "BSEN - 95.8-100.9",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 100.9
+  },
+  {
+    "name": "Jaxxon Lawson",
+    "group": "BNOV - 93.9-103.1",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 103.1
+  },
+  {
+    "name": "Jayce Thurman",
+    "group": "BSEN - 120.6-133.8",
+    "team": "Pekin Boys & Girls Club WC",
+    "team_state": "Illinois",
+    "weight": 133.8
+  },
+  {
+    "name": "Jayden Foster",
+    "group": "BBAN - 65.2-73",
+    "team": "CICC WC",
+    "team_state": "Illinois",
+    "weight": 65.7
+  },
+  {
+    "name": "Jaylen Davis",
+    "group": "BSEN - 116.5-122.7",
+    "team": "Jr. Cyclones",
+    "team_state": "Illinois",
+    "weight": 118.1
+  },
+  {
+    "name": "Jeremy Creasy",
+    "group": "BNOV - 64.2-71.5",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 71.5
+  },
+  {
+    "name": "Jesse Jones",
+    "group": "BBAN - 56.2-61.3",
+    "team": "Pekin Boys & Girls Club WC",
+    "team_state": "Illinois",
+    "weight": 61.3
+  },
+  {
+    "name": "Jimmy Gordon",
+    "group": "BBAN - 59.6-65.3",
+    "team": "Olympia wrestling club",
+    "team_state": "Illinois",
+    "weight": 61.6
+  },
+  {
+    "name": "John Henry Hiser",
+    "group": "BINT - 83.9-92.5",
+    "team": "Petersburg Youth Wreslting",
+    "team_state": "Illinois",
+    "weight": 92.5
+  },
+  {
+    "name": "John Marshall",
+    "group": "BBAN - 106.5-117.2",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 106.5
+  },
+  {
+    "name": "Jonah Hill",
+    "group": "BTOT - 43.8-46",
+    "team": "Williamsville WC",
+    "team_state": "Illinois",
+    "weight": 46.0
+  },
+  {
+    "name": "Jonaton Moehling",
+    "group": "BNOV - 73.7-84",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 84.0
+  },
+  {
+    "name": "Josiah Boyd",
+    "group": "BNOV - 171.9-185.9",
+    "team": "Li'L Trojan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 171.9
+  },
+  {
+    "name": "Josiah Painter",
+    "group": "BNOV - 128.7-140.4",
+    "team": "CICC WC",
+    "team_state": "Illinois",
+    "weight": 128.7
+  },
+  {
+    "name": "Juan Resendez III",
+    "group": "BBAN - 57-63.3",
+    "team": "Chatham Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 62.0
+  },
+  {
+    "name": "Judah Springer",
+    "group": "BSEN - 89.9-94.6",
+    "team": "Pekin Boys & Girls Club WC",
+    "team_state": "Illinois",
+    "weight": 94.6
+  },
+  {
+    "name": "Julian Longcor",
+    "group": "BINT - 54.8-60.8",
+    "team": "Decatur Lakers Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 59.9
+  },
+  {
+    "name": "Julius Hyder",
+    "group": "BNOV - 147.1-163.5",
+    "team": "Decatur Lakers Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 148.9
+  },
+  {
+    "name": "Kace Abner",
+    "group": "BINT - 67.2-75.1",
+    "team": "Li'L Trojan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 75.1
+  },
+  {
+    "name": "Kaden Deen",
+    "group": "BINT - 83.9-92.5",
+    "team": "Chatham Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 91.5
+  },
+  {
+    "name": "Kaden Graham",
+    "group": "BNOV - 91.1-98.4",
+    "team": "Williamsville WC",
+    "team_state": "Illinois",
+    "weight": 91.1
+  },
+  {
+    "name": "Kaden Whitton",
+    "group": "BNOV - 122.1-127",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 122.1
+  },
+  {
+    "name": "Kaegen Dennis",
+    "group": "BTOT - 44-44.6",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 44.0
+  },
+  {
+    "name": "Kai Chambers",
+    "group": "BNOV - 64.2-71.5",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 65.3
+  },
+  {
+    "name": "Kai Malham",
+    "group": "BBAN - 72.6-80.4",
+    "team": "Li'L Trojan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 72.6
+  },
+  {
+    "name": "Kainen Baker",
+    "group": "BBAN - 49.7-51.1",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 50.8
+  },
+  {
+    "name": "Kalab Staley",
+    "group": "BSEN - 79.8-87.8",
+    "team": "CICC WC",
+    "team_state": "Illinois",
+    "weight": 87.8
+  },
+  {
+    "name": "Kalen Dennis",
+    "group": "BINT - 68.1-75",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 75.0
+  },
+  {
+    "name": "Kamden Dennis",
+    "group": "BBAN - 59.9-64.5",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 62.9
+  },
+  {
+    "name": "Kane Jackson",
+    "group": "BBAN - 65.2-73",
+    "team": "Pekin Boys & Girls Club WC",
+    "team_state": "Illinois",
+    "weight": 73.0
+  },
+  {
+    "name": "Karson Nebel",
+    "group": "BBAN - 51.2-51.9",
+    "team": "Pekin Boys & Girls Club WC",
+    "team_state": "Illinois",
+    "weight": 51.9
+  },
+  {
+    "name": "Kayleigh Vest",
+    "group": "BSEN - 79.8-87.8",
+    "team": "Backyard Brawlers Midwest",
+    "team_state": "Illinois",
+    "weight": 79.8
+  },
+  {
+    "name": "Keaton Claussen",
+    "group": "BINT - 68.1-75",
+    "team": "Petersburg Youth Wreslting",
+    "team_state": "Illinois",
+    "weight": 72.4
+  },
+  {
+    "name": "Keaton Lauer",
+    "group": "BSEN - 89.9-94.6",
+    "team": "Petersburg Youth Wreslting",
+    "team_state": "Illinois",
+    "weight": 91.5
+  },
+  {
+    "name": "Keegan Fehring",
+    "group": "BNOV - 70.6-74.3",
+    "team": "Chatham Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 70.6
+  },
+  {
+    "name": "Keely Boyd",
+    "group": "GTOT - 41.4-51.6",
+    "team": "Olympia wrestling club",
+    "team_state": "Illinois",
+    "weight": 42.8
+  },
+  {
+    "name": "Kendrek Smith",
+    "group": "BINT - 61.4-67.1",
+    "team": "Williamsville WC",
+    "team_state": "Illinois",
+    "weight": 63.2
+  },
+  {
+    "name": "Killian Sheppard",
+    "group": "BINT - 92.5-95.6",
+    "team": "Cardinal wrestling club",
+    "team_state": "Illinois",
+    "weight": 93.9
+  },
+  {
+    "name": "Killian Spoonmore",
+    "group": "BINT - 56.8-63.6",
+    "team": "Champions Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 62.8
+  },
+  {
+    "name": "Knox Grebner",
+    "group": "BINT - 84.9-91.2",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 84.9
+  },
+  {
+    "name": "Knox Howie",
+    "group": "BBAN - 65.6-73.3",
+    "team": "CICC WC",
+    "team_state": "Illinois",
+    "weight": 71.5
+  },
+  {
+    "name": "Knox Zake",
+    "group": "BBAN - 56.2-61.3",
+    "team": "Williamsville WC",
+    "team_state": "Illinois",
+    "weight": 61.0
+  },
+  {
+    "name": "Kora Hunter",
+    "group": "GBAN - 49-55",
+    "team": "Li'L Trojan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 55.0
+  },
+  {
+    "name": "Korbyn Corum",
+    "group": "BSEN - 194.5-217.9",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": 206.8
+  },
+  {
+    "name": "Kye Smith",
+    "group": "BNOV - 73.7-84",
+    "team": "Williamsville WC",
+    "team_state": "Illinois",
+    "weight": 73.7
+  },
+  {
+    "name": "Kylen Milligan",
+    "group": "",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kyler Smith",
+    "group": "BTOT - 45.5-47.6",
+    "team": "Katana",
+    "team_state": "Illinois",
+    "weight": 45.5
+  },
+  {
+    "name": "Kylynn Snow",
+    "group": "",
+    "team": "Champions Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kymberlee Reynolds",
+    "group": "GSEN - 93.5-111.8",
+    "team": "Li'L Trojan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 101.3
+  },
+  {
+    "name": "Lachlan Ward",
+    "group": "BBAN - 56.4-62.4",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 56.9
+  },
+  {
+    "name": "Landon Metzroth",
+    "group": "BINT - 73.1-77.3",
+    "team": "Cardinal wrestling club",
+    "team_state": "Illinois",
+    "weight": 73.1
+  },
+  {
+    "name": "Landon Selinger",
+    "group": "BNOV - 96.8-107.8",
+    "team": "Petersburg Youth Wreslting",
+    "team_state": "Illinois",
+    "weight": 106.8
+  },
+  {
+    "name": "Landon Smith",
+    "group": "",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Landon Sturhahn",
+    "group": "BINT - 84.9-91.2",
+    "team": "Champions Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 88.5
+  },
+  {
+    "name": "Lane Sherren",
+    "group": "BNOV - 100.1-108.3",
+    "team": "Petersburg Youth Wreslting",
+    "team_state": "Illinois",
+    "weight": 106.5
+  },
+  {
+    "name": "Lawless Calhoun",
+    "group": "BTOT - 53.5-59.8",
+    "team": "Petersburg Youth Wreslting",
+    "team_state": "Illinois",
+    "weight": 53.5
+  },
+  {
+    "name": "LeMoni Bragg",
+    "group": "GINT - 90-94.6",
+    "team": "Decatur Lakers Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 94.6
+  },
+  {
+    "name": "Lennon Janssen",
+    "group": "BNOV - 96.8-107.8",
+    "team": "Lincoln Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": 107.8
+  },
+  {
+    "name": "Lennox Dallas",
+    "group": "BINT - 82.5-90.8",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 87.5
+  },
+  {
+    "name": "Leo Brolley",
+    "group": "BBAN - 62.1-64.6",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 63.5
+  },
+  {
+    "name": "Leonidas Calhoun",
+    "group": "BNOV - 122.1-127",
+    "team": "Petersburg Youth Wreslting",
+    "team_state": "Illinois",
+    "weight": 126.2
+  },
+  {
+    "name": "Levi Escobar",
+    "group": "BINT - 67.2-75.1",
+    "team": "RWC",
+    "team_state": "Illinois",
+    "weight": 74.5
+  },
+  {
+    "name": "Levi Gordon",
+    "group": "BTOT - 45.5-47.6",
+    "team": "Olympia wrestling club",
+    "team_state": "Illinois",
+    "weight": 46.2
+  },
+  {
+    "name": "Levi Price",
+    "group": "BNOV - 86.1-91.4",
+    "team": "Chatham Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 88.0
+  },
+  {
+    "name": "Levi Schultz",
+    "group": "BBAN - 49.7-51.1",
+    "team": "Pekin Boys & Girls Club WC",
+    "team_state": "Illinois",
+    "weight": 50.9
+  },
+  {
+    "name": "Liam Dammann",
+    "group": "",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Liam Hart",
+    "group": "BINT - 60.6-63.1",
+    "team": "Pekin Boys & Girls Club WC",
+    "team_state": "Illinois",
+    "weight": 63.1
+  },
+  {
+    "name": "Liam Pfeiffer",
+    "group": "",
+    "team": "Williamsville WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Libby Berry",
+    "group": "BNOV - 75.8-86.5",
+    "team": "East peoria river bandits",
+    "team_state": "Illinois",
+    "weight": 84.1
+  },
+  {
+    "name": "Lilah Springer",
+    "group": "GNOV - 112.5-142.5",
+    "team": "Pekin Boys & Girls Club WC",
+    "team_state": "Illinois",
+    "weight": 125.9
+  },
+  {
+    "name": "Lincoln Little",
+    "group": "BBAN - 65.6-73.3",
+    "team": "Pekin Boys & Girls Club WC",
+    "team_state": "Illinois",
+    "weight": 65.6
+  },
+  {
+    "name": "Lincoln Merano",
+    "group": "BNOV - 116.2-125.8",
+    "team": "Chatham Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 125.8
+  },
+  {
+    "name": "Lincoln Rich",
+    "group": "BINT - 66.8-73.4",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 69.9
+  },
+  {
+    "name": "Lincoln Saldaris",
+    "group": "BBAN - 44.9-48.1",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": 46.8
+  },
+  {
+    "name": "Logan Atchison",
+    "group": "BINT - 122.5-127.5",
+    "team": "Li'L Trojan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 127.5
+  },
+  {
+    "name": "Loki Patrick",
+    "group": "BSEN - 120.6-133.8",
+    "team": "Decatur Lakers Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 122.9
+  },
+  {
+    "name": "Lola Hunter",
+    "group": "GTOT - 58.5-63.1",
+    "team": "Li'L Trojan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 62.1
+  },
+  {
+    "name": "Lowell Graham",
+    "group": "BINT - 63.9-66.9",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 66.9
+  },
+  {
+    "name": "Lucas Houser",
+    "group": "BBAN - 72.6-80.4",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 73.0
+  },
+  {
+    "name": "Lucas Oedewaldt",
+    "group": "BSEN - 116.5-122.7",
+    "team": "East peoria river bandits",
+    "team_state": "Illinois",
+    "weight": 119.0
+  },
+  {
+    "name": "Lucilla Bock",
+    "group": "GBAN - 55-58.7",
+    "team": "Petersburg Youth Wreslting",
+    "team_state": "Illinois",
+    "weight": 55.0
+  },
+  {
+    "name": "Luke Constant",
+    "group": "BBAN - 52.7-53.7",
+    "team": "Williamsville WC",
+    "team_state": "Illinois",
+    "weight": 53.7
+  },
+  {
+    "name": "Lux Burrell",
+    "group": "GBAN - 42.7-44.1",
+    "team": "Olympia wrestling club",
+    "team_state": "Illinois",
+    "weight": 42.7
+  },
+  {
+    "name": "Lyra Staley",
+    "group": "GBAN - 55-58.7",
+    "team": "CICC WC",
+    "team_state": "Illinois",
+    "weight": 57.1
+  },
+  {
+    "name": "Mac Malham",
+    "group": "BTOT - 37.3-38.9",
+    "team": "Li'L Trojan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 37.3
+  },
+  {
+    "name": "Mac Weiden",
+    "group": "BTOT - 44-44.6",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 44.6
+  },
+  {
+    "name": "Maddilynn Elam",
+    "group": "BINT - 55.4-61.8",
+    "team": "Katana",
+    "team_state": "Illinois",
+    "weight": 55.4
+  },
+  {
+    "name": "Maddox Dallas",
+    "group": "BTOT - 37.3-38.9",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 38.3
+  },
+  {
+    "name": "Madison Gordon",
+    "group": "BNOV - 62.7-64.2",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 64.2
+  },
+  {
+    "name": "Maelee Glandon",
+    "group": "GNOV - 104.3-106",
+    "team": "Olympia wrestling club",
+    "team_state": "Illinois",
+    "weight": 104.8
+  },
+  {
+    "name": "Magnolia Kemp",
+    "group": "GBAN - 55-58.7",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 58.1
+  },
+  {
+    "name": "Makaila Taylor",
+    "group": "GTOT - 73.9-81.4",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 73.9
+  },
+  {
+    "name": "Malachi Constant",
+    "group": "BINT - 55.4-61.8",
+    "team": "Lincoln Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": 60.1
+  },
+  {
+    "name": "Malaki Ruepke",
+    "group": "BTOT - 45.5-47.6",
+    "team": "Decatur Lakers Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 46.6
+  },
+  {
+    "name": "Marco Giron",
+    "group": "BBAN - 80.8-88.1",
+    "team": "Li'L Trojan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 84.5
+  },
+  {
+    "name": "Mario Richard",
+    "group": "BSEN - 113.4-118.6",
+    "team": "Decatur Lakers Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 118.6
+  },
+  {
+    "name": "Marshall Smith",
+    "group": "BTOT - 41.7-43.6",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 41.7
+  },
+  {
+    "name": "Mason Cumpston",
+    "group": "BNOV - 73.7-84",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 81.3
+  },
+  {
+    "name": "Mason Dennis",
+    "group": "BSEN - 79.8-87.8",
+    "team": "Chatham Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 83.3
+  },
+  {
+    "name": "Mason Sherman",
+    "group": "",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Masyn Clark",
+    "group": "BNOV - 96.8-107.8",
+    "team": "Pekin Boys & Girls Club WC",
+    "team_state": "Illinois",
+    "weight": 96.8
+  },
+  {
+    "name": "Mateo Thomas",
+    "group": "BNOV - 93.9-103.1",
+    "team": "Jr. Cyclones",
+    "team_state": "Illinois",
+    "weight": 93.9
+  },
+  {
+    "name": "Matheson Corbitt",
+    "group": "BNOV - 62.7-64.2",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 62.7
+  },
+  {
+    "name": "Matthew Gillie",
+    "group": "BSEN - 113.4-118.6",
+    "team": "East peoria river bandits",
+    "team_state": "Illinois",
+    "weight": 113.4
+  },
+  {
+    "name": "Maximus Oyler",
+    "group": "BBAN - 49.6-55.3",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": 55.3
+  },
+  {
+    "name": "Maximus Remley",
+    "group": "BNOV - 75.8-86.5",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 86.5
+  },
+  {
+    "name": "Maxwell Burge",
+    "group": "BBAN - 49.6-55.3",
+    "team": "Lincoln Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": 54.2
+  },
+  {
+    "name": "Maxwell McHugh",
+    "group": "BINT - 92.5-95.6",
+    "team": "Decatur Lakers Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 95.0
+  },
+  {
+    "name": "McCoy Crissey",
+    "group": "BTOT - 46.5-51.9",
+    "team": "RWC",
+    "team_state": "Illinois",
+    "weight": 50.8
+  },
+  {
+    "name": "Mia Dennison",
+    "group": "GSEN - 117.2-120.1",
+    "team": "Chatham Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 119.8
+  },
+  {
+    "name": "Micah Feldhaus",
+    "group": "BNOV - 116.2-125.8",
+    "team": "East peoria river bandits",
+    "team_state": "Illinois",
+    "weight": 122.4
+  },
+  {
+    "name": "Michael Davis",
+    "group": "BBAN - 59.1-65.3",
+    "team": "East peoria river bandits",
+    "team_state": "Illinois",
+    "weight": 65.3
+  },
+  {
+    "name": "Michael Merritt",
+    "group": "BTOT - 63.9-71.3",
+    "team": "Lincoln Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": 63.9
+  },
+  {
+    "name": "Miles Schmid",
+    "group": "BNOV - 100.1-108.3",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 100.1
+  },
+  {
+    "name": "Milton Kaufman",
+    "group": "BBAN - 44.1-46.9",
+    "team": "Olympia wrestling club",
+    "team_state": "Illinois",
+    "weight": 45.6
+  },
+  {
+    "name": "Montgomery Wiley",
+    "group": "BINT - 56.8-63.6",
+    "team": "Williamsville WC",
+    "team_state": "Illinois",
+    "weight": 63.6
+  },
+  {
+    "name": "Natalia Rivera",
+    "group": "GNOV - 104.3-106",
+    "team": "East peoria river bandits",
+    "team_state": "Illinois",
+    "weight": 105.1
+  },
+  {
+    "name": "Nathan Price",
+    "group": "BTOT - 47.8-52",
+    "team": "Chatham Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 47.8
+  },
+  {
+    "name": "Nathea Crumb",
+    "group": "GTOT - 41.4-51.6",
+    "team": "CICC WC",
+    "team_state": "Illinois",
+    "weight": 49.2
+  },
+  {
+    "name": "Nevaeh Shoemaker",
+    "group": "BINT - 66.8-74.5",
+    "team": "Decatur Lakers Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 71.0
+  },
+  {
+    "name": "Nicholas Peters",
+    "group": "BNOV - 73.7-84",
+    "team": "Olympia wrestling club",
+    "team_state": "Illinois",
+    "weight": 80.1
+  },
+  {
+    "name": "Nikola Everly",
+    "group": "BNOV - 62.7-64.2",
+    "team": "Pekin Boys & Girls Club WC",
+    "team_state": "Illinois",
+    "weight": 63.3
+  },
+  {
+    "name": "Noah Davlin",
+    "group": "BBAN - 52.4-54.8",
+    "team": "Williamsville WC",
+    "team_state": "Illinois",
+    "weight": 54.7
+  },
+  {
+    "name": "Noah Hill",
+    "group": "BBAN - 57-63.3",
+    "team": "Williamsville WC",
+    "team_state": "Illinois",
+    "weight": 57.0
+  },
+  {
+    "name": "Noah Mattison",
+    "group": "BINT - 66.8-74.5",
+    "team": "RWC",
+    "team_state": "Illinois",
+    "weight": 66.8
+  },
+  {
+    "name": "Nolan Varga",
+    "group": "BINT - 58.9-65.5",
+    "team": "Williamsville WC",
+    "team_state": "Illinois",
+    "weight": 58.9
+  },
+  {
+    "name": "Nova Hunter",
+    "group": "BINT - 54.8-60.8",
+    "team": "Li'L Trojan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 60.8
+  },
+  {
+    "name": "Nytro Glover",
+    "group": "BBAN - 88.4-97.9",
+    "team": "Williamsville WC",
+    "team_state": "Illinois",
+    "weight": 97.9
+  },
+  {
+    "name": "Oakley Arrenholz",
+    "group": "BBAN - 80.8-88.1",
+    "team": "Pekin Boys & Girls Club WC",
+    "team_state": "Illinois",
+    "weight": 88.1
+  },
+  {
+    "name": "Oliver McCray",
+    "group": "",
+    "team": "Lincoln Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Oliver Newell",
+    "group": "BINT - 61.8-69.2",
+    "team": "Pekin Boys & Girls Club WC",
+    "team_state": "Illinois",
+    "weight": 61.8
+  },
+  {
+    "name": "Oliver Oitker",
+    "group": "BINT - 47.9-53.6",
+    "team": "Li'L Trojan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 53.6
+  },
+  {
+    "name": "Oliver Tate",
+    "group": "",
+    "team": "Cardinal wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Otto Rempe",
+    "group": "BTOT - 53.5-59.8",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 57.3
+  },
+  {
+    "name": "Owen Burge",
+    "group": "BINT - 65.7-72.2",
+    "team": "Lincoln Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": 65.7
+  },
+  {
+    "name": "Owen Ogden",
+    "group": "BBAN - 51.2-51.9",
+    "team": "Petersburg Youth Wreslting",
+    "team_state": "Illinois",
+    "weight": 51.2
+  },
+  {
+    "name": "Owen Sinks",
+    "group": "BBAN - 59.1-65.3",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 59.1
+  },
+  {
+    "name": "Owen Wimp",
+    "group": "BINT - 77.2-83.6",
+    "team": "Olympia wrestling club",
+    "team_state": "Illinois",
+    "weight": 79.1
+  },
+  {
+    "name": "Parker Brown",
+    "group": "BSEN - 120.6-133.8",
+    "team": "RWC",
+    "team_state": "Illinois",
+    "weight": 123.5
+  },
+  {
+    "name": "Parker Medley",
+    "group": "BNOV - 81.7-89.5",
+    "team": "Chatham Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 81.7
+  },
+  {
+    "name": "Parker Metzroth",
+    "group": "GBAN - 49-55",
+    "team": "Cardinal wrestling club",
+    "team_state": "Illinois",
+    "weight": 54.3
+  },
+  {
+    "name": "Paxton Browne",
+    "group": "BTOT - 38.4-43",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": 38.4
+  },
+  {
+    "name": "Paxton Cottingham",
+    "group": "BSEN - 122.2-133.9",
+    "team": "Pekin Boys & Girls Club WC",
+    "team_state": "Illinois",
+    "weight": 122.2
+  },
+  {
+    "name": "Paxton Sullivan",
+    "group": "BTOT - 55-60.6",
+    "team": "Williamsville WC",
+    "team_state": "Illinois",
+    "weight": 60.6
+  },
+  {
+    "name": "Pemberley Blackburn",
+    "group": "GNOV - 112.5-142.5",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": 142.5
+  },
+  {
+    "name": "Peyton Geshwilm",
+    "group": "BINT - 82.5-90.8",
+    "team": "Olympia wrestling club",
+    "team_state": "Illinois",
+    "weight": 90.8
+  },
+  {
+    "name": "Peyton Ladd",
+    "group": "BINT - 92.5-95.6",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 95.6
+  },
+  {
+    "name": "Piper Angel",
+    "group": "BNOV - 81.7-89.5",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 89.5
+  },
+  {
+    "name": "Piper Koning",
+    "group": "BINT - 68.1-75",
+    "team": "Chatham Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 68.1
+  },
+  {
+    "name": "Quincy Shafer",
+    "group": "BTOT - 47.8-52",
+    "team": "Li'L Trojan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 52.0
+  },
+  {
+    "name": "Quinn Bauer",
+    "group": "BINT - 55.4-61.8",
+    "team": "Olympia wrestling club",
+    "team_state": "Illinois",
+    "weight": 61.8
+  },
+  {
+    "name": "Quinnton Williams",
+    "group": "BINT - 106.8-119.2",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 111.7
+  },
+  {
+    "name": "Ralph Rigsby",
+    "group": "BBAN - 52.4-54.8",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": 52.4
+  },
+  {
+    "name": "Rayleigh Lockard",
+    "group": "GNOV - 112.5-142.5",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 112.5
+  },
+  {
+    "name": "Remington Graham",
+    "group": "BBAN - 49.6-55.3",
+    "team": "Williamsville WC",
+    "team_state": "Illinois",
+    "weight": 53.0
+  },
+  {
+    "name": "Remington Grant",
+    "group": "GNOV - 104.3-106",
+    "team": "Cardinal wrestling club",
+    "team_state": "Illinois",
+    "weight": 106.0
+  },
+  {
+    "name": "Rhett Cooper",
+    "group": "BTOT - 46.2-49.5",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 49.5
+  },
+  {
+    "name": "Rhett Lauer",
+    "group": "BBAN - 59.6-65.3",
+    "team": "Petersburg Youth Wreslting",
+    "team_state": "Illinois",
+    "weight": 62.7
+  },
+  {
+    "name": "Ronan Sheppard",
+    "group": "BINT - 122.5-127.5",
+    "team": "CICC WC",
+    "team_state": "Illinois",
+    "weight": 122.5
+  },
+  {
+    "name": "Ronan Wilson",
+    "group": "BINT - 67.8-71.4",
+    "team": "Katana",
+    "team_state": "Illinois",
+    "weight": 67.8
+  },
+  {
+    "name": "Rook Williams",
+    "group": "BSEN - 116.5-122.7",
+    "team": "Pekin Boys & Girls Club WC",
+    "team_state": "Illinois",
+    "weight": 122.7
+  },
+  {
+    "name": "Rory Scott",
+    "group": "",
+    "team": "Li'L Trojan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Rowan Wegrich",
+    "group": "BTOT - 46.5-49.9",
+    "team": "Lincoln Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": 46.5
+  },
+  {
+    "name": "Royal Lincoln",
+    "group": "BTOT - 55-60.6",
+    "team": "CICC WC",
+    "team_state": "Illinois",
+    "weight": 57.3
+  },
+  {
+    "name": "Rydder Herigodt",
+    "group": "BINT - 63.9-66.9",
+    "team": "Chatham Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 63.9
+  },
+  {
+    "name": "Ryder Carroll",
+    "group": "BNOV - 81.7-89.5",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 84.0
+  },
+  {
+    "name": "Rydge Carroll",
+    "group": "BBAN - 44.1-46.9",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 44.1
+  },
+  {
+    "name": "Rylan Davis",
+    "group": "BINT - 61.8-69.2",
+    "team": "Lincoln Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": 67.0
+  },
+  {
+    "name": "Samuel Pfeiffer",
+    "group": "",
+    "team": "Williamsville WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Schuyler Smith",
+    "group": "BSEN - 103.7-113.6",
+    "team": "East peoria river bandits",
+    "team_state": "Illinois",
+    "weight": 106.3
+  },
+  {
+    "name": "Serenity Nation",
+    "group": "GINT - 74.4-82.8",
+    "team": "Champions Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 74.4
+  },
+  {
+    "name": "Sidney VanEtten",
+    "group": "GBAN - 61.5-67.9",
+    "team": "Petersburg Youth Wreslting",
+    "team_state": "Illinois",
+    "weight": 64.9
+  },
+  {
+    "name": "Silas Horton",
+    "group": "BINT - 95.1-104.5",
+    "team": "East peoria river bandits",
+    "team_state": "Illinois",
+    "weight": 102.0
+  },
+  {
+    "name": "Simon Pfeifer",
+    "group": "BBAN - 57-63.3",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 59.2
+  },
+  {
+    "name": "Sonny Gordon",
+    "group": "BSEN - 120.6-133.8",
+    "team": "Olympia wrestling club",
+    "team_state": "Illinois",
+    "weight": 120.6
+  },
+  {
+    "name": "Sophia Roof",
+    "group": "GSEN - 93.5-111.8",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 101.7
+  },
+  {
+    "name": "Spencer Tewell",
+    "group": "BTOT - 53.5-59.8",
+    "team": "Chatham Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 56.8
+  },
+  {
+    "name": "Stella Eimer",
+    "group": "GSEN - 93.5-111.8",
+    "team": "Olympia wrestling club",
+    "team_state": "Illinois",
+    "weight": 93.5
+  },
+  {
+    "name": "Stella Roof",
+    "group": "BNOV - 75.8-86.5",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 79.6
+  },
+  {
+    "name": "Stone Watkins",
+    "group": "BINT - 95.1-104.5",
+    "team": "Chatham Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 95.1
+  },
+  {
+    "name": "Sullivan Moore",
+    "group": "BTOT - 47.8-52",
+    "team": "Cardinal wrestling club",
+    "team_state": "Illinois",
+    "weight": 48.0
+  },
+  {
+    "name": "Sullivan Wiley",
+    "group": "BTOT - 63.9-71.3",
+    "team": "Williamsville WC",
+    "team_state": "Illinois",
+    "weight": 66.1
+  },
+  {
+    "name": "TaKari Thomas",
+    "group": "BTOT - 46.5-51.9",
+    "team": "Decatur Lakers Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 50.2
+  },
+  {
+    "name": "Talon Johnson",
+    "group": "BINT - 82.5-90.8",
+    "team": "Lincoln Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": 82.5
+  },
+  {
+    "name": "TanerriL Thomas",
+    "group": "GBAN - 61.5-67.9",
+    "team": "Decatur Lakers Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 67.9
+  },
+  {
+    "name": "Tareyn Dallas",
+    "group": "GBAN - 49-55",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 51.3
+  },
+  {
+    "name": "Tate Black",
+    "group": "BINT - 56.8-63.6",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 56.8
+  },
+  {
+    "name": "Teagan Phillips",
+    "group": "GSEN - 117.2-120.1",
+    "team": "Olympia wrestling club",
+    "team_state": "Illinois",
+    "weight": 120.1
+  },
+  {
+    "name": "Thomas McGee",
+    "group": "BNOV - 147.1-163.5",
+    "team": "Chatham Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 147.1
+  },
+  {
+    "name": "Tinlee Hankins",
+    "group": "GINT - 74.4-82.8",
+    "team": "Olympia wrestling club",
+    "team_state": "Illinois",
+    "weight": 82.8
+  },
+  {
+    "name": "Titan Moore",
+    "group": "BINT - 57.7-63.1",
+    "team": "Pekin Boys & Girls Club WC",
+    "team_state": "Illinois",
+    "weight": 57.7
+  },
+  {
+    "name": "Traxton Renfroe",
+    "group": "BNOV - 91.1-98.4",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 94.0
+  },
+  {
+    "name": "Trent Constant",
+    "group": "BBAN - 52.7-53.7",
+    "team": "Williamsville WC",
+    "team_state": "Illinois",
+    "weight": 53.1
+  },
+  {
+    "name": "Tristan Beatty",
+    "group": "BSEN - 107.7-114.8",
+    "team": "Petersburg Youth Wreslting",
+    "team_state": "Illinois",
+    "weight": 107.7
+  },
+  {
+    "name": "Tristan Byrd",
+    "group": "BTOT - 38.6-42",
+    "team": "Lincoln Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": 40.4
+  },
+  {
+    "name": "Tyler Madding",
+    "group": "BTOT - 44-44.6",
+    "team": "Decatur Lakers Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 44.2
+  },
+  {
+    "name": "Van Weiden",
+    "group": "BBAN - 52.7-53.7",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 53.6
+  },
+  {
+    "name": "Vernon Kaufman",
+    "group": "BBAN - 52.7-53.7",
+    "team": "Olympia wrestling club",
+    "team_state": "Illinois",
+    "weight": 52.7
+  },
+  {
+    "name": "Vinny Werner",
+    "group": "",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Vivian Blayney",
+    "group": "GTOT - 41.4-51.6",
+    "team": "DC Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 51.6
+  },
+  {
+    "name": "Walker Almasy",
+    "group": "BINT - 82-91.1",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 90.4
+  },
+  {
+    "name": "Walker Chitwood",
+    "group": "BBAN - 65.2-73",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": 65.2
+  },
+  {
+    "name": "Walker Thompson",
+    "group": "BTOT - 46.5-51.9",
+    "team": "Olympia wrestling club",
+    "team_state": "Illinois",
+    "weight": 46.5
+  },
+  {
+    "name": "Waylon Gordon",
+    "group": "BNOV - 86.1-91.4",
+    "team": "Olympia wrestling club",
+    "team_state": "Illinois",
+    "weight": 91.0
+  },
+  {
+    "name": "Waylon Nation",
+    "group": "BINT - 57.7-63.1",
+    "team": "RWC",
+    "team_state": "Illinois",
+    "weight": 63.1
+  },
+  {
+    "name": "Waylon Rogers",
+    "group": "BBAN - 56.4-62.4",
+    "team": "Williamsville WC",
+    "team_state": "Illinois",
+    "weight": 60.4
+  },
+  {
+    "name": "Wesley Cumming",
+    "group": "BNOV - 100.1-108.3",
+    "team": "Li'L Trojan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 105.2
+  },
+  {
+    "name": "Westley Shelton",
+    "group": "",
+    "team": "Clinton Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Weston Blayney",
+    "group": "BINT - 67.2-75.1",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 70.4
+  },
+  {
+    "name": "Westyn Rose",
+    "group": "BINT - 65.7-72.2",
+    "team": "Li'L Trojan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 72.2
+  },
+  {
+    "name": "William Dewitt",
+    "group": "BINT - 77.2-83.6",
+    "team": "TJ Trained",
+    "team_state": "Illinois",
+    "weight": 77.2
+  },
+  {
+    "name": "William Ellinger",
+    "group": "BTOT - 38.4-43",
+    "team": "Williamsville WC",
+    "team_state": "Illinois",
+    "weight": 42.3
+  },
+  {
+    "name": "William Ulrich",
+    "group": "BINT - 58.9-65.5",
+    "team": "East peoria river bandits",
+    "team_state": "Illinois",
+    "weight": 64.7
+  },
+  {
+    "name": "Wyatt Cumming",
+    "group": "BNOV - 91.1-98.4",
+    "team": "Li'L Trojan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 93.8
+  },
+  {
+    "name": "Wyatt Gray",
+    "group": "BBAN - 59.9-64.5",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": 59.9
+  },
+  {
+    "name": "Wyatt Sinele",
+    "group": "BTOT - 46.2-49.5",
+    "team": "Li'L Trojan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 46.2
+  },
+  {
+    "name": "Zackary Vest",
+    "group": "BINT - 67.2-75.1",
+    "team": "Olympia wrestling club",
+    "team_state": "Illinois",
+    "weight": 67.2
+  },
+  {
+    "name": "Zander Gaherty",
+    "group": "BBAN - 51.2-51.9",
+    "team": "Olympia wrestling club",
+    "team_state": "Illinois",
+    "weight": 51.7
+  },
+  {
+    "name": "Zion Woods",
+    "group": "BTOT - 53.3-54.5",
+    "team": "Lincoln Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": 53.3
+  }
+]

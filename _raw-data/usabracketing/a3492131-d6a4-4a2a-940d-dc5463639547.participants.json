@@ -1,0 +1,4965 @@
+[
+  {
+    "name": "Aaron De Avila",
+    "group": "BAN - 43",
+    "team": "Junior Kahok Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Abel Menees",
+    "group": "BAN - 55A",
+    "team": "West Frankfort Jr. Redbirds",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Abel Minner",
+    "group": "BAN - 62",
+    "team": "Junior Kahok Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Abel Short",
+    "group": "SR - 103",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Abraham Kociemba",
+    "group": "NOV - 86",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Abubakr Gafarov",
+    "group": "NOV - 100B",
+    "team": "WreSTL",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Adam Shockey",
+    "group": "NOV - 80B",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Adam Thompson",
+    "group": "NOV - 116",
+    "team": "Team Mascoutah",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Adan Martinez",
+    "group": "SR - 126",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Aiden Bernal",
+    "group": "BAN - 46",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "AistonA Mollett",
+    "group": "INT - 135",
+    "team": "Katana",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Aj Brice",
+    "group": "INT - 79",
+    "team": "Wentzville wrestling federation",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Alanah Furman",
+    "group": "INT G - Girls-IntermediateB",
+    "team": "Petersburg Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Alayna Parrott",
+    "group": "NOV G - Girls-NoviceC",
+    "team": "Granite City Young Warriors Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Aleah Wilkinson",
+    "group": "NOV G - Girls-NoviceB",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Alek Coronado",
+    "group": "SR - 118",
+    "team": "Quincy Little Raiders Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Alex Long-Meredith",
+    "group": "SR - 90",
+    "team": "Centralia wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Aliah Foxworth",
+    "group": "INT G - Girls-IntermediateA",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Alivia Deterding",
+    "group": "NOV G - Girls-NoviceD",
+    "team": "Sparta Jr Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Alton Evans",
+    "group": "NOV - 125",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Amelia Rauch",
+    "group": "INT G - Girls-IntermediateD",
+    "team": "Belleville Little Devils",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Andrew Shumate",
+    "group": "INT - 90",
+    "team": "Palmyra Youth Wrestling",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Andrew Smith",
+    "group": "NOV - 100B",
+    "team": "Carlinville Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Anthony Dubson",
+    "group": "SR - 84",
+    "team": "Mattoon Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Antonio Tamayo",
+    "group": "BAN - 110",
+    "team": "Granite City Young Warriors Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Archer Bertolis",
+    "group": "TOT - Tots25",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Archer Dorris",
+    "group": "NOV - 80B",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Arieus Jones",
+    "group": "BAN - 66",
+    "team": "Sparta Jr Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Arius Jones",
+    "group": "NOV - 116",
+    "team": "WreSTL",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Arthur Evans",
+    "group": "TOT - Tots14",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Asher Compton",
+    "group": "BAN - 52",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Asher Figgins",
+    "group": "BAN - 66",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ashton Souder",
+    "group": "BAN - 62",
+    "team": "Alton Little Redbirds Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Aslinn Waters",
+    "group": "SR G - Girls-SeniorC",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Atilla Christeson",
+    "group": "SR - 96",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Atlee Rasul",
+    "group": "BAN G - Girls-BantamE",
+    "team": "PSF Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Atlis Hadley",
+    "group": "TOT - Tots2",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Aubree Thompson",
+    "group": "NOV G - Girls-NoviceD",
+    "team": "King Select",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Aubrey Schmieding",
+    "group": "NOV G - Girls-NoviceB",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Aubry Batten",
+    "group": "NOV - 116",
+    "team": "PSF Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "August DeBrobander",
+    "group": "TOT - Tots17",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Austin Allaria",
+    "group": "SR - 285",
+    "team": "EWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Austin Hughey",
+    "group": "BAN - 66",
+    "team": "Sparta Jr Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Austin Merritt",
+    "group": "BAN - 58B",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ava Voyles",
+    "group": "NOV G - Girls-NoviceA",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Axel Martin",
+    "group": "TOT - Tots10",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Axton Oliver",
+    "group": "INT - 108",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ayarra Schaefer",
+    "group": "BAN - 46",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Aziel Young",
+    "group": "TOT - Tots0",
+    "team": "Belleville Little Devils",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Baer Battas",
+    "group": "BAN - 52",
+    "team": "Team Mascoutah",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Bailey Flanigan",
+    "group": "NOV G - Girls-NoviceB",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Baron Furman",
+    "group": "NOV - 74",
+    "team": "Petersburg Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Beau Kinworthy",
+    "group": "INT - 74A",
+    "team": "St. Charles Wrestling Club",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Beckett Jones",
+    "group": "BAN - 62",
+    "team": "Sparta Jr Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Benjamin Clark",
+    "group": "TOT - Tots24",
+    "team": "Junior Kahok Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Benjamin Godard",
+    "group": "TOT - Tots4",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Bennett Goodin",
+    "group": "TOT - Tots23",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Benson Cherry",
+    "group": "INT - 135",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Benson Lampe",
+    "group": "NOV - 108B",
+    "team": "Highland Bulldogs Jr",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Bentley Anderson",
+    "group": "NOV - 80A",
+    "team": "Dupo Quarterback Wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Billie Price",
+    "group": "BAN G - Girls-BantamE",
+    "team": "Sparta Jr Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Blaise Price",
+    "group": "INT - 64",
+    "team": "Sparta Jr Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Blaise Womas",
+    "group": "TOT - Tots1",
+    "team": "Carlinville Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Blaize Hill",
+    "group": "INT - 59",
+    "team": "St. Louis warriors",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Blake Jones",
+    "group": "SR - 90",
+    "team": "Alton Little Redbirds Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Blake Picotte",
+    "group": "INT - 90",
+    "team": "Carlinville Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Blake Roderfeld",
+    "group": "INT G - Girls-IntermediateA",
+    "team": "Alton Little Redbirds Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Bodhi Hendrix",
+    "group": "INT - 64",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Boone Downey",
+    "group": "TOT - Tots22",
+    "team": "Triad Knights Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Braddock Brinson",
+    "group": "BAN - 55B",
+    "team": "Team Piasa",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Brantley Wilkinson",
+    "group": "INT - 84",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Braxton Ogilvie",
+    "group": "BAN - 62",
+    "team": "Sparta Jr Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Braxton Shuler",
+    "group": "SR - 285",
+    "team": "Centralia wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Braxtyn Quigley",
+    "group": "BAN - 52",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Brayden Fowler",
+    "group": "TOT - Tots5",
+    "team": "East Saint Louis Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Brayden Green",
+    "group": "SR - 126",
+    "team": "Wentzville wrestling federation",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Brayson Chumley",
+    "group": "BAN - 95",
+    "team": "Centralia wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Breana Buenemann",
+    "group": "SR G - Girls-SeniorC",
+    "team": "Palmyra Youth Wrestling",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Brecken Oshiro",
+    "group": "TOT - Tots1",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Brendan Horman",
+    "group": "SR - 110",
+    "team": "Thoroughbred Wrestling Academy",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Brennon Potter",
+    "group": "BAN - 52",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Brent Schneider",
+    "group": "INT - 84",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Briar Scherle",
+    "group": "BAN - 70",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Brinley Long",
+    "group": "INT G - Girls-IntermediateB",
+    "team": "Mattoon Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Britton Miller",
+    "group": "SR G - Girls-SeniorA",
+    "team": "Sparta Jr Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Brock Mooney",
+    "group": "SR - 118",
+    "team": "Belleville Little Devils",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Brody Unsell",
+    "group": "BAN - 43",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Brogan Daniels",
+    "group": "BAN - 84",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Brooklynn Keppler",
+    "group": "INT - 108",
+    "team": "EWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Brooks Day",
+    "group": "BAN - 46",
+    "team": "Alton Little Redbirds Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Broxton Womas",
+    "group": "BAN - 58B",
+    "team": "Carlinville Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Bryan Dickerson",
+    "group": "BAN - 110",
+    "team": "Roxana Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Bryson Carns",
+    "group": "INT - 108",
+    "team": "Sparta Jr Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Bryson Collins",
+    "group": "TOT - Tots16",
+    "team": "Carlinville Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Bryson Moore",
+    "group": "INT - 84",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ca'Bryant Tillman",
+    "group": "NOV - 215",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Caden Quinn",
+    "group": "SR - 110",
+    "team": "FH Jr. Vikings",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Caden St Angelo",
+    "group": "SR - 96",
+    "team": "PSF Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Caine Rogers",
+    "group": "SR - 144",
+    "team": "Fighting Farmers Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Caleb Holloway",
+    "group": "SR - 176",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Caleb Milam",
+    "group": "BAN - 58A",
+    "team": "King Select",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Callan Morgando",
+    "group": "INT - 69",
+    "team": "EWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Callum Lyons",
+    "group": "TOT - Tots1",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Camden Bingheim",
+    "group": "SR - 126",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Cameren Swepson",
+    "group": "INT - 165",
+    "team": "Junior Kahok Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Cameron Donaldson",
+    "group": "NOV - 80B",
+    "team": "FH Jr. Vikings",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Cameron Travis",
+    "group": "SR - 285",
+    "team": "Alton Little Redbirds Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Caroline Long",
+    "group": "BAN G - Girls-BantamB",
+    "team": "Mattoon Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Carson Burk",
+    "group": "NOV - 215",
+    "team": "Team Piasa",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Carson Meredith",
+    "group": "TOT - Tots19",
+    "team": "Roxana Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Carson Stamm",
+    "group": "SR - 103",
+    "team": "Belleville Little Devils",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Carson Weaver",
+    "group": "INT - 84",
+    "team": "FH Jr. Vikings",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Carter Boren",
+    "group": "INT - 98",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Carter Jones",
+    "group": "INT - 64",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Carter Linville",
+    "group": "NOV - 116",
+    "team": "PSF Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Carter Lynch",
+    "group": "SR - 188",
+    "team": "EWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Carter Sanchez",
+    "group": "INT - 59",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Carter Shovlin",
+    "group": "SR - 110",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Cash McCoy",
+    "group": "TOT - Tots24",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Cassandra Cange",
+    "group": "SR G - Girls-SeniorC",
+    "team": "Triad Knights Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Cassius House",
+    "group": "NOV - 86",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Casten Benner",
+    "group": "BAN - 49",
+    "team": "Palmyra Youth Wrestling",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Catalina Garza",
+    "group": "NOV G - Girls-NoviceE",
+    "team": "PSF Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Cayden Kelly",
+    "group": "SR - 90",
+    "team": "Triad Knights Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Cayden Lowe",
+    "group": "TOT - Tots4",
+    "team": "Alton Little Redbirds Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Cayden Travis",
+    "group": "SR - 164",
+    "team": "Alton Little Redbirds Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Charlee Beyer",
+    "group": "NOV G - Girls-NoviceF",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Charley Milford",
+    "group": "BAN - 55B",
+    "team": "Team Piasa",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Charli Frey",
+    "group": "BAN G - Girls-BantamC",
+    "team": "Katana",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Charlie Sampson",
+    "group": "BAN - 66",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Charlie Teuila Emmick",
+    "group": "INT G - Girls-IntermediateC",
+    "team": "Carlinville Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Charlotte Hogg",
+    "group": "BAN G - Girls-BantamC",
+    "team": "Highland Bulldogs Jr",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Chase Barnhart",
+    "group": "BAN - 110",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Chase Stroot",
+    "group": "INT - 90",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Chase Tolley",
+    "group": "NOV - 134",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Christian Hooker",
+    "group": "SR - 154",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Christian Rogers",
+    "group": "BAN - 62",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Cillian McIntire",
+    "group": "BAN - 55B",
+    "team": "Alton Little Redbirds Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Clayton Binkley",
+    "group": "BAN - 62",
+    "team": "EWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Clayton Schalk",
+    "group": "TOT - Tots21",
+    "team": "Roxana Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Cleotha Spearman lll",
+    "group": "SR - 188",
+    "team": "East Saint Louis Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Clinton Kinworthy",
+    "group": "SR - 164",
+    "team": "St. Charles Wrestling Club",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Coby Epperson",
+    "group": "BAN - 70",
+    "team": "Mattoon Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Colby Kiethline",
+    "group": "INT - 90",
+    "team": "Wentzville wrestling federation",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Cole Dubson",
+    "group": "BAN - 55A",
+    "team": "Mattoon Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Cole Higgerson",
+    "group": "INT - 108",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Collin Lodes",
+    "group": "BAN - 66",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Colt Edwards",
+    "group": "SR - 164",
+    "team": "Murphysboro wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Colton Campbell",
+    "group": "TOT - Tots14",
+    "team": "Alton Little Redbirds Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Colton Conrad",
+    "group": "BAN - 52",
+    "team": "Highland Bulldogs Jr",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Colton Jones",
+    "group": "TOT - Tots15",
+    "team": "Triad Knights Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Colton Keppler",
+    "group": "BAN - 58A",
+    "team": "EWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Colton Kuegler",
+    "group": "BAN - 76",
+    "team": "Highland Bulldogs Jr",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Colton Rademacher",
+    "group": "BAN - 58A",
+    "team": "Litchfield Wrestling Foundation Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Connor Quinn",
+    "group": "NOV - 100A",
+    "team": "FH Jr. Vikings",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Connor Self",
+    "group": "INT - 74A",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Cooper Cox",
+    "group": "BAN - 55B",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Cooper Durham",
+    "group": "SR - 103",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Cooper Gustafson",
+    "group": "SR - 144",
+    "team": "FH Jr. Vikings",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Cooper McCoy",
+    "group": "TOT - Tots4",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Cooper Nelson",
+    "group": "BAN - 55A",
+    "team": "Highland Bulldogs Jr",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Cooper Nicholson",
+    "group": "INT - 84",
+    "team": "Palmyra Youth Wrestling",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Cooper Wingerter",
+    "group": "SR - 154",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Cora Lowe",
+    "group": "BAN G - Girls-BantamC",
+    "team": "Alton Little Redbirds Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Crosby Michaelis",
+    "group": "NOV - 134",
+    "team": "Hillsboro Jr Toppers",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Dakota Brinson",
+    "group": "TOT - Tots7",
+    "team": "Team Piasa",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Dakota Thomas",
+    "group": "BAN G - Girls-BantamD",
+    "team": "EWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Dale Byrum",
+    "group": "BAN - 46",
+    "team": "Belleville Little Devils",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Dallas Crain",
+    "group": "TOT - Tots10",
+    "team": "Sparta Jr Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Dalton Howard",
+    "group": "INT - 55",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Damoni Ford",
+    "group": "SR - 103",
+    "team": "PSF Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Daniel Block",
+    "group": "BAN - 55A",
+    "team": "Mattoon Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Darrion Wiggins",
+    "group": "NOV - 116",
+    "team": "East Saint Louis Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Dashane Thomas",
+    "group": "NOV - 86",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "David Wells",
+    "group": "BAN - 95",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "David Wilson lll",
+    "group": "",
+    "team": "Palmyra Youth Wrestling",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Dawson Dubson",
+    "group": "BAN - 52",
+    "team": "Mattoon Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Daxton Lillis",
+    "group": "INT - 64",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Dayton Patterson",
+    "group": "SR - 110",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Deacon Reaves",
+    "group": "INT - 79",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Deakin Dagg",
+    "group": "SR - 110",
+    "team": "PSF Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Declan Kennedy",
+    "group": "INT - 108",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Declan Kraft",
+    "group": "NOV - 93",
+    "team": "Hillsboro wrestling club",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Degan Stulce",
+    "group": "NOV - 80A",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Denton Payne",
+    "group": "TOT - Tots9",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Desmond Kennedy",
+    "group": "INT - 55",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Dexter Zbinden",
+    "group": "NOV - 86",
+    "team": "Purler Athletic Center",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Dominic Crump",
+    "group": "TOT - Tots26",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Dominic Sawyer",
+    "group": "SR - 135",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Drake Vaughan",
+    "group": "TOT - Tots15",
+    "team": "Carlinville Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Drayden Chaison",
+    "group": "SR - 176",
+    "team": "East Saint Louis Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Drew Zimmermann",
+    "group": "INT - 90",
+    "team": "Sparta Jr Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Duncan Malson",
+    "group": "TOT - Tots23",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Easton Burrows",
+    "group": "SR - 154",
+    "team": "Highland Bulldogs Jr",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Easton Tolley",
+    "group": "SR - 135",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Eddie Jones III",
+    "group": "NOV - 108A",
+    "team": "Wave Wrestling Club",
+    "team_state": "Tennessee",
+    "weight": null
+  },
+  {
+    "name": "Edward Dwyer",
+    "group": "INT - 79",
+    "team": "Team Mascoutah",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Eleanor Hubrich",
+    "group": "INT G - Girls-IntermediateE",
+    "team": "Carlinville Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Elenora Hast",
+    "group": "TOT - Tots7",
+    "team": "Centralia wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Eli Cruz",
+    "group": "SR - 135",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Eli Hall",
+    "group": "BAN - 43",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Eli Sostillio",
+    "group": "INT - 98",
+    "team": "King Select",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Elias Mead",
+    "group": "INT - 64",
+    "team": "EWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Elias Ventimiglia",
+    "group": "TOT - Tots3",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Elijah Baxton",
+    "group": "BAN - 62",
+    "team": "Purler Athletic Centrr",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Elijah Fay",
+    "group": "INT - 74A",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Elijah Hosford",
+    "group": "BAN - 49",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Elizabeth Thomas",
+    "group": "SR G - Girls-SeniorD",
+    "team": "EWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ella Champlin",
+    "group": "INT G - Girls-IntermediateF",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ella Deterding",
+    "group": "NOV G - Girls-NoviceE",
+    "team": "Sparta Jr Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Elliott Kruse",
+    "group": "SR - 118",
+    "team": "Triad Knights Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Elliott Neuling",
+    "group": "TOT - Tots19",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Emanuel Ratliff",
+    "group": "BAN - 58A",
+    "team": "East Saint Louis Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ember Reed",
+    "group": "INT G - Girls-IntermediateE",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Emerson Seaton",
+    "group": "SR G - Girls-SeniorC",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Emilee Meier",
+    "group": "SR G - Girls-SeniorD",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Emma Milam",
+    "group": "SR G - Girls-SeniorA",
+    "team": "King Select",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Emma Zimmermann",
+    "group": "BAN G - Girls-BantamE",
+    "team": "Sparta Jr Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Emmett Darr",
+    "group": "NOV - 93",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Emmett Morgan",
+    "group": "TOT - Tots8",
+    "team": "WreSTL",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Emoni Ratliff",
+    "group": "NOV G - Girls-NoviceB",
+    "team": "East Saint Louis Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Eric Farmer",
+    "group": "TOT - Tots8",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ermin Spahic",
+    "group": "INT - 90",
+    "team": "WreSTL",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Ethan Basile",
+    "group": "BAN - 49",
+    "team": "Granite City Young Warriors Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ethan Heim",
+    "group": "INT - 74B",
+    "team": "Team Mascoutah",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ethan Wecker",
+    "group": "BAN - 46",
+    "team": "Junior Kahok Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Everett Farmer",
+    "group": "BAN - 58A",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ezra Ventimiglia",
+    "group": "BAN - 55A",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Fallon Loyd",
+    "group": "INT - 84",
+    "team": "Alton Little Redbirds Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Finnley Hammock",
+    "group": "INT - 59",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Forrest Bourbon",
+    "group": "INT - 74B",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Francine Lapinski",
+    "group": "BAN G - Girls-BantamB",
+    "team": "STCWC",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Franklin Sarkany",
+    "group": "TOT - Tots0",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Fynn Miller",
+    "group": "INT G - Girls-IntermediateD",
+    "team": "Sparta Jr Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Gabby Barbre",
+    "group": "SR G - Girls-SeniorD",
+    "team": "FH Jr. Vikings",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Gabe Jones",
+    "group": "NOV - 108B",
+    "team": "Granite City Young Warriors Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Gabriel Tatum",
+    "group": "NOV - 116",
+    "team": "Granite City Young Warriors Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Gabriel Tidwell",
+    "group": "NOV - 154",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Gabriella Kuhner",
+    "group": "SR G - Girls-SeniorB",
+    "team": "Highland Bulldogs Jr",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Gabriella Nelson",
+    "group": "INT G - Girls-IntermediateC",
+    "team": "Highland Bulldogs Jr",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Garret Smith",
+    "group": "SR - 118",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Garret Spratt",
+    "group": "SR - 144",
+    "team": "Hillsboro Jr Toppers",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Garrett Dahl",
+    "group": "SR - 144",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Garrett Ray",
+    "group": "NOV - 100B",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Gavin St. Peters",
+    "group": "SR - 103",
+    "team": "Alton Little Redbirds Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Gavin Walker",
+    "group": "INT - 165",
+    "team": "Granite City Young Warriors Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Gemma Kennedy",
+    "group": "TOT - Tots15",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Grace Biggs",
+    "group": "NOV G - Girls-NoviceD",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Grant Jones",
+    "group": "SR - 103",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Grayden Schloemann",
+    "group": "SR - 84",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Grayson Elam",
+    "group": "NOV - 64",
+    "team": "Hillsboro Jr Toppers",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Grayson Gildon",
+    "group": "SR - 96",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Grayson Short",
+    "group": "SR - 79",
+    "team": "Litchfield Wrestling Foundation Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Greyson Admire",
+    "group": "INT - 64",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Griffin Clay",
+    "group": "INT - 108",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Gunnar Klaus",
+    "group": "BAN - 55B",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Gunnar Villa",
+    "group": "INT - 59",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Gunner Marshall",
+    "group": "NOV - 80A",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Hadley Brooks",
+    "group": "BAN G - Girls-BantamB",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Hadley Kamp",
+    "group": "BAN G - Girls-BantamC",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Hadley Zumwalt",
+    "group": "TOT - Tots26",
+    "team": "Alton Little Redbirds Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Hank Branson",
+    "group": "BAN - 62",
+    "team": "Carlinville Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Hannah May",
+    "group": "NOV G - Girls-NoviceF",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Harlow Bushue",
+    "group": "INT G - Girls-IntermediateB",
+    "team": "Granite City Young Warriors Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Harper Sparks",
+    "group": "INT G - Girls-IntermediateA",
+    "team": "Palmyra Youth Wrestling",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Harriet Gibbs",
+    "group": "INT G - Girls-IntermediateA",
+    "team": "Thoroughbred Wrestling Academy",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Harvey Knoop",
+    "group": "NOV - 134",
+    "team": "Highland Bulldogs Jr",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Hattie Edwards",
+    "group": "TOT - Tots6",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Hayden Westerman",
+    "group": "NOV G - Girls-NoviceA",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Hayden Zumwalt",
+    "group": "INT - 90",
+    "team": "Alton Little Redbirds Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Hendrix Seibel",
+    "group": "INT - 74B",
+    "team": "Belleville Little Devils",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Henry Hulsey",
+    "group": "BAN - 66",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Henry Jackson",
+    "group": "SR - 154",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Henry Jones",
+    "group": "TOT - Tots12",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Holden Shoemaker",
+    "group": "INT - 69",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Hollyn Boggess",
+    "group": "NOV G - Girls-NoviceE",
+    "team": "Sparta Jr Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Hudson Hardcastle",
+    "group": "TOT - Tots14",
+    "team": "Granite City Young Warriors Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Hudson Mehring",
+    "group": "BAN - 66",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Hudson Myers",
+    "group": "BAN - 70",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Hudson Ohlendorf",
+    "group": "NOV - 93",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Hudson St. John",
+    "group": "BAN - 95",
+    "team": "Mattoon Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Hudson Turner",
+    "group": "INT - 64",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Hunter Parrick",
+    "group": "SR - 135",
+    "team": "Granite City Young Warriors Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Hunter Sparks",
+    "group": "TOT - Tots7",
+    "team": "Palmyra Youth Wrestling",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Ian Giacoletto",
+    "group": "SR - 118",
+    "team": "EWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ian Reeves",
+    "group": "INT - 79",
+    "team": "Belleville Little Devils",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ike Watkins",
+    "group": "NOV - 86",
+    "team": "Carlinville Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Immanuel Hampton",
+    "group": "NOV - 93",
+    "team": "Belleville Little Devils",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Isaac Albers",
+    "group": "SR - 135",
+    "team": "Roxana Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Isaac Ashcraft",
+    "group": "SR - 118",
+    "team": "FH Jr. Vikings",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Isaac Cruz",
+    "group": "BAN - 52",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Isaac Kirk",
+    "group": "NOV - 134",
+    "team": "Triad Knights Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Issac Marin",
+    "group": "NOV - 64",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ivan Lewis",
+    "group": "NOV - 74",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Iversen McElroy",
+    "group": "TOT - Tots11",
+    "team": "Alton Little Redbirds Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jace Logan",
+    "group": "NOV - 100B",
+    "team": "Belleville Little Devils",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jace Rujawitz",
+    "group": "NOV - 86",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jack Godard",
+    "group": "BAN - 58B",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jack Wood",
+    "group": "NOV - 74",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jackson Meredith",
+    "group": "BAN - 58B",
+    "team": "Roxana Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jackson Roach",
+    "group": "TOT - Tots16",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jacob Hern",
+    "group": "SR - 144",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jacob Wilson",
+    "group": "SR - 154",
+    "team": "Alton Little Redbirds Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jacori Shelby",
+    "group": "",
+    "team": "PSF Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jacori Shelby",
+    "group": "SR - 164",
+    "team": "PSF Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jada Boddie",
+    "group": "INT G - Girls-IntermediateE",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jake O'Heron",
+    "group": "NOV - 80B",
+    "team": "Katana",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "James Block",
+    "group": "NOV - 100A",
+    "team": "Mattoon Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "James McWilliams",
+    "group": "INT - 74B",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "James Mudd",
+    "group": "NOV - 100B",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "James Powell",
+    "group": "SR - 188",
+    "team": "East Saint Louis Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "James Wells",
+    "group": "INT - 84",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jameson Hilgenberg",
+    "group": "NOV - 125",
+    "team": "Dupo Quarterback Wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jamison Lingle",
+    "group": "NOV - 80B",
+    "team": "Sparta Jr Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jarrett Trimm",
+    "group": "TOT - Tots17",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jase Hammock",
+    "group": "TOT - Tots8",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jasper Cameron",
+    "group": "NOV - 93",
+    "team": "WreSTL",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Jax Kiethline",
+    "group": "NOV - 108A",
+    "team": "Wentzville wrestling federation",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Jax Wankowski",
+    "group": "INT - 74A",
+    "team": "Thoroughbred Wrestling Academy",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Jaxon Baker",
+    "group": "NOV - 108A",
+    "team": "PSF Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jaxon Hubbard",
+    "group": "BAN - 70",
+    "team": "PSF Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jaxon McGiffen",
+    "group": "NOV - 108B",
+    "team": "Roxana Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jaxon St Angelo",
+    "group": "INT - 74A",
+    "team": "PSF Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jaxson Hemphill",
+    "group": "NOV - 215",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jaxson Karcher",
+    "group": "NOV - 116",
+    "team": "FH Jr. Vikings",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Jaxson Nordyke",
+    "group": "BAN - 95",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jaxton Westbrook",
+    "group": "NOV - 74",
+    "team": "PSF Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jayda Mayes",
+    "group": "NOV G - Girls-NoviceA",
+    "team": "AJ Jr. Wildcats Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jayden Garrison",
+    "group": "SR - 126",
+    "team": "Alton Little Redbirds Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jayden Neel",
+    "group": "BAN - 58B",
+    "team": "Highland Bulldogs Jr",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jaysen Sheets",
+    "group": "TOT - Tots18",
+    "team": "Alton Little Redbirds Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jedidiah Reeder",
+    "group": "INT - 64",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jeffrey Nevinger",
+    "group": "BAN - 58A",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jensen Palen",
+    "group": "BAN - 58A",
+    "team": "Alton Little Redbirds Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jenson Cobbs",
+    "group": "NOV - 69",
+    "team": "Belleville Little Devils",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jeremiah Reid",
+    "group": "NOV - 74",
+    "team": "St. Louis warriors",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Jeremiah Thomas",
+    "group": "INT - 64",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jerome Rogers III",
+    "group": "INT - 84",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jessie Lewis",
+    "group": "NOV G - Girls-NoviceG",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jillian Chapman",
+    "group": "BAN G - Girls-BantamB",
+    "team": "RWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jocelynn Plunkett",
+    "group": "SR G - Girls-SeniorB",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "John Dowell lll",
+    "group": "SR - 90",
+    "team": "St. Louis warriors",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Jonathan Murphy",
+    "group": "NOV - 93",
+    "team": "EWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jordan Trimm",
+    "group": "NOV - 86",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jordyn Alexander",
+    "group": "SR G - Girls-SeniorE",
+    "team": "East Saint Louis Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jordyn Goodson",
+    "group": "NOV G - Girls-NoviceE",
+    "team": "Jackson USA Wrestling",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Joseph Basham",
+    "group": "NOV - 108B",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Joseph Butler",
+    "group": "BAN - 46",
+    "team": "Granite City Young Warriors Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Joseph Wright",
+    "group": "SR - 135",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Josephine Montgomery",
+    "group": "SR G - Girls-SeniorB",
+    "team": "EWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Joshua Gildon",
+    "group": "INT - 79",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Josie Jones",
+    "group": "INT G - Girls-IntermediateE",
+    "team": "EWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Joslin Cozad",
+    "group": "NOV G - Girls-NoviceD",
+    "team": "Granite City Young Warriors Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jude Gastler",
+    "group": "INT - 69",
+    "team": "Thoroughbred Wrestling Academy",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Kaedyn Shafer",
+    "group": "SR - 110",
+    "team": "Junior Kahok Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kai Sanders",
+    "group": "BAN - 55B",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kai Taylor",
+    "group": "INT - 59",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kaileb Lambers",
+    "group": "SR - 135",
+    "team": "East Saint Louis Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kairi Wood",
+    "group": "NOV G - Girls-NoviceA",
+    "team": "Team Piasa",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kaizer Hawkins",
+    "group": "TOT - Tots17",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kal Thompson",
+    "group": "INT - 84",
+    "team": "King Select",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Kalel Flores",
+    "group": "INT - 59",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kamden Procasky",
+    "group": "SR - 135",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kane Furlow",
+    "group": "TOT - Tots26",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Karik Cullum",
+    "group": "SR - 110",
+    "team": "PSF Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Karson Morton",
+    "group": "NOV - 93",
+    "team": "Belleville Little Devils",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Karsyn Guidish",
+    "group": "NOV - 93",
+    "team": "PSF Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Karter Guidish",
+    "group": "TOT - Tots21",
+    "team": "PSF Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kash Garcia",
+    "group": "TOT - Tots22",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kashton Ford",
+    "group": "BAN - 55A",
+    "team": "PSF Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kashton Gaulding",
+    "group": "BAN - 46",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kayden Chapman",
+    "group": "INT - 55",
+    "team": "Mattoon Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kayden Nichols",
+    "group": "BAN - 55A",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kayden Perry",
+    "group": "NOV - 93",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kayden Sicka",
+    "group": "INT - 122",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kaydence Austra",
+    "group": "INT G - Girls-IntermediateD",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kaylie Moore",
+    "group": "INT G - Girls-IntermediateC",
+    "team": "Highland Bulldogs Jr",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kaylynn Lewis",
+    "group": "SR G - Girls-SeniorD",
+    "team": "Alton Little Redbirds Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kaynaan Moyes",
+    "group": "INT G - Girls-IntermediateE",
+    "team": "Lawrence County Knights WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kaysen Taylor",
+    "group": "TOT - Tots19",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kayson Conway",
+    "group": "SR - 90",
+    "team": "Wentzville wrestling federation",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Keagan Mayes",
+    "group": "BAN - 62",
+    "team": "AJ Jr. Wildcats Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Keck Laux",
+    "group": "TOT - Tots6",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Keelan Brown",
+    "group": "BAN - 58A",
+    "team": "East Saint Louis Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Keira Degler",
+    "group": "TOT - Tots25",
+    "team": "Triad Knights Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kellin Meehan",
+    "group": "INT - 69",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kendal Jensen",
+    "group": "NOV - 108B",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kendall Hampton",
+    "group": "INT G - Girls-IntermediateA",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kendall Short",
+    "group": "INT G - Girls-IntermediateA",
+    "team": "Litchfield Wrestling Foundation Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kennedy Keppler",
+    "group": "INT - 64",
+    "team": "EWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kenneth Kuhner",
+    "group": "TOT - Tots12",
+    "team": "Highland Bulldogs Jr",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kevin Chaison",
+    "group": "SR - 110",
+    "team": "East Saint Louis Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Keynu Neiswender",
+    "group": "",
+    "team": "Palmyra Youth Wrestling",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Kiara Neal",
+    "group": "TOT - Tots11",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kimberly Nelson",
+    "group": "SR G - Girls-SeniorB",
+    "team": "Highland Bulldogs Jr",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kinsley Mobley",
+    "group": "INT G - Girls-IntermediateB",
+    "team": "EWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kinzley Shewmake",
+    "group": "SR G - Girls-SeniorD",
+    "team": "EWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Klarc Schnepel",
+    "group": "NOV - 100A",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Knova Chaison",
+    "group": "BAN G - Girls-BantamE",
+    "team": "East Saint Louis Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Knox Herron",
+    "group": "BAN - 66",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Knox Kamp",
+    "group": "NOV - 93",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Knox Stephens",
+    "group": "BAN - 76",
+    "team": "Palmyra Youth Wrestling",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Koen Hammock",
+    "group": "TOT - Tots2",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kole Morgan",
+    "group": "NOV - 108B",
+    "team": "Litchfield Wrestling Foundation Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kolton Mckee",
+    "group": "TOT - Tots16",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Konner Schnepel",
+    "group": "NOV - 125",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Konnor Knight",
+    "group": "NOV - 80A",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Konrad Schreier",
+    "group": "BAN - 52",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kooper Morgan",
+    "group": "BAN - 55A",
+    "team": "Litchfield Wrestling Foundation Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Korbin Mobley",
+    "group": "TOT - Tots19",
+    "team": "EWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kye Baum",
+    "group": "TOT - Tots4",
+    "team": "Triad Knights Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kyle Bogan",
+    "group": "NOV - 100A",
+    "team": "Mattoon Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kynlea Doehring",
+    "group": "SR G - Girls-SeniorC",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kynlee Chapman",
+    "group": "BAN G - Girls-BantamA",
+    "team": "Mattoon Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Landon Adams",
+    "group": "TOT - Tots9",
+    "team": "Alton Little Redbirds Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Landon Pippins",
+    "group": "NOV - 116",
+    "team": "EWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Lane Hensley",
+    "group": "BAN - 55B",
+    "team": "PSF Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Lawson Adams",
+    "group": "BAN - 43",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Lawson Kurtz",
+    "group": "SR - 110",
+    "team": "Sparta Jr Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Layla Short",
+    "group": "BAN G - Girls-BantamA",
+    "team": "Litchfield Wrestling Foundation Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Layton Hosford",
+    "group": "NOV - 108B",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Lea Watson",
+    "group": "SR G - Girls-SeniorE",
+    "team": "EWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Lee Cunningham",
+    "group": "TOT - Tots22",
+    "team": "Carlinville Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Leighton Westbrook",
+    "group": "SR G - Girls-SeniorA",
+    "team": "PSF Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Leland Dambacher",
+    "group": "SR - 135",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Lennix Taylor",
+    "group": "TOT - Tots0",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Lennon Naz",
+    "group": "TOT - Tots17",
+    "team": "Triad Knights Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Lennox Garcia",
+    "group": "INT G - Girls-IntermediateA",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Lennux Mays",
+    "group": "INT - 79",
+    "team": "PSF Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Lennyx Valiant",
+    "group": "BAN G - Girls-BantamD",
+    "team": "Lawrence County Knights WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Lenore Tokarski",
+    "group": "INT G - Girls-IntermediateC",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Leo Dozier",
+    "group": "INT - 84",
+    "team": "WreSTL",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Leo Edwards",
+    "group": "BAN - 58A",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Leo Hooker",
+    "group": "INT - 74A",
+    "team": "Mattoon Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Levi Albers",
+    "group": "NOV - 134",
+    "team": "Roxana Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Levi Chapman",
+    "group": "INT - 74B",
+    "team": "RWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Levi Kamp",
+    "group": "INT - 79",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Levi Windsor",
+    "group": "SR - 188",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Lexi Suits",
+    "group": "NOV G - Girls-NoviceB",
+    "team": "PSF Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Liam Bergman",
+    "group": "INT - 98",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Liam Dachsteiner",
+    "group": "INT - 122",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Liam Darr",
+    "group": "NOV - 125",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Liam Montroy",
+    "group": "SR - 215",
+    "team": "Sparta Jr Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Liam Staggs",
+    "group": "INT - 90",
+    "team": "Roxana Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Liam Wake",
+    "group": "INT - 79",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Liam Watts",
+    "group": "NOV - 69",
+    "team": "Thoroughbred Wrestling Academy",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Liam Whitten",
+    "group": "NOV - 80A",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Lily Whitten",
+    "group": "BAN G - Girls-BantamB",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Lincoln Bunting",
+    "group": "BAN - 55A",
+    "team": "Team Piasa",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Lincoln Lingle",
+    "group": "TOT - Tots18",
+    "team": "Sparta Jr Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Lincoln Medder-Pousson",
+    "group": "BAN - 76",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Lincoln Pippins",
+    "group": "INT - 79",
+    "team": "EWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Lincoln Proctor",
+    "group": "INT - 59",
+    "team": "Team Action",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Lincoln Rushing",
+    "group": "NOV - 108A",
+    "team": "Triad Knights Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Lincoln Sanders",
+    "group": "BAN - 58B",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Livie Tokarski",
+    "group": "TOT - Tots12",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Llywelynn Harris",
+    "group": "NOV G - Girls-NoviceD",
+    "team": "St. Charles Wrestling Club",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Logan Merritt",
+    "group": "TOT - Tots11",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Logan Murphy",
+    "group": "NOV - 108A",
+    "team": "King Select",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Logyn Willis",
+    "group": "BAN G - Girls-BantamC",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Louis Baxton",
+    "group": "SR - 164",
+    "team": "Purler Athletic Centrr",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Luca Dozier",
+    "group": "INT - 69",
+    "team": "WreSTL",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Luca Pagano",
+    "group": "TOT - Tots3",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Lucas Hogg",
+    "group": "INT - 74B",
+    "team": "Highland Bulldogs Jr",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Luke Chapman",
+    "group": "SR - 103",
+    "team": "RWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Luke Jones",
+    "group": "TOT - Tots7",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Luke Justice",
+    "group": "TOT - Tots20",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Lylie Jones",
+    "group": "INT G - Girls-IntermediateE",
+    "team": "Sparta Jr Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Lyric Valiant",
+    "group": "INT - 108",
+    "team": "Lawrence County Knights WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Lyrik Hatcher",
+    "group": "NOV G - Girls-NoviceE",
+    "team": "Granite City Young Warriors Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "MASON HORMAN",
+    "group": "INT - 74A",
+    "team": "Thoroughbred Wrestling Academy",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Mac Barbre",
+    "group": "SR - 144",
+    "team": "FH Jr. Vikings",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Mac Suchomski",
+    "group": "BAN - 70",
+    "team": "Katana",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Maci Kraus",
+    "group": "NOV G - Girls-NoviceC",
+    "team": "Jackson USA Wrestling",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Maci Roberts",
+    "group": "SR G - Girls-SeniorE",
+    "team": "Team Piasa",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Madalyn Beasley",
+    "group": "SR G - Girls-SeniorA",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Madden Yarbrough",
+    "group": "INT - 90",
+    "team": "Sparta Jr Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Maddex Mehring",
+    "group": "INT - 122",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Maddox Birchler",
+    "group": "SR - 126",
+    "team": "Sparta Jr Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Maddox Williams",
+    "group": "SR - 126",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Maddy Choate",
+    "group": "SR G - Girls-SeniorC",
+    "team": "Sparta Jr Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Made'Lynn McGhee",
+    "group": "NOV G - Girls-NoviceC",
+    "team": "Team Mascoutah",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Madison Austra",
+    "group": "TOT - Tots13",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Major Raines",
+    "group": "BAN - 70",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Makaya Linville",
+    "group": "NOV G - Girls-NoviceE",
+    "team": "PSF Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Makenna Austra",
+    "group": "NOV G - Girls-NoviceA",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Makenzie Willis",
+    "group": "NOV G - Girls-NoviceF",
+    "team": "Belleville Little Devils",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Malachi Winters",
+    "group": "NOV - 74",
+    "team": "EWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Manning Cortez",
+    "group": "BAN - 95",
+    "team": "Jackson USA Wrestling",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Marcellus Lucash",
+    "group": "BAN - 95",
+    "team": "Belleville Little Devils",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Marcus Lash",
+    "group": "TOT - Tots18",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Marcus Wartenbe Jr.",
+    "group": "BAN - 70",
+    "team": "Mattoon Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Mark Thaxton III",
+    "group": "TOT - Tots21",
+    "team": "Alton Little Redbirds Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Marli Cobbs",
+    "group": "SR G - Girls-SeniorA",
+    "team": "Belleville Little Devils",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Marshall Mehring",
+    "group": "BAN - 95",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Mason Holland",
+    "group": "NOV - 80A",
+    "team": "St. Louis warriors",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Mason Meredith",
+    "group": "INT - 98",
+    "team": "Roxana Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Mason Mitchell",
+    "group": "NOV - 93",
+    "team": "Hillsboro wrestling club",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Mason Proctor",
+    "group": "NOV - 93",
+    "team": "Team Action",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Mateo Nieves Slayton",
+    "group": "BAN - 52",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Matthew Smith",
+    "group": "SR - 126",
+    "team": "PSF Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Matthias Freytag",
+    "group": "NOV - 100A",
+    "team": "Belleville Little Devils",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Maurion Harris",
+    "group": "SR - 215",
+    "team": "East Saint Louis Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Maverick Brooks",
+    "group": "NOV - 93",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Maverick Chapman",
+    "group": "INT - 74B",
+    "team": "Centralia wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Maverick Hare",
+    "group": "SR - 154",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Maverick Pender",
+    "group": "NOV - 134",
+    "team": "Centralia wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Maverick Sicka",
+    "group": "BAN - 66",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Maverik Smith",
+    "group": "BAN - 62",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Max Corley",
+    "group": "SR - 135",
+    "team": "FH Jr. Vikings",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Maxwell Decker",
+    "group": "INT - 90",
+    "team": "EWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "McKenna Weckmann",
+    "group": "BAN G - Girls-BantamA",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "McKenzie Keppler",
+    "group": "TOT - Tots20",
+    "team": "EWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Messiah McDonald",
+    "group": "NOV - 100B",
+    "team": "Belleville Little Devils",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Micah Abdullah",
+    "group": "INT - 122",
+    "team": "Belleville Little Devils",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Micah Lash",
+    "group": "TOT - Tots3",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Micah Twichell",
+    "group": "SR - 126",
+    "team": "Alton Little Redbirds Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Michael De Avila",
+    "group": "NOV - 86",
+    "team": "Junior Kahok Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Michael Hogg",
+    "group": "SR - 110",
+    "team": "Highland Bulldogs Jr",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Michael Kokos III",
+    "group": "SR - 135",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Michael Schehl",
+    "group": "SR - 118",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Michael Schmitt",
+    "group": "BAN - 66",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Michael Siaosi Emmick",
+    "group": "TOT - Tots11",
+    "team": "Carlinville Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Michael Wyka",
+    "group": "SR - 176",
+    "team": "FH Jr. Vikings",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Mikayla Lash",
+    "group": "TOT - Tots15",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Mila Beasley",
+    "group": "INT G - Girls-IntermediateA",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Miles Brazier",
+    "group": "TOT - Tots16",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Miles Reichert",
+    "group": "BAN - 52",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Millie Liefer",
+    "group": "NOV G - Girls-NoviceB",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Monaya Cobbs",
+    "group": "BAN G - Girls-BantamD",
+    "team": "Belleville Little Devils",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Myles Lilly",
+    "group": "TOT - Tots25",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Myles Naler",
+    "group": "BAN - 55B",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Myron Liefer",
+    "group": "BAN - 84",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Naiomi Malone",
+    "group": "TOT - Tots13",
+    "team": "Belleville Little Devils",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Nathan Maddox",
+    "group": "BAN - 76",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Navy Dugger",
+    "group": "TOT - Tots25",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Nicholas Frey",
+    "group": "INT - 69",
+    "team": "Katana",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Nickolai Newell",
+    "group": "SR - 176",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Nicole Hewlett",
+    "group": "NOV G - Girls-NoviceG",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Noah Godard",
+    "group": "NOV - 108B",
+    "team": "EWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Noah Huch",
+    "group": "SR - 118",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Noah Macauley",
+    "group": "INT - 108",
+    "team": "Junior Kahok Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Noah Niebruegge",
+    "group": "SR - 110",
+    "team": "Triad Knights Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Noah Ream",
+    "group": "INT - 74B",
+    "team": "EWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Nolan Moore",
+    "group": "SR - 144",
+    "team": "Highland Bulldogs Jr",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Nolan Ritter",
+    "group": "SR - 164",
+    "team": "FH Jr. Vikings",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Nolan St Angelo",
+    "group": "NOV - 74",
+    "team": "PSF Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Nora Williams",
+    "group": "TOT - Tots20",
+    "team": "Alton Little Redbirds Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Oakley Weishaupt",
+    "group": "BAN - 62",
+    "team": "Team Piasa",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Oaklyn Glodo",
+    "group": "INT G - Girls-IntermediateF",
+    "team": "Sparta Jr Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Oaklyn Harris",
+    "group": "BAN G - Girls-BantamC",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Olan Ballas",
+    "group": "BAN - 110",
+    "team": "Belleville Little Devils",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Oliver Carlisle",
+    "group": "INT - 74A",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Oliver Dunn",
+    "group": "NOV - 74",
+    "team": "Carlinville Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Oliver Kuhner",
+    "group": "TOT - Tots27",
+    "team": "Highland Bulldogs Jr",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Oliver Trexler",
+    "group": "TOT - Tots2",
+    "team": "Triad Knights Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Oscar Ness",
+    "group": "TOT - Tots12",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Otis Patt",
+    "group": "BAN - 58A",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Otto Green",
+    "group": "TOT - Tots2",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Owen Breuklander",
+    "group": "BAN - 84",
+    "team": "Roxana Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Owen Cardwell",
+    "group": "INT - 64",
+    "team": "EWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Owen Clay",
+    "group": "TOT - Tots22",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Owen Jacobus",
+    "group": "SR - 96",
+    "team": "Sparta Jr Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Owen Karcher",
+    "group": "BAN - 62",
+    "team": "FH Jr. Vikings",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Owen Kyle",
+    "group": "SR - 90",
+    "team": "St. Charles Wrestling Club",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Owen Phillips",
+    "group": "INT - 69",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Paisleigh Smith",
+    "group": "BAN G - Girls-BantamC",
+    "team": "Sparta Jr Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Parker Harris",
+    "group": "SR - 90",
+    "team": "St. Charles Wrestling Club",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Parker Huette",
+    "group": "NOV - 80B",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Parker Lewis",
+    "group": "NOV - 100A",
+    "team": "Alton Little Redbirds Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Parker Thompson",
+    "group": "INT - 59",
+    "team": "King Select",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Parker Tolley",
+    "group": "BAN - 70",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Paxton Hoffman",
+    "group": "NOV - 108A",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Paxton Martinez",
+    "group": "NOV - 80B",
+    "team": "PSF Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Paxton Mathena",
+    "group": "TOT - Tots18",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Payson Harris",
+    "group": "SR G - Girls-SeniorB",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Penellope Cox",
+    "group": "NOV G - Girls-NoviceF",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Peter May",
+    "group": "SR - 135",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Phoenix Huff",
+    "group": "TOT - Tots13",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Phoenix Pettit",
+    "group": "NOV - 100A",
+    "team": "Wentzville wrestling federation",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Preston Emerson",
+    "group": "INT - 84",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Prestyn McMahon",
+    "group": "INT - 69",
+    "team": "PSF Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Prestyn Tepen",
+    "group": "INT - 69",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Quinlan Houbion",
+    "group": "NOV - 100B",
+    "team": "EWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Rader Rowton",
+    "group": "TOT - Tots1",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Raelyn Taylor",
+    "group": "TOT - Tots9",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Raelynn Wilson",
+    "group": "SR G - Girls-SeniorB",
+    "team": "Sparta Jr Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Raenyn Miller",
+    "group": "NOV G - Girls-NoviceC",
+    "team": "Sparta Jr Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Rashad Boddie",
+    "group": "NOV - 108B",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Reagan Brackett",
+    "group": "NOV - 100B",
+    "team": "Alton Little Redbirds Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Reece Valencia",
+    "group": "SR - 144",
+    "team": "Triad Knights Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Reese Day",
+    "group": "TOT - Tots0",
+    "team": "Alton Little Redbirds Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Reid Almeter",
+    "group": "INT - 122",
+    "team": "Alton Little Redbirds Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Reid Carlock",
+    "group": "INT - 69",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Remi Prest",
+    "group": "INT G - Girls-IntermediateD",
+    "team": "Sparta Jr Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Rena Velasquez",
+    "group": "SR G - Girls-SeniorD",
+    "team": "Junior Kahok Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Rex Watkins",
+    "group": "NOV - 116",
+    "team": "Carlinville Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Rhys Kerlin",
+    "group": "BAN - 52",
+    "team": "EWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Rigby Frost",
+    "group": "NOV - 86",
+    "team": "Alton Little Redbirds Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Riley Jo Bergman",
+    "group": "TOT - Tots24",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Robert Burris",
+    "group": "SR - 176",
+    "team": "PSF Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Roman Bishop",
+    "group": "INT - 84",
+    "team": "PSF Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Roman Jones",
+    "group": "INT - 79",
+    "team": "Thoroughbred Wrestling Academy",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Roman Patterson",
+    "group": "NOV - 108A",
+    "team": "St. Charles Wrestling Club",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Roman Williams",
+    "group": "NOV - 80A",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ronnie Furman",
+    "group": "BAN - 66",
+    "team": "Petersburg Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Rorey Schofield",
+    "group": "BAN - 76",
+    "team": "Alton Little Redbirds Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Rosalie Wilson",
+    "group": "INT G - Girls-IntermediateE",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Roscoe Blaylock",
+    "group": "TOT - Tots6",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Rose Frost",
+    "group": "BAN G - Girls-BantamD",
+    "team": "Alton Little Redbirds Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ryan English",
+    "group": "BAN - 76",
+    "team": "Roxana Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ryan Gaither",
+    "group": "INT - 79",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ryden Mueller",
+    "group": "SR - 90",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ryder Kent",
+    "group": "BAN - 70",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ryder Roche",
+    "group": "INT - 90",
+    "team": "Sparta Jr Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ryker Valiant",
+    "group": "TOT - Tots23",
+    "team": "Lawrence County Knights WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Rylan Greathouse",
+    "group": "NOV - 125",
+    "team": "PSF Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ryland Hunter",
+    "group": "INT - 122",
+    "team": "East Saint Louis Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Sabastion Thorson",
+    "group": "INT - 59",
+    "team": "Highland Bulldogs Jr",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Salem Weishaupt",
+    "group": "TOT - Tots14",
+    "team": "Team Piasa",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Samuel Budde",
+    "group": "BAN - 76",
+    "team": "Highland Bulldogs Jr",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Samuel Grovenor",
+    "group": "BAN - 76",
+    "team": "Jackson USA Wrestling",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Samuel Townsend",
+    "group": "TOT - Tots13",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Saul Wells",
+    "group": "TOT - Tots5",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Savannah Zimmer",
+    "group": "NOV G - Girls-NoviceA",
+    "team": "St. Charles Wrestling Club",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Sawyer Murphy",
+    "group": "NOV - 69",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Sawyer Wankowski",
+    "group": "INT - 69",
+    "team": "Thoroughbred Wrestling Academy",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Sawyer Whelan",
+    "group": "INT - 55",
+    "team": "Wentzville wrestling federation",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Scott Kilmer",
+    "group": "",
+    "team": "Granite City Young Warriors Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Shane Allen",
+    "group": "NOV - 134",
+    "team": "FH Jr. Vikings",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Shane Meehan",
+    "group": "NOV - 80A",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Shelby Suits",
+    "group": "BAN G - Girls-BantamD",
+    "team": "PSF Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Sienna Guyton",
+    "group": "BAN G - Girls-BantamB",
+    "team": "St. Louis warriors",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Sienna Marchiori",
+    "group": "BAN G - Girls-BantamD",
+    "team": "Carlinville Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Skarlett Hewlett",
+    "group": "BAN G - Girls-BantamE",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Skylar Lee",
+    "group": "BAN G - Girls-BantamB",
+    "team": "Belleville Little Devils",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Skylar Procasky",
+    "group": "SR - 144",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Sloan Nichols",
+    "group": "BAN - 62",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Sloan Sears",
+    "group": "NOV - 100A",
+    "team": "PSF Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Sofia Norwood",
+    "group": "INT G - Girls-IntermediateD",
+    "team": "Team Mascoutah",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Sonny Mead",
+    "group": "NOV - 80A",
+    "team": "EWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Spencer Hulsey",
+    "group": "TOT - Tots6",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Spur Ellis",
+    "group": "TOT - Tots21",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Stanley Hosna",
+    "group": "BAN - 70",
+    "team": "Dupo Quarterback Wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Stella Cox",
+    "group": "INT G - Girls-IntermediateB",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Stetson Overy",
+    "group": "NOV - 80A",
+    "team": "King Select",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "TaLeigha Taylor",
+    "group": "NOV G - Girls-NoviceF",
+    "team": "Centralia wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Taitum Hancock",
+    "group": "INT G - Girls-IntermediateC",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Talan Thomas",
+    "group": "TOT - Tots5",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Tanner Ouart",
+    "group": "INT - 84",
+    "team": "Highland Bulldogs Jr",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Taten Roper",
+    "group": "NOV - 80B",
+    "team": "Team Action",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Tayah Shain",
+    "group": "NOV G - Girls-NoviceC",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Theodore Kreutzberg",
+    "group": "BAN - 76",
+    "team": "Triad Knights Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Thomas Loy",
+    "group": "BAN - 49",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Thomas Reis",
+    "group": "NOV - 69",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Thomas Suits",
+    "group": "NOV - 93",
+    "team": "PSF Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Timmy Glisson III",
+    "group": "BAN - 84",
+    "team": "Alton Little Redbirds Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Titus Johnson",
+    "group": "SR - 154",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Trenton Townsend",
+    "group": "BAN - 70",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Trenton Valdes",
+    "group": "INT - 74B",
+    "team": "Roxana Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Trenton Williams",
+    "group": "SR - 154",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Trevor Madison",
+    "group": "INT - 84",
+    "team": "Alton Little Redbirds Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Tristen Thomas",
+    "group": "NOV - 100A",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Tru Jones",
+    "group": "INT - 79",
+    "team": "Palmyra Youth Wrestling",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Tucker Schmidt",
+    "group": "INT - 69",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Turner Demond",
+    "group": "BAN - 84",
+    "team": "Sparta Jr Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ty Hill",
+    "group": "TOT - Tots10",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ty Roper",
+    "group": "BAN - 49",
+    "team": "Team Action",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Tyler Babcock",
+    "group": "INT - 69",
+    "team": "Junior Spartans",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Tyler Madison",
+    "group": "SR - 154",
+    "team": "Alton Little Redbirds Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "TylerTyler Jones",
+    "group": "BAN - 84",
+    "team": "EWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Tyson Schmidt",
+    "group": "TOT - Tots23",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Urijah Garcia",
+    "group": "BAN G - Girls-BantamA",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Vance Hare",
+    "group": "INT - 98",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Vaughn Seibel",
+    "group": "BAN - 52",
+    "team": "Belleville Little Devils",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Victor Reeder",
+    "group": "TOT - Tots3",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Vie Archer",
+    "group": "TOT - Tots8",
+    "team": "Highland Bulldogs Jr",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Walker Bourbon",
+    "group": "TOT - Tots5",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Walker Wake",
+    "group": "BAN - 49",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Waylin Rogers",
+    "group": "INT - 135",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Waylon Harris",
+    "group": "NOV - 100B",
+    "team": "Carlinville Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Waylon Knight",
+    "group": "TOT - Tots9",
+    "team": "The Club WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Waylon Zajac",
+    "group": "BAN - 84",
+    "team": "Highland Bulldogs Jr",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Wayne Dubson",
+    "group": "SR - 84",
+    "team": "Mattoon Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Wesley James",
+    "group": "NOV - 86",
+    "team": "FH Jr. Vikings",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Wesley Rogers",
+    "group": "BAN - 70",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Wiley White",
+    "group": "TOT - Tots20",
+    "team": "Roxana Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "William Godard",
+    "group": "INT - 74A",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "William Hummel",
+    "group": "NOV - 108B",
+    "team": "Quincy Little Raiders Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "William McConnell",
+    "group": "INT - 108",
+    "team": "Team Mascoutah",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "William Proctor",
+    "group": "BAN - 55B",
+    "team": "Team Action",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "William Townsend",
+    "group": "INT - 98",
+    "team": "Vandalia jr vandals",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Willow Thompson",
+    "group": "TOT - Tots24",
+    "team": "King Select",
+    "team_state": "Missouri",
+    "weight": null
+  },
+  {
+    "name": "Wyatt Hughey",
+    "group": "NOV - 108A",
+    "team": "Sparta Jr Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Wyatt Rademacher",
+    "group": "TOT - Tots10",
+    "team": "Litchfield Wrestling Foundation Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Wyatt Schmieding",
+    "group": "INT - 79",
+    "team": "O'Fallon Little Panthers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Wyatt Spanberger",
+    "group": "INT - 79",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Wyatt Wuebbels",
+    "group": "BAN - 55B",
+    "team": "Triad Knights Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Xaelynn Hast",
+    "group": "BAN - 62",
+    "team": "Centralia wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Xaler Hast",
+    "group": "INT - 108",
+    "team": "Centralia wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Xander Carstens",
+    "group": "SR - 90",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Xander Cofer",
+    "group": "BAN - 52",
+    "team": "Alton Little Redbirds Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Zachary Porch",
+    "group": "SR - 126",
+    "team": "PSF Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Zaidyn Kulasza",
+    "group": "SR - 110",
+    "team": "EWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Zander Viglasky",
+    "group": "BAN - 49",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Zavier Brown",
+    "group": "BAN - 62",
+    "team": "Bulls Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Zayne Altenberger",
+    "group": "BAN - 58B",
+    "team": "Highland Bulldogs Jr",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Zeke Watkins",
+    "group": "NOV - 108A",
+    "team": "Carlinville Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "za viglasky",
+    "group": "BAN - 49",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": null
+  }
+]

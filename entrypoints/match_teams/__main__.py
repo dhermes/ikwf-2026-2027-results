@@ -200,25 +200,22 @@ def _handle_usabracketing_event(
     if prefixed_event_id not in mapped_teams:
         mapped_teams[prefixed_event_id] = {}
 
-    captured_html = usabracketing.load_all_participants(event_id)
+    athlete_weights = usabracketing.load_all_participants(event_id)
     team_names_map: dict[str, str | None] = {}
-    for key, html in captured_html.items():
-        info = f"{event_id}::{key}"
-        page_weights = usabracketing.parse_athlete_weights(html, info)
-        for athlete_weight in page_weights.values():
-            if athlete_weight.team == "":
-                continue
-            team_state = athlete_weight.team_state
-            if athlete_weight.team not in team_names_map:
-                team_names_map[athlete_weight.team] = team_state
+    for athlete_weight in athlete_weights.values():
+        if athlete_weight.team == "":
+            continue
+        team_state = athlete_weight.team_state
+        if athlete_weight.team not in team_names_map:
+            team_names_map[athlete_weight.team] = team_state
 
-            if team_names_map[athlete_weight.team] != team_state:
-                raise ValueError(
-                    "Same team has duplicate state",
-                    athlete_weight.team,
-                    team_state,
-                    team_names_map[athlete_weight.team],
-                )
+        if team_names_map[athlete_weight.team] != team_state:
+            raise ValueError(
+                "Same team has duplicate state",
+                athlete_weight.team,
+                team_state,
+                team_names_map[athlete_weight.team],
+            )
 
     team_names = sorted(team_names_map.keys(), key=_normalize_name)
     event_mapped_teams = mapped_teams[prefixed_event_id]

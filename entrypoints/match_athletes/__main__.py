@@ -8,28 +8,49 @@ _OUT_OF_STATE = {
     },
 }
 _CUSTOM_MATCHES = {
+    "anthony losurdo": "anthony lorusdo",
+    "austin curlott": "austin curlot",
+    "blakley richards": "blakely richards",
+    "brennan reynolds": "brennen reynolds",
     "charlie buche": "charles buche iii",
     "christopher dublinski": "christopher duke dublinski",
     "colt bebout": "coltcolt bebout",
+    "darius jr thomas": "darius thomas",
     "darvin lu": "guanda darvin lu",
+    "domenico damato gonzalez": "domenico damato",
+    "emmett corwim": "emmett corwin",
+    "ephraim mcwilliams": "epharaim mcwilliams",
+    "evan vanovermeiren": "evan van overmeiren",
     "everett james saks": "everett saks",
     "iacovos christou": "jack christou",
+    "issac moore": "isaac moore",
     "john everson gruben": "everson gruben",
     "john jp pieper": "john pieper",
+    "julianne wilson": "julianne bella wilson",
+    "knox heidrich": "knox heidreich",
     "krew marrello": "krew marello",
     "leonidas leo christou": "leonidas christou",
+    "levy mann": "levyathan mann",
     "liam amedio": "liam amedeo",
     "liam gallagher": "william gallagher",
     "lilianna perez": "liliana perez",
     "luis corey": "louie corey",
+    "luis hernandez": "louis hernandez",
     "macsen reaver": "mac reaver",
     "maliek heath": "maleik heath jr",
+    "marshal avsec": "marshall avsec",
     "max nickiele": "max nickele",
+    "maximus drako munoz": "maximus munoz",
     "michaelangelo estrada": "michealangelo estrada",
+    "miguel rosas meza": "miguel rosas",
+    "miliyah white": "mi liyah white",
     "neo negron": "nehemiah negron",
     "patrick barzso": "patrick barzo",
     "peyton register geshwilm": "peyton geshwilm",
+    "selin turkmen bontly": "selin turkmen bontley",
     "tate ramsey": "tatum ramsey",
+    "thomas van tilburg": "thomas vantilburg",
+    "tristian clair": "triastian clair",
     "william will shemberger": "william shemberger",
     "x chitl fortiz": "xochitl fortiz",
 }
@@ -56,6 +77,12 @@ def _normalize_name(athlete_name: str) -> str:
 
 
 def _expand_part(part: str) -> str:
+    if part == "addi":
+        return "addison"
+
+    if part in ("xander", "alex"):
+        return "alexander"
+
     if part in ("drew", "andy"):
         return "andrew"
 
@@ -68,7 +95,7 @@ def _expand_part(part: str) -> str:
     if part == "augie":
         return "august"
 
-    if part == "ben":
+    if part in ("ben", "benny"):
         return "benjamin"
 
     if part == "bently":
@@ -89,11 +116,17 @@ def _expand_part(part: str) -> str:
     if part in ("doug", "dougie", "douglass"):
         return "douglas"
 
+    if part == ("finnegan", "fin", "finley"):
+        return "finn"
+
     if part in ("francis", "franky", "frankie"):
         return "frank"
 
     if part in ("frederick", "freddie"):
         return "fred"
+
+    if part in ("grey", "gray", "greyson"):
+        return "grayson"
 
     if part == "bella":
         return "isabella"
@@ -106,6 +139,9 @@ def _expand_part(part: str) -> str:
 
     if part in ("joe", "joey"):
         return "joseph"
+
+    if part == "josh":
+        return "joshua"
 
     if part == "leonardo":
         return "leo"
@@ -122,17 +158,29 @@ def _expand_part(part: str) -> str:
     if part == "mick":
         return "mickey"
 
+    if part in ("nate", "nathen"):
+        return "nathan"
+
     if part in ("nick", "nikolas"):
         return "nicholas"
 
     if part in ("bob", "bobby", "rob", "robby"):
         return "robert"
 
+    if part in ("sam", "sammy"):
+        return "samuel"
+
     if part == "scotty":
         return "scott"
 
+    if part in ("steve", "stephan"):
+        return "stephen"
+
     if part == "theo":
         return "theodore"
+
+    if part in ("tom", "tommy"):
+        return "thomas"
 
     if part in ("bill", "billy", "will"):
         return "william"
@@ -186,6 +234,12 @@ def _name_matches(normalized_name1: str, normalized_name2: str) -> bool:
         return True
 
     if f"{normalized_name1} iv" == normalized_name2:
+        return True
+
+    if normalized_name1 == f"{normalized_name2} v":
+        return True
+
+    if f"{normalized_name1} v" == normalized_name2:
         return True
 
     return _expand_short(normalized_name1) == _expand_short(normalized_name2)

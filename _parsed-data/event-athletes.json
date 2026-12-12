@@ -33967,7 +33967,12 @@
       "event_athlete_name": "Luna Pineda",
       "event_team_name": "Oak Lawn Acorns",
       "club_name": "Oak Lawn Acorns Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2709331101",
+        "name": "Luna Pinedo",
+        "ikwf_age": 10,
+        "club_name": "Oak Lawn Acorns Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Bryce Pisarczyk::Frankfort Wildcats Wrestling": {

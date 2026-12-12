@@ -36919,7 +36919,12 @@
       "event_athlete_name": "Jah`Air Bradley",
       "event_team_name": "Beat the Streets - Austin",
       "club_name": "Beat the Streets Chicago-Austin",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2705127601",
+        "name": "JahAir Bradley",
+        "ikwf_age": 6,
+        "club_name": "Beat the Streets Chicago-Austin"
+      },
       "unmatched_reason": null
     },
     "Malaki Bradley::Beat the Streets - Austin": {

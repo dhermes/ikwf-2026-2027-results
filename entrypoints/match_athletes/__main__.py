@@ -9,8 +9,9 @@ def _get_participant_key(full_name: str, team_name: str) -> str:
 
 def _normalize_name(athlete_name: str) -> str:
     normalized = athlete_name.lower()
-    normalized = normalized.replace("`", "'")
-    normalized = normalized.replace("\u2019", "'")
+    normalized = normalized.replace("`", "")
+    normalized = normalized.replace("\u2019", "")
+    normalized = normalized.replace("?", "")
     parts = normalized.split()
     return " ".join(parts)
 
@@ -160,6 +161,20 @@ def _handle_usabracketing_events(
         _handle_usabracketing_event(event, roster_map, mapped_teams, mapped_athletes)
 
 
+def _report_unmatched(
+    mapped_athletes: dict[str, dict[str, club_util.MappedAthlete]],
+) -> None:
+    for event_id, event_mapped_athletes in mapped_athletes.items():
+        for mapped_athlete in event_mapped_athletes.values():
+            if not mapped_athlete.match_needed():
+                continue
+
+            print(
+                f"Unmatched: {mapped_athlete.event_athlete_name}, "
+                f"{mapped_athlete.event_team_name} ({event_id})"
+            )
+
+
 def main() -> None:
     rosters = club_util.load_rosters()
     roster_map = {club_info.club_name: club_info for club_info in rosters}
@@ -172,7 +187,7 @@ def main() -> None:
     _handle_flowrestling_events(roster_map, mapped_teams, mapped_athletes)
     _handle_usabracketing_events(roster_map, mapped_teams, mapped_athletes)
 
-    # TODO: _report_unmatched()
+    _report_unmatched(mapped_athletes)
 
     club_util.save_mapped_athletes(mapped_athletes)
 

@@ -3,6 +3,15 @@ import flowrestling
 import usabracketing
 
 
+def _handle_flowrestling_event(
+    event: flowrestling.Event,
+    roster_map: dict[str, club_util.ClubInfo],
+    mapped_teams: dict[str, dict[str, club_util.MappedTeam]],
+    mapped_athletes: dict[str, dict[str, club_util.MappedAthlete]],
+) -> None:
+    pass
+
+
 def _handle_flowrestling_events(
     roster_map: dict[str, club_util.ClubInfo],
     mapped_teams: dict[str, dict[str, club_util.MappedTeam]],
@@ -10,7 +19,16 @@ def _handle_flowrestling_events(
 ) -> None:
     events = flowrestling.get_events()
     for event in events:
-        pass
+        _handle_flowrestling_event(event, roster_map, mapped_teams, mapped_athletes)
+
+
+def _handle_usabracketing_event(
+    event: usabracketing.Event,
+    roster_map: dict[str, club_util.ClubInfo],
+    mapped_teams: dict[str, dict[str, club_util.MappedTeam]],
+    mapped_athletes: dict[str, dict[str, club_util.MappedAthlete]],
+) -> None:
+    pass
 
 
 def _handle_usabracketing_events(
@@ -20,7 +38,7 @@ def _handle_usabracketing_events(
 ) -> None:
     events = usabracketing.get_events()
     for event in events:
-        pass
+        _handle_usabracketing_event(event, roster_map, mapped_teams, mapped_athletes)
 
 
 def main() -> None:

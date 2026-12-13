@@ -1347,8 +1347,8 @@
     },
     "St. Charles Wrestling Club": {
       "event_team_name": "St. Charles Wrestling Club",
-      "club_name": "St. Charles WC",
-      "unmatched_reason": null
+      "club_name": null,
+      "unmatched_reason": "Out of State - Missouri"
     },
     "St. Louis warriors": {
       "event_team_name": "St. Louis warriors",

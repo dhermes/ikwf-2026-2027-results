@@ -62,6 +62,65 @@ def get_events() -> list[Event]:
         Event(
             event_id="2L2p69DTiIkEM0nD", name="Tiger Takedown", event_date="2026-12-06"
         ),
+        Event(
+            event_id="2N8qEqcrLV6HPmaZ",
+            name="2026 O`Fallon Beginners/Girls Open",
+            event_date="2026-12-12",
+        ),
+        Event(
+            event_id="2JmaFOJEiEwxZ0vC",
+            name="Mattoon Beginner Tournament",
+            event_date="2026-12-12",
+        ),
+        Event(
+            event_id="2Pwlqtk9S5vAoQ9B", name="Roxana Rumble", event_date="2026-12-12"
+        ),
+        Event(
+            event_id="2OuadBVoUYkKXVIY", name="Titan Rumble", event_date="2026-12-13"
+        ),
+        Event(
+            event_id="2CREUZuxztwFHuRg",
+            name="Countdown to Christmas DGWC",
+            event_date="2026-12-13",
+        ),
+        Event(
+            event_id="2RYrTCXrr2ixDg7p",
+            name="2026 Orland Park Pioneer KickOff Classic",
+            event_date="2026-12-13",
+        ),
+        Event(
+            event_id="2Uo4ZhHBg4NnLo4l",
+            name="Belvidere Bandit Brawl",
+            event_date="2026-12-13",
+        ),
+        Event(
+            event_id="2akC1JCGOlxAWaXR",
+            name="2026 Big Bash Beginner Bash",
+            event_date="2026-12-13",
+        ),
+        Event(
+            event_id="2jlecJT0qFgu21dd",
+            name="2026 Beat the Streets Youth Brawl",
+            event_date="2026-12-13",
+        ),
+        Event(
+            event_id="2mYNRGtM3QJQuQQj",
+            name="2026 Force Challenge 20",
+            event_date="2026-12-13",
+        ),
+        Event(
+            event_id="2cSntACDa59GwyGy",
+            name="Rumble On The Red 2026",
+            event_date="2026-12-13",
+        ),
+        Event(
+            event_id="26A8Kch0ulPnWwaL", name="Aces Rumble `26", event_date="2026-12-13"
+        ),
+        Event(
+            event_id="2v1yw7Pm3AtLnSIR",
+            name="John Nagy Throwdown 2026",
+            event_date="2026-12-13",
+        ),
     ]
 
 

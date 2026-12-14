@@ -138,6 +138,36 @@ def get_events() -> list[Event]:
             name="Clash of the Titans",
             event_date="2026-12-06",
         ),
+        Event(
+            event_id="ae67bc73-062b-4590-8dfb-df5360628f3b",
+            name="Murphysboro Beginners Bash",
+            event_date="2026-12-12",
+        ),
+        Event(
+            event_id="d085fdb6-04d1-459a-b57c-60b465bd4044",
+            name="Steve Montez Beginner/Girls Open Tournament",
+            event_date="2026-12-12",
+        ),
+        Event(
+            event_id="1139be59-79de-4699-a0e7-b7477c78e70d",
+            name="CICC Classic",
+            event_date="2026-12-13",
+        ),
+        Event(
+            event_id="82378d66-222a-43c5-8057-91ae2419425b",
+            name="DOOM Wrestling Tournament",
+            event_date="2026-12-13",
+        ),
+        Event(
+            event_id="ae11141c-54ea-4f72-adbf-0f664c7a7084",
+            name="Murphy Open",
+            event_date="2026-12-13",
+        ),
+        Event(
+            event_id="fd01baff-7c33-4578-9882-be55249fdf34",
+            name="Wilbur Borrero Classic",
+            event_date="2026-12-13",
+        ),
     ]
 
 

@@ -169757,7 +169757,12 @@
       "event_athlete_name": "Axel Martin",
       "event_team_name": "Southern Illinois Bulldogs",
       "club_name": "Southern Illinois Bulldogs WC",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2612486701",
+        "name": "Axel Martin",
+        "ikwf_age": 6,
+        "club_name": "Belleville Little Devils Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Axel Murray::Murphysboro Wrestling": {
@@ -172229,7 +172234,12 @@
       "event_athlete_name": "Kolbi Turner",
       "event_team_name": "Sparta Junior Bulldogs Wrestling Club",
       "club_name": "Sparta Junior Bulldogs Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2705699501",
+        "name": "Kolbi Turner",
+        "ikwf_age": 13,
+        "club_name": "Harrisburg Jr. Bulldogs Wrestling "
+      },
       "unmatched_reason": null
     },
     "Koltin Duvall::Harrisburg Bulldogs": {
@@ -173618,7 +173628,12 @@
       "event_athlete_name": "Tucker Murphy",
       "event_team_name": "Benton wrestling club",
       "club_name": "Benton Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2504191701",
+        "name": "Tucker Murphy",
+        "ikwf_age": 8,
+        "club_name": "Panther Powerhouse Wrestling"
+      },
       "unmatched_reason": null
     },
     "Tucker Schmidt::Southern Illinois Bulldogs": {
@@ -176963,7 +176978,12 @@
       "event_athlete_name": "Dominic Nava",
       "event_team_name": "Golden Eagles",
       "club_name": "Golden Eagles Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2205856501",
+        "name": "Dominic Nava",
+        "ikwf_age": 12,
+        "club_name": "St. Charles WC"
+      },
       "unmatched_reason": null
     },
     "Dominic Nielsen::Antioch Predators Wrestling Club": {
@@ -179091,7 +179111,12 @@
       "event_athlete_name": "Jax Flynn",
       "event_team_name": "Antioch Predators Wrestling Club",
       "club_name": "Antioch Predators Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2601457301",
+        "name": "Jaxen Flynn",
+        "ikwf_age": 7,
+        "club_name": "Antioch Predators Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Jax Wiatr::Antioch Predators Wrestling Club": {
@@ -182255,7 +182280,12 @@
       "event_athlete_name": "Peter (PJ) Willis",
       "event_team_name": "Arlington Cardinals Wrestling Club",
       "club_name": "Arlington Cardinals Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "1902644301",
+        "name": "Peter Willis",
+        "ikwf_age": 13,
+        "club_name": "Arlington Cardinals Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Pierson Ramsey::Crystal Lake Wizards": {
@@ -182718,7 +182748,12 @@
       "event_athlete_name": "Ryder Dearing",
       "event_team_name": "Golden Eagles",
       "club_name": "Golden Eagles Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2401320901",
+        "name": "Ryder Dearing",
+        "ikwf_age": 9,
+        "club_name": "St. Charles WC"
+      },
       "unmatched_reason": null
     },
     "Ryder Hernandez::Barrington Broncos WC": {
@@ -183265,7 +183300,12 @@
       "event_athlete_name": "Timur Suiunov",
       "event_team_name": "Suplex Wrestling Club",
       "club_name": "Suplex Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2300229101",
+        "name": "Timur Suyunov",
+        "ikwf_age": 13,
+        "club_name": "Suplex Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Titan Robertson::Antioch Predators Wrestling Club": {

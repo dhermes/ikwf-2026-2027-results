@@ -13,6 +13,8 @@ _HERE = pathlib.Path(__file__).resolve().parent
 _CONTENT_TYPE_HTML = "text/html; charset=utf-8"
 _CONTENT_TYPE_PLAINTEXT = "text/plain;charset=UTF-8"
 _CONTENT_TYPE_XCOMPONENT = "text/x-component"
+_NEXT_ACTION_PARTICIPANTS = "7f1b3bd8487a1843da034e8403c882f6d074e0e002"
+_NEXT_ACTION_RESULTS_CSV = "7ffd8ccdf0f5ba3a07cd1f92dfb58144db0b80351c"
 
 
 class _ForbidExtra(pydantic.BaseModel):
@@ -74,9 +76,6 @@ def get_events() -> list[Event]:
         ),
         Event(
             event_id="2Pwlqtk9S5vAoQ9B", name="Roxana Rumble", event_date="2026-12-12"
-        ),
-        Event(
-            event_id="2OuadBVoUYkKXVIY", name="Titan Rumble", event_date="2026-12-13"
         ),
         Event(
             event_id="2CREUZuxztwFHuRg",
@@ -210,7 +209,7 @@ def _get_participants_page(
     headers = {
         "Accept": _CONTENT_TYPE_XCOMPONENT,
         "Content-Type": _CONTENT_TYPE_PLAINTEXT,
-        "Next-Action": "7fcdd0fe3acc636ac5ec1e9df36341c1cc585549ac",
+        "Next-Action": _NEXT_ACTION_PARTICIPANTS,
         "User-Agent": "node",
         "Referer": url,
     }
@@ -337,7 +336,7 @@ def get_results_csv(session: requests.Session, event_id: str) -> bytes:
     headers = {
         "Accept": _CONTENT_TYPE_XCOMPONENT,
         "Content-Type": _CONTENT_TYPE_PLAINTEXT,
-        "Next-Action": "7fa93ca38285564ea0ebc1b105712fdf9e8971b8c1",
+        "Next-Action": _NEXT_ACTION_RESULTS_CSV,
         "User-Agent": "node",
         "Referer": url,
     }
@@ -382,7 +381,7 @@ def get_results_csv(session: requests.Session, event_id: str) -> bytes:
 
     csv_results_with_extra = parts[1][2:]
     extra, csv_results = csv_results_with_extra.split(b",", 1)
-    if not (extra.startswith(b"T") and len(extra) == 6):
+    if not (extra.startswith(b"T") and len(extra) in (5, 6)):
         raise ValueError("Unexpected data header", event_id, extra)
 
     if not csv_results.endswith(b'1:"$2"\n'):

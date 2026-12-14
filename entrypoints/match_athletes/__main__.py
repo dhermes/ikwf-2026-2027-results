@@ -12,6 +12,7 @@ _CUSTOM_MATCHES = {
     "adolfo paniagua": "adolfo alfredo paniagua hernandez",
     "aiston mollett": "aistona mollett",
     "aldar uscheev": "alder uscheev",
+    "andie anderson": "fancy anderson",
     "anthony dicristina": "anthony di cristina",
     "anthony holman": "anthonyanthony holman",
     "anthony losurdo": "anthony lorusdo",

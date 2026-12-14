@@ -12575,7 +12575,12 @@
       "event_athlete_name": "Fancy Anderson",
       "event_team_name": "Dundee Highlanders WC",
       "club_name": "Dundee Highlanders WC",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2304556201",
+        "name": "Andie Anderson",
+        "ikwf_age": 13,
+        "club_name": "Dundee Highlanders WC"
+      },
       "unmatched_reason": null
     },
     "Greyson Anderson::Batavia Wrestling Club": {

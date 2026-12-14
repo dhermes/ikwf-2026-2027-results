@@ -24,6 +24,7 @@ _ALLOWED_TEAM_EXTRA = {
     "IL": "Illinois",
     "IL - Male": "Illinois",
     "IN": "Indiana",
+    "KY": "Kentucky",
     "MO": "Missouri",
     "MO - Female": "Missouri",
     "TN": "Tennessee",
@@ -76,6 +77,16 @@ _WEIGHTS_HEADERS5 = (
     "Weights",
     "Actual Weight",
     "Skill",
+)
+_WEIGHTS_HEADERS6 = (
+    "",  # Heart emoji
+    "First Name",
+    "Last Name",
+    "Team",
+    "Divisions",
+    "Weights",
+    "Actual Weight",
+    "Grade",
 )
 
 
@@ -625,6 +636,14 @@ def _extract_wrestlers_columns5(
     return first_name, last_name, team, group, weight_str
 
 
+def _extract_wrestlers_columns6(
+    columns: tuple[str, ...],
+) -> tuple[str, str, str, str, str]:
+    """Extract values for `_WEIGHTS_HEADERS6`"""
+    _, first_name, last_name, team, _, group, weight_str, _ = columns
+    return first_name, last_name, team, group, weight_str
+
+
 def _parse_weight_value(weight_str: str, info: str) -> float | None:
     if weight_str == "":
         return None
@@ -675,6 +694,8 @@ def _parse_athlete_weights(
         extract_func = _extract_wrestlers_columns4
     elif headers == _WEIGHTS_HEADERS5:
         extract_func = _extract_wrestlers_columns5
+    elif headers == _WEIGHTS_HEADERS6:
+        extract_func = _extract_wrestlers_columns6
     else:
         raise RuntimeError("Unexpected headers for table", info, headers)
 

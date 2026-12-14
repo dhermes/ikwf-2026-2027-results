@@ -1,0 +1,2928 @@
+[
+  {
+    "name": "Abel Anna",
+    "group": "Novice - 46",
+    "team": "Panther Powerhouse",
+    "team_state": "Illinois",
+    "weight": 127.5
+  },
+  {
+    "name": "Abel Boggess",
+    "group": "Senior - 52",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 124.0
+  },
+  {
+    "name": "Abel Menees",
+    "group": "Bantam - 10",
+    "team": "West Frankfort Jr. Redbirds WC",
+    "team_state": "Illinois",
+    "weight": 53.0
+  },
+  {
+    "name": "Abram Bower",
+    "group": "Bantam - 10",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 54.0
+  },
+  {
+    "name": "Adler Wright",
+    "group": "Bantam - 8",
+    "team": "Union County Elite",
+    "team_state": "Kentucky",
+    "weight": 46.0
+  },
+  {
+    "name": "Afton Wininger",
+    "group": "Senior - 53",
+    "team": "West Frankfort Jr. Redbirds WC",
+    "team_state": "Illinois",
+    "weight": 125.4
+  },
+  {
+    "name": "Alabama Lane",
+    "group": "Senior - 56",
+    "team": "Harrisburg Bulldogs",
+    "team_state": "Illinois",
+    "weight": 155.1
+  },
+  {
+    "name": "Alec Sprenger",
+    "group": "Tots - 2",
+    "team": "Katana",
+    "team_state": "Illinois",
+    "weight": 40.0
+  },
+  {
+    "name": "Alexander Wise",
+    "group": "Novice - 45",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 122.0
+  },
+  {
+    "name": "Alivia Deterding",
+    "group": "",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 105.0
+  },
+  {
+    "name": "Alvie Easton",
+    "group": "Novice - 45",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 115.0
+  },
+  {
+    "name": "Amadei Duncan",
+    "group": "Intermediate - 29",
+    "team": "Herrin Tigers Junior Wrestling",
+    "team_state": "Illinois",
+    "weight": 76.0
+  },
+  {
+    "name": "Andrew Albertini",
+    "group": "Senior - 52",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 125.0
+  },
+  {
+    "name": "Andrew Hines",
+    "group": "Bantam - 20",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 80.0
+  },
+  {
+    "name": "Arabella Nolte",
+    "group": "Bantam - 16",
+    "team": "Belleville Little Devils Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 63.0
+  },
+  {
+    "name": "Aralyn Jeters",
+    "group": "Novice - 43",
+    "team": "Herrin Tigers Junior Wrestling",
+    "team_state": "Illinois",
+    "weight": 103.0
+  },
+  {
+    "name": "Ariel Bell",
+    "group": "Bantam - 16",
+    "team": "Sikeston Wrestling Club",
+    "team_state": "Missouri",
+    "weight": 61.0
+  },
+  {
+    "name": "Arlo Easton",
+    "group": "Novice - 40",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 85.0
+  },
+  {
+    "name": "Armando Fox",
+    "group": "Novice - 43",
+    "team": "Herrin Tigers Junior Wrestling",
+    "team_state": "Illinois",
+    "weight": 105.0
+  },
+  {
+    "name": "Asher Duvall",
+    "group": "Bantam - 22",
+    "team": "Harrisburg Bulldogs",
+    "team_state": "Illinois",
+    "weight": 98.6
+  },
+  {
+    "name": "Atlis Hadley",
+    "group": "Tots - 2",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 39.5
+  },
+  {
+    "name": "Aubrielle Coleman",
+    "group": "Bantam - 22",
+    "team": "Sikeston Wrestling Club",
+    "team_state": "Missouri",
+    "weight": 100.0
+  },
+  {
+    "name": "August Long",
+    "group": "Tots - 7",
+    "team": "Union County Elite",
+    "team_state": "Kentucky",
+    "weight": 66.0
+  },
+  {
+    "name": "Augustus Murphy",
+    "group": "Bantam - 14",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 62.0
+  },
+  {
+    "name": "Avery Myers",
+    "group": "Bantam - 14",
+    "team": "Benton wrestling club",
+    "team_state": "Illinois",
+    "weight": 58.0
+  },
+  {
+    "name": "Avery Sizemore",
+    "group": "Senior - 50",
+    "team": "West Frankfort Jr. Redbirds WC",
+    "team_state": "Illinois",
+    "weight": 109.0
+  },
+  {
+    "name": "Axel Basler",
+    "group": "Intermediate - 23",
+    "team": "AJ Junior Wildcats",
+    "team_state": "Illinois",
+    "weight": 52.6
+  },
+  {
+    "name": "Axel Johnson",
+    "group": "Bantam - 8",
+    "team": "Panther Powerhouse",
+    "team_state": "Illinois",
+    "weight": 47.0
+  },
+  {
+    "name": "Axel Martin",
+    "group": "Tots - 4",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 46.0
+  },
+  {
+    "name": "Axel Murray",
+    "group": "Intermediate - 35",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 122.0
+  },
+  {
+    "name": "Axton Oliver",
+    "group": "Intermediate - 34",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 107.0
+  },
+  {
+    "name": "Ayah Garrett",
+    "group": "Bantam - 13",
+    "team": "Gladiator Elite",
+    "team_state": "Illinois",
+    "weight": 56.0
+  },
+  {
+    "name": "Baker Wolf",
+    "group": "Bantam - 16",
+    "team": "Panther Powerhouse",
+    "team_state": "Illinois",
+    "weight": 66.0
+  },
+  {
+    "name": "Beau Hanshaw",
+    "group": "Novice - 40",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 83.0
+  },
+  {
+    "name": "Beau Walter",
+    "group": "",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 135.0
+  },
+  {
+    "name": "Beckett Jones",
+    "group": "Bantam - 13",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 58.0
+  },
+  {
+    "name": "Bennett Grither",
+    "group": "Novice - 40",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 85.0
+  },
+  {
+    "name": "Bensyn Kelly",
+    "group": "Intermediate - 26",
+    "team": "Panther Powerhouse",
+    "team_state": "Illinois",
+    "weight": 68.0
+  },
+  {
+    "name": "Bentley Colp",
+    "group": "Senior - 57",
+    "team": "Herrin Tiger Wrestling",
+    "team_state": "Illinois",
+    "weight": 163.8
+  },
+  {
+    "name": "Bentley Loucks",
+    "group": "Tots - 5",
+    "team": "Herrin Tigers Junior Wrestling",
+    "team_state": "Illinois",
+    "weight": 52.0
+  },
+  {
+    "name": "Bentley Modglin",
+    "group": "Bantam - 21",
+    "team": "Trico Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 80.0
+  },
+  {
+    "name": "Bexley Gresham",
+    "group": "Bantam - 18",
+    "team": "West Frankfort Jr. Redbirds WC",
+    "team_state": "Illinois",
+    "weight": 68.0
+  },
+  {
+    "name": "Billie Price",
+    "group": "",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 80.0
+  },
+  {
+    "name": "Blaine Wasik",
+    "group": "Senior - 54",
+    "team": "Road Warriors  Wrestling  Club",
+    "team_state": "Illinois",
+    "weight": 129.0
+  },
+  {
+    "name": "Blaise Price",
+    "group": "",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 64.0
+  },
+  {
+    "name": "Blake Simpson",
+    "group": "Bantam - 20",
+    "team": "West Frankfort Jr. Redbirds WC",
+    "team_state": "Illinois",
+    "weight": 75.0
+  },
+  {
+    "name": "Blakelee Crews",
+    "group": "Bantam - 22",
+    "team": "Herrin Tiger Wrestling",
+    "team_state": "Illinois",
+    "weight": 104.0
+  },
+  {
+    "name": "Blaze Cook",
+    "group": "Intermediate - 35",
+    "team": "Trico Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 136.0
+  },
+  {
+    "name": "Bodhi Head",
+    "group": "Tots - 2",
+    "team": "Benton wrestling club",
+    "team_state": "Illinois",
+    "weight": 42.0
+  },
+  {
+    "name": "Boyd Hancock",
+    "group": "Tots - 1",
+    "team": "Salem Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": 37.0
+  },
+  {
+    "name": "Brantley Dodds",
+    "group": "Novice - 46",
+    "team": "Sikeston Wrestling Club",
+    "team_state": "Missouri",
+    "weight": 136.0
+  },
+  {
+    "name": "Braxton Ogilvie",
+    "group": "",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 62.0
+  },
+  {
+    "name": "Braxton Vaughn",
+    "group": "Senior - 58",
+    "team": "Herrin Tiger Wrestling",
+    "team_state": "Illinois",
+    "weight": 187.0
+  },
+  {
+    "name": "Brayden Bert",
+    "group": "Bantam - 17",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 67.0
+  },
+  {
+    "name": "Brayden Leek",
+    "group": "Senior - 48",
+    "team": "AJ Junior Wildcats",
+    "team_state": "Illinois",
+    "weight": 91.0
+  },
+  {
+    "name": "Braydon Sanders",
+    "group": "Novice - 39",
+    "team": "Herrin Tigers Junior Wrestling",
+    "team_state": "Illinois",
+    "weight": 80.0
+  },
+  {
+    "name": "Breckan Tanner",
+    "group": "Intermediate - 32",
+    "team": "Herrin Tigers Junior Wrestling",
+    "team_state": "Illinois",
+    "weight": 87.0
+  },
+  {
+    "name": "Brelin Elam",
+    "group": "Tots - 2",
+    "team": "Union County Wrestling Club",
+    "team_state": "Kentucky",
+    "weight": 40.0
+  },
+  {
+    "name": "Brent Schneider",
+    "group": "Intermediate - 31",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 80.0
+  },
+  {
+    "name": "Briar Page",
+    "group": "Bantam - 15",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 65.8
+  },
+  {
+    "name": "Briar Scherle",
+    "group": "Bantam - 17",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 67.0
+  },
+  {
+    "name": "Bricyn Counts",
+    "group": "Intermediate - 34",
+    "team": "Carbondale Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 117.0
+  },
+  {
+    "name": "Bristol Tankersley",
+    "group": "Tots - 3",
+    "team": "Benton wrestling club",
+    "team_state": "Illinois",
+    "weight": 46.0
+  },
+  {
+    "name": "Britton Miller",
+    "group": "Senior - 49",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 97.0
+  },
+  {
+    "name": "Brockton Stearns",
+    "group": "Senior - 56",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 163.0
+  },
+  {
+    "name": "Brody Brandalise",
+    "group": "Bantam - 19",
+    "team": "West Frankfort Jr. Redbirds WC",
+    "team_state": "Illinois",
+    "weight": 78.0
+  },
+  {
+    "name": "Brody Payne",
+    "group": "Intermediate - 24",
+    "team": "Union County Elite",
+    "team_state": "Kentucky",
+    "weight": 59.0
+  },
+  {
+    "name": "Brody Rossiter",
+    "group": "Bantam - 9",
+    "team": "Gladiator Elite",
+    "team_state": "Illinois",
+    "weight": 52.4
+  },
+  {
+    "name": "Brooklyn Landewee",
+    "group": "Tots - 2",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 41.0
+  },
+  {
+    "name": "Brooks Lee",
+    "group": "Novice - 42",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 88.0
+  },
+  {
+    "name": "Brooks Patton",
+    "group": "Bantam - 13",
+    "team": "West Frankfort Jr. Redbirds WC",
+    "team_state": "Illinois",
+    "weight": 57.0
+  },
+  {
+    "name": "Bryce Bauer",
+    "group": "Intermediate - 34",
+    "team": "Katana",
+    "team_state": "Illinois",
+    "weight": 108.0
+  },
+  {
+    "name": "Bryson Carns",
+    "group": "Intermediate - 33",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 100.0
+  },
+  {
+    "name": "Bryson Mezo",
+    "group": "Bantam - 14",
+    "team": "Herrin Tigers Junior Wrestling",
+    "team_state": "Illinois",
+    "weight": 58.0
+  },
+  {
+    "name": "Bryson Williams",
+    "group": "Intermediate - 30",
+    "team": "Sikeston Wrestling Club",
+    "team_state": "Missouri",
+    "weight": 79.0
+  },
+  {
+    "name": "Cade Dillon",
+    "group": "Bantam - 8",
+    "team": "Herrin Tiger Wrestling",
+    "team_state": "Illinois",
+    "weight": 47.0
+  },
+  {
+    "name": "Cailer Wright",
+    "group": "Bantam - 9",
+    "team": "Harrisburg Bulldogs",
+    "team_state": "Illinois",
+    "weight": 52.2
+  },
+  {
+    "name": "Caleb Milam",
+    "group": "Bantam - 14",
+    "team": "Jackson",
+    "team_state": "Missouri",
+    "weight": 59.5
+  },
+  {
+    "name": "Callahan Coffey",
+    "group": "Tots - 2",
+    "team": "Gladiator Elite",
+    "team_state": "Illinois",
+    "weight": 41.5
+  },
+  {
+    "name": "Camden Carr",
+    "group": "Intermediate - 25",
+    "team": "Union County Elite",
+    "team_state": "Kentucky",
+    "weight": 63.0
+  },
+  {
+    "name": "Camden Thompson",
+    "group": "Novice - 46",
+    "team": "Harrisburg Bulldogs",
+    "team_state": "Illinois",
+    "weight": 130.0
+  },
+  {
+    "name": "Camdyn Branon",
+    "group": "Senior - 50",
+    "team": "Salem Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": 108.0
+  },
+  {
+    "name": "Cameron Miller",
+    "group": "Intermediate - 24",
+    "team": "Gladiator Elite",
+    "team_state": "Illinois",
+    "weight": 63.0
+  },
+  {
+    "name": "Cameron Morber",
+    "group": "Senior - 50",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 114.0
+  },
+  {
+    "name": "Carson Millikan",
+    "group": "Bantam - 12",
+    "team": "Union County Elite",
+    "team_state": "Kentucky",
+    "weight": 58.0
+  },
+  {
+    "name": "Casen Bender",
+    "group": "Novice - 42",
+    "team": "Union County Wrestling Club",
+    "team_state": "Kentucky",
+    "weight": 92.0
+  },
+  {
+    "name": "Caspin Myogeto",
+    "group": "Intermediate - 27",
+    "team": "Gladiator Elite",
+    "team_state": "Illinois",
+    "weight": 70.8
+  },
+  {
+    "name": "Cayson Carr",
+    "group": "Tots - 1",
+    "team": "Union County Elite",
+    "team_state": "Kentucky",
+    "weight": 35.0
+  },
+  {
+    "name": "Chance Valdez",
+    "group": "Intermediate - 30",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 80.0
+  },
+  {
+    "name": "Charlee Crowley",
+    "group": "Intermediate - 29",
+    "team": "Sikeston Wrestling Club",
+    "team_state": "Missouri",
+    "weight": 77.0
+  },
+  {
+    "name": "Charles McWilliams",
+    "group": "Tots - 3",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 42.0
+  },
+  {
+    "name": "Charlie Sampson",
+    "group": "Bantam - 16",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 66.0
+  },
+  {
+    "name": "Chase Stroot",
+    "group": "Intermediate - 32",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 90.0
+  },
+  {
+    "name": "Christoper Householder",
+    "group": "Tots - 4",
+    "team": "Union County Elite",
+    "team_state": "Kentucky",
+    "weight": 43.0
+  },
+  {
+    "name": "Christopher Borders",
+    "group": "",
+    "team": "Carbondale Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 77.8
+  },
+  {
+    "name": "Christopher Shea",
+    "group": "Senior - 56",
+    "team": "Gladiator Elite",
+    "team_state": "Illinois",
+    "weight": 155.0
+  },
+  {
+    "name": "Cody Epplin",
+    "group": "Senior - 48",
+    "team": "Panther Powerhouse",
+    "team_state": "Illinois",
+    "weight": 91.0
+  },
+  {
+    "name": "Colt Coffey",
+    "group": "Bantam - 12",
+    "team": "Gladiator Elite",
+    "team_state": "Illinois",
+    "weight": 55.6
+  },
+  {
+    "name": "Colt Edwards",
+    "group": "Senior - 57",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 164.0
+  },
+  {
+    "name": "Colton Bopp",
+    "group": "Bantam - 13",
+    "team": "Katana",
+    "team_state": "Illinois",
+    "weight": 56.2
+  },
+  {
+    "name": "Connor Hansen",
+    "group": "Tots - 7",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 63.0
+  },
+  {
+    "name": "Cooper Barone",
+    "group": "Novice - 39",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 78.0
+  },
+  {
+    "name": "Cooper Howton",
+    "group": "Novice - 43",
+    "team": "Harrisburg Bulldogs",
+    "team_state": "Illinois",
+    "weight": 97.2
+  },
+  {
+    "name": "Cooper Hulett",
+    "group": "Tots - 5",
+    "team": "Union County Elite",
+    "team_state": "Kentucky",
+    "weight": 49.0
+  },
+  {
+    "name": "Corbin Fairfield",
+    "group": "Tots - 5",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 50.0
+  },
+  {
+    "name": "Creed Patten",
+    "group": "Bantam - 15",
+    "team": "Salem Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": 60.0
+  },
+  {
+    "name": "Cullen Bailey",
+    "group": "Novice - 46",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 130.0
+  },
+  {
+    "name": "Daisy Stearns",
+    "group": "Bantam - 20",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 76.0
+  },
+  {
+    "name": "Dale cummings",
+    "group": "Novice - 46",
+    "team": "Union County Wrestling Club",
+    "team_state": "Kentucky",
+    "weight": 127.0
+  },
+  {
+    "name": "Dallas Shelton",
+    "group": "Novice - 44",
+    "team": "Harrisburg Bulldogs",
+    "team_state": "Illinois",
+    "weight": 97.7
+  },
+  {
+    "name": "Damian Schmitto",
+    "group": "Senior - 54",
+    "team": "Harrisburg Bulldogs",
+    "team_state": "Illinois",
+    "weight": 133.0
+  },
+  {
+    "name": "Dawson Wright",
+    "group": "Novice - 44",
+    "team": "Union County Elite",
+    "team_state": "Kentucky",
+    "weight": 108.0
+  },
+  {
+    "name": "Daxton Lillis",
+    "group": "Intermediate - 25",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 60.0
+  },
+  {
+    "name": "Decker Waide",
+    "group": "Tots - 2",
+    "team": "Harrisburg Bulldogs",
+    "team_state": "Illinois",
+    "weight": 40.5
+  },
+  {
+    "name": "Degan Stulce",
+    "group": "Novice - 39",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 80.0
+  },
+  {
+    "name": "Diezel Duvall",
+    "group": "Senior - 59",
+    "team": "Harrisburg Bulldogs",
+    "team_state": "Illinois",
+    "weight": 225.0
+  },
+  {
+    "name": "Dominic Thomas",
+    "group": "Novice - 43",
+    "team": "Herrin Tigers Junior Wrestling",
+    "team_state": "Illinois",
+    "weight": 95.0
+  },
+  {
+    "name": "Draiden Westlie",
+    "group": "Senior - 52",
+    "team": "psf wrestling academy",
+    "team_state": "Illinois",
+    "weight": 124.0
+  },
+  {
+    "name": "Drasyn Stanley",
+    "group": "Senior - 48",
+    "team": "Gladiator Elite",
+    "team_state": "Illinois",
+    "weight": 85.0
+  },
+  {
+    "name": "Dylanie Walters",
+    "group": "Senior - 54",
+    "team": "Herrin Tiger Wrestling",
+    "team_state": "Illinois",
+    "weight": 130.0
+  },
+  {
+    "name": "Easton Smith",
+    "group": "Tots - 6",
+    "team": "West Frankfort Jr. Redbirds WC",
+    "team_state": "Illinois",
+    "weight": 54.0
+  },
+  {
+    "name": "Elena Waide",
+    "group": "Novice - 45",
+    "team": "Harrisburg Bulldogs",
+    "team_state": "Illinois",
+    "weight": 118.0
+  },
+  {
+    "name": "Eli Witten",
+    "group": "Bantam - 16",
+    "team": "Maritime wrestling",
+    "team_state": "Kentucky",
+    "weight": 65.0
+  },
+  {
+    "name": "Eli liles",
+    "group": "Bantam - 20",
+    "team": "Union County Elite",
+    "team_state": "Kentucky",
+    "weight": 75.0
+  },
+  {
+    "name": "Elijah Foss",
+    "group": "Novice - 37",
+    "team": "Gladiator Elite",
+    "team_state": "Illinois",
+    "weight": 77.0
+  },
+  {
+    "name": "Elijah Imhoff",
+    "group": "Intermediate - 24",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 64.0
+  },
+  {
+    "name": "Ella Deterding",
+    "group": "Novice - 45",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 119.0
+  },
+  {
+    "name": "Ella Rustin",
+    "group": "Novice - 38",
+    "team": "Maritime wrestling",
+    "team_state": "Kentucky",
+    "weight": 62.0
+  },
+  {
+    "name": "EllieMae Nail",
+    "group": "Senior - 49",
+    "team": "West Frankfort Jr. Redbirds WC",
+    "team_state": "Illinois",
+    "weight": 92.0
+  },
+  {
+    "name": "Elliot Allen",
+    "group": "Novice - 38",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 63.0
+  },
+  {
+    "name": "Elliot Murphy",
+    "group": "Intermediate - 27",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 70.0
+  },
+  {
+    "name": "Elliott Kinkelaar",
+    "group": "Novice - 40",
+    "team": "Gladiator Elite",
+    "team_state": "Illinois",
+    "weight": 84.0
+  },
+  {
+    "name": "Emma Milam",
+    "group": "Senior - 49",
+    "team": "Jackson",
+    "team_state": "Missouri",
+    "weight": 98.5
+  },
+  {
+    "name": "Emmette Gibson",
+    "group": "Tots - 3",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 44.0
+  },
+  {
+    "name": "Evan Uhls",
+    "group": "Novice - 44",
+    "team": "Gladiator Elite",
+    "team_state": "Illinois",
+    "weight": 101.0
+  },
+  {
+    "name": "Ezra Hulett",
+    "group": "Bantam - 9",
+    "team": "Union County Elite",
+    "team_state": "Kentucky",
+    "weight": 52.0
+  },
+  {
+    "name": "Fischer Williams",
+    "group": "Intermediate - 24",
+    "team": "Benton wrestling club",
+    "team_state": "Illinois",
+    "weight": 60.0
+  },
+  {
+    "name": "Fisher Lindsay",
+    "group": "Novice - 44",
+    "team": "Herrin Tigers Junior Wrestling",
+    "team_state": "Illinois",
+    "weight": 106.0
+  },
+  {
+    "name": "Fletcher Sisk",
+    "group": "Intermediate - 29",
+    "team": "Trico Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 74.0
+  },
+  {
+    "name": "Forrest Hancock",
+    "group": "Bantam - 10",
+    "team": "Salem Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": 54.0
+  },
+  {
+    "name": "Fynn Miller",
+    "group": "Intermediate - 28",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 72.0
+  },
+  {
+    "name": "Gabe Cheatham",
+    "group": "Intermediate - 30",
+    "team": "Union County Elite",
+    "team_state": "Kentucky",
+    "weight": 76.0
+  },
+  {
+    "name": "Gabriella Garza",
+    "group": "Novice - 42",
+    "team": "Carbondale Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 88.0
+  },
+  {
+    "name": "Gannon Vaughn",
+    "group": "Intermediate - 31",
+    "team": "Herrin Tiger Wrestling",
+    "team_state": "Illinois",
+    "weight": 80.0
+  },
+  {
+    "name": "Gauge Nape",
+    "group": "Senior - 53",
+    "team": "Harrisburg Bulldogs",
+    "team_state": "Illinois",
+    "weight": 128.0
+  },
+  {
+    "name": "Gideon Duvall",
+    "group": "Novice - 42",
+    "team": "Harrisburg Bulldogs",
+    "team_state": "Illinois",
+    "weight": 92.0
+  },
+  {
+    "name": "Graeson Craig",
+    "group": "Intermediate - 31",
+    "team": "AJ Junior Wildcats",
+    "team_state": "Illinois",
+    "weight": 89.0
+  },
+  {
+    "name": "Graham Duvall",
+    "group": "Bantam - 21",
+    "team": "Harrisburg Bulldogs",
+    "team_state": "Illinois",
+    "weight": 89.5
+  },
+  {
+    "name": "Graham Reiman",
+    "group": "Bantam - 13",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 60.0
+  },
+  {
+    "name": "Grayden Schloemann",
+    "group": "Senior - 48",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 82.0
+  },
+  {
+    "name": "Grayson Morgan",
+    "group": "Intermediate - 28",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 77.0
+  },
+  {
+    "name": "Grayson Walker",
+    "group": "Novice - 47",
+    "team": "Harrisburg Bulldogs",
+    "team_state": "Illinois",
+    "weight": 141.8
+  },
+  {
+    "name": "Grayson Wilson",
+    "group": "Senior - 50",
+    "team": "Harrisburg Bulldogs",
+    "team_state": "Illinois",
+    "weight": 105.8
+  },
+  {
+    "name": "Gregory Sprenger",
+    "group": "Intermediate - 24",
+    "team": "Katana",
+    "team_state": "Illinois",
+    "weight": 62.0
+  },
+  {
+    "name": "Greysen Nail",
+    "group": "Novice - 37",
+    "team": "West Frankfort Jr. Redbirds WC",
+    "team_state": "Illinois",
+    "weight": 75.0
+  },
+  {
+    "name": "Gyntrie Gresham",
+    "group": "Intermediate - 34",
+    "team": "West Frankfort Jr. Redbirds WC",
+    "team_state": "Illinois",
+    "weight": 108.0
+  },
+  {
+    "name": "Hank Spitzbergen",
+    "group": "Intermediate - 28",
+    "team": "Union County Elite",
+    "team_state": "Kentucky",
+    "weight": 71.0
+  },
+  {
+    "name": "Harper Menees",
+    "group": "Intermediate - 25",
+    "team": "West Frankfort Jr. Redbirds WC",
+    "team_state": "Illinois",
+    "weight": 60.0
+  },
+  {
+    "name": "Harrison Humphrey",
+    "group": "Senior - 57",
+    "team": "Union County Wrestling Club",
+    "team_state": "Kentucky",
+    "weight": 160.0
+  },
+  {
+    "name": "Hayden Brown",
+    "group": "Senior - 49",
+    "team": "Herrin Tiger Wrestling",
+    "team_state": "Illinois",
+    "weight": 93.0
+  },
+  {
+    "name": "Hayden Hardesty",
+    "group": "Tots - 5",
+    "team": "Union County Elite",
+    "team_state": "Kentucky",
+    "weight": 51.0
+  },
+  {
+    "name": "Hayden Smith",
+    "group": "Senior - 57",
+    "team": "Trico Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 164.0
+  },
+  {
+    "name": "Hayden Westerman",
+    "group": "Novice - 41",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 78.0
+  },
+  {
+    "name": "Hazen Albert",
+    "group": "Tots - 6",
+    "team": "AJ Junior Wildcats",
+    "team_state": "Illinois",
+    "weight": 51.8
+  },
+  {
+    "name": "Hector Garcia Amaya",
+    "group": "Senior - 52",
+    "team": "Carbondale Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 125.0
+  },
+  {
+    "name": "Henry Jackson",
+    "group": "Senior - 56",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 160.0
+  },
+  {
+    "name": "Henry Myers",
+    "group": "Bantam - 8",
+    "team": "Maritime wrestling",
+    "team_state": "Kentucky",
+    "weight": 49.0
+  },
+  {
+    "name": "Henry Shrum",
+    "group": "Bantam - 14",
+    "team": "Jackson",
+    "team_state": "Missouri",
+    "weight": 58.0
+  },
+  {
+    "name": "Hollan Sisk",
+    "group": "Intermediate - 32",
+    "team": "Harrisburg Bulldogs",
+    "team_state": "Illinois",
+    "weight": 86.3
+  },
+  {
+    "name": "Hollyn Boggess",
+    "group": "Novice - 45",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 115.0
+  },
+  {
+    "name": "Hudson Myers",
+    "group": "Intermediate - 25",
+    "team": "Maritime wrestling",
+    "team_state": "Kentucky",
+    "weight": 65.0
+  },
+  {
+    "name": "Hudson Robinson",
+    "group": "Tots - 0",
+    "team": "Benton wrestling club",
+    "team_state": "Illinois",
+    "weight": 34.1
+  },
+  {
+    "name": "Hudson Sisk",
+    "group": "Intermediate - 31",
+    "team": "Harrisburg Bulldogs",
+    "team_state": "Illinois",
+    "weight": 83.8
+  },
+  {
+    "name": "Hudson Slinkard",
+    "group": "Bantam - 11",
+    "team": "West Frankfort Jr. Redbirds WC",
+    "team_state": "Illinois",
+    "weight": 53.0
+  },
+  {
+    "name": "Hukson French",
+    "group": "Bantam - 16",
+    "team": "Union County Elite",
+    "team_state": "Kentucky",
+    "weight": 62.0
+  },
+  {
+    "name": "Hunter Albright",
+    "group": "Novice - 39",
+    "team": "West Frankfort Jr. Redbirds WC",
+    "team_state": "Illinois",
+    "weight": 79.0
+  },
+  {
+    "name": "Hunter Crenshaw",
+    "group": "Novice - 46",
+    "team": "Union County Wrestling Club",
+    "team_state": "Kentucky",
+    "weight": 135.0
+  },
+  {
+    "name": "Hunter Neville",
+    "group": "Senior - 55",
+    "team": "Trico Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 160.0
+  },
+  {
+    "name": "Hunter Reed",
+    "group": "Intermediate - 23",
+    "team": "Katana",
+    "team_state": "Illinois",
+    "weight": 55.0
+  },
+  {
+    "name": "Hunter Taylor",
+    "group": "Intermediate - 31",
+    "team": "Gladiator Elite",
+    "team_state": "Illinois",
+    "weight": 83.0
+  },
+  {
+    "name": "Hyatt Sisk",
+    "group": "Bantam - 17",
+    "team": "Harrisburg Bulldogs",
+    "team_state": "Illinois",
+    "weight": 70.9
+  },
+  {
+    "name": "Isaac Hileman",
+    "group": "Senior - 53",
+    "team": "AJ Junior Wildcats",
+    "team_state": "Illinois",
+    "weight": 126.0
+  },
+  {
+    "name": "Ivan Crowell",
+    "group": "Intermediate - 33",
+    "team": "Trico Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 103.8
+  },
+  {
+    "name": "Izayah Ramirez",
+    "group": "Novice - 37",
+    "team": "Salem Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": 71.0
+  },
+  {
+    "name": "Jace Mcgill",
+    "group": "Bantam - 22",
+    "team": "Benton wrestling club",
+    "team_state": "Illinois",
+    "weight": 99.0
+  },
+  {
+    "name": "Jack Baker",
+    "group": "Intermediate - 28",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 75.0
+  },
+  {
+    "name": "Jack Schemonia",
+    "group": "",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 40.0
+  },
+  {
+    "name": "Jack Stewart",
+    "group": "",
+    "team": "Carbondale Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 72.0
+  },
+  {
+    "name": "Jackson Brand",
+    "group": "Senior - 51",
+    "team": "Herrin Tiger Wrestling",
+    "team_state": "Illinois",
+    "weight": 118.0
+  },
+  {
+    "name": "Jackson Hanna",
+    "group": "Intermediate - 27",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 71.0
+  },
+  {
+    "name": "Jacob Angulo",
+    "group": "Tots - 2",
+    "team": "Katana",
+    "team_state": "Illinois",
+    "weight": 39.0
+  },
+  {
+    "name": "Jacob Deterding",
+    "group": "Intermediate - 34",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 108.0
+  },
+  {
+    "name": "Jacob Hern",
+    "group": "Senior - 53",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 139.0
+  },
+  {
+    "name": "Jaeda Yarbrough",
+    "group": "Senior - 49",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 102.4
+  },
+  {
+    "name": "Jaevion Elam",
+    "group": "Bantam - 9",
+    "team": "Union County Wrestling Club",
+    "team_state": "Kentucky",
+    "weight": 51.0
+  },
+  {
+    "name": "Jaleah Caksackkar",
+    "group": "Senior - 53",
+    "team": "Union County Wrestling Club",
+    "team_state": "Kentucky",
+    "weight": 135.0
+  },
+  {
+    "name": "James Hayes Jr.",
+    "group": "Novice - 47",
+    "team": "Harrisburg Bulldogs",
+    "team_state": "Illinois",
+    "weight": 151.9
+  },
+  {
+    "name": "James McWilliams",
+    "group": "Intermediate - 26",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 69.0
+  },
+  {
+    "name": "James Van",
+    "group": "Intermediate - 28",
+    "team": "Katana",
+    "team_state": "Illinois",
+    "weight": 72.3
+  },
+  {
+    "name": "Jameson Courtney",
+    "group": "Bantam - 11",
+    "team": "Union County Elite",
+    "team_state": "Kentucky",
+    "weight": 56.0
+  },
+  {
+    "name": "Jamesyn Allen",
+    "group": "Senior - 52",
+    "team": "Union County Wrestling Club",
+    "team_state": "Kentucky",
+    "weight": 127.0
+  },
+  {
+    "name": "Jamison Lingle",
+    "group": "Novice - 37",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 76.0
+  },
+  {
+    "name": "Jase Belton",
+    "group": "Novice - 41",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 79.0
+  },
+  {
+    "name": "Jase Pigg",
+    "group": "Intermediate - 28",
+    "team": "Sikeston Wrestling Club",
+    "team_state": "Missouri",
+    "weight": 75.0
+  },
+  {
+    "name": "Jasmine Looney",
+    "group": "Novice - 37",
+    "team": "Sikeston Wrestling Club",
+    "team_state": "Missouri",
+    "weight": 74.0
+  },
+  {
+    "name": "Jaxon Bowling",
+    "group": "Senior - 54",
+    "team": "Union County Wrestling Club",
+    "team_state": "Kentucky",
+    "weight": 137.0
+  },
+  {
+    "name": "Jaxon Warren",
+    "group": "Intermediate - 27",
+    "team": "Katana",
+    "team_state": "Illinois",
+    "weight": 70.0
+  },
+  {
+    "name": "Jedidiah Epplin",
+    "group": "Tots - 5",
+    "team": "Panther Powerhouse",
+    "team_state": "Illinois",
+    "weight": 48.8
+  },
+  {
+    "name": "Jedidiah Reeder",
+    "group": "Intermediate - 24",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 62.0
+  },
+  {
+    "name": "Jemma Payne",
+    "group": "Bantam - 20",
+    "team": "Benton wrestling club",
+    "team_state": "Illinois",
+    "weight": 74.0
+  },
+  {
+    "name": "Jeremiah King",
+    "group": "Novice - 41",
+    "team": "Union County Elite",
+    "team_state": "Kentucky",
+    "weight": 83.0
+  },
+  {
+    "name": "Jeremy Guyton",
+    "group": "Intermediate - 29",
+    "team": "Jackson",
+    "team_state": "Missouri",
+    "weight": 73.0
+  },
+  {
+    "name": "Jett McGill",
+    "group": "Tots - 6",
+    "team": "Benton wrestling club",
+    "team_state": "Illinois",
+    "weight": 52.0
+  },
+  {
+    "name": "Jillian White",
+    "group": "Intermediate - 32",
+    "team": "West Frankfort Jr. Redbirds WC",
+    "team_state": "Illinois",
+    "weight": 88.0
+  },
+  {
+    "name": "John Imhoff",
+    "group": "Novice - 39",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 83.0
+  },
+  {
+    "name": "John Starling",
+    "group": "Intermediate - 29",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 79.0
+  },
+  {
+    "name": "Jordy March",
+    "group": "Novice - 40",
+    "team": "Harrisburg Bulldogs",
+    "team_state": "Illinois",
+    "weight": 84.5
+  },
+  {
+    "name": "Jose Anaya",
+    "group": "Senior - 51",
+    "team": "Carbondale Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 122.0
+  },
+  {
+    "name": "Josef Lueker",
+    "group": "Novice - 38",
+    "team": "Trico Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 62.7
+  },
+  {
+    "name": "Joshua Carson",
+    "group": "",
+    "team": "Union County Elite",
+    "team_state": "Kentucky",
+    "weight": 98.0
+  },
+  {
+    "name": "Josiah Cody",
+    "group": "Novice - 47",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 148.0
+  },
+  {
+    "name": "Josie Fisher",
+    "group": "Novice - 46",
+    "team": "Trico Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 125.0
+  },
+  {
+    "name": "Judah Wright",
+    "group": "Bantam - 8",
+    "team": "Jackson",
+    "team_state": "Missouri",
+    "weight": 49.8
+  },
+  {
+    "name": "Judsyn Crowdus",
+    "group": "Bantam - 11",
+    "team": "Union County Elite",
+    "team_state": "Kentucky",
+    "weight": 56.0
+  },
+  {
+    "name": "KJ Masegian",
+    "group": "Bantam - 17",
+    "team": "Sikeston Wrestling Club",
+    "team_state": "Missouri",
+    "weight": 66.3
+  },
+  {
+    "name": "Kaden Swinkunas",
+    "group": "Senior - 55",
+    "team": "Gladiator Elite",
+    "team_state": "Illinois",
+    "weight": 145.0
+  },
+  {
+    "name": "Kaden Wright",
+    "group": "Senior - 51",
+    "team": "Harrisburg Bulldogs",
+    "team_state": "Illinois",
+    "weight": 122.8
+  },
+  {
+    "name": "Kaecin Hurst",
+    "group": "Intermediate - 24",
+    "team": "AJ Junior Wildcats",
+    "team_state": "Illinois",
+    "weight": 62.4
+  },
+  {
+    "name": "Kage Bute",
+    "group": "",
+    "team": "Harrisburg Bulldogs",
+    "team_state": "Illinois",
+    "weight": 92.0
+  },
+  {
+    "name": "Kaleb Carter",
+    "group": "Intermediate - 35",
+    "team": "West Frankfort Jr. Redbirds WC",
+    "team_state": "Illinois",
+    "weight": 130.0
+  },
+  {
+    "name": "Kamariah Thetford",
+    "group": "Novice - 45",
+    "team": "Harrisburg Bulldogs",
+    "team_state": "Illinois",
+    "weight": 119.6
+  },
+  {
+    "name": "Kamden Cima",
+    "group": "Bantam - 11",
+    "team": "Benton wrestling club",
+    "team_state": "Illinois",
+    "weight": 54.0
+  },
+  {
+    "name": "Kamden Lucas",
+    "group": "Bantam - 19",
+    "team": "Herrin Tigers Junior Wrestling",
+    "team_state": "Illinois",
+    "weight": 79.0
+  },
+  {
+    "name": "Kameron Traylor",
+    "group": "Bantam - 11",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 56.0
+  },
+  {
+    "name": "Kannon Davis",
+    "group": "Intermediate - 33",
+    "team": "Herrin Tigers Junior Wrestling",
+    "team_state": "Illinois",
+    "weight": 102.0
+  },
+  {
+    "name": "Karson Hermann",
+    "group": "Bantam - 20",
+    "team": "Jackson",
+    "team_state": "Missouri",
+    "weight": 74.2
+  },
+  {
+    "name": "Karsyn Huppert",
+    "group": "Intermediate - 26",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 67.0
+  },
+  {
+    "name": "Kash Heady",
+    "group": "Bantam - 14",
+    "team": "Union County Elite",
+    "team_state": "Kentucky",
+    "weight": 61.8
+  },
+  {
+    "name": "Kayden Craig",
+    "group": "Novice - 41",
+    "team": "West Frankfort Jr. Redbirds WC",
+    "team_state": "Illinois",
+    "weight": 80.0
+  },
+  {
+    "name": "Kayden Sicka",
+    "group": "Intermediate - 35",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 122.0
+  },
+  {
+    "name": "Kayson Cima",
+    "group": "Intermediate - 29",
+    "team": "Benton wrestling club",
+    "team_state": "Illinois",
+    "weight": 78.0
+  },
+  {
+    "name": "Kayton Crane",
+    "group": "Intermediate - 29",
+    "team": "AJ Junior Wildcats",
+    "team_state": "Illinois",
+    "weight": 78.9
+  },
+  {
+    "name": "Keagan Mayes",
+    "group": "Bantam - 15",
+    "team": "AJ Junior Wildcats",
+    "team_state": "Illinois",
+    "weight": 62.0
+  },
+  {
+    "name": "Kellin Meehan",
+    "group": "Intermediate - 26",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 66.0
+  },
+  {
+    "name": "Kellin Mezo",
+    "group": "Intermediate - 30",
+    "team": "Herrin Tigers Junior Wrestling",
+    "team_state": "Illinois",
+    "weight": 79.0
+  },
+  {
+    "name": "Kennedy Wyant",
+    "group": "Novice - 38",
+    "team": "Gladiator Elite",
+    "team_state": "Illinois",
+    "weight": 67.0
+  },
+  {
+    "name": "Kentlee Williams",
+    "group": "Intermediate - 35",
+    "team": "Sikeston Wrestling Club",
+    "team_state": "Missouri",
+    "weight": 122.0
+  },
+  {
+    "name": "Killian Waide",
+    "group": "Bantam - 11",
+    "team": "Harrisburg Bulldogs",
+    "team_state": "Illinois",
+    "weight": 55.0
+  },
+  {
+    "name": "Kinsley Kasky",
+    "group": "Bantam - 17",
+    "team": "Gladiator Elite",
+    "team_state": "Illinois",
+    "weight": 65.0
+  },
+  {
+    "name": "Knox Davie",
+    "group": "Intermediate - 27",
+    "team": "Benton wrestling club",
+    "team_state": "Illinois",
+    "weight": 71.0
+  },
+  {
+    "name": "Knox Morgan",
+    "group": "",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 48.0
+  },
+  {
+    "name": "Knox Ramirez",
+    "group": "Tots - 7",
+    "team": "Salem Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": 60.0
+  },
+  {
+    "name": "Kobiela Reiman",
+    "group": "Tots - 5",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 49.0
+  },
+  {
+    "name": "Kody Wright",
+    "group": "Tots - 3",
+    "team": "Harrisburg Bulldogs",
+    "team_state": "Illinois",
+    "weight": 45.5
+  },
+  {
+    "name": "Kolbi Turner",
+    "group": "Senior - 57",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 175.0
+  },
+  {
+    "name": "Koltin Duvall",
+    "group": "Novice - 43",
+    "team": "Harrisburg Bulldogs",
+    "team_state": "Illinois",
+    "weight": 102.0
+  },
+  {
+    "name": "Kolton Deming",
+    "group": "Novice - 47",
+    "team": "Herrin Tigers Junior Wrestling",
+    "team_state": "Illinois",
+    "weight": 145.0
+  },
+  {
+    "name": "Kolton Diskey",
+    "group": "Bantam - 12",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 54.5
+  },
+  {
+    "name": "Kree Burkey",
+    "group": "Novice - 41",
+    "team": "Gladiator Elite",
+    "team_state": "Illinois",
+    "weight": 87.0
+  },
+  {
+    "name": "Kyler Davis",
+    "group": "Senior - 57",
+    "team": "Herrin Tigers Junior Wrestling",
+    "team_state": "Illinois",
+    "weight": 163.0
+  },
+  {
+    "name": "Kyler Smith",
+    "group": "Tots - 4",
+    "team": "Katana",
+    "team_state": "Illinois",
+    "weight": 46.0
+  },
+  {
+    "name": "Kyren Adams",
+    "group": "Intermediate - 25",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 62.3
+  },
+  {
+    "name": "Lance Davis",
+    "group": "Intermediate - 30",
+    "team": "psf wrestling academy",
+    "team_state": "Illinois",
+    "weight": 78.0
+  },
+  {
+    "name": "Landen Wright",
+    "group": "Senior - 48",
+    "team": "Harrisburg Bulldogs",
+    "team_state": "Illinois",
+    "weight": 89.6
+  },
+  {
+    "name": "Lane Whitlock",
+    "group": "Bantam - 18",
+    "team": "Union County Elite",
+    "team_state": "Kentucky",
+    "weight": 69.0
+  },
+  {
+    "name": "Lauren Balazi",
+    "group": "Bantam - 20",
+    "team": "Salem Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": 72.0
+  },
+  {
+    "name": "Lawson Kurtz",
+    "group": "Senior - 50",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 105.0
+  },
+  {
+    "name": "Lawson Streuter",
+    "group": "Intermediate - 31",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 82.0
+  },
+  {
+    "name": "Legend Scruggs",
+    "group": "Tots - 6",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 56.4
+  },
+  {
+    "name": "Leo Borders",
+    "group": "Bantam - 18",
+    "team": "Gladiator Elite",
+    "team_state": "Illinois",
+    "weight": 70.6
+  },
+  {
+    "name": "Levi Franklin",
+    "group": "Intermediate - 33",
+    "team": "Herrin Tiger Wrestling",
+    "team_state": "Illinois",
+    "weight": 96.0
+  },
+  {
+    "name": "Liam Montroy",
+    "group": "Senior - 58",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 200.0
+  },
+  {
+    "name": "Liam Vaughn",
+    "group": "Tots - 4",
+    "team": "Herrin Tigers Junior Wrestling",
+    "team_state": "Illinois",
+    "weight": 47.0
+  },
+  {
+    "name": "Liam Vosholler",
+    "group": "Bantam - 17",
+    "team": "Katana",
+    "team_state": "Illinois",
+    "weight": 70.2
+  },
+  {
+    "name": "Liam Wilson",
+    "group": "Intermediate - 30",
+    "team": "Benton wrestling club",
+    "team_state": "Illinois",
+    "weight": 82.8
+  },
+  {
+    "name": "Liko Garrett",
+    "group": "Senior - 48",
+    "team": "Gladiator Elite",
+    "team_state": "Illinois",
+    "weight": 82.0
+  },
+  {
+    "name": "Lilah Angulo",
+    "group": "Tots - 0",
+    "team": "Katana",
+    "team_state": "Illinois",
+    "weight": 32.0
+  },
+  {
+    "name": "Lily Watson",
+    "group": "Intermediate - 33",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 101.0
+  },
+  {
+    "name": "Lincoln Lingle",
+    "group": "Tots - 5",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 52.0
+  },
+  {
+    "name": "Lincoln Loyd",
+    "group": "",
+    "team": "Gladiator Elite",
+    "team_state": "Illinois",
+    "weight": 53.0
+  },
+  {
+    "name": "Lincoln Schiff",
+    "group": "Senior - 54",
+    "team": "Herrin Tigers Junior Wrestling",
+    "team_state": "Illinois",
+    "weight": 128.0
+  },
+  {
+    "name": "Lincoln Warner",
+    "group": "Tots - 6",
+    "team": "Gladiator Elite",
+    "team_state": "Illinois",
+    "weight": 52.0
+  },
+  {
+    "name": "Lochlan Alvarez",
+    "group": "Tots - 4",
+    "team": "Benton wrestling club",
+    "team_state": "Illinois",
+    "weight": 45.0
+  },
+  {
+    "name": "Logan Gibbs",
+    "group": "Senior - 54",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 140.0
+  },
+  {
+    "name": "Lou Patton",
+    "group": "Bantam - 14",
+    "team": "West Frankfort Jr. Redbirds WC",
+    "team_state": "Illinois",
+    "weight": 59.0
+  },
+  {
+    "name": "Lucas Robinson",
+    "group": "Tots - 1",
+    "team": "Benton wrestling club",
+    "team_state": "Illinois",
+    "weight": 38.8
+  },
+  {
+    "name": "Lyle Ray",
+    "group": "Tots - 3",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 43.6
+  },
+  {
+    "name": "MJ Berry",
+    "group": "Senior - 55",
+    "team": "Harrisburg Bulldogs",
+    "team_state": "Illinois",
+    "weight": 146.1
+  },
+  {
+    "name": "Madden Yarbrough",
+    "group": "Intermediate - 31",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 83.0
+  },
+  {
+    "name": "Maddilynn Elam",
+    "group": "Intermediate - 23",
+    "team": "Katana",
+    "team_state": "Illinois",
+    "weight": 57.0
+  },
+  {
+    "name": "Maddox Birchler",
+    "group": "Senior - 52",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 123.0
+  },
+  {
+    "name": "Maddox Feliciano",
+    "group": "Novice - 42",
+    "team": "West Frankfort Jr. Redbirds WC",
+    "team_state": "Illinois",
+    "weight": 93.0
+  },
+  {
+    "name": "Maddy Choate",
+    "group": "Senior - 51",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 118.7
+  },
+  {
+    "name": "Manning Cortez",
+    "group": "Bantam - 21",
+    "team": "Jackson",
+    "team_state": "Missouri",
+    "weight": 90.0
+  },
+  {
+    "name": "Maverick Head",
+    "group": "Bantam - 8",
+    "team": "Benton wrestling club",
+    "team_state": "Illinois",
+    "weight": 43.0
+  },
+  {
+    "name": "Maverick Sicka",
+    "group": "Bantam - 18",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 66.0
+  },
+  {
+    "name": "Maverick Slay",
+    "group": "Novice - 43",
+    "team": "AJ Junior Wildcats",
+    "team_state": "Illinois",
+    "weight": 97.0
+  },
+  {
+    "name": "Maverik Smith",
+    "group": "Bantam - 15",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 63.0
+  },
+  {
+    "name": "Maxwell Hahn",
+    "group": "Senior - 52",
+    "team": "Union County Wrestling Club",
+    "team_state": "Kentucky",
+    "weight": 135.0
+  },
+  {
+    "name": "McCormick Yates",
+    "group": "Novice - 39",
+    "team": "Gladiator Elite",
+    "team_state": "Illinois",
+    "weight": 81.2
+  },
+  {
+    "name": "McKinlee Anderson",
+    "group": "Bantam - 18",
+    "team": "AJ Junior Wildcats",
+    "team_state": "Illinois",
+    "weight": 72.0
+  },
+  {
+    "name": "Meadow Specogni",
+    "group": "",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 60.5
+  },
+  {
+    "name": "Merrick Simmons",
+    "group": "Bantam - 12",
+    "team": "Union County Elite",
+    "team_state": "Kentucky",
+    "weight": 56.0
+  },
+  {
+    "name": "Mia Johnson",
+    "group": "Bantam - 22",
+    "team": "Harrisburg Bulldogs",
+    "team_state": "Illinois",
+    "weight": 97.5
+  },
+  {
+    "name": "Michael Dean",
+    "group": "Tots - 6",
+    "team": "Sikeston Wrestling Club",
+    "team_state": "Missouri",
+    "weight": 51.0
+  },
+  {
+    "name": "Michael Zollner III",
+    "group": "Intermediate - 27",
+    "team": "Carbondale Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 71.0
+  },
+  {
+    "name": "Mikayla Martin",
+    "group": "Senior - 53",
+    "team": "Benton wrestling club",
+    "team_state": "Illinois",
+    "weight": 126.0
+  },
+  {
+    "name": "Miles Reichert",
+    "group": "Bantam - 9",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 51.0
+  },
+  {
+    "name": "Millie Liefer",
+    "group": "Novice - 41",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 87.3
+  },
+  {
+    "name": "Morgan Simmons",
+    "group": "Tots - 3",
+    "team": "Union County Elite",
+    "team_state": "Kentucky",
+    "weight": 43.0
+  },
+  {
+    "name": "Myles Nix",
+    "group": "Bantam - 13",
+    "team": "Salem Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": 56.0
+  },
+  {
+    "name": "Myles White",
+    "group": "",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 64.0
+  },
+  {
+    "name": "Nash Brock",
+    "group": "Bantam - 16",
+    "team": "Panther Powerhouse",
+    "team_state": "Illinois",
+    "weight": 63.0
+  },
+  {
+    "name": "Nash Harris",
+    "group": "Novice - 44",
+    "team": "AJ Junior Wildcats",
+    "team_state": "Illinois",
+    "weight": 100.0
+  },
+  {
+    "name": "Nathaniel Shelton",
+    "group": "Senior - 55",
+    "team": "Harrisburg Bulldogs",
+    "team_state": "Illinois",
+    "weight": 147.3
+  },
+  {
+    "name": "Nolan Korando",
+    "group": "Bantam - 10",
+    "team": "Trico Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 55.0
+  },
+  {
+    "name": "Nyomi Henehan",
+    "group": "Novice - 41",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 87.0
+  },
+  {
+    "name": "Oliver Robinson",
+    "group": "Intermediate - 26",
+    "team": "Benton wrestling club",
+    "team_state": "Illinois",
+    "weight": 67.5
+  },
+  {
+    "name": "Oliver Uhles",
+    "group": "Intermediate - 31",
+    "team": "Benton wrestling club",
+    "team_state": "Illinois",
+    "weight": 83.0
+  },
+  {
+    "name": "Orion Thoel",
+    "group": "Bantam - 15",
+    "team": "Panther Powerhouse",
+    "team_state": "Illinois",
+    "weight": 61.0
+  },
+  {
+    "name": "Owen Epplin",
+    "group": "Senior - 56",
+    "team": "Carbondale Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 156.0
+  },
+  {
+    "name": "Owen Jacobus",
+    "group": "Senior - 49",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 95.0
+  },
+  {
+    "name": "Owen Lambdin",
+    "group": "Intermediate - 32",
+    "team": "AJ Junior Wildcats",
+    "team_state": "Illinois",
+    "weight": 93.0
+  },
+  {
+    "name": "Ozzy Balazi",
+    "group": "Bantam - 11",
+    "team": "Salem Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": 54.0
+  },
+  {
+    "name": "Paisley Casey",
+    "group": "Intermediate - 30",
+    "team": "AJ Junior Wildcats",
+    "team_state": "Illinois",
+    "weight": 82.0
+  },
+  {
+    "name": "Paisley Fairfield",
+    "group": "Tots - 4",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 42.0
+  },
+  {
+    "name": "Parker Clements",
+    "group": "Novice - 42",
+    "team": "Trico Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 92.0
+  },
+  {
+    "name": "Parker Shute",
+    "group": "Novice - 42",
+    "team": "Panther Powerhouse",
+    "team_state": "Illinois",
+    "weight": 91.0
+  },
+  {
+    "name": "Paxton Hoffman",
+    "group": "Novice - 43",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 105.0
+  },
+  {
+    "name": "Paycen Johns",
+    "group": "Bantam - 10",
+    "team": "Union County Elite",
+    "team_state": "Kentucky",
+    "weight": 55.0
+  },
+  {
+    "name": "Payzlee Anderson",
+    "group": "Novice - 46",
+    "team": "AJ Junior Wildcats",
+    "team_state": "Illinois",
+    "weight": 122.0
+  },
+  {
+    "name": "Pierce Spiller",
+    "group": "Novice - 47",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 154.0
+  },
+  {
+    "name": "Preston Parker",
+    "group": "Senior - 53",
+    "team": "Gladiator Elite",
+    "team_state": "Illinois",
+    "weight": 128.0
+  },
+  {
+    "name": "Quentin Robinson",
+    "group": "Tots - 6",
+    "team": "Herrin Tigers Junior Wrestling",
+    "team_state": "Illinois",
+    "weight": 55.0
+  },
+  {
+    "name": "Raelynn Wilson",
+    "group": "Senior - 50",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 111.8
+  },
+  {
+    "name": "Raenyn Miller",
+    "group": "Novice - 40",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 85.0
+  },
+  {
+    "name": "Raigyn LeVine",
+    "group": "Bantam - 9",
+    "team": "West Frankfort Jr. Redbirds WC",
+    "team_state": "Illinois",
+    "weight": 50.0
+  },
+  {
+    "name": "Raylan Mcwade",
+    "group": "Senior - 50",
+    "team": "Union County Wrestling Club",
+    "team_state": "Kentucky",
+    "weight": 111.0
+  },
+  {
+    "name": "Remington Vandervort",
+    "group": "",
+    "team": "Union County Elite",
+    "team_state": "Kentucky",
+    "weight": 72.0
+  },
+  {
+    "name": "Rhett Fairfield",
+    "group": "Bantam - 18",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 72.0
+  },
+  {
+    "name": "Rhett Loyd",
+    "group": "Bantam - 19",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 73.0
+  },
+  {
+    "name": "Rhys Sweat",
+    "group": "Senior - 52",
+    "team": "Harrisburg Bulldogs",
+    "team_state": "Illinois",
+    "weight": 124.1
+  },
+  {
+    "name": "Roman Raney",
+    "group": "Bantam - 10",
+    "team": "Maritime wrestling",
+    "team_state": "Kentucky",
+    "weight": 53.0
+  },
+  {
+    "name": "Ronald Coleman III",
+    "group": "Senior - 57",
+    "team": "Sikeston Wrestling Club",
+    "team_state": "Missouri",
+    "weight": 175.0
+  },
+  {
+    "name": "Ronan Wilson",
+    "group": "Intermediate - 26",
+    "team": "Katana",
+    "team_state": "Illinois",
+    "weight": 68.0
+  },
+  {
+    "name": "Rosemary Hileman",
+    "group": "Novice - 39",
+    "team": "AJ Junior Wildcats",
+    "team_state": "Illinois",
+    "weight": 80.0
+  },
+  {
+    "name": "Ruby Kate Hedgepath",
+    "group": "Bantam - 15",
+    "team": "Union County Elite",
+    "team_state": "Kentucky",
+    "weight": 62.0
+  },
+  {
+    "name": "Ruby Stewart",
+    "group": "Novice - 47",
+    "team": "Carbondale Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 142.0
+  },
+  {
+    "name": "Ryan Baker",
+    "group": "Tots - 4",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 47.0
+  },
+  {
+    "name": "Ryder Jones",
+    "group": "Novice - 44",
+    "team": "Union County Wrestling Club",
+    "team_state": "Kentucky",
+    "weight": 107.0
+  },
+  {
+    "name": "Ryder Roche",
+    "group": "Intermediate - 32",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 87.0
+  },
+  {
+    "name": "Ryker Bailey",
+    "group": "Intermediate - 33",
+    "team": "Union County Elite",
+    "team_state": "Kentucky",
+    "weight": 99.0
+  },
+  {
+    "name": "Ryker Gladson",
+    "group": "Senior - 49",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 96.0
+  },
+  {
+    "name": "Ryker Rambert",
+    "group": "",
+    "team": "Harrisburg Bulldogs",
+    "team_state": "Illinois",
+    "weight": 48.5
+  },
+  {
+    "name": "Rylan Cooper",
+    "group": "Senior - 56",
+    "team": "Benton wrestling club",
+    "team_state": "Illinois",
+    "weight": 152.0
+  },
+  {
+    "name": "Ryleigh Crowley",
+    "group": "Bantam - 9",
+    "team": "Sikeston Wrestling Club",
+    "team_state": "Missouri",
+    "weight": 52.0
+  },
+  {
+    "name": "Sage Guardado",
+    "group": "Bantam - 15",
+    "team": "Sikeston Wrestling Club",
+    "team_state": "Missouri",
+    "weight": 61.0
+  },
+  {
+    "name": "Sam Lamport",
+    "group": "Senior - 58",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 179.0
+  },
+  {
+    "name": "Samuel Duncan",
+    "group": "Senior - 51",
+    "team": "Union County Wrestling Club",
+    "team_state": "Kentucky",
+    "weight": 117.0
+  },
+  {
+    "name": "Sawyer Mcwade",
+    "group": "Intermediate - 24",
+    "team": "Union County Elite",
+    "team_state": "Kentucky",
+    "weight": 59.0
+  },
+  {
+    "name": "Sawyer Thies",
+    "group": "Intermediate - 33",
+    "team": "Trico Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 101.0
+  },
+  {
+    "name": "Shane Meehan",
+    "group": "Novice - 38",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 78.0
+  },
+  {
+    "name": "Shane Thomas",
+    "group": "Bantam - 14",
+    "team": "Maritime wrestling",
+    "team_state": "Kentucky",
+    "weight": 57.2
+  },
+  {
+    "name": "Silas Fowler",
+    "group": "Senior - 51",
+    "team": "Union County Wrestling Club",
+    "team_state": "Kentucky",
+    "weight": 122.0
+  },
+  {
+    "name": "Silas Webb",
+    "group": "Intermediate - 32",
+    "team": "Benton wrestling club",
+    "team_state": "Illinois",
+    "weight": 87.5
+  },
+  {
+    "name": "Skylynn Loyd",
+    "group": "",
+    "team": "Gladiator Elite",
+    "team_state": "Illinois",
+    "weight": 72.0
+  },
+  {
+    "name": "Taitum Hancock",
+    "group": "Intermediate - 27",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 71.6
+  },
+  {
+    "name": "Tallen Hulett",
+    "group": "Intermediate - 26",
+    "team": "Union County Elite",
+    "team_state": "Kentucky",
+    "weight": 64.0
+  },
+  {
+    "name": "Talon Dusch",
+    "group": "Intermediate - 32",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 88.0
+  },
+  {
+    "name": "Tanner Brown",
+    "group": "Novice - 36",
+    "team": "Herrin Tiger Wrestling",
+    "team_state": "Illinois",
+    "weight": 58.0
+  },
+  {
+    "name": "Tayah Shain",
+    "group": "Novice - 40",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 85.5
+  },
+  {
+    "name": "Teigan Modlin",
+    "group": "Novice - 36",
+    "team": "Herrin Tigers Junior Wrestling",
+    "team_state": "Illinois",
+    "weight": 54.0
+  },
+  {
+    "name": "Thad Courtney",
+    "group": "Tots - 6",
+    "team": "Union County Elite",
+    "team_state": "Kentucky",
+    "weight": 53.0
+  },
+  {
+    "name": "Theo Ragsdale",
+    "group": "",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 73.0
+  },
+  {
+    "name": "Thomas Householder",
+    "group": "Bantam - 13",
+    "team": "Union County Elite",
+    "team_state": "Kentucky",
+    "weight": 60.0
+  },
+  {
+    "name": "Thomas Reis",
+    "group": "Novice - 37",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 69.0
+  },
+  {
+    "name": "Thorin Leek",
+    "group": "Intermediate - 25",
+    "team": "AJ Junior Wildcats",
+    "team_state": "Illinois",
+    "weight": 65.0
+  },
+  {
+    "name": "Tiana Coleman",
+    "group": "",
+    "team": "Sikeston Wrestling Club",
+    "team_state": "Missouri",
+    "weight": 69.0
+  },
+  {
+    "name": "Treymond Williams",
+    "group": "Senior - 51",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 117.0
+  },
+  {
+    "name": "Trystan Roach",
+    "group": "Senior - 54",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 133.0
+  },
+  {
+    "name": "Trysten Wilkins",
+    "group": "Intermediate - 30",
+    "team": "Union County Wrestling Club",
+    "team_state": "Kentucky",
+    "weight": 78.0
+  },
+  {
+    "name": "Tucker Murphy",
+    "group": "Intermediate - 34",
+    "team": "Benton wrestling club",
+    "team_state": "Illinois",
+    "weight": 119.0
+  },
+  {
+    "name": "Tucker Schmidt",
+    "group": "Intermediate - 26",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 66.0
+  },
+  {
+    "name": "Tug Gould",
+    "group": "Senior - 53",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 133.0
+  },
+  {
+    "name": "Turner Demond",
+    "group": "Bantam - 19",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 77.1
+  },
+  {
+    "name": "Tyler Mays",
+    "group": "Senior - 51",
+    "team": "Carbondale Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 118.0
+  },
+  {
+    "name": "Tyson Schmidt",
+    "group": "Tots - 7",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 64.3
+  },
+  {
+    "name": "Tyson Smith",
+    "group": "Novice - 47",
+    "team": "West Frankfort Jr. Redbirds WC",
+    "team_state": "Illinois",
+    "weight": 141.0
+  },
+  {
+    "name": "Tyson Stewart",
+    "group": "Senior - 54",
+    "team": "Panther Powerhouse",
+    "team_state": "Illinois",
+    "weight": 140.0
+  },
+  {
+    "name": "Vandyn Williamson",
+    "group": "Novice - 42",
+    "team": "AJ Junior Wildcats",
+    "team_state": "Illinois",
+    "weight": 92.0
+  },
+  {
+    "name": "Victor Anaya",
+    "group": "Senior - 48",
+    "team": "Carbondale Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 86.0
+  },
+  {
+    "name": "Victor Reeder",
+    "group": "Tots - 3",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 42.0
+  },
+  {
+    "name": "Victoria Kasky",
+    "group": "Novice - 45",
+    "team": "Gladiator Elite",
+    "team_state": "Illinois",
+    "weight": 109.0
+  },
+  {
+    "name": "Victoria Marfio",
+    "group": "Senior - 59",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 202.0
+  },
+  {
+    "name": "Vincent Garza",
+    "group": "Intermediate - 33",
+    "team": "Carbondale Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 104.2
+  },
+  {
+    "name": "Warner Wingate",
+    "group": "Novice - 47",
+    "team": "AJ Junior Wildcats",
+    "team_state": "Illinois",
+    "weight": 140.0
+  },
+  {
+    "name": "Warren Green",
+    "group": "Bantam - 18",
+    "team": "Salem Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": 70.0
+  },
+  {
+    "name": "Waylon Hagan",
+    "group": "Bantam - 21",
+    "team": "Trico Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 83.4
+  },
+  {
+    "name": "Waylon Stone",
+    "group": "Intermediate - 25",
+    "team": "Gladiator Elite",
+    "team_state": "Illinois",
+    "weight": 60.4
+  },
+  {
+    "name": "Waylon Wellinghoff",
+    "group": "Intermediate - 25",
+    "team": "Katana",
+    "team_state": "Illinois",
+    "weight": 63.0
+  },
+  {
+    "name": "Wesley Hick",
+    "group": "Intermediate - 27",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 71.0
+  },
+  {
+    "name": "Wesson Coffey",
+    "group": "Intermediate - 29",
+    "team": "Gladiator Elite",
+    "team_state": "Illinois",
+    "weight": 74.2
+  },
+  {
+    "name": "Weston Etling",
+    "group": "Bantam - 15",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 64.0
+  },
+  {
+    "name": "Weston Lee",
+    "group": "",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 65.0
+  },
+  {
+    "name": "Westyn Hines",
+    "group": "Novice - 44",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 99.0
+  },
+  {
+    "name": "Westyn Meier",
+    "group": "Senior - 55",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 158.0
+  },
+  {
+    "name": "William Godard",
+    "group": "Intermediate - 28",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 72.7
+  },
+  {
+    "name": "William Hines",
+    "group": "Intermediate - 28",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 72.0
+  },
+  {
+    "name": "Wyatt Holder",
+    "group": "Bantam - 17",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 66.6
+  },
+  {
+    "name": "Wyatt Miller",
+    "group": "Novice - 39",
+    "team": "Gladiator Elite",
+    "team_state": "Illinois",
+    "weight": 77.0
+  },
+  {
+    "name": "Wyatt Watkins",
+    "group": "Senior - 57",
+    "team": "Benton wrestling club",
+    "team_state": "Illinois",
+    "weight": 169.0
+  },
+  {
+    "name": "Xander McCaleb",
+    "group": "Intermediate - 23",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 57.0
+  },
+  {
+    "name": "Zander Mayhall",
+    "group": "Novice - 37",
+    "team": "Harrisburg Bulldogs",
+    "team_state": "Illinois",
+    "weight": 74.0
+  },
+  {
+    "name": "Zander Viglasky",
+    "group": "Bantam - 8",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 47.7
+  },
+  {
+    "name": "Zane Stewart",
+    "group": "Novice - 37",
+    "team": "Murphysboro Wrestling",
+    "team_state": "Illinois",
+    "weight": 77.0
+  },
+  {
+    "name": "Zayn Norwood",
+    "group": "Bantam - 16",
+    "team": "AJ Junior Wildcats",
+    "team_state": "Illinois",
+    "weight": 62.0
+  },
+  {
+    "name": "Zayne Viglasky",
+    "group": "Bantam - 8",
+    "team": "Southern Illinois Bulldogs",
+    "team_state": "Illinois",
+    "weight": 46.0
+  },
+  {
+    "name": "Zion Gomilla",
+    "group": "Senior - 56",
+    "team": "Sparta Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": 150.0
+  }
+]

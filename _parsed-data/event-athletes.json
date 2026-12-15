@@ -134490,7 +134490,12 @@
       "event_athlete_name": "Michael jr. Giandonato",
       "event_team_name": "Force Elite",
       "club_name": "Force Elite Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2504607601",
+        "name": "Michael Giandonato Jr.",
+        "ikwf_age": 9,
+        "club_name": "Force Elite Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Landon Giddens::Springs Elite": {
@@ -134725,7 +134730,12 @@
       "event_athlete_name": "Timmy j. Goodwin",
       "event_team_name": "Celtic Wrestling Academy",
       "club_name": "Celtic Wrestling Academy",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2302802401",
+        "name": "Timmy Goodwin",
+        "ikwf_age": 10,
+        "club_name": "Celtic Wrestling Academy"
+      },
       "unmatched_reason": null
     },
     "Robert Gottfred::Izzy Style Wrestling": {
@@ -135200,7 +135210,12 @@
       "event_athlete_name": "Kano Harris",
       "event_team_name": "Champaign WC",
       "club_name": "Champaign Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2200436701",
+        "name": "Kane Harris",
+        "ikwf_age": 12,
+        "club_name": "Champaign Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Lady Harris::Toss Em Up": {
@@ -135454,7 +135469,12 @@
       "event_athlete_name": "Gus Hernandez",
       "event_team_name": "Geneva Junior Vikings",
       "club_name": "Geneva Junior Vikings WC",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2703644001",
+        "name": "Augustus Hernandez",
+        "ikwf_age": 8,
+        "club_name": "Geneva Junior Vikings WC"
+      },
       "unmatched_reason": null
     },
     "Jase Hernandez::Sandwich Wrestling Club": {
@@ -135629,7 +135649,12 @@
       "event_athlete_name": "Terrell Hinton",
       "event_team_name": "Toss Em Up",
       "club_name": "Toss Em Up Wrestling Academy",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2204170601",
+        "name": "Terrel Hinton",
+        "ikwf_age": 12,
+        "club_name": "Toss Em Up Wrestling Academy"
+      },
       "unmatched_reason": null
     },
     "Danny Hobbs::Geneva Junior Vikings": {
@@ -136915,14 +136940,24 @@
       "event_athlete_name": "Addie Lam",
       "event_team_name": "Junior Cougar Wrestling Club",
       "club_name": "Junior Cougar Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2702855101",
+        "name": "Adaline Lam",
+        "ikwf_age": 10,
+        "club_name": "Junior Cougar Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Olivia grace Lam::Junior Cougar Wrestling Club": {
       "event_athlete_name": "Olivia grace Lam",
       "event_team_name": "Junior Cougar Wrestling Club",
       "club_name": "Junior Cougar Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2702855401",
+        "name": "Olivia Lam",
+        "ikwf_age": 7,
+        "club_name": "Junior Cougar Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Abel Lamas::Top Dog Wrestling Club": {
@@ -137853,7 +137888,12 @@
       "event_athlete_name": "Kimberly Masarro-loza",
       "event_team_name": "Blackhawk Wrestling Club",
       "club_name": "Blackhawk Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2707876201",
+        "name": "Kimberly Massaro-Loza",
+        "ikwf_age": 7,
+        "club_name": "Blackhawk Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Hudson Mason::Lil Coalers": {
@@ -137968,7 +138008,12 @@
       "event_athlete_name": "Joseph (jj) Mckay",
       "event_team_name": "SCN Youth Wrestling",
       "club_name": "SCN Youth Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2502527501",
+        "name": "Joseph McKay",
+        "ikwf_age": 13,
+        "club_name": "SCN Youth Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Jordan Mckiddy::Greg Gomez Trained": {
@@ -138131,14 +138176,24 @@
       "event_athlete_name": "Patrick(melo) Mendoza",
       "event_team_name": "Junior Cougar Wrestling Club",
       "club_name": "Junior Cougar Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2708612401",
+        "name": "Patrick Ramelo Mendoza",
+        "ikwf_age": 6,
+        "club_name": "Junior Cougar Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Rain Mendoza::Junior Cougar Wrestling Club": {
       "event_athlete_name": "Rain Mendoza",
       "event_team_name": "Junior Cougar Wrestling Club",
       "club_name": "Junior Cougar Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2708612701",
+        "name": "Isabel Rain Mendoza",
+        "ikwf_age": 9,
+        "club_name": "Junior Cougar Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Eli Messenger::Sandwich Wrestling Club": {
@@ -139441,7 +139496,12 @@
       "event_athlete_name": "Austin Paulson",
       "event_team_name": "Alber Athletics",
       "club_name": "Alber Athletics Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2001493701",
+        "name": "Austin Paulson-May",
+        "ikwf_age": 14,
+        "club_name": "Alber Athletics Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Cordelro Paynes::Built by Brunson": {
@@ -139688,7 +139748,12 @@
       "event_athlete_name": "Zep Pfanz",
       "event_team_name": "TJ Trained Wrestling",
       "club_name": "TJ Trained Wrestling",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2504663201",
+        "name": "Zeppelin Pfanz",
+        "ikwf_age": 8,
+        "club_name": "TJ Trained Wrestling"
+      },
       "unmatched_reason": null
     },
     "Priest Phillips::Englewood Live Wire": {
@@ -140583,7 +140648,12 @@
       "event_athlete_name": "Yiesela Robles",
       "event_team_name": "Ottawa Wolfpack Wrestling Club",
       "club_name": "Ottawa Wolfpack Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2400256501",
+        "name": "Yesiela Robles",
+        "ikwf_age": 11,
+        "club_name": "Ottawa Wolfpack Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Yiviela Robles::Ottawa Wolfpack Wrestling Club": {
@@ -141598,7 +141668,12 @@
       "event_athlete_name": "Luna Simpson-garcia",
       "event_team_name": "Springs Elite",
       "club_name": "Springs Elite Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2504768901",
+        "name": "Luna-Enrjie Simpson-Garcia",
+        "ikwf_age": 6,
+        "club_name": "Springs Elite Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Gabriel Sims::Will County Warriors Wrestling Club": {
@@ -142620,14 +142695,24 @@
       "event_athlete_name": "Cas Trumpy",
       "event_team_name": "TJ Trained Wrestling",
       "club_name": "TJ Trained Wrestling",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2304797901",
+        "name": "Castiel Trumpy",
+        "ikwf_age": 9,
+        "club_name": "TJ Trained Wrestling"
+      },
       "unmatched_reason": null
     },
     "Jax Trumpy::TJ Trained Wrestling": {
       "event_athlete_name": "Jax Trumpy",
       "event_team_name": "TJ Trained Wrestling",
       "club_name": "TJ Trained Wrestling",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "1905712601",
+        "name": "Jaxton Trumpy",
+        "ikwf_age": 13,
+        "club_name": "TJ Trained Wrestling"
+      },
       "unmatched_reason": null
     },
     "Jt Tsokolas::Mustangs WC": {
@@ -143272,7 +143357,12 @@
       "event_athlete_name": "Elliot Weiler",
       "event_team_name": "Blackhawk Wrestling Club",
       "club_name": "Blackhawk Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2709497801",
+        "name": "Elliott Weiler",
+        "ikwf_age": 11,
+        "club_name": "Blackhawk Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Kellan Wenger::Alber Athletics": {
@@ -143363,14 +143453,24 @@
       "event_athlete_name": "Copper Whiting",
       "event_team_name": "Greg Gomez Trained",
       "club_name": "Greg Gomez Trained Wrestling",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "1904452401",
+        "name": "Cooper Whiting",
+        "ikwf_age": 13,
+        "club_name": "Greg Gomez Trained Wrestling"
+      },
       "unmatched_reason": null
     },
     "Atticus Whittingotn::TJ Trained Wrestling": {
       "event_athlete_name": "Atticus Whittingotn",
       "event_team_name": "TJ Trained Wrestling",
       "club_name": "TJ Trained Wrestling",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2403201601",
+        "name": "Atticus Whittington",
+        "ikwf_age": 9,
+        "club_name": "TJ Trained Wrestling"
+      },
       "unmatched_reason": null
     },
     "Kaden Whitton::TJ Trained Wrestling": {
@@ -143665,7 +143765,12 @@
       "event_athlete_name": "James (jj) Wolniakowski",
       "event_team_name": "Vittum Cats",
       "club_name": "Vittum Cats Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2005050501",
+        "name": "James Wolniakowski",
+        "ikwf_age": 11,
+        "club_name": "Vittum Cats Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Jeffrey Wolski::Marengo Youth Wrestling Club": {
@@ -144017,7 +144122,12 @@
       "event_athlete_name": "Bentley Ayers",
       "event_team_name": "Twin City Tigers",
       "club_name": "Twin City Tigers WC",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2607120301",
+        "name": "Bentley Ayres",
+        "ikwf_age": 6,
+        "club_name": "Twin City Tigers WC"
+      },
       "unmatched_reason": null
     },
     "Cayde Baker::Taylorville Wrestling Team": {
@@ -146299,7 +146409,12 @@
       "event_athlete_name": "Joshua Hellman",
       "event_team_name": "Vandalia Jr Wrestling Club",
       "club_name": "Vandalia Jr Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2607893901",
+        "name": "Joshua Hellmann",
+        "ikwf_age": 8,
+        "club_name": "Vandalia Jr Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Kyson Hemken::Litchfield WC": {
@@ -146565,7 +146680,12 @@
       "event_athlete_name": "Cj Hooker",
       "event_team_name": "The Club WC",
       "club_name": "The Club WC",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "1904515301",
+        "name": "Christian Hooker",
+        "ikwf_age": 13,
+        "club_name": "The Club WC"
+      },
       "unmatched_reason": null
     },
     "Leo Hooker::Mattoon Youth Wrestling Club": {
@@ -147860,14 +147980,24 @@
       "event_athlete_name": "Mavrick McGee",
       "event_team_name": "Vandalia Jr Wrestling Club",
       "club_name": "Vandalia Jr Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2407089701",
+        "name": "Maverick McGee",
+        "ikwf_age": 8,
+        "club_name": "Vandalia Jr Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "MadéLynn McGhee::Team Mascoutah Wrestling": {
       "event_athlete_name": "MadéLynn McGhee",
       "event_team_name": "Team Mascoutah Wrestling",
       "club_name": "Team Mascoutah Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2517293101",
+        "name": "Made'Lynn McGhee",
+        "ikwf_age": 11,
+        "club_name": "Team Mascoutah Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Kolton McKee::The Club WC": {
@@ -148265,7 +148395,12 @@
       "event_athlete_name": "Jeffery Kyler Nevinger",
       "event_team_name": "Vandalia Jr Wrestling Club",
       "club_name": "Vandalia Jr Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2407089901",
+        "name": "Jeffrey Nevinger",
+        "ikwf_age": 8,
+        "club_name": "Vandalia Jr Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Kayden Nichols::The Club WC": {
@@ -148608,7 +148743,12 @@
       "event_athlete_name": "Zachary Porch",
       "event_team_name": "PSF Wrestling Academy",
       "club_name": "PSF Wrestling Academy",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2006873501",
+        "name": "Zachary Porch",
+        "ikwf_age": 14,
+        "club_name": "Gladiator Elite Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Brennon Potter::The Club WC": {
@@ -148982,7 +149122,12 @@
       "event_athlete_name": "Luke Ross",
       "event_team_name": "Monticello Youth Wrestling Clu",
       "club_name": "Monticello Youth Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2003337201",
+        "name": "Lucas Ross",
+        "ikwf_age": 14,
+        "club_name": "Monticello Youth Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Roland Ross::The Club WC": {
@@ -153879,7 +154024,12 @@
       "event_athlete_name": "Aj Christensen",
       "event_team_name": "River Bend Wrestling Club",
       "club_name": "River Bend Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2407309801",
+        "name": "Adam Christensen",
+        "ikwf_age": 10,
+        "club_name": "River Bend Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Atticus Cole::Dixon Wrestling Club": {
@@ -154625,7 +154775,12 @@
       "event_athlete_name": "Fran Graves",
       "event_team_name": "Kaneland Knights Wrestling Clu",
       "club_name": "Knights Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2710731901",
+        "name": "Francesca graves",
+        "ikwf_age": 7,
+        "club_name": "Knights Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Jack Graves::Kaneland Knights Wrestling Clu": {
@@ -159790,7 +159945,12 @@
       "event_athlete_name": "Triniti Brown",
       "event_team_name": "West Frankfort Jr. Redbirds WC",
       "club_name": "West Frankfort Jr. Redbirds WC",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2711152601",
+        "name": "Trinity Brown",
+        "ikwf_age": 13,
+        "club_name": "West Frankfort Jr. Redbirds WC"
+      },
       "unmatched_reason": null
     },
     "Tyson Smith::West Frankfort Jr. Redbirds WC": {
@@ -159821,14 +159981,24 @@
       "event_athlete_name": "Walker Brehm",
       "event_team_name": "",
       "club_name": null,
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2705364601",
+        "name": "Walker Brehm",
+        "ikwf_age": 5,
+        "club_name": "Panther Powerhouse Wrestling"
+      },
       "unmatched_reason": null
     },
     "Waylon Brehm::": {
       "event_athlete_name": "Waylon Brehm",
       "event_team_name": "",
       "club_name": null,
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2705367001",
+        "name": "Waylon Brehm",
+        "ikwf_age": 8,
+        "club_name": "Panther Powerhouse Wrestling"
+      },
       "unmatched_reason": null
     },
     "William Hines::Murphysboro wrestling": {
@@ -160907,7 +161077,12 @@
       "event_athlete_name": "Jace Jeffers",
       "event_team_name": "DC Wrestling Club",
       "club_name": "DC Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2605692801",
+        "name": "Jace Jeffers",
+        "ikwf_age": 7,
+        "club_name": "MS Youth Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Jaci Shride::Unity youth wrestling": {
@@ -161034,7 +161209,12 @@
       "event_athlete_name": "Joseph S H Abbed",
       "event_team_name": "Westville Youth Wrestling",
       "club_name": "Westville Youth Wrestling",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2707028701",
+        "name": "Joseph Abbed",
+        "ikwf_age": 4,
+        "club_name": "Westville Youth Wrestling"
+      },
       "unmatched_reason": null
     },
     "Journey Bigger::Falcon Youth Wrestling": {
@@ -161773,7 +161953,12 @@
       "event_athlete_name": "SamaraSamara Harris",
       "event_team_name": "Champaign wrestling",
       "club_name": "Champaign Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2402529701",
+        "name": "Samara Harris",
+        "ikwf_age": 9,
+        "club_name": "Champaign Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Samuel Bundy::Unity youth wrestling": {
@@ -164230,7 +164415,12 @@
       "event_athlete_name": "KB Logue",
       "event_team_name": "Chatham Wrestling Club",
       "club_name": "Chatham Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2711034901",
+        "name": "Killian (KB) Logue",
+        "ikwf_age": 12,
+        "club_name": "Chatham Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Kace Abner::Li'L Trojan Wrestling Club": {
@@ -164309,7 +164499,12 @@
       "event_athlete_name": "Karter Moffitt",
       "event_team_name": "Limestone Wrestling Club",
       "club_name": "Limestone Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2305884301",
+        "name": "Karter Moffitt",
+        "ikwf_age": 12,
+        "club_name": "Irish Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Kash Heinbaugh::Cumberland Youth Wrestling Club": {
@@ -165048,7 +165243,12 @@
       "event_athlete_name": "Nigel Hays",
       "event_team_name": "Jr. Cyclones",
       "club_name": "Junior Cyclones Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2704380501",
+        "name": "Nigel Hays",
+        "ikwf_age": 6,
+        "club_name": "CICC Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Nikola Everly::Pekin Boys & Girls Club WC": {
@@ -174398,7 +174598,12 @@
       "event_athlete_name": "Alexis Garrison",
       "event_team_name": "Antioch Predators Wrestling Club",
       "club_name": "Antioch Predators Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2300992701",
+        "name": "Alexis Garrison",
+        "ikwf_age": 13,
+        "club_name": "Richmond Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Alexxia Gomez::Round Lake Jr Panthers": {

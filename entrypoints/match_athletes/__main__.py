@@ -9,6 +9,8 @@ _OUT_OF_STATE = {
 }
 _CUSTOM_MATCHES = {
     "aaron deavila": "aaron de avila",
+    "adam christensen": "aj christensen",
+    "addie lam": "adaline lam",
     "adolfo paniagua": "adolfo alfredo paniagua hernandez",
     "aiston mollett": "aistona mollett",
     "aldar uscheev": "alder uscheev",
@@ -17,7 +19,10 @@ _CUSTOM_MATCHES = {
     "anthony holman": "anthonyanthony holman",
     "anthony losurdo": "anthony lorusdo",
     "arlo engelman": "arlo engelmann",
+    "atticus whittingotn": "atticus whittington",
     "austin curlott": "austin curlot",
+    "austin paulson may": "austin paulson",
+    "bentley ayres": "bentley ayers",
     "blakley richards": "blakely richards",
     "bransyn von behren": "bransyn vonbehren",
     "breckan tanner": "brecken tanner",
@@ -25,33 +30,48 @@ _CUSTOM_MATCHES = {
     "brooklyn sharwarko": "brookyln sharwarko",
     "camila s rodriguez": "camila rodriguez",
     "carlos jr lopez": "carlos lopez jr",
+    "castiel trumpy": "cas trumpy",
     "charlie buche": "charles buche iii",
     "chip foertsch": "christopher foertsch",
     "christopher dublinski": "christopher duke dublinski",
+    "cj hooker": "christian hooker",
     "colt bebout": "coltcolt bebout",
     "cooper alger": "cooper alger scott",
+    "cooper whiting": "copper whiting",
     "danielle wilson": "danni wilson",
     "darius jr thomas": "darius thomas",
     "darvin lu": "guanda darvin lu",
     "domenico damato gonzalez": "domenico damato",
     "dominic di cristina": "dominic dicristina",
+    "elliott weiler": "elliot weiler",
     "emmett corwim": "emmett corwin",
     "ephraim mcwilliams": "epharaim mcwilliams",
     "ernest pescatore": "ernest ernie pescatore",
     "evan vanovermeiren": "evan van overmeiren",
     "everett james saks": "everett saks",
     "everetteverett ryan": "everett ryan",
+    "francesca graves": "fran graves",
     "garrett smith": "garret smith",
     "gio hernandez": "giovanni hernandez",
     "iacovos christou": "jack christou",
     "ioanna kokkinos": "ioanna jojo kokkinos",
+    "isabel rain mendoza": "rain mendoza",
     "isaiah henderson": "isaish henderson",
     "issac moore": "isaac moore",
+    "james wolniakowski": "james jj wolniakowski",
     "jax flynn": "jaxen flynn",
+    "jaxton trumpy": "jax trumpy",
+    "jeffrey nevinger": "jeffery kyler nevinger",
     "john everson gruben": "everson gruben",
     "john jp pieper": "john pieper",
+    "joseph mckay": "joseph jj mckay",
+    "joseph s h abbed": "joseph abbed",
+    "joshua hellmann": "joshua hellman",
     "julianne wilson": "julianne bella wilson",
+    "kane harris": "kano harris",
+    "kb logue": "killian kb logue",
     "keaton river burns": "keaton rivers burns",
+    "kimberly massaro loza": "kimberly masarro loza",
     "knox heidrich": "knox heidreich",
     "krew marrello": "krew marello",
     "leonardo perez pena": "leonardo perez",
@@ -63,35 +83,46 @@ _CUSTOM_MATCHES = {
     "logan santacaterina": "logan santacantarina",
     "luis corey": "louie corey",
     "luis hernandez": "louis hernandez",
+    "luna simpson garcia": "luna enrjie simpson garcia",
     "mack mowinski": "cormack mowinski",
     "macsen reaver": "mac reaver",
     "madelynn dicristina": "madelynn di cristina",
     "maliek heath": "maleik heath jr",
     "marshal avsec": "marshall avsec",
     "martin groark": "martin mj groark",
+    "mavrick mcgee": "maverick mcgee",
     "max nickiele": "max nickele",
     "maximus drako munoz": "maximus munoz",
     "michael de avila": "michael deavila",
+    "michael jr giandonato": "michael giandonato jr",
     "michaelangelo estrada": "michealangelo estrada",
     "miguel rosas meza": "miguel rosas",
     "miliyah white": "mi liyah white",
     "neo negron": "nehemiah negron",
     "nolan rodriguez": "nolan rodriquez",
+    "olivia lam": "olivia grace lam",
     "pamela salazar": "pamella salazar",
     "patrick barzso": "patrick barzo",
+    "patrick ramelo mendoza": "patrickmelo mendoza",
     "peter willis": "peter pj willis",
     "peyton register geshwilm": "peyton geshwilm",
     "rozae benavidez": "rozae benavides",
+    "samara harris": "samarasamara harris",
     "selin turkmen bontly": "selin turkmen bontley",
     "tate ramsey": "tatum ramsey",
+    "terrel hinton": "terrell hinton",
     "thomas van tilburg": "thomas vantilburg",
+    "timmy j goodwin": "timmy goodwin",
     "timur suyunov": "timur suiunov",
+    "triniti brown": "trinity brown",
     "tristian clair": "triastian clair",
     "tyler jones": "tylertyler jones",
     "victor wyttenbach": "victor levi wyttenbach",
     "william will shemberger": "william shemberger",
     "wyatt witvoet": "wyattt witvoet",
     "x chitl fortiz": "xochitl fortiz",
+    "yesiela robles": "yiesela robles",
+    "zep pfanz": "zeppelin pfanz",
 }
 
 
@@ -111,6 +142,7 @@ def _normalize_name(athlete_name: str) -> str:
     normalized = normalized.replace(",", "")
     normalized = normalized.replace("-", " ")
     normalized = normalized.replace("/", " ")
+    normalized = normalized.replace("\xe9", "e")
     parts = normalized.split()
     return " ".join(parts)
 
@@ -131,7 +163,7 @@ def _expand_part(part: str) -> str:
     if part == "archie":
         return "archer"
 
-    if part in ("augie", "augustus"):
+    if part in ("gus", "augie", "augustus"):
         return "august"
 
     if part in ("ben", "benny"):
@@ -190,6 +222,9 @@ def _expand_part(part: str) -> str:
 
     if part == "leonardo":
         return "leo"
+
+    if part == "luke":
+        return "lucas"
 
     if part == "maddie":
         return "madeline"

@@ -111,16 +111,6 @@ _WEIGHTS_HEADERS6 = (
     "Actual Weight",
     "Grade",
 )
-_MISSING_TEAM = {
-    "Anastasia  Aschbrenner": "Anastasia Aschbrenner",
-    "Ariana Aschbrenner": "Ariana Aschbrenner",
-    "Blaise Womas  PreK": "Blaise Womas",
-    "Colin Burk  1st": "Colin Burk",
-    "Marley Aschbrenner": "Marley Aschbrenner",
-    "Sage Aschbrenner": "Sage Aschbrenner",
-    "Walker Brehm  K": "Walker Brehm",
-    "Waylon Brehm  1st": "Waylon Brehm",
-}
 
 
 class _ForbidExtra(pydantic.BaseModel):
@@ -966,10 +956,14 @@ def _result_to_win_type(result_type: str) -> bracket_util.WinType:
     raise NotImplementedError("Unsupported value", result_type)
 
 
-def _normalize_athlete_text(athlete_text: str) -> str:
-    known_name = _MISSING_TEAM.get(athlete_text)
-    if known_name is not None:
-        return f"{known_name}::"
+def _normalize_athlete_text(
+    athlete_text: str,
+    *,
+    invalid_athlete_text: dict[str, str],
+) -> str:
+    known_key = invalid_athlete_text.get(athlete_text)
+    if known_key is not None:
+        return known_key
 
     name, team_with_extra = athlete_text.split("(", 1)
 
@@ -978,13 +972,19 @@ def _normalize_athlete_text(athlete_text: str) -> str:
     else:
         team = team_with_extra
 
-    name = name.strip()
+    name_parts = name.split()
+    name = " ".join(name_parts)
     team = team.strip()
 
     return f"{name}::{team}"
 
 
-def _to_result(match_entry: _MatchEntry) -> bracket_util.Result | None:
+def _to_result(
+    match_entry: _MatchEntry,
+    participant_keys: frozenset[str],
+    *,
+    invalid_athlete_text: dict[str, str],
+) -> bracket_util.Result | None:
     split_parts = _split_match_line(match_entry.match_line)
     result_type, before, after = split_parts
     if result_type in _NO_RESULT_RESULT_TYPES:
@@ -995,8 +995,22 @@ def _to_result(match_entry: _MatchEntry) -> bracket_util.Result | None:
 
     win_type = _result_to_win_type(result_type)
 
-    winning_participant = _normalize_athlete_text(winner_text)
-    losing_participant = _normalize_athlete_text(loser_text)
+    winning_participant = _normalize_athlete_text(
+        winner_text, invalid_athlete_text=invalid_athlete_text
+    )
+    losing_participant = _normalize_athlete_text(
+        loser_text, invalid_athlete_text=invalid_athlete_text
+    )
+
+    if winning_participant not in participant_keys:
+        # breakpoint()
+        # raise ValueError("Unknown participant", winning_participant)
+        print(f"Unknown participant:{repr(winner_text)}")
+
+    if losing_participant not in participant_keys:
+        # breakpoint()
+        # raise ValueError("Unknown participant", losing_participant)
+        print(f"Unknown participant:{repr(loser_text)}")
 
     return bracket_util.Result(
         weight=match_entry.bracket,
@@ -1010,15 +1024,36 @@ def _to_result(match_entry: _MatchEntry) -> bracket_util.Result | None:
     )
 
 
-def parse_tournament_rounds(html_results: dict[str, str]) -> list[bracket_util.Result]:
+def parse_tournament_rounds(
+    html_results: dict[str, str],
+    participants: list[bracket_util.AthleteWeight],
+    *,
+    invalid_athlete_text: dict[str, str],
+) -> list[bracket_util.Result]:
+    participant_keys: set[str] = set()
+    for athlete_weight in participants:
+        full_name = athlete_weight.name
+        team_name = athlete_weight.team
+        participant_key = bracket_util.get_participant_key(
+            full_name=full_name, team_name=team_name
+        )
+        participant_keys.add(participant_key)
+
     match_lines: list[_MatchEntry] = []
     for page_html in html_results.values():
         _parse_tournament_round(page_html, match_lines)
 
     mapped_results: list[bracket_util.Result] = []
+    frozen_participant_keys = frozenset(participant_keys)
     for match_entry in match_lines:
-        mapped_result = _to_result(match_entry)
-        if mapped_result is not None:
-            mapped_results.append(mapped_result)
+        mapped_result = _to_result(
+            match_entry,
+            frozen_participant_keys,
+            invalid_athlete_text=invalid_athlete_text,
+        )
+        if mapped_result is None:
+            continue
+
+        mapped_results.append(mapped_result)
 
     return mapped_results

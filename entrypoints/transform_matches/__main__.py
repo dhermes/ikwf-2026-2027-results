@@ -2,6 +2,35 @@ import bracket_util
 import flowrestling
 import usabracketing
 
+_USABRACKETING_INVALID_ATHLETE_TEXT = {
+    "Anastasia  Aschbrenner": "Anastasia Aschbrenner::",
+    "Ariana Aschbrenner": "Ariana Aschbrenner::",
+    "Blaise Womas  PreK": "Blaise Womas::",
+    "Colin Burk  1st": "Colin Burk::",
+    "ERNEST (ERNIE) PESCATORE (Rockets Wrestling Club)": (
+        "ERNEST (ERNIE) PESCATORE::Rockets Wrestling Club"
+    ),
+    "IOANNA (JOJO) KOKKINOS (Rockets Wrestling Club)": (
+        "IOANNA (JOJO) KOKKINOS::Rockets Wrestling Club"
+    ),
+    "Madalyn Edwards( (Dupo Quarterback WC)  8th": (
+        "Madalyn Edwards(::Dupo Quarterback WC"
+    ),
+    "Marley Aschbrenner": "Marley Aschbrenner::",
+    "Martin (MJ) Groark (Orland Park Pioneers)": (
+        "Martin (MJ) Groark::Orland Park Pioneers"
+    ),
+    "Peter (PJ) Willis (Arlington Cardinals Wrestling Club)": (
+        "Peter (PJ) Willis::Arlington Cardinals Wrestling Club"
+    ),
+    "Sage Aschbrenner": "Sage Aschbrenner::",
+    "VICTOR (LEVI) WYTTENBACH (Rockets Wrestling Club)": (
+        "VICTOR (LEVI) WYTTENBACH::Rockets Wrestling Club"
+    ),
+    "Walker Brehm  K": "Walker Brehm::",
+    "Waylon Brehm  1st": "Waylon Brehm::",
+}
+
 
 def _handle_flowrestling_event(
     event: flowrestling.Event, mapped_results: dict[str, list[bracket_util.Result]]
@@ -44,11 +73,14 @@ def _handle_usabracketing_event(
         print(f"Matches already mappend: {prefixed_event_id}")
         return
 
+    participants = usabracketing.load_all_participants(event.event_id)
     html_results = usabracketing.load_result_html(event.event_id)
 
     print(f"Mapping matches: {prefixed_event_id} ...")
     mapped_results[prefixed_event_id] = usabracketing.parse_tournament_rounds(
-        html_results
+        html_results,
+        participants,
+        invalid_athlete_text=_USABRACKETING_INVALID_ATHLETE_TEXT,
     )
     print(f"Mapped matches: {prefixed_event_id}")
 

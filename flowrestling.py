@@ -201,29 +201,6 @@ class Participant(_ForbidExtra):
         )
 
 
-def make_participant_map(
-    participants: list[Participant],
-) -> dict[str, list[Participant]]:
-    participant_map: dict[str, list[Participant]] = {}
-    for participant in participants:
-        key = participant.key()
-        if key == _FORFEIT_KEY:
-            continue
-
-        participant_map.setdefault(key, [])
-        # NOTE: This allows for cross-bracketing
-        participant_map[key].append(participant)
-
-    for match_list in participant_map.values():
-        person_ids = set(participant.person_id for participant in match_list)
-        if len(person_ids) != 1:
-            raise NotImplementedError(
-                "Expected exactly one person ID for cross-bracketing"
-            )
-
-    return participant_map
-
-
 class _AppliedFilter(_ForbidExtra):
     pass
 
@@ -367,6 +344,29 @@ def load_all_participants(event_id: str) -> list[Participant]:
 
     validated = _Participants.model_validate_json(as_json)
     return validated.root
+
+
+def make_participant_map(
+    participants: list[Participant],
+) -> dict[str, list[Participant]]:
+    participant_map: dict[str, list[Participant]] = {}
+    for participant in participants:
+        key = participant.key()
+        if key == _FORFEIT_KEY:
+            continue
+
+        participant_map.setdefault(key, [])
+        # NOTE: This allows for cross-bracketing
+        participant_map[key].append(participant)
+
+    for match_list in participant_map.values():
+        person_ids = set(participant.person_id for participant in match_list)
+        if len(person_ids) != 1:
+            raise NotImplementedError(
+                "Expected exactly one person ID for cross-bracketing"
+            )
+
+    return participant_map
 
 
 def _get_results_csv(session: requests.Session, event_id: str) -> bytes:

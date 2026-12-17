@@ -602,6 +602,127 @@ def _get_division_from_csv(
             )
 
 
+def _normalize_division_part(part: str) -> str:
+    if part == "tots":
+        return "tot"
+
+    if part == "6u":
+        return "tot"
+
+    if part == "6&u":
+        return "tot"
+
+    if part == "5&6":
+        return "tot"
+
+    if part == "bantams":
+        return "bantam"
+
+    if part == "8u":
+        return "bantam"
+
+    if part == "7&8":
+        return "bantam"
+
+    if part == "intermediates":
+        return "intermediate"
+
+    if part == "10u":
+        return "intermediate"
+
+    if part == "9&10":
+        return "intermediate"
+
+    if part == "12u":
+        return "novice"
+
+    if part == "11&12":
+        return "novice"
+
+    if part == "seniors":
+        return "senior"
+
+    if part == "14u":
+        return "senior"
+
+    if part == "13&14":
+        return "senior"
+
+    if part == "open":
+        return ""
+
+    if part == "gilrs":
+        return "girls"
+
+    return part
+
+
+def _normalize_division(division_str: str) -> bracket_util.Division | None:
+    normalized = division_str.lower()
+
+    normalized = normalized.replace("6 & under", "tot")
+    normalized = normalized.replace("6, 7, 8", "bantam")
+    normalized = normalized.replace("6/7/8", "bantam")
+    normalized = normalized.replace("8, 9, 10", "intermediate")
+    normalized = normalized.replace("8/9/10", "intermediate")
+    normalized = normalized.replace("10, 11, 12", "novice")
+    normalized = normalized.replace("10/11/12", "novice")
+    normalized = normalized.replace("12, 13, 14", "senior")
+    normalized = normalized.replace("12/13/14", "senior")
+
+    normalized = normalized.replace("-", " ")
+    normalized = normalized.replace("(", " ")
+    normalized = normalized.replace(")", " ")
+    normalized = normalized.replace("/", " ")
+
+    parts: list[str] = []
+    for part in normalized.split():
+        normalized_part = _normalize_division_part(part)
+        if normalized_part == "":
+            continue
+        if normalized_part in parts:
+            continue
+        parts.append(normalized_part)
+
+    parts.sort()
+    normalized = " ".join(parts)
+
+    if normalized in ("tot", "boys tot"):
+        return bracket_util.Division.TOT
+
+    if normalized in ("bantam", "bantam rookie", "bantam boys"):
+        return bracket_util.Division.BANTAM
+
+    if normalized in ("intermediate", "boys intermediate", "intermediate rookie"):
+        return bracket_util.Division.INTERMEDIATE
+
+    if normalized in ("novice", "boys novice"):
+        return bracket_util.Division.NOVICE
+
+    if normalized in ("senior", "boys senior", "boys novice senior"):
+        return bracket_util.Division.SENIOR
+
+    if normalized == "girls tot":
+        return bracket_util.Division.GIRLS_TOT
+
+    if normalized == "bantam girls":
+        return bracket_util.Division.GIRLS_BANTAM
+
+    if normalized == "girls intermediate":
+        return bracket_util.Division.GIRLS_INTERMEDIATE
+
+    if normalized == "girls novice":
+        return bracket_util.Division.GIRLS_NOVICE
+
+    if normalized in ("girls senior", "girls novice senior"):
+        return bracket_util.Division.GIRLS_SENIOR
+
+    if normalized in ("girls",):
+        return None
+
+    raise NotImplementedError("Unknown division", normalized, division_str)
+
+
 def map_csv_result(
     csv_result: CSVResult,
     participant_map: dict[str, list[Participant]],
@@ -610,12 +731,13 @@ def map_csv_result(
     if division_tuple is None:
         return division_tuple
 
-    winning_participant, losing_participant, division = division_tuple
+    winning_participant, losing_participant, division_str = division_tuple
+    division = _normalize_division(division_str)
     return bracket_util.Result(
         weight=csv_result.weight,
         round=csv_result.round,
-        division_str=division,
-        division=None,
+        division_str=division_str,
+        division=division,
         winning_participant=winning_participant,
         losing_participant=losing_participant,
         result=csv_result.result,

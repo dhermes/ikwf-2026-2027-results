@@ -979,6 +979,81 @@ def _normalize_athlete_text(
     return f"{name}::{team}"
 
 
+def _normalize_division_part(part: str) -> str:
+    if part == "tots":
+        return "tot"
+
+    if part == "6u":
+        return "tot"
+
+    if part == "&":
+        return ""
+
+    return part
+
+
+def _normalize_division(division_str: str) -> bracket_util.Division | None:
+    normalized = division_str.lower()
+
+    normalized = normalized.replace("1/1/2020 & after", "tot")
+    normalized = normalized.replace("1/1/2018 - 12/31/2019", "bantam")
+    normalized = normalized.replace("1/1/2016 - 12/31/2017", "intermediate")
+    normalized = normalized.replace("1/1/2014 - 12/31/2015", "novice")
+    normalized = normalized.replace("9/1/2011 - 12/31/2013", "senior")
+
+    normalized = normalized.replace("-", " ")
+    normalized = normalized.replace("(", " ")
+    normalized = normalized.replace(")", " ")
+    normalized = normalized.replace("/", " ")
+
+    parts: list[str] = []
+    for part in normalized.split():
+        normalized_part = _normalize_division_part(part)
+        if normalized_part == "":
+            continue
+        if normalized_part in parts:
+            continue
+        parts.append(normalized_part)
+
+    parts.sort()
+    normalized = " ".join(parts)
+
+    if normalized in ("tot", "boys tot", "boys girls tot"):
+        return bracket_util.Division.TOT
+
+    if normalized in ("bantam", "bantam boys"):
+        return bracket_util.Division.BANTAM
+
+    if normalized in ("intermediate", "boys intermediate"):
+        return bracket_util.Division.INTERMEDIATE
+
+    if normalized in ("novice", "boys novice"):
+        return bracket_util.Division.NOVICE
+
+    if normalized in ("senior", "boys senior"):
+        return bracket_util.Division.SENIOR
+
+    if normalized == "girls tot":
+        return bracket_util.Division.GIRLS_TOT
+
+    if normalized == "bantam girls":
+        return bracket_util.Division.GIRLS_BANTAM
+
+    if normalized == "girls intermediate":
+        return bracket_util.Division.GIRLS_INTERMEDIATE
+
+    if normalized == "girls novice":
+        return bracket_util.Division.GIRLS_NOVICE
+
+    if normalized == "girls senior":
+        return bracket_util.Division.GIRLS_SENIOR
+
+    if normalized in ("1 girls group", "2 girls group"):
+        return None
+
+    raise NotImplementedError("Unknown division", normalized, division_str)
+
+
 def _to_result(
     match_entry: _MatchEntry,
     participant_keys: frozenset[str],
@@ -1012,11 +1087,12 @@ def _to_result(
         # raise ValueError("Unknown participant", losing_participant)
         print(f"Unknown participant:{repr(loser_text)}")
 
+    division = _normalize_division(match_entry.division)
     return bracket_util.Result(
         weight=match_entry.bracket,
         round=match_entry.round_,
         division_str=match_entry.division,
-        division=None,
+        division=division,
         winning_participant=winning_participant,
         losing_participant=losing_participant,
         result=result.strip(),

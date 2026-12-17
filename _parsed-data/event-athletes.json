@@ -131556,7 +131556,12 @@
       "event_athlete_name": "Joseph Brenner",
       "event_team_name": "Minooka Wrestling Club",
       "club_name": "Minooka Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2516312001",
+        "name": "Joseph Brenner",
+        "ikwf_age": 12,
+        "club_name": "Demolition Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Olivia Brenner::Alber Athletics": {
@@ -131575,7 +131580,12 @@
       "event_athlete_name": "William Brenner",
       "event_team_name": "Minooka Wrestling Club",
       "club_name": "Minooka Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2516311701",
+        "name": "William Brenner",
+        "ikwf_age": 12,
+        "club_name": "Demolition Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Wyett Brewick::SCN Youth Wrestling": {
@@ -132038,7 +132048,12 @@
       "event_athlete_name": "Robert Chanda",
       "event_team_name": "nWo Wrestling Club",
       "club_name": "nWo Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2600610601",
+        "name": "Robert Chada",
+        "ikwf_age": 8,
+        "club_name": "nWo Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Ashton Chatman::Champaign WC": {
@@ -132489,7 +132504,12 @@
       "event_athlete_name": "Everado Cortez",
       "event_team_name": "Callan Wrestling Academy",
       "club_name": "Callan Wrestling Academy",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "1906011701",
+        "name": "Everardo Cortez",
+        "ikwf_age": 13,
+        "club_name": "Callan Wrestling Academy"
+      },
       "unmatched_reason": null
     },
     "Gerardo Cortez::Callan Wrestling Academy": {
@@ -133679,7 +133699,12 @@
       "event_athlete_name": "Eli Fay",
       "event_team_name": "Bulls Wrestling Club",
       "club_name": "Bulls Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2303108501",
+        "name": "Elijah Fay",
+        "ikwf_age": 9,
+        "club_name": "Bulls Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Myah Fazio::Yorkville Wrestling Club": {

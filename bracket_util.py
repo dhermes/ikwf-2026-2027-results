@@ -144,3 +144,17 @@ class JoinedResult(_ForbidExtra):
             result=result.result,
             win_type=result.win_type,
         )
+
+
+class _JoinedResults(pydantic.RootModel[list[JoinedResult]]):
+    pass
+
+
+def save_joined_results(joined_results: list[JoinedResult]) -> None:
+    validated = _JoinedResults(root=joined_results)
+    as_json = validated.model_dump_json(indent=2)
+
+    filename = _HERE / "_parsed-data" / "all-results.json"
+    with open(filename, "w") as file_obj:
+        file_obj.write(as_json)
+        file_obj.write("\n")

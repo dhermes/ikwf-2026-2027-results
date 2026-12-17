@@ -1,7 +1,10 @@
+import datetime
 import enum
 import pathlib
 
 import pydantic
+
+import club_util
 
 _HERE = pathlib.Path(__file__).resolve().parent
 
@@ -83,3 +86,60 @@ def save_mapped_results(results: dict[str, list[Result]]) -> None:
     with open(filename, "w") as file_obj:
         file_obj.write(as_json)
         file_obj.write("\n")
+
+
+class JoinedResult(_ForbidExtra):
+    event_id: str
+    event_date: datetime.date
+    event_name: str
+    weight: str
+    round: str
+    division_str: str
+    division: Division
+    winner: club_util.MappedAthlete
+    winner_usaw_number: str | None
+    loser: club_util.MappedAthlete
+    loser_usaw_number: str | None
+    result: str
+    win_type: WinType
+
+    @classmethod
+    def from_result(
+        cls,
+        event_id: str,
+        event_date: datetime.date,
+        event_name: str,
+        result: Result,
+        event_mapped_athletes: dict[str, club_util.MappedAthlete],
+    ) -> JoinedResult:
+        winner = event_mapped_athletes.get(result.winning_participant)
+        loser = event_mapped_athletes.get(result.losing_participant)
+
+        if winner is None:
+            raise KeyError("Missing participant", result.winning_participant)
+        if loser is None:
+            raise KeyError("Missing participant", result.losing_participant)
+
+        winner_usaw_number = None
+        if winner.athlete is not None:
+            winner_usaw_number = winner.athlete.usaw_number
+
+        loser_usaw_number = None
+        if loser.athlete is not None:
+            loser_usaw_number = loser.athlete.usaw_number
+
+        return cls(
+            event_id=event_id,
+            event_date=event_date,
+            event_name=event_name,
+            weight=result.weight,
+            round=result.round,
+            division_str=result.division_str,
+            division=result.division,
+            winner=winner,
+            winner_usaw_number=winner_usaw_number,
+            loser=loser,
+            loser_usaw_number=loser_usaw_number,
+            result=result.result,
+            win_type=result.win_type,
+        )

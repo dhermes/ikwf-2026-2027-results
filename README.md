@@ -11,6 +11,7 @@ uv run python -m entrypoints.match_teams
 uv run python -m entrypoints.match_athletes
 uv run python -m entrypoints.transform_matches
 uv run python -m entrypoints.join_matches
+uv run python -m entrypoints.update_matched_athletes
 ```
 
 Supporting data:

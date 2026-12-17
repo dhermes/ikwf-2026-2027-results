@@ -46,7 +46,11 @@ def _handle_usabracketing_event(
 
     html_results = usabracketing.load_result_html(event.event_id)
 
-    usabracketing.parse_tournament_rounds(html_results)
+    print(f"Mapping matches: {prefixed_event_id} ...")
+    mapped_results[prefixed_event_id] = usabracketing.parse_tournament_rounds(
+        html_results
+    )
+    print(f"Mapped matches: {prefixed_event_id}")
 
 
 def _handle_usabracketing_events(

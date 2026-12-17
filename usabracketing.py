@@ -33,6 +33,26 @@ _ALLOWED_TEAM_EXTRA = {
     "TN": "Tennessee",
     "WI": "Wisconsin",
 }
+_MATCH_RESULT_TYPES = (
+    "Dec.",
+    "SV",
+    "TB",
+    "Ult. Tie Br.",
+    "Maj.",
+    "T.F.",
+    "F.",
+    "F.-SV",
+)
+_NO_RESULT_RESULT_TYPES = (
+    "Rule",
+    "vs.",
+    "WIN",
+    "For.",
+    "Inj.",
+    "Def.",
+    "Disq.",
+)
+_ALL_RESULT_TYPES = _MATCH_RESULT_TYPES + _NO_RESULT_RESULT_TYPES
 _WEIGHTS_HEADERS1 = (
     "First Name",
     "Last Name",
@@ -91,6 +111,16 @@ _WEIGHTS_HEADERS6 = (
     "Actual Weight",
     "Grade",
 )
+_MISSING_TEAM = {
+    "Anastasia  Aschbrenner": "Anastasia Aschbrenner",
+    "Ariana Aschbrenner": "Ariana Aschbrenner",
+    "Blaise Womas  PreK": "Blaise Womas",
+    "Colin Burk  1st": "Colin Burk",
+    "Marley Aschbrenner": "Marley Aschbrenner",
+    "Sage Aschbrenner": "Sage Aschbrenner",
+    "Walker Brehm  K": "Walker Brehm",
+    "Waylon Brehm  1st": "Waylon Brehm",
+}
 
 
 class _ForbidExtra(pydantic.BaseModel):
@@ -884,35 +914,111 @@ def _parse_tournament_round(html: str, match_lines: list[_MatchEntry]) -> None:
         previous_type = _ElementType.MATCH
 
 
-def _parse_tournament_rounds(html_results: dict[str, str]) -> list[_MatchEntry]:
+def _split_match_line(match_line: str) -> tuple[str, str, str]:
+    split_parts: tuple[str, str, str] | None = None
+    for result_type in _ALL_RESULT_TYPES:
+        split_text = f" {result_type} "
+        parts = match_line.split(split_text)
+        if len(parts) == 2:
+            if split_parts is not None:
+                raise ValueError(
+                    "Duplicate matches for line", split_text, split_parts, match_line
+                )
+
+            before, after = parts
+            split_parts = result_type, before, after
+        elif len(parts) != 1:
+            raise NotImplementedError(
+                "Unexpected match for split text", split_text, match_line
+            )
+
+    if split_parts is None:
+        raise ValueError("Failed to split line", match_line)
+
+    return split_parts
+
+
+def _result_to_win_type(result_type: str) -> bracket_util.WinType:
+    if result_type == "Dec.":
+        return bracket_util.WinType.DECISION
+
+    if result_type == "SV":
+        return bracket_util.WinType.DECISION
+
+    if result_type == "TB":
+        return bracket_util.WinType.DECISION
+
+    if result_type == "Ult. Tie Br.":
+        return bracket_util.WinType.DECISION
+
+    if result_type == "Maj.":
+        return bracket_util.WinType.MAJOR_DECISION
+
+    if result_type == "T.F.":
+        return bracket_util.WinType.TECH_FALL
+
+    if result_type == "F.":
+        return bracket_util.WinType.FALL
+
+    if result_type == "F.-SV":
+        return bracket_util.WinType.FALL
+
+    raise NotImplementedError("Unsupported value", result_type)
+
+
+def _normalize_athlete_text(athlete_text: str) -> str:
+    known_name = _MISSING_TEAM.get(athlete_text)
+    if known_name is not None:
+        return f"{known_name}::"
+
+    name, team_with_extra = athlete_text.split("(", 1)
+
+    if ")" in team_with_extra:
+        team, _ = team_with_extra.split(")", 1)
+    else:
+        team = team_with_extra
+
+    name = name.strip()
+    team = team.strip()
+
+    return f"{name}::{team}"
+
+
+def _to_result(match_entry: _MatchEntry) -> bracket_util.Result | None:
+    split_parts = _split_match_line(match_entry.match_line)
+    result_type, before, after = split_parts
+    if result_type in _NO_RESULT_RESULT_TYPES:
+        return None
+
+    winner_text = before
+    loser_text, result = after.rsplit(",", 1)
+
+    win_type = _result_to_win_type(result_type)
+
+    winning_participant = _normalize_athlete_text(winner_text)
+    losing_participant = _normalize_athlete_text(loser_text)
+
+    return bracket_util.Result(
+        weight=match_entry.bracket,
+        round=match_entry.round_,
+        division_str=match_entry.division,
+        division=None,
+        winning_participant=winning_participant,
+        losing_participant=losing_participant,
+        result=result.strip(),
+        win_type=win_type,
+    )
+
+
+def parse_tournament_rounds(html_results: dict[str, str]) -> list[bracket_util.Result]:
     match_lines: list[_MatchEntry] = []
     for page_html in html_results.values():
         _parse_tournament_round(page_html, match_lines)
 
-    # BEGIN: TMP
+    mapped_results: list[bracket_util.Result] = []
     for match_entry in match_lines:
-        match_line = match_entry.match_line
-        all_count = (
-            match_line.count(" Dec. ")
-            + match_line.count(" SV ")
-            + match_line.count(" TB ")
-            + match_line.count(" Ult. Tie Br. ")
-            + match_line.count(" Maj. ")
-            + match_line.count(" T.F. ")
-            + match_line.count(" F. ")
-            + match_line.count(" F.-SV ")
-            #######
-            + match_line.count(" Rule ")
-            + match_line.count(" vs. ")
-            + match_line.count(" WIN ")
-            + match_line.count(" For. ")
-            + match_line.count(" Inj. ")
-            + match_line.count(" Def. ")
-            + match_line.count(" Disq. ")
-        )
-        if all_count != 1:
-            raise NotImplementedError(match_line)
+        mapped_result = _to_result(match_entry)
+        if mapped_result is not None:
+            mapped_results.append(mapped_result)
 
-    #   END: TMP
-
-    return match_lines
+    return mapped_results

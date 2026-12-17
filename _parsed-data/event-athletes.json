@@ -89934,14 +89934,24 @@
       "event_athlete_name": "Adilynn Parino",
       "event_team_name": "Sparta Jr Bulldogs Wrestling",
       "club_name": "Sparta Junior Bulldogs Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2305767901",
+        "name": "Adilyn Parino",
+        "ikwf_age": 14,
+        "club_name": "Sparta Junior Bulldogs Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Katie Perl::Edwardsville WC": {
       "event_athlete_name": "Katie Perl",
       "event_team_name": "Edwardsville WC",
       "club_name": "Edwardsville Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2301399201",
+        "name": "Katherine Perl",
+        "ikwf_age": 13,
+        "club_name": "Edwardsville Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Jack Perry::Edwardsville WC": {
@@ -95984,14 +95994,14 @@
       "event_team_name": "Purler Athletic center",
       "club_name": "Purler Athletic Center WC",
       "athlete": null,
-      "unmatched_reason": null
+      "unmatched_reason": "[ATHLETE]: Out of State - Missouri"
     },
     "Weston Koester::Purler Athletic center": {
       "event_athlete_name": "Weston Koester",
       "event_team_name": "Purler Athletic center",
       "club_name": "Purler Athletic Center WC",
       "athlete": null,
-      "unmatched_reason": null
+      "unmatched_reason": "[ATHLETE]: Out of State - Missouri"
     },
     "Cam Korte::Team Piasa Wrestling": {
       "event_athlete_name": "Cam Korte",

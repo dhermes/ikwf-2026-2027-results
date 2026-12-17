@@ -6,12 +6,17 @@ _OUT_OF_STATE = {
     "Alber Athletics Wrestling Club": {
         "ellie treuthardt": "Wisconsin",
     },
+    "Purler Athletic Center WC": {
+        "waylon koester": "Missouri",
+        "weston koester": "Missouri",
+    },
 }
 _CUSTOM_MATCHES = {
     "aaron deavila": "aaron de avila",
     "abdal mahmoud": "abood mahmoud",
     "adam christensen": "aj christensen",
     "addie lam": "adaline lam",
+    "adilyn parino": "adilynn parino",
     "adolfo paniagua": "adolfo alfredo paniagua hernandez",
     "ahniya harris": "ah niya harris",
     "aiston mollett": "aistona mollett",
@@ -278,6 +283,9 @@ def _expand_part(part: str) -> str:
 
     if part == "josh":
         return "joshua"
+
+    if part in ("katherine", "katharine", "katie"):
+        return "kate"
 
     if part in ("leonardo", "leonello"):
         return "leo"

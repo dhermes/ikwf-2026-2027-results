@@ -31,7 +31,7 @@ def main() -> None:
             usaw_number = mapped_athlete.athlete.usaw_number
             current_athlete = athlete_map.get(usaw_number)
             if current_athlete is None:
-                print(f"Mapped athlete is no longer on a roster: {usaw_number}")
+                mapped_athlete.athlete.club_name = "[ATHLETE]: No longer on a roster"
                 continue
 
             mapped_athlete.athlete = current_athlete

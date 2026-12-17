@@ -1,4 +1,5 @@
 import datetime
+import enum
 import json
 import os
 import pathlib
@@ -20,6 +21,8 @@ _WAIT_TIME = 3
 _LONG_CONTENT_WAIT_TIME = 15
 _ENV_USERNAME = "USA_BRACKETING_USERNAME"
 _ENV_PASSWORD = "USA_BRACKETING_PASSWORD"
+_P_STYLE_DIVISION = "margin-top: 10px; font-weight: bold;"
+_P_STYLE_ROUND_OR_BRACKET = "margin-top: 5px; font-weight: bold;"
 _ALLOWED_TEAM_EXTRA = {
     "IL": "Illinois",
     "IL - Male": "Illinois",
@@ -344,7 +347,7 @@ def _weights_click_next_page(driver: webdriver.Chrome, page_number: int) -> bool
     return next_page_exists
 
 
-def fetch_athlete_weights(event: Event, login_info: LoginInfo) -> dict[str, str]:
+def _fetch_athlete_weights(event: Event, login_info: LoginInfo) -> dict[str, str]:
     driver = _open_event(event, login_info)
     _navigate_to_wrestlers(driver)
     _show_100_per_page(driver)
@@ -397,7 +400,7 @@ def save_all_participants(event: Event, login_info: LoginInfo) -> None:
         return
 
     print(f"Fetching ./{filename_relative} ...")
-    captured_html = fetch_athlete_weights(event, login_info)
+    captured_html = _fetch_athlete_weights(event, login_info)
     as_json = json.dumps(captured_html, indent=2, sort_keys=True)
 
     with open(filename, "w") as file_obj:
@@ -555,7 +558,7 @@ def _capture_round_html(
     return round_html
 
 
-def fetch_tournament_rounds(event: Event, login_info: LoginInfo) -> dict[str, str]:
+def _fetch_tournament_rounds(event: Event, login_info: LoginInfo) -> dict[str, str]:
     driver = _open_event(event, login_info)
     _click_results(driver)
     _choose_ap_bouts(driver)
@@ -587,12 +590,21 @@ def save_result_html(event: Event, login_info: LoginInfo) -> None:
         return
 
     print(f"Fetching ./{filename_relative} ...")
-    captured_html = fetch_tournament_rounds(event, login_info)
+    captured_html = _fetch_tournament_rounds(event, login_info)
     as_json = json.dumps(captured_html, indent=2, sort_keys=True)
 
     with open(filename, "w") as file_obj:
         file_obj.write(as_json)
     print(f"Saved ./{filename_relative}")
+
+
+def load_result_html(event_id: str) -> dict[str, str]:
+    filename = _HERE / "_raw-data" / "usabracketing" / f"{event_id}.results-html.json"
+    with open(filename, "rb") as file_obj:
+        as_json = file_obj.read()
+
+    validated = _DictStrStr.model_validate_json(as_json)
+    return validated.root
 
 
 def _extract_wrestlers_columns1(
@@ -771,3 +783,136 @@ def load_all_participants(event_id: str) -> list[bracket_util.AthleteWeight]:
 
     validated = _AthleteWeights.model_validate_json(as_json)
     return validated.root
+
+
+class _ElementType(enum.Enum):
+    START = "start"
+    DIVISION = "division"
+    ROUND = "round"
+    BRACKET = "bracket"
+    MATCH = "match"
+
+
+class _MatchEntry(_ForbidExtra):
+    division: str
+    round_: str
+    bracket: str
+    match_line: str
+
+
+def _parse_tournament_round(html: str, match_lines: list[_MatchEntry]) -> None:
+    """Parse a round from a tournament on USA Bracketing.
+
+    These will be of the form:
+
+        <div style="font-size: 12pt">
+          <p style="margin-top: 10px; font-weight: bold">Tots</p>
+          <p style="margin-top: 5px; font-weight: bold">Round 1</p>
+          <p style="margin-top: 10px; font-weight: bold">Bantam</p>
+          <p style="margin-top: 5px; font-weight: bold">Round 1</p>
+          <p style="margin-top: 5px; font-weight: bold">52B</p>
+          <p>{MATCH1 ...}</p>
+          <p>{MATCH2 ...}</p>
+          ...
+        </div>
+
+    I.e. the element is **ALWAYS** a <p> and the previous element + inline CSS
+    `style` is the only thing we can use to determine what type of element it
+    is.
+    """
+    soup = bs4.BeautifulSoup(html, features="html.parser")
+    all_p = soup.find_all("p")
+
+    division: str | None = None
+    round_: str | None = None
+    bracket: str | None = None
+    previous_type = _ElementType.START
+    # NOTE: This implements a small state machine between
+    for entry_p in all_p:
+        style = entry_p.get("style")
+        entry_text = entry_p.text.strip()
+
+        if style == _P_STYLE_DIVISION:
+            if previous_type not in (
+                _ElementType.START,
+                _ElementType.MATCH,
+                _ElementType.ROUND,
+            ):
+                raise RuntimeError("Unexpected style for division", entry_p)
+            division = entry_text
+            previous_type = _ElementType.DIVISION
+            continue
+
+        if style == _P_STYLE_ROUND_OR_BRACKET:
+            if previous_type == _ElementType.DIVISION:
+                round_ = entry_text
+                previous_type = _ElementType.ROUND
+                continue
+
+            if previous_type in (_ElementType.ROUND, _ElementType.MATCH):
+                bracket = entry_text
+                previous_type = _ElementType.BRACKET
+                continue
+
+            raise RuntimeError("Unexpected style for entry", entry_p, previous_type)
+
+        if style is not None:
+            raise NotImplementedError("Unexpected style in state machine", style)
+
+        if previous_type not in (_ElementType.MATCH, _ElementType.BRACKET):
+            raise RuntimeError("Unexpected element", entry_p, previous_type)
+
+        if division is None or round_ is None or bracket is None:
+            raise RuntimeError(
+                "Unexpected match location in state machine",
+                entry_p,
+                previous_type,
+                division,
+                round_,
+                bracket,
+            )
+
+        match_lines.append(
+            _MatchEntry(
+                division=division,
+                round_=round_,
+                bracket=bracket,
+                match_line=entry_text,
+            )
+        )
+
+        previous_type = _ElementType.MATCH
+
+
+def _parse_tournament_rounds(html_results: dict[str, str]) -> list[_MatchEntry]:
+    match_lines: list[_MatchEntry] = []
+    for page_html in html_results.values():
+        _parse_tournament_round(page_html, match_lines)
+
+    # BEGIN: TMP
+    for match_entry in match_lines:
+        match_line = match_entry.match_line
+        all_count = (
+            match_line.count(" Dec. ")
+            + match_line.count(" SV ")
+            + match_line.count(" TB ")
+            + match_line.count(" Ult. Tie Br. ")
+            + match_line.count(" Maj. ")
+            + match_line.count(" T.F. ")
+            + match_line.count(" F. ")
+            + match_line.count(" F.-SV ")
+            #######
+            + match_line.count(" Rule ")
+            + match_line.count(" vs. ")
+            + match_line.count(" WIN ")
+            + match_line.count(" For. ")
+            + match_line.count(" Inj. ")
+            + match_line.count(" Def. ")
+            + match_line.count(" Disq. ")
+        )
+        if all_count != 1:
+            raise NotImplementedError(match_line)
+
+    #   END: TMP
+
+    return match_lines

@@ -992,7 +992,7 @@ def _normalize_division_part(part: str) -> str:
     return part
 
 
-def _normalize_division(division_str: str) -> bracket_util.Division | None:
+def _normalize_division(division_str: str) -> bracket_util.Division:
     normalized = division_str.lower()
 
     normalized = normalized.replace("1/1/2020 & after", "tot")
@@ -1049,7 +1049,7 @@ def _normalize_division(division_str: str) -> bracket_util.Division | None:
         return bracket_util.Division.GIRLS_SENIOR
 
     if normalized in ("1 girls group", "2 girls group"):
-        return None
+        return bracket_util.Division.GIRLS_OPEN
 
     raise NotImplementedError("Unknown division", normalized, division_str)
 

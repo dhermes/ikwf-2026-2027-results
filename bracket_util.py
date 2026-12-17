@@ -41,6 +41,7 @@ class Division(enum.Enum):
     GIRLS_INTERMEDIATE = "girls_intermediate"
     GIRLS_NOVICE = "girls_novice"
     GIRLS_SENIOR = "girls_senior"
+    GIRLS_OPEN = "girls_open"
 
 
 class WinType(enum.Enum):
@@ -54,7 +55,7 @@ class Result(_ForbidExtra):
     weight: str
     round: str
     division_str: str
-    division: Division | None
+    division: Division
     winning_participant: str
     losing_participant: str
     result: str

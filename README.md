@@ -13,6 +13,16 @@ uv run python -m entrypoints.transform_matches
 uv run python -m entrypoints.update_matched_athletes
 uv run python -m entrypoints.match_athlete_any_club
 uv run python -m entrypoints.join_matches
+
+# Remaining tasks needed
+# - Look up MFFL (`MEDICAL_FORFEIT2`)
+# - Validate gender against `division`
+# - Validate `ikwf_age` against `division`
+# - Store a mapping from USAW number to weigh-ins + a projected weight +
+#   all possible weight classes
+# - Store a mapping from USAW number to WIN-LOSS record
+# - Store a mapping from USAW number to SOS (strength of schedule); TBD how
+# - Try to deal with `GIRLS_OPEN` (define the classes)
 ```
 
 Supporting data:

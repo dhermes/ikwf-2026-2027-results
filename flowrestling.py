@@ -475,7 +475,7 @@ class WinType(enum.Enum):
     DEFAULT = "DEF"
     DISQUALIFICATION = "DQ"
     BYE = "BYE"
-    MEDICAL_FORFEIT2 = "MFFL"  # TODO: Look this up
+    MEDICAL_FORFEIT2 = "MFFL"
     NO_CONTEST = "NC"
 
     @classmethod

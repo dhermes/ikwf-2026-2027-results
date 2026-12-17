@@ -688,7 +688,12 @@ def _parse_weight_value(weight_str: str, info: str) -> decimal.Decimal | None:
     except ValueError as exc:
         raise ValueError("Invalid weight", weight_str, info) from exc
 
-    return as_decimal  # TODO, check more stuff
+    if str(as_decimal) != weight_str:
+        raise NotImplementedError(
+            "Unexpected decimal conversion", as_decimal, weight_str
+        )
+
+    return as_decimal
 
 
 def _parse_team_full(team_full: str) -> tuple[str, str | None]:

@@ -145,12 +145,17 @@ def load_mapped_athletes() -> dict[str, dict[str, MappedAthlete]]:
     return validated.root
 
 
+def _sort_by_keys[T](value: dict[str, T]) -> dict[str, T]:
+    sorted_keys = sorted(value.keys())
+    return {key: value[key] for key in sorted_keys}
+
+
 def save_mapped_athletes(mapped_athletes: dict[str, dict[str, MappedAthlete]]) -> None:
     validated = _MappedAthletes(root=mapped_athletes)
     as_python = validated.model_dump(mode="json")
 
     sorted_keys = sorted(as_python.keys())
-    to_store = {key: as_python[key] for key in sorted_keys}
+    to_store = {key: _sort_by_keys(as_python[key]) for key in sorted_keys}
 
     filename = _HERE / "_parsed-data" / "event-athletes.json"
     with open(filename, "w") as file_obj:

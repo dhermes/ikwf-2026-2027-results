@@ -119,6 +119,15 @@ def save_club_ids(club_ids: list[int]) -> None:
 class ClubAthlete(Athlete):
     club_name: str
 
+    @classmethod
+    def from_athlete(cls, club_name: str, athlete: Athlete) -> ClubAthlete:
+        return ClubAthlete(
+            usaw_number=athlete.usaw_number,
+            name=athlete.name,
+            ikwf_age=athlete.ikwf_age,
+            club_name=club_name,
+        )
+
 
 class MappedAthlete(_ForbidExtra):
     event_athlete_name: str

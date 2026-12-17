@@ -10,17 +10,15 @@ def _get_athlete_map() -> dict[str, club_util.ClubAthlete]:
             if usaw_number in athlete_map:
                 raise KeyError("Duplicate key", usaw_number)
 
-            athlete_map[usaw_number] = club_util.ClubAthlete(
-                usaw_number=athlete.usaw_number,
-                name=athlete.name,
-                ikwf_age=athlete.ikwf_age,
-                club_name=club_info.club_name,
+            athlete_map[usaw_number] = club_util.ClubAthlete.from_athlete(
+                club_info.club_name, athlete
             )
 
     return athlete_map
 
 
 def main() -> None:
+    """Update name/team/IKWF age based on USAW match"""
     athlete_map = _get_athlete_map()
 
     mapped_athletes = club_util.load_mapped_athletes()

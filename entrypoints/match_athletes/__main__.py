@@ -443,12 +443,7 @@ def _map_from_matched_team(
         club_athlete = None
     elif len(matched) == 1:
         athlete = matched[0]
-        club_athlete = club_util.ClubAthlete(
-            usaw_number=athlete.usaw_number,
-            name=athlete.name,
-            ikwf_age=athlete.ikwf_age,
-            club_name=club_info.club_name,
-        )
+        club_athlete = club_util.ClubAthlete.from_athlete(club_info.club_name, athlete)
     else:
         raise ValueError(
             "Multiple athletes match the same name",

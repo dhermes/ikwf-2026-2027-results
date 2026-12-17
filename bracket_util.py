@@ -30,6 +30,19 @@ def get_participant_key(*, full_name: str, team_name: str) -> str:
     return f"{full_name}::{team_name}"
 
 
+class Division(enum.Enum):
+    TOT = "tot"
+    BANTAM = "bantam"
+    INTERMEDIATE = "intermediate"
+    NOVICE = "novice"
+    SENIOR = "senior"
+    GIRLS_TOT = "girls_tot"
+    GIRLS_BANTAM = "girls_bantam"
+    GIRLS_INTERMEDIATE = "girls_intermediate"
+    GIRLS_NOVICE = "girls_novice"
+    GIRLS_SENIOR = "girls_senior"
+
+
 class WinType(enum.Enum):
     DECISION = "decision"
     MAJOR_DECISION = "major_decision"
@@ -40,7 +53,8 @@ class WinType(enum.Enum):
 class Result(_ForbidExtra):
     weight: str
     round: str
-    division: str
+    division_str: str
+    division: Division | None
     winning_participant: str
     losing_participant: str
     result: str

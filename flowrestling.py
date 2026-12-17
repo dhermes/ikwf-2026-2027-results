@@ -614,7 +614,8 @@ def map_csv_result(
     return bracket_util.Result(
         weight=csv_result.weight,
         round=csv_result.round,
-        division=division,
+        division_str=division,
+        division=None,
         winning_participant=winning_participant,
         losing_participant=losing_participant,
         result=csv_result.result,

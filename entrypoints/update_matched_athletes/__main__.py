@@ -3,14 +3,14 @@ import club_util
 
 def _get_athlete_map() -> dict[str, club_util.ClubAthlete]:
     rosters = club_util.load_rosters()
-    athlete_map: dict[str, str] = {}
+    athlete_map: dict[str, club_util.ClubAthlete] = {}
     for club_info in rosters:
         for athlete in club_info.athletes:
-            usaw_number = athlete.usaw_number
-            if usaw_number in athlete_map:
-                raise KeyError("Duplicate key", usaw_number)
+            key = athlete.usaw_number
+            if key in athlete_map:
+                raise KeyError("Duplicate key", key)
 
-            athlete_map[usaw_number] = club_util.ClubAthlete.from_athlete(
+            athlete_map[key] = club_util.ClubAthlete.from_athlete(
                 club_info.club_name, athlete
             )
 
@@ -28,8 +28,8 @@ def main() -> None:
             if mapped_athlete.athlete is None:
                 continue
 
-            usaw_number = mapped_athlete.athlete.usaw_number
-            current_athlete = athlete_map.get(usaw_number)
+            key = mapped_athlete.athlete.usaw_number
+            current_athlete = athlete_map.get(key)
             if current_athlete is None:
                 mapped_athlete.athlete.club_name = "[ATHLETE]: No longer on a roster"
                 continue

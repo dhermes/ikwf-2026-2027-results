@@ -1,3 +1,4 @@
+import bracket_util
 import club_util
 import flowrestling
 import usabracketing
@@ -170,10 +171,6 @@ _CUSTOM_MATCHES = {
     "yesiela robles": "yiesela robles",
     "zep pfanz": "zeppelin pfanz",
 }
-
-
-def _get_participant_key(full_name: str, team_name: str) -> str:
-    return f"{full_name}::{team_name}"
 
 
 def _normalize_name(athlete_name: str) -> str:
@@ -481,7 +478,7 @@ def _handle_flowrestling_event(
     for participant in all_participants:
         full_name = participant.full_name()
         team_name = participant.team_name or ""
-        participant_key = _get_participant_key(full_name, team_name)
+        participant_key = participant.key()
         existing = event_mapped_athletes.get(participant_key)
         if existing is not None and not existing.match_needed():
             continue
@@ -551,7 +548,9 @@ def _handle_usabracketing_event(
     for athlete_weight in all_participants:
         full_name = athlete_weight.name
         team_name = athlete_weight.team
-        participant_key = _get_participant_key(full_name, team_name)
+        participant_key = bracket_util.get_participant_key(
+            full_name=full_name, team_name=team_name
+        )
         existing = event_mapped_athletes.get(participant_key)
         if existing is not None and not existing.match_needed():
             continue

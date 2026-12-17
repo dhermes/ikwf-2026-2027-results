@@ -1,13 +1,18 @@
+import csv
 import datetime
+import enum
 import json
 import pathlib
 import random
 import time
 import urllib.parse
+from typing import Any
 
 import bs4
 import pydantic
 import requests
+
+import bracket_util
 
 _HERE = pathlib.Path(__file__).resolve().parent
 _CONTENT_TYPE_HTML = "text/html; charset=utf-8"
@@ -15,6 +20,8 @@ _CONTENT_TYPE_PLAINTEXT = "text/plain;charset=UTF-8"
 _CONTENT_TYPE_XCOMPONENT = "text/x-component"
 _NEXT_ACTION_PARTICIPANTS = "7f1b3bd8487a1843da034e8403c882f6d074e0e002"
 _NEXT_ACTION_RESULTS_CSV = "7ffd8ccdf0f5ba3a07cd1f92dfb58144db0b80351c"
+_FORFEIT_KEY = "Forfeit::"
+_EMPTY_LOSER_KEY = "::"
 
 
 class _ForbidExtra(pydantic.BaseModel):
@@ -186,6 +193,36 @@ class Participant(_ForbidExtra):
         name = " ".join(name_parts)
         return name.strip()
 
+    def key(self) -> str:
+        full_name = self.full_name()
+        team_name = self.team_name or ""
+        return bracket_util.get_participant_key(
+            full_name=full_name, team_name=team_name
+        )
+
+
+def make_participant_map(
+    participants: list[Participant],
+) -> dict[str, list[Participant]]:
+    participant_map: dict[str, list[Participant]] = {}
+    for participant in participants:
+        key = participant.key()
+        if key == _FORFEIT_KEY:
+            continue
+
+        participant_map.setdefault(key, [])
+        # NOTE: This allows for cross-bracketing
+        participant_map[key].append(participant)
+
+    for match_list in participant_map.values():
+        person_ids = set(participant.person_id for participant in match_list)
+        if len(person_ids) != 1:
+            raise NotImplementedError(
+                "Expected exactly one person ID for cross-bracketing"
+            )
+
+    return participant_map
+
 
 class _AppliedFilter(_ForbidExtra):
     pass
@@ -260,7 +297,9 @@ def _get_participants_page(
     return participants_page.items, participants_page.total
 
 
-def get_all_participants(session: requests.Session, event_id: str) -> list[Participant]:
+def _get_all_participants(
+    session: requests.Session, event_id: str
+) -> list[Participant]:
     offset = 0
     all_participants: list[Participant] = []
     total_participants = None
@@ -312,7 +351,7 @@ def save_all_participants(session: requests.Session, event: Event) -> None:
         raise ValueError("Mismatched event name", event_name, event.event_id)
 
     print(f"Fetching ./{filename_relative} ...")
-    all_participants = get_all_participants(session, event.event_id)
+    all_participants = _get_all_participants(session, event.event_id)
     to_serialize = _Participants(root=all_participants)
     as_json = to_serialize.model_dump_json(indent=2)
 
@@ -330,7 +369,7 @@ def load_all_participants(event_id: str) -> list[Participant]:
     return validated.root
 
 
-def get_results_csv(session: requests.Session, event_id: str) -> bytes:
+def _get_results_csv(session: requests.Session, event_id: str) -> bytes:
     quoted_event_id = urllib.parse.quote(event_id)
     url = f"https://www.flowrestling.org/events/{quoted_event_id}/results"
     headers = {
@@ -398,7 +437,186 @@ def save_results_csv(session: requests.Session, event_id: str) -> None:
         return
 
     print(f"Fetching ./{filename_relative} ...")
-    csv_results = get_results_csv(session, event_id)
+    csv_results = _get_results_csv(session, event_id)
     with open(filename, "wb") as file_obj:
         file_obj.write(csv_results)
     print(f"Saved ./{filename_relative}")
+
+
+def _clean_result_value(value: Any) -> str:
+    if not isinstance(value, str):
+        raise TypeError("Expected string", value)
+
+    if value[:2] != '="' or value[-1:] != '"':
+        raise ValueError("Missing quoting", value)
+
+    cleaned = value[2:-1]
+    if '"' in cleaned:
+        raise NotImplementedError("Unexpected character", value)
+
+    return cleaned
+
+
+def _clean_result_row(row: dict) -> dict[str, str]:
+    return {
+        _clean_result_value(key): _clean_result_value(value)
+        for key, value in row.items()
+    }
+
+
+class WinType(enum.Enum):
+    DECISION = "DEC"
+    MAJOR_DECISION = "MD"
+    TECH_FALL = "TF"
+    FALL = "F"
+    FORFEIT = "FOR"
+    MEDICAL_FORFEIT = "M FOR"
+    DEFAULT = "DEF"
+    DISQUALIFICATION = "DQ"
+    BYE = "BYE"
+    MEDICAL_FORFEIT2 = "MFFL"  # TODO: Look this up
+    NO_CONTEST = "NC"
+
+    @classmethod
+    def ignored_types(cls) -> frozenset[WinType]:
+        return frozenset(
+            [
+                cls.FORFEIT,
+                cls.MEDICAL_FORFEIT,
+                cls.DEFAULT,
+                cls.DISQUALIFICATION,
+                cls.BYE,
+                cls.MEDICAL_FORFEIT2,
+                cls.NO_CONTEST,
+            ]
+        )
+
+    def normalize(self) -> bracket_util.WinType:
+        if self == WinType.DECISION:
+            return bracket_util.WinType.DECISION
+
+        if self == WinType.MAJOR_DECISION:
+            return bracket_util.WinType.MAJOR_DECISION
+
+        if self == WinType.TECH_FALL:
+            return bracket_util.WinType.TECH_FALL
+
+        if self == WinType.FALL:
+            return bracket_util.WinType.FALL
+
+        raise NotImplementedError("Unsupported win type", self)
+
+
+_IGNORED_WIN_TYPES = WinType.ignored_types()
+
+
+class CSVResult(_ForbidExtra):
+    date: str = pydantic.Field(alias="Date")
+    weight: str = pydantic.Field(alias="Weight")
+    round: str = pydantic.Field(alias="Round")
+    winning_wrestler: str = pydantic.Field(alias="Winning Wrestler")
+    winning_team: str = pydantic.Field(alias="Winning Team")
+    result: str = pydantic.Field(alias="Result")
+    win_type: WinType = pydantic.Field(alias="Win Type")
+    losing_wrestler: str = pydantic.Field(alias="Losing Wrestler")
+    losing_team: str = pydantic.Field(alias="Losing Team")
+    city: str = pydantic.Field(alias="City")
+    state: str = pydantic.Field(alias="State")
+    event: str = pydantic.Field(alias="Event")
+
+
+def load_results_csv(event_id: str) -> list[CSVResult]:
+    filename = _HERE / "_raw-data" / "flowrestling" / f"{event_id}.csv"
+    with open(filename) as file_obj:
+        reader = csv.DictReader(file_obj)
+        rows = list(reader)
+
+    result_rows: list[CSVResult] = []
+    for row in rows:
+        cleaned_row = _clean_result_row(row)
+        result_row = CSVResult.model_validate(cleaned_row)
+        result_rows.append(result_row)
+
+    return result_rows
+
+
+def _get_division_from_csv(
+    csv_result: CSVResult,
+    participant_map: dict[str, list[Participant]],
+) -> tuple[str, str, str] | None:
+    if csv_result.win_type in _IGNORED_WIN_TYPES:
+        return None
+
+    winner_key = bracket_util.get_participant_key(
+        full_name=csv_result.winning_wrestler.strip(),
+        team_name=csv_result.winning_team.strip(),
+    )
+    loser_key = bracket_util.get_participant_key(
+        full_name=csv_result.losing_wrestler.strip(),
+        team_name=csv_result.losing_team.strip(),
+    )
+
+    if loser_key == _EMPTY_LOSER_KEY:
+        return None
+
+    winner = participant_map.get(winner_key)
+    loser = participant_map.get(loser_key)
+
+    if winner is None:
+        raise KeyError("Missing winner", winner_key)
+    if loser is None:
+        raise KeyError("Missing loser", loser_key)
+
+    winner_divisions = [participant.division for participant in winner]
+    loser_divisions = [participant.division for participant in loser]
+
+    if len(winner_divisions) == 1:
+        (winner_division,) = winner_divisions
+        if len(loser_divisions) == 1:
+            (loser_division,) = loser_divisions
+            if winner_division == loser_division:
+                return winner_key, loser_key, winner_division
+
+            raise ValueError(
+                "Winner and loser division mismatch", winner_division, loser_division
+            )
+        else:
+            if winner_division in loser_divisions:
+                return winner_key, loser_key, winner_division
+
+            raise ValueError(
+                "Winner and loser division mismatch", winner_division, loser_divisions
+            )
+    else:
+        if len(loser_divisions) == 1:
+            (loser_division,) = loser_divisions
+            if loser_division in winner_divisions:
+                return winner_key, loser_key, loser_division
+
+            raise ValueError(
+                "Winner and loser division mismatch", winner_divisions, loser_division
+            )
+        else:
+            raise NotImplementedError(
+                "Have not yet handled multiple wrestlers cross-bracketed"
+            )
+
+
+def map_csv_result(
+    csv_result: CSVResult,
+    participant_map: dict[str, list[Participant]],
+) -> bracket_util.Result | None:
+    division_tuple = _get_division_from_csv(csv_result, participant_map)
+    if division_tuple is None:
+        return division_tuple
+
+    winning_participant, losing_participant, division = division_tuple
+    return bracket_util.Result(
+        weight=csv_result.weight,
+        round=csv_result.round,
+        division=division,
+        winning_participant=winning_participant,
+        losing_participant=losing_participant,
+        result=csv_result.result,
+        win_type=csv_result.win_type.normalize(),
+    )

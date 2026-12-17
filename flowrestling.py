@@ -1,5 +1,6 @@
 import csv
 import datetime
+import decimal
 import enum
 import json
 import pathlib
@@ -175,7 +176,7 @@ class Participant(_ForbidExtra):
     current_placement_status: str | None = pydantic.Field(
         alias="currentPlacementStatus"
     )
-    actual_weight: float | None = pydantic.Field(alias="actualWeight")
+    actual_weight: decimal.Decimal | None = pydantic.Field(alias="actualWeight")
     arena_wrestler_id: str = pydantic.Field(alias="arenaWrestlerId")
     sub_event_name: str | None = pydantic.Field(alias="subEventName")
     arena_division_ids: list[str] = pydantic.Field(alias="arenaDivisionIds")

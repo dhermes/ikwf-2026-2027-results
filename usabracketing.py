@@ -1,4 +1,5 @@
 import datetime
+import decimal
 import enum
 import json
 import os
@@ -676,16 +677,18 @@ def _extract_wrestlers_columns6(
     return first_name, last_name, team, group, weight_str
 
 
-def _parse_weight_value(weight_str: str, info: str) -> float | None:
+def _parse_weight_value(weight_str: str, info: str) -> decimal.Decimal | None:
     if weight_str == "":
         return None
     if weight_str == "Log":
         return None
 
     try:
-        return float(weight_str)
+        as_decimal = decimal.Decimal(weight_str)
     except ValueError as exc:
         raise ValueError("Invalid weight", weight_str, info) from exc
+
+    return as_decimal  # TODO, check more stuff
 
 
 def _parse_team_full(team_full: str) -> tuple[str, str | None]:

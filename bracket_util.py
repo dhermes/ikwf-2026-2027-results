@@ -1,4 +1,5 @@
 import datetime
+import decimal
 import enum
 import pathlib
 
@@ -23,7 +24,7 @@ class AthleteWeight(_ForbidExtra):
     group: str
     team: str
     team_state: str | None
-    weight: float | None
+    weight: decimal.Decimal | None
 
     def to_key(self) -> AthleteWeightKey:
         return self.name, self.group, self.team

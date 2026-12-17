@@ -1,3 +1,5 @@
+import decimal
+
 import bracket_util
 import club_util
 import flowrestling
@@ -420,6 +422,8 @@ def _map_from_matched_team(
     event_athlete_name: str,
     event_team_name: str,
     club_info: club_util.ClubInfo,
+    *,
+    weight: decimal.Decimal | None = None,
 ) -> club_util.MappedAthlete:
     club_out_of_state = _OUT_OF_STATE.get(club_info.club_name, {})
     normalized = _normalize_name(event_athlete_name)
@@ -429,6 +433,7 @@ def _map_from_matched_team(
             event_athlete_name=event_athlete_name,
             event_team_name=event_team_name,
             club_name=club_info.club_name,
+            weight=weight,
             athlete=None,
             unmatched_reason=f"[ATHLETE]: Out of State - {wrong_state}",
         )
@@ -456,6 +461,7 @@ def _map_from_matched_team(
         event_athlete_name=event_athlete_name,
         event_team_name=event_team_name,
         club_name=club_info.club_name,
+        weight=weight,
         athlete=club_athlete,
         unmatched_reason=None,
     )
@@ -488,6 +494,7 @@ def _handle_flowrestling_event(
                 event_athlete_name=full_name,
                 event_team_name=team_name,
                 club_name=None,
+                weight=None,
                 athlete=None,
                 unmatched_reason="Invalid: Forfeit",
             )
@@ -500,12 +507,15 @@ def _handle_flowrestling_event(
 
         if mapped_team.club_name is not None:
             club_info = roster_map[mapped_team.club_name]
-            mapped_athlete = _map_from_matched_team(full_name, team_name, club_info)
+            mapped_athlete = _map_from_matched_team(
+                full_name, team_name, club_info, weight=participant.actual_weight
+            )
         elif mapped_team.unmatched_reason is not None:
             mapped_athlete = club_util.MappedAthlete(
                 event_athlete_name=full_name,
                 event_team_name=team_name,
                 club_name=None,
+                weight=participant.actual_weight,
                 athlete=None,
                 unmatched_reason=f"[TEAM]: {mapped_team.unmatched_reason}",
             )
@@ -514,6 +524,7 @@ def _handle_flowrestling_event(
                 event_athlete_name=full_name,
                 event_team_name=team_name,
                 club_name=None,
+                weight=participant.actual_weight,
                 athlete=None,
                 unmatched_reason=None,
             )
@@ -560,6 +571,7 @@ def _handle_usabracketing_event(
                 event_athlete_name=full_name,
                 event_team_name=team_name,
                 club_name=None,
+                weight=athlete_weight.weight,
                 athlete=None,
                 unmatched_reason=None,
             )
@@ -572,12 +584,15 @@ def _handle_usabracketing_event(
 
         if mapped_team.club_name is not None:
             club_info = roster_map[mapped_team.club_name]
-            mapped_athlete = _map_from_matched_team(full_name, team_name, club_info)
+            mapped_athlete = _map_from_matched_team(
+                full_name, team_name, club_info, weight=athlete_weight.weight
+            )
         elif mapped_team.unmatched_reason is not None:
             mapped_athlete = club_util.MappedAthlete(
                 event_athlete_name=full_name,
                 event_team_name=team_name,
                 club_name=None,
+                weight=athlete_weight.weight,
                 athlete=None,
                 unmatched_reason=f"[TEAM]: {mapped_team.unmatched_reason}",
             )
@@ -586,6 +601,7 @@ def _handle_usabracketing_event(
                 event_athlete_name=full_name,
                 event_team_name=team_name,
                 club_name=None,
+                weight=athlete_weight.weight,
                 athlete=None,
                 unmatched_reason=None,
             )

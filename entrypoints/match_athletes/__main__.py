@@ -40,8 +40,10 @@ _CUSTOM_MATCHES = {
     "carlos jr lopez": "carlos lopez jr",
     "castiel trumpy": "cas trumpy",
     "charlie buche": "charles buche iii",
+    "chase amorn vichet": "chase amorn",
     "chip foertsch": "christopher foertsch",
     "christopher dublinski": "christopher duke dublinski",
+    "christpher dejesus": "christopher de jesus",
     "cj hooker": "christian hooker",
     "colt bebout": "coltcolt bebout",
     "cooper alger": "cooper alger scott",
@@ -50,6 +52,7 @@ _CUSTOM_MATCHES = {
     "darius jr thomas": "darius thomas",
     "darren washington jr": "darren dj washington",
     "darvin lu": "guanda darvin lu",
+    "dexter zbinden": "dexter zbiden",
     "domenico damato gonzalez": "domenico damato",
     "dominic di cristina": "dominic dicristina",
     "dylan cuautle": "dylan cauatle",
@@ -58,6 +61,7 @@ _CUSTOM_MATCHES = {
     "emmett corwim": "emmett corwin",
     "ephraim mcwilliams": "epharaim mcwilliams",
     "ernest pescatore": "ernest ernie pescatore",
+    "evan valdes": "evan valdez",
     "evan vanovermeiren": "evan van overmeiren",
     "everardo cortez": "everado cortez",
     "everett james saks": "everett saks",
@@ -66,10 +70,12 @@ _CUSTOM_MATCHES = {
     "gaetano gy weaver": "gy weaver",
     "garrett smith": "garret smith",
     "gio hernandez": "giovanni hernandez",
+    "giovanni chuqui": "johnny chuqui",
     "hilal saleem": "hilal nafisa saleem",
     "iacovos christou": "jack christou",
     "ioanna kokkinos": "ioanna jojo kokkinos",
     "isabel rain mendoza": "rain mendoza",
+    "isabelle scoggins": "izzy scroggins",
     "isaiah henderson": "isaish henderson",
     "israel abitua callahan": "israel abitua",
     "issac moore": "isaac moore",
@@ -82,8 +88,10 @@ _CUSTOM_MATCHES = {
     "john everson gruben": "everson gruben",
     "john jp pieper": "john pieper",
     "john leo drabeck": "john drabeck",
+    "jordy degreef": "jordan degreef",
     "joseph mckay": "joseph jj mckay",
     "joseph s h abbed": "joseph abbed",
+    "joseph wright": "joseph a wright",
     "joshua hellmann": "joshua hellman",
     "julianne wilson": "julianne bella wilson",
     "kane harris": "kano harris",
@@ -91,7 +99,9 @@ _CUSTOM_MATCHES = {
     "keaton river burns": "keaton rivers burns",
     "kimberly massaro loza": "kimberly masarro loza",
     "knox heidrich": "knox heidreich",
+    "koen coker cameron": "koen cameron",
     "krew marrello": "krew marello",
+    "larson murchie": "lars murchie",
     "leo drabeck": "john drabeck",
     "leonardo perez pena": "leonardo perez",
     "leonidas leo christou": "leonidas christou",
@@ -100,6 +110,7 @@ _CUSTOM_MATCHES = {
     "liam gallagher": "william gallagher",
     "lilianna perez": "liliana perez",
     "logan santacaterina": "logan santacantarina",
+    "louis beeger": "louis berger",
     "luis corey": "louie corey",
     "luis hernandez": "louis hernandez",
     "luna simpson garcia": "luna enrjie simpson garcia",
@@ -126,11 +137,13 @@ _CUSTOM_MATCHES = {
     "pamela salazar": "pamella salazar",
     "patrick barzso": "patrick barzo",
     "patrick ramelo mendoza": "patrickmelo mendoza",
+    "paul davies": "ryland paul davies",
     "peter willis": "peter pj willis",
     "peyton register geshwilm": "peyton geshwilm",
     "robert chada": "robert chanda",
     "robert mckimson": "robert rj mckimson",
     "rozae benavidez": "rozae benavides",
+    "salvatore portera": "sal portera",
     "samara harris": "samarasamara harris",
     "selin turkmen bontly": "selin turkmen bontley",
     "tate ramsey": "tatum ramsey",
@@ -138,12 +151,15 @@ _CUSTOM_MATCHES = {
     "thomas van tilburg": "thomas vantilburg",
     "timmy j goodwin": "timmy goodwin",
     "timur suyunov": "timur suiunov",
+    "trenton valdes": "trenton valdez",
     "triniti brown": "trinity brown",
     "tristian clair": "triastian clair",
     "tyler jones": "tylertyler jones",
+    "vasili palazzolo": "vasilios palazzolo",
     "veda daughenbaugh": "veda daughenbauh",
     "victor wyttenbach": "victor levi wyttenbach",
     "william will shemberger": "william shemberger",
+    "woodrow cipolla": "woody cipolla",
     "wyatt witvoet": "wyattt witvoet",
     "x chitl fortiz": "xochitl fortiz",
     "yesiela robles": "yiesela robles",
@@ -218,7 +234,10 @@ def _expand_part(part: str) -> str:
     if part in ("doug", "dougie", "douglass"):
         return "douglas"
 
-    if part == ("finnegan", "fin", "finley"):
+    if part in ("elijah",):
+        return "eli"
+
+    if part in ("finnegan", "fin", "finley"):
         return "finn"
 
     if part in ("francis", "franky", "frankie", "francesco"):
@@ -241,6 +260,9 @@ def _expand_part(part: str) -> str:
 
     if part == "jackson":
         return "jack"
+
+    if part == "jacob":
+        return "jake"
 
     if part in ("jim", "jimmy"):
         return "james"
@@ -284,7 +306,7 @@ def _expand_part(part: str) -> str:
     if part in ("nate", "nathen"):
         return "nathan"
 
-    if part in ("nick", "nikolas"):
+    if part in ("nico", "nick", "nikolas"):
         return "nicholas"
 
     if part in ("bob", "bobby", "rob", "robby"):

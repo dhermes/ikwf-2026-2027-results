@@ -97092,7 +97092,12 @@
       "event_athlete_name": "Izzy Scroggins",
       "event_team_name": "Roxana Wrestling Club",
       "club_name": "Roxana Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2706044701",
+        "name": "Isabelle Scoggins",
+        "ikwf_age": 13,
+        "club_name": "Roxana Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Coby Sinks::Roughnecks Wrestling Club": {
@@ -97377,14 +97382,24 @@
       "event_athlete_name": "Evan Valdez",
       "event_team_name": "Roxana Wrestling Club",
       "club_name": "Roxana Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2706045201",
+        "name": "Evan Valdes",
+        "ikwf_age": 6,
+        "club_name": "Roxana Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Trenton Valdez::Roxana Wrestling Club": {
       "event_athlete_name": "Trenton Valdez",
       "event_team_name": "Roxana Wrestling Club",
       "club_name": "Roxana Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2608456401",
+        "name": "Trenton Valdes",
+        "ikwf_age": 9,
+        "club_name": "Roxana Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Elias Ventimiglia::Bulls WC": {
@@ -97870,7 +97885,12 @@
       "event_athlete_name": "Joseph A Wright",
       "event_team_name": "Bulls WC",
       "club_name": "Bulls Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2412715701",
+        "name": "Joseph Wright",
+        "ikwf_age": 13,
+        "club_name": "Bulls Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Michael Wyka::FH Junior Vikings": {
@@ -97915,7 +97935,12 @@
       "event_athlete_name": "Dexter Zbiden",
       "event_team_name": "Purler Athletic center",
       "club_name": "Purler Athletic Center WC",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2403204901",
+        "name": "Dexter Zbinden",
+        "ikwf_age": 12,
+        "club_name": "Purler Athletic Center WC"
+      },
       "unmatched_reason": null
     },
     "Lilly Zipprich::Jersey Junior Panthers Wrestling": {
@@ -98164,7 +98189,12 @@
       "event_athlete_name": "Chase Amorn",
       "event_team_name": "Cory Clark Wrestling",
       "club_name": "Cory Clark Wrestling",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2205377401",
+        "name": "Chase Amorn-Vichet",
+        "ikwf_age": 10,
+        "club_name": "Cory Clark Wrestling"
+      },
       "unmatched_reason": null
     },
     "Greyson Anderson::Batavia Wrestling Club": {
@@ -98795,7 +98825,12 @@
       "event_athlete_name": "Louis Berger",
       "event_team_name": "Junior Bulldogs Wrestling Club",
       "club_name": "Junior Bulldog Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2506291301",
+        "name": "Louis Beeger",
+        "ikwf_age": 13,
+        "club_name": "Junior Bulldog Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Dominic Bern::Naperville Wrestling Club": {
@@ -99930,7 +99965,12 @@
       "event_athlete_name": "Johnny Chuqui",
       "event_team_name": "Mat Rat Wrestling Club",
       "club_name": "Mat Rat Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2609588301",
+        "name": "Giovanni Chuqui",
+        "ikwf_age": 10,
+        "club_name": "Mat Rat Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Sammy Cipolla::Cory Clark Wrestling": {
@@ -99949,7 +99989,12 @@
       "event_athlete_name": "Woody Cipolla",
       "event_team_name": "Cory Clark Wrestling",
       "club_name": "Cory Clark Wrestling",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2205007201",
+        "name": "Woodrow Cipolla",
+        "ikwf_age": 12,
+        "club_name": "Cory Clark Wrestling"
+      },
       "unmatched_reason": null
     },
     "Elliott Ciraulo::Dinamo Wrestling": {
@@ -100316,7 +100361,12 @@
       "event_athlete_name": "Edison Culen",
       "event_team_name": "Hornets Wrestling Club",
       "club_name": "Hornet Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2601995301",
+        "name": "Edison Culen",
+        "ikwf_age": 5,
+        "club_name": "Downers Grove Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Reese Culen::Hornets Wrestling Club": {
@@ -102082,7 +102132,12 @@
       "event_athlete_name": "Levi Griffin",
       "event_team_name": "Lions WC",
       "club_name": "Lions Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2001733301",
+        "name": "Levi Griffin",
+        "ikwf_age": 14,
+        "club_name": "Villa Park Young Warriors Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Bobby Grippando::MadDog Wrestling Academy": {
@@ -103932,7 +103987,12 @@
       "event_athlete_name": "Lincoln Landberg",
       "event_team_name": "Glenbard East Jr Rams Wrestling Club",
       "club_name": "Glenbard East Jr Rams Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2601073401",
+        "name": "Lincoln Landberg",
+        "ikwf_age": 7,
+        "club_name": "Villa Park Young Warriors Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Katherine Landgraf::Mission Wrestling": {
@@ -105674,7 +105734,12 @@
       "event_athlete_name": "Lars Murchie",
       "event_team_name": "Maine Eagles WC",
       "club_name": "Maine Eagles WC",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2402386501",
+        "name": "Larson Murchie",
+        "ikwf_age": 8,
+        "club_name": "Maine Eagles WC"
+      },
       "unmatched_reason": null
     },
     "Ashton Murphy::Fox Valley Wrestling Club": {
@@ -106221,7 +106286,12 @@
       "event_athlete_name": "Vasili Palazzolo",
       "event_team_name": "Headlock Wrestling Academy",
       "club_name": "Headlock Wrestling Academy",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2302227901",
+        "name": "Vasilios Palazzolo",
+        "ikwf_age": 9,
+        "club_name": "Headlock Wrestling Academy"
+      },
       "unmatched_reason": null
     },
     "Declan Paller::Dinamo Wrestling": {
@@ -106624,7 +106694,12 @@
       "event_athlete_name": "Sal Portera",
       "event_team_name": "Headlock Wrestling Academy",
       "club_name": "Headlock Wrestling Academy",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2502743901",
+        "name": "Salvatore Portera",
+        "ikwf_age": 7,
+        "club_name": "Headlock Wrestling Academy"
+      },
       "unmatched_reason": null
     },
     "Tilly Potocsnak::Lockport Junior Porters WC": {
@@ -107687,7 +107762,12 @@
       "event_athlete_name": "Nico Schroeder",
       "event_team_name": "Team El1te Wrestling",
       "club_name": "Team El1te Wrestling",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2304781801",
+        "name": "Nicholas Schroeder",
+        "ikwf_age": 9,
+        "club_name": "Team El1te Wrestling"
+      },
       "unmatched_reason": null
     },
     "Dawson Schultz::Naperville Wrestling Club": {
@@ -110985,7 +111065,12 @@
       "event_athlete_name": "Koen Cameron",
       "event_team_name": "Orland Park Pioneers",
       "club_name": "Orland Park Pioneers Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2710273401",
+        "name": "Koen Coker-Cameron",
+        "ikwf_age": 7,
+        "club_name": "Orland Park Pioneers Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Alysse Campos::Frankfort Gladiator Wrestling": {
@@ -111412,7 +111497,12 @@
       "event_athlete_name": "Eli Czerwiec",
       "event_team_name": "Lemont Bears",
       "club_name": "Lemont Bears WC",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2300656101",
+        "name": "Elijah Czerwiec",
+        "ikwf_age": 13,
+        "club_name": "Lemont Bears WC"
+      },
       "unmatched_reason": null
     },
     "Emily Czerwiec::Lemont Bears": {
@@ -111467,7 +111557,12 @@
       "event_athlete_name": "Ryland/Paul Davies",
       "event_team_name": "Orland Park Pioneers",
       "club_name": "Orland Park Pioneers Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2406147801",
+        "name": "Paul Davies",
+        "ikwf_age": 11,
+        "club_name": "Orland Park Pioneers Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Carter Dean::OAK FOREST PD WARRIORS": {
@@ -111522,7 +111617,12 @@
       "event_athlete_name": "Jordan DeGreef",
       "event_team_name": "LWWC",
       "club_name": "Lincoln-Way Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2501873301",
+        "name": "Jordy DeGreef",
+        "ikwf_age": 8,
+        "club_name": "Lincoln-Way Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Raegan Deininger::Impact Wrestling Academy": {
@@ -111541,7 +111641,12 @@
       "event_athlete_name": "Christpher DeJesus",
       "event_team_name": "Orland Park Pioneers",
       "club_name": "Orland Park Pioneers Wrestling Club",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2706109901",
+        "name": "Christopher De Jesus",
+        "ikwf_age": 6,
+        "club_name": "Orland Park Pioneers Wrestling Club"
+      },
       "unmatched_reason": null
     },
     "Gianni Del Rio::OAK FOREST PD WARRIORS": {
@@ -111704,7 +111809,12 @@
       "event_athlete_name": "Jacob Doyle",
       "event_team_name": "Frankfort Gladiator Wrestling",
       "club_name": "Frankfort Gladiator Wrestling",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2700160901",
+        "name": "Jake Doyle",
+        "ikwf_age": 8,
+        "club_name": "Frankfort Gladiator Wrestling"
+      },
       "unmatched_reason": null
     },
     "John/ Leo Drabeck::Celtic Wrestling Academy": {

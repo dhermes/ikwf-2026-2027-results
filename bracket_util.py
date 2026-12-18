@@ -97,8 +97,14 @@ class JoinedResult(_ForbidExtra):
     round: str
     division_str: str
     division: Division
-    winner: club_util.MappedAthlete
+    winner_name: str
+    winner_team_name: str
+    winner_weight: decimal.Decimal | None
+    winner_ikwf_name: str | None
+    winner_ikwf_team_name: str | None
     winner_usaw_number: str | None
+    winner_ikwf_age: int | None
+    winner_note: str | None
     loser: club_util.MappedAthlete
     loser_usaw_number: str | None
     result: str
@@ -121,9 +127,15 @@ class JoinedResult(_ForbidExtra):
         if loser is None:
             raise KeyError("Missing participant", result.losing_participant)
 
+        winner_ikwf_name = None
+        winner_ikwf_team_name = None
         winner_usaw_number = None
+        winner_ikwf_age = None
         if winner.athlete is not None:
+            winner_ikwf_name = winner.athlete.name
+            winner_ikwf_team_name = winner.athlete.club_name
             winner_usaw_number = winner.athlete.usaw_number
+            winner_ikwf_age = winner.athlete.ikwf_age
 
         loser_usaw_number = None
         if loser.athlete is not None:
@@ -137,8 +149,14 @@ class JoinedResult(_ForbidExtra):
             round=result.round,
             division_str=result.division_str,
             division=result.division,
-            winner=winner,
+            winner_name=winner.event_athlete_name,
+            winner_team_name=winner.event_team_name,
+            winner_weight=winner.weight,
+            winner_ikwf_name=winner_ikwf_name,
+            winner_ikwf_team_name=winner_ikwf_team_name,
             winner_usaw_number=winner_usaw_number,
+            winner_ikwf_age=winner_ikwf_age,
+            winner_note=winner.unmatched_reason,
             loser=loser,
             loser_usaw_number=loser_usaw_number,
             result=result.result,

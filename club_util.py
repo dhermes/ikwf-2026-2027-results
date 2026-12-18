@@ -1,7 +1,7 @@
 import decimal
+import enum
 import json
 import pathlib
-from typing import Literal
 
 import pydantic
 
@@ -20,16 +20,15 @@ class Athlete(_ForbidExtra):
     ikwf_age: int
 
 
-Sectional = Literal[
-    "Central",
-    "North",
-    "South",
-    "West",
-    "Central Chicago",
-    "North Chicago",
-    "South Chicago",
-    "West Chicago",
-]
+class Sectional(enum.Enum):
+    CENTRAL = "Central"
+    NORTH = "North"
+    SOUTH = "South"
+    WEST = "West"
+    CENTRAL_CHICAGO = "Central Chicago"
+    NORTH_CHICAGO = "North Chicago"
+    SOUTH_CHICAGO = "South Chicago"
+    WEST_CHICAGO = "West Chicago"
 
 
 class ClubInfo(_ForbidExtra):

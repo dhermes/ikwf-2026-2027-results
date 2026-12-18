@@ -60,7 +60,7 @@ def _parse_file(path: pathlib.Path) -> club_util.ClubInfo:
 
 
 def _sort_func(club_info: club_util.ClubInfo) -> tuple[str, str]:
-    return club_info.sectional, club_info.club_name
+    return club_info.sectional.value, club_info.club_name
 
 
 def main() -> None:

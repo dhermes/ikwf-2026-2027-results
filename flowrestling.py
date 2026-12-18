@@ -472,10 +472,10 @@ class WinType(enum.Enum):
     FALL = "F"
     FORFEIT = "FOR"
     MEDICAL_FORFEIT = "M FOR"
+    MEDICAL_FORFEIT_FOR_LESS = "MFFL"
     DEFAULT = "DEF"
     DISQUALIFICATION = "DQ"
     BYE = "BYE"
-    MEDICAL_FORFEIT2 = "MFFL"
     NO_CONTEST = "NC"
 
     @classmethod
@@ -484,10 +484,10 @@ class WinType(enum.Enum):
             [
                 cls.FORFEIT,
                 cls.MEDICAL_FORFEIT,
+                cls.MEDICAL_FORFEIT_FOR_LESS,
                 cls.DEFAULT,
                 cls.DISQUALIFICATION,
                 cls.BYE,
-                cls.MEDICAL_FORFEIT2,
                 cls.NO_CONTEST,
             ]
         )

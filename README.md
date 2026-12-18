@@ -15,7 +15,6 @@ uv run python -m entrypoints.match_athlete_any_club
 uv run python -m entrypoints.join_matches
 
 # Remaining tasks needed
-# - Look up MFFL (`MEDICAL_FORFEIT2`)
 # - Validate gender against `division`
 # - Validate `ikwf_age` against `division`
 # - Store a mapping from USAW number to weigh-ins + a projected weight +

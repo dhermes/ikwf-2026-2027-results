@@ -139,21 +139,25 @@ class JoinedResult(_ForbidExtra):
         winner_ikwf_team_name = None
         winner_usaw_number = None
         winner_ikwf_age = None
+        winner_sectional = None
         if winner.athlete is not None:
             winner_ikwf_name = winner.athlete.name
             winner_ikwf_team_name = winner.athlete.club_name
             winner_usaw_number = winner.athlete.usaw_number
             winner_ikwf_age = winner.athlete.ikwf_age
+            winner_sectional = winner.athlete.sectional
 
         loser_ikwf_name = None
         loser_ikwf_team_name = None
         loser_usaw_number = None
         loser_ikwf_age = None
+        loser_sectional = None
         if loser.athlete is not None:
             loser_ikwf_name = loser.athlete.name
             loser_ikwf_team_name = loser.athlete.club_name
             loser_usaw_number = loser.athlete.usaw_number
             loser_ikwf_age = loser.athlete.ikwf_age
+            loser_sectional = loser.athlete.sectional
 
         loser_usaw_number = None
         if loser.athlete is not None:
@@ -175,7 +179,7 @@ class JoinedResult(_ForbidExtra):
             winner_usaw_number=winner_usaw_number,
             winner_ikwf_age=winner_ikwf_age,
             winner_note=winner.unmatched_reason,
-            winner_sectional=None,
+            winner_sectional=winner_sectional,
             loser_name=loser.event_athlete_name,
             loser_team_name=loser.event_team_name,
             loser_weight=loser.weight,
@@ -184,7 +188,7 @@ class JoinedResult(_ForbidExtra):
             loser_usaw_number=loser_usaw_number,
             loser_ikwf_age=loser_ikwf_age,
             loser_note=loser.unmatched_reason,
-            loser_sectional=None,
+            loser_sectional=loser_sectional,
             result=result.result,
             win_type=result.win_type,
         )

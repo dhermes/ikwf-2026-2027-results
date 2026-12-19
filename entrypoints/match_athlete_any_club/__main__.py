@@ -30,7 +30,7 @@ def _get_athlete_map() -> dict[str, club_util.ClubAthlete]:
 
             with_duplicates.setdefault(key, [])
             with_duplicates[key].append(
-                club_util.ClubAthlete.from_athlete(club_info.club_name, athlete)
+                club_util.ClubAthlete.from_athlete(club_info, athlete)
             )
 
     athlete_map = {

@@ -117,14 +117,16 @@ def save_club_ids(club_ids: list[int]) -> None:
 
 class ClubAthlete(Athlete):
     club_name: str
+    sectional: Sectional
 
     @classmethod
-    def from_athlete(cls, club_name: str, athlete: Athlete) -> ClubAthlete:
-        return ClubAthlete(
+    def from_athlete(cls, club_info: ClubInfo, athlete: Athlete) -> ClubAthlete:
+        return cls(
             usaw_number=athlete.usaw_number,
             name=athlete.name,
             ikwf_age=athlete.ikwf_age,
-            club_name=club_name,
+            club_name=club_info.club_name,
+            sectional=club_info.sectional,
         )
 
 

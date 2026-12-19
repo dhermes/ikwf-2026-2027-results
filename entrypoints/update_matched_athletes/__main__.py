@@ -10,9 +10,7 @@ def _get_athlete_map() -> dict[str, club_util.ClubAthlete]:
             if key in athlete_map:
                 raise KeyError("Duplicate key", key)
 
-            athlete_map[key] = club_util.ClubAthlete.from_athlete(
-                club_info.club_name, athlete
-            )
+            athlete_map[key] = club_util.ClubAthlete.from_athlete(club_info, athlete)
 
     return athlete_map
 

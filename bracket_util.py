@@ -206,3 +206,12 @@ def save_joined_results(joined_results: list[JoinedResult]) -> None:
     with open(filename, "w") as file_obj:
         file_obj.write(as_json)
         file_obj.write("\n")
+
+
+def load_joined_results() -> list[JoinedResult]:
+    filename = _HERE / "_parsed-data" / "all-results.json"
+    with open(filename, "rb") as file_obj:
+        as_json = file_obj.read()
+
+    validated = _JoinedResults.model_validate_json(as_json)
+    return validated.root

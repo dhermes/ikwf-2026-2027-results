@@ -13,10 +13,10 @@ uv run python -m entrypoints.transform_matches
 uv run python -m entrypoints.update_matched_athletes
 uv run python -m entrypoints.match_athlete_any_club
 uv run python -m entrypoints.join_matches
+uv run python -m entrypoints.validate_age
 
 # Remaining tasks needed
 # - Validate gender against `division`
-# - Validate `ikwf_age` against `division`
 # - Store a mapping from USAW number to weigh-ins + a projected weight +
 #   all possible weight classes
 # - Store a mapping from USAW number to WIN-LOSS record

@@ -24565,7 +24565,13 @@
       "event_team_name": "FCA Force Wrestling Club",
       "club_name": "FCA Force Wrestling Club",
       "weight": "73.1",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2209800201",
+        "name": "Everett Sims",
+        "ikwf_age": 9,
+        "club_name": "FCA Force Wrestling Club",
+        "sectional": "West Chicago"
+      },
       "unmatched_reason": null
     },
     "Evrhett Bartholow::Glenbard East Jr Rams Wrestling Club": {
@@ -25379,7 +25385,13 @@
       "event_team_name": "Elmhurst Titans Wrestling Academy",
       "club_name": "Elmhurst Titans Wrestling Academy",
       "weight": "84.8",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2505782601",
+        "name": "Hawk Markward",
+        "ikwf_age": 11,
+        "club_name": "Elmhurst Titans Wrestling Academy",
+        "sectional": "West Chicago"
+      },
       "unmatched_reason": null
     },
     "Hazel Moore::Mat Rat Wrestling Club": {
@@ -27095,7 +27107,13 @@
       "event_team_name": "Elmhurst Titans Wrestling Academy",
       "club_name": "Elmhurst Titans Wrestling Academy",
       "weight": "145",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2709147301",
+        "name": "John Kalkowski",
+        "ikwf_age": 12,
+        "club_name": "Elmhurst Titans Wrestling Academy",
+        "sectional": "West Chicago"
+      },
       "unmatched_reason": null
     },
     "John Klein::Wolfpak Wrestling Club": {
@@ -31493,7 +31511,13 @@
       "event_team_name": "Hornets Wrestling Club",
       "club_name": "Hornet Wrestling Club",
       "weight": "52",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2710360501",
+        "name": "Reese Culen",
+        "ikwf_age": 7,
+        "club_name": "Hornet Wrestling Club",
+        "sectional": "West Chicago"
+      },
       "unmatched_reason": null
     },
     "Refat Veliiev::Naperville Wrestling Club": {
@@ -110905,7 +110929,13 @@
       "event_team_name": "Tiger Town Tanglers Wrestling",
       "club_name": "Tiger Town Tanglers Wrestling Club",
       "weight": "89.3",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2201353201",
+        "name": "Atticus Spiegel",
+        "ikwf_age": 14,
+        "club_name": "Tiger Town Tanglers Wrestling Club",
+        "sectional": "West"
+      },
       "unmatched_reason": null
     },
     "Audree Towne::Tiger Town Tanglers Wrestling": {
@@ -115575,7 +115605,13 @@
       "event_team_name": "Clipper Wrestling Club",
       "club_name": "Clipper Wrestling Club",
       "weight": "41",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2705442901",
+        "name": "Rylee Akre",
+        "ikwf_age": 4,
+        "club_name": "Clipper Wrestling Club",
+        "sectional": "West"
+      },
       "unmatched_reason": null
     },
     "Ryver Custer::Polo wrestling club": {
@@ -161121,7 +161157,13 @@
       "event_team_name": "Wheeling Wildcats",
       "club_name": "Wheeling Wildcat WC",
       "weight": "73",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2708511901",
+        "name": "Damian Farfan",
+        "ikwf_age": 6,
+        "club_name": "Wheeling Wildcat WC",
+        "sectional": "North Chicago"
+      },
       "unmatched_reason": null
     },
     "Daniel Martinez::Marengo Youth Wrestling Club": {
@@ -162009,7 +162051,13 @@
       "event_team_name": "Wheeling Wildcats",
       "club_name": "Wheeling Wildcat WC",
       "weight": null,
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2708512001",
+        "name": "Isaac Farfan",
+        "ikwf_age": 10,
+        "club_name": "Wheeling Wildcat WC",
+        "sectional": "North Chicago"
+      },
       "unmatched_reason": null
     },
     "Isaac Gomez Bonilla::Wheeling Wildcats": {
@@ -194749,7 +194797,13 @@
       "event_team_name": "Murphysboro wrestling",
       "club_name": "Murphysboro Wrestling",
       "weight": "50.8",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2708611201",
+        "name": "Willow Lee",
+        "ikwf_age": 8,
+        "club_name": "Murphysboro Wrestling",
+        "sectional": "South"
+      },
       "unmatched_reason": null
     },
     "Wyatt Brehm::Panthers Powerhouse": {
@@ -202125,10 +202179,10 @@
     "Cash Decicco::Richmond Wrestling Club": {
       "event_athlete_name": "Cash Decicco",
       "event_team_name": "Richmond Wrestling Club",
-      "club_name": "Richmond Wrestling Club",
+      "club_name": null,
       "weight": "63",
       "athlete": null,
-      "unmatched_reason": null
+      "unmatched_reason": "[TEAM]: [INACTIVE] Richmond Wrestling Club"
     },
     "Cash McShane::Dundee Highlanders": {
       "event_athlete_name": "Cash McShane",

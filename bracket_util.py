@@ -105,7 +105,7 @@ class JoinedResult(_ForbidExtra):
     winner_usaw_number: str | None
     winner_ikwf_age: int | None
     winner_note: str | None
-    # TODO: winner_sectional: club_util.Sectional | None
+    winner_sectional: club_util.Sectional | None
     loser_name: str
     loser_team_name: str
     loser_weight: decimal.Decimal | None
@@ -114,7 +114,7 @@ class JoinedResult(_ForbidExtra):
     loser_usaw_number: str | None
     loser_ikwf_age: int | None
     loser_note: str | None
-    # TODO: loser_sectional: club_util.Sectional | None
+    loser_sectional: club_util.Sectional | None
     result: str
     win_type: WinType
 
@@ -175,6 +175,7 @@ class JoinedResult(_ForbidExtra):
             winner_usaw_number=winner_usaw_number,
             winner_ikwf_age=winner_ikwf_age,
             winner_note=winner.unmatched_reason,
+            winner_sectional=None,
             loser_name=loser.event_athlete_name,
             loser_team_name=loser.event_team_name,
             loser_weight=loser.weight,
@@ -183,6 +184,7 @@ class JoinedResult(_ForbidExtra):
             loser_usaw_number=loser_usaw_number,
             loser_ikwf_age=loser_ikwf_age,
             loser_note=loser.unmatched_reason,
+            loser_sectional=None,
             result=result.result,
             win_type=result.win_type,
         )

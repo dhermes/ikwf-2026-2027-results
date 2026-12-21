@@ -3,28 +3,49 @@ import flowrestling
 import usabracketing
 
 _OUT_OF_STATE = {
+    "b.a.m. training center": "Wisconsin",
     "bulldog wc (crown point)": "Indiana",
     "chesterton wrestling club": "Indiana",
+    "collierville wrestling club": "Tennessee",
     "contenders wrestling academy": "Indiana",
+    "festus youth wrestling club": "Missouri",
     "fort zumwalt wrestling": "Missouri",
+    "francis howell junior vikings": "Missouri",
+    "hannibal wrestling club": "Missouri",
+    "howe wrestling club": "Indiana",
     "howe wrestling school": "Indiana",
+    "indiana outlaws": "Indiana",
     "kenosha christian life": "Wisconsin",
     "king select-mo": "Missouri",
     "maurer coughlin wrestling club": "Indiana",
     "region wrestling academy - indiana": "Indiana",
     "region wrestling academy": "Indiana",
     "reitz wrestling club": "Indiana",
+    "stl warrior": "Missouri",
     "toss em up - wisconsin": "Wisconsin",
+    "union county wrestling club": "Kentucky",
     "vincennes grapplers": "Indiana",
     "zumwalt wrestling club": "Missouri",
 }
 _CUSTOM_MATCHES = {
+    "highland junior bulldogs": "highland bulldog junior wrestling club",
+    "southern il bulldogs": "southern illinois bulldogs wc",
+    "young warriors wrestling acade": "granite city young warriors wrestling",
+    "sjo wrestling club": "sjo spartan ywc",
+    "headlock wrestling": "headlock wrestling academy",
+    "frankfort gladiators": "frankfort gladiator wrestling",
+    "amboy clipper wrestling club": "clipper wrestling club",
+    "back yard brawlers mw": "backyard brawlers midwest wc",
+    "barrington broncos wrestling c": "barrington broncos wrestling club",
     "beat the streets - austin": "beat the streets chicago-austin",
     "beat the streets - midway": "beat the streets chicago-midway",
+    "beat the streets austin": "beat the streets chicago-austin",
+    "beat the streets chicago-midwa": "beat the streets chicago-midway",
     "beat the streets roseland": "beat the streets chicago-roseland",
     "belvidere bandits": "belvidere bandits wrestling club",
     "bts-roseland": "beat the streets chicago-roseland",
     "built by bruson": "built by brunson wrestling",
+    "callan wrestling": "callan wrestling academy",
     "caravan": "caravan kids wrestling club",
     "coal city": "lil' coalers wrestling club",
     "dupec wrestling club": "du-pec wrestling club",
@@ -34,6 +55,7 @@ _CUSTOM_MATCHES = {
     "eptc / midway": "eptc midway wc",
     "fit and fight": "fit and fight gym wc",
     "frankfort square wildcats": "frankfort wildcats wrestling",
+    "ge junior rams": "glenbard east junior rams wrestling club",
     "ggt": "greg gomez trained wrestling",
     "glenview junior titans": "junior titans wrestling",
     "grayslake wrestling club": "grayslake youth wrestling club",
@@ -42,23 +64,30 @@ _CUSTOM_MATCHES = {
     "herrin tigers": "herrin tiger wrestling",
     "hf vikings rtc": "hf vikings wc",
     "highland bulldogs junior": "highland bulldog junior wrestling club",
+    "hinsdale red devils wc": "hinsdale red devil wc",
     "huskies wrestling club": "huskie wrestling club",
     "iguanas wrestling club": "iguana athletics wrestling club",
     "impact wrestling academy": "impact wrestling academy, llc",
     "impact wrestling": "impact wrestling academy, llc",
     "junior bulldogs - riverside brookfield": "junior bulldog wrestling club",
+    "junior bulldogs wrestling club": "junior bulldog wrestling club",
     "junior cougars wrestling club": "junior cougar wrestling club",
     "junior kahok wrestling": "junior kahoks-tribe fellowship",
     "junior kahoks": "junior kahoks-tribe fellowship",
+    "junior titans (glenview)": "junior titans wrestling",
     "kaneland knights wc": "knights wrestling club",
     "lake zurich cubs wrestling clu": "lake zurich cubs wrestling club",
+    "law lena area wrestlers": "the law wrestling club",
     "lawrence county wrestling club": "lawrence county wrestling club inc.",
     "leroy panther youth wrestling club": "panther youth wc",
     "leyden wolfpack": "wolfpak wrestling club",
     "lil coalers": "lil' coalers wrestling club",
+    "lil reapers wrestling club": "lil reaper wrestling club",
+    "lil' trojan wrestling club": "li'l trojan wrestling club",
     "lincoln way wrestling": "lincoln-way wrestling club",
     "lionheart": "lionheart intense wrestling",
     "litchfield wrestling foundation club": "litchfield wrestling club",
+    "little reapers wrestling club": "lil reaper wrestling club",
     "lwwc": "lincoln-way wrestling club",
     "mahomet seymour youth club": "ms youth wrestling club",
     "mahomet seymour youth": "ms youth wrestling club",
@@ -69,10 +98,13 @@ _CUSTOM_MATCHES = {
     "oak forest pd warriors": "oak forest park district warriors wrestling",
     "oak forest warriors": "oak forest park district warriors wrestling",
     "panthers powerhouse": "panther powerhouse wrestling",
+    "petersburg wrestling club (central)": "petersburg wrestling club",
     "petersburg youth wrestling": "petersburg wrestling club",
     "pinckneyville powerhouse": "panther powerhouse wrestling",
+    "prairie central": "prairie central youth wrestling",
     "psf wa": "psf wrestling academy",
     "red raiders": "red raiders wrestling team",
+    "rolling meadows park district": "rolling meadows park district mustangs wrestling",
     "sabers wc": "saber wrestling club",
     "saint charles wrestling club": "st. charles wc",
     "shelbyville junior rams": "shelbyville junior wrestling rams",
@@ -81,10 +113,15 @@ _CUSTOM_MATCHES = {
     "storm wresting club": "storm youth wrestling club",
     "streator bulldogs": "streator wrestling club",
     "the island city misfits": "the island city misfits elite wrestling",
+    "tj trained clinton": "tj trained wc-clinton",
     "trevians": "trevian wrestling club",
     "triad wrestling club": "triad knights wrestling club",
     "vandalia junior vandals": "vandalia junior wrestling club",
+    "vanguard legacy wrestling aca": "vanguard legacy wrestling academy",
     "w-l cardinals": "warrensburg-latham junior cardinals wrestling club",
+    "warrensburg-latham junior cardina": (
+        "warrensburg-latham junior cardinals wrestling club"
+    ),
     "westville": "westville youth wrestling",
     "wheeling wildcats": "wheeling wildcat wc",
 }
@@ -100,6 +137,12 @@ def _normalize_part(name_part: str) -> str:
     if name_part == "&":
         return "and"
 
+    if name_part in ("cl", "clu"):
+        return "club"
+
+    if name_part in ("wre", "wres", "wrestlin"):
+        return "wrestling"
+
     return name_part
 
 
@@ -107,6 +150,7 @@ def _normalize_name(team_name: str) -> str:
     normalized = team_name.lower()
     normalized = normalized.replace("`", "'")
     normalized = normalized.replace("\u2019", "'")
+    normalized = normalized.replace("\xed", "i")
     parts = [_normalize_part(part) for part in normalized.split()]
     return " ".join(parts)
 

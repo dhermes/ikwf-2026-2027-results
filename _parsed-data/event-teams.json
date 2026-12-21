@@ -4245,7 +4245,7 @@
     },
     "Lil Reapers Wrestling Club": {
       "event_team_name": "Lil Reapers Wrestling Club",
-      "club_name": null,
+      "club_name": "Lil Reaper Wrestling Club",
       "unmatched_reason": null
     },
     "Lil` Coalers WC": {
@@ -4285,7 +4285,7 @@
     },
     "Peotone Little Devils Wrestlin": {
       "event_team_name": "Peotone Little Devils Wrestlin",
-      "club_name": null,
+      "club_name": "Peotone Little Devils Wrestling Club",
       "unmatched_reason": null
     },
     "Pontiac Wrestling Club": {
@@ -4388,7 +4388,7 @@
     "Collierville Wrestling Club": {
       "event_team_name": "Collierville Wrestling Club",
       "club_name": null,
-      "unmatched_reason": null
+      "unmatched_reason": "Out of State - Tennessee"
     },
     "Crawford County WC": {
       "event_team_name": "Crawford County WC",
@@ -4423,17 +4423,17 @@
     "Elite Wrestling Academy": {
       "event_team_name": "Elite Wrestling Academy",
       "club_name": null,
-      "unmatched_reason": null
+      "unmatched_reason": "Out of State - Missouri"
     },
     "Festus Youth Wrestling Club": {
       "event_team_name": "Festus Youth Wrestling Club",
       "club_name": null,
-      "unmatched_reason": null
+      "unmatched_reason": "Out of State - Missouri"
     },
     "FH Jr Vikings Wrestling Club": {
       "event_team_name": "FH Jr Vikings Wrestling Club",
       "club_name": null,
-      "unmatched_reason": null
+      "unmatched_reason": "Out of State - Missouri"
     },
     "Fort Zumwalt Wrestling": {
       "event_team_name": "Fort Zumwalt Wrestling",
@@ -4443,22 +4443,22 @@
     "Fox Jr. Warrior Wrestling": {
       "event_team_name": "Fox Jr. Warrior Wrestling",
       "club_name": null,
-      "unmatched_reason": null
+      "unmatched_reason": "Out of State - Missouri"
     },
     "Fox Wrestling Club": {
       "event_team_name": "Fox Wrestling Club",
       "club_name": null,
-      "unmatched_reason": null
+      "unmatched_reason": "Out of State - Missouri"
     },
     "Francis Howell Junior Vikings": {
       "event_team_name": "Francis Howell Junior Vikings",
       "club_name": null,
-      "unmatched_reason": null
+      "unmatched_reason": "Out of State - Missouri"
     },
     "Hannibal Wrestling Club": {
       "event_team_name": "Hannibal Wrestling Club",
       "club_name": null,
-      "unmatched_reason": null
+      "unmatched_reason": "Out of State - Missouri"
     },
     "Herrin Tiger Wrestling": {
       "event_team_name": "Herrin Tiger Wrestling",
@@ -4467,7 +4467,7 @@
     },
     "Highland jr bulldogs": {
       "event_team_name": "Highland jr bulldogs",
-      "club_name": null,
+      "club_name": "Highland Bulldog Jr. Wrestling Club",
       "unmatched_reason": null
     },
     "Hillsboro Jr Toppers": {
@@ -4483,7 +4483,7 @@
     "Jackson Indians Wrestling Club": {
       "event_team_name": "Jackson Indians Wrestling Club",
       "club_name": null,
-      "unmatched_reason": null
+      "unmatched_reason": "Out of State - Missouri"
     },
     "Junior Kahoks": {
       "event_team_name": "Junior Kahoks",
@@ -4498,7 +4498,7 @@
     "KING SELECT": {
       "event_team_name": "KING SELECT",
       "club_name": null,
-      "unmatched_reason": null
+      "unmatched_reason": "Out of State - Missouri"
     },
     "Lawrence County wrestling club": {
       "event_team_name": "Lawrence County wrestling club",
@@ -4513,7 +4513,7 @@
     "Missouri": {
       "event_team_name": "Missouri",
       "club_name": null,
-      "unmatched_reason": null
+      "unmatched_reason": "Out of State - Missouri"
     },
     "Mt. Zion Kids WC": {
       "event_team_name": "Mt. Zion Kids WC",
@@ -4528,7 +4528,7 @@
     "Mustangs Wrestling Club": {
       "event_team_name": "Mustangs Wrestling Club",
       "club_name": null,
-      "unmatched_reason": null
+      "unmatched_reason": "Out of State - Tennessee"
     },
     "O`Fallon Little Panthers WC": {
       "event_team_name": "O`Fallon Little Panthers WC",
@@ -4542,7 +4542,7 @@
     },
     "Peoria Razorbacks Wrestling Cl": {
       "event_team_name": "Peoria Razorbacks Wrestling Cl",
-      "club_name": null,
+      "club_name": "Peoria Razorbacks Wrestling Club",
       "unmatched_reason": null
     },
     "Petersburg Youth Wrestling": {
@@ -4558,12 +4558,12 @@
     "Reitz Wrestling": {
       "event_team_name": "Reitz Wrestling",
       "club_name": null,
-      "unmatched_reason": null
+      "unmatched_reason": "Out of State - Missouri"
     },
     "Ronin": {
       "event_team_name": "Ronin",
       "club_name": null,
-      "unmatched_reason": null
+      "unmatched_reason": "Out of State - Tennessee"
     },
     "Roughnecks Wrestling Club": {
       "event_team_name": "Roughnecks Wrestling Club",
@@ -4593,11 +4593,11 @@
     "Scratch": {
       "event_team_name": "Scratch",
       "club_name": null,
-      "unmatched_reason": null
+      "unmatched_reason": "Invalid"
     },
     "Southern IL Bulldogs": {
       "event_team_name": "Southern IL Bulldogs",
-      "club_name": null,
+      "club_name": "Southern Illinois Bulldogs WC",
       "unmatched_reason": null
     },
     "Sparta Junior Bulldogs": {
@@ -4608,12 +4608,12 @@
     "STCWC": {
       "event_team_name": "STCWC",
       "club_name": null,
-      "unmatched_reason": null
+      "unmatched_reason": "Out of State - Missouri"
     },
     "Stl Warrior": {
       "event_team_name": "Stl Warrior",
       "club_name": null,
-      "unmatched_reason": null
+      "unmatched_reason": "Out of State - Missouri"
     },
     "Team Mascoutah Wrestling Club": {
       "event_team_name": "Team Mascoutah Wrestling Club",
@@ -4633,7 +4633,7 @@
     "THOROUGHBRED": {
       "event_team_name": "THOROUGHBRED",
       "club_name": null,
-      "unmatched_reason": null
+      "unmatched_reason": "Out of State - Missouri"
     },
     "TJ Trained Wrestling": {
       "event_team_name": "TJ Trained Wrestling",
@@ -4658,7 +4658,7 @@
     "Wentzville Wrestling Federatio": {
       "event_team_name": "Wentzville Wrestling Federatio",
       "club_name": null,
-      "unmatched_reason": null
+      "unmatched_reason": "Out of State - Missouri"
     },
     "Wildcats Wrestling Academy": {
       "event_team_name": "Wildcats Wrestling Academy",
@@ -4667,7 +4667,7 @@
     },
     "Young warriors wrestling acade": {
       "event_team_name": "Young warriors wrestling acade",
-      "club_name": null,
+      "club_name": "Granite City Young Warriors Wrestling",
       "unmatched_reason": null
     }
   },
@@ -4690,7 +4690,7 @@
     "B.A.M. Training Center": {
       "event_team_name": "B.A.M. Training Center",
       "club_name": null,
-      "unmatched_reason": null
+      "unmatched_reason": "Out of State - Wisconsin"
     },
     "Barrington Broncos Wrestling Club": {
       "event_team_name": "Barrington Broncos Wrestling Club",
@@ -4699,7 +4699,7 @@
     },
     "Beat the Streets Austin": {
       "event_team_name": "Beat the Streets Austin",
-      "club_name": null,
+      "club_name": "Beat the Streets Chicago-Austin",
       "unmatched_reason": null
     },
     "Beat the Streets Chicago-Avondale": {
@@ -4709,7 +4709,7 @@
     },
     "Beat the Streets Chicago-Midwa": {
       "event_team_name": "Beat the Streets Chicago-Midwa",
-      "club_name": null,
+      "club_name": "Beat the Streets Chicago-Midway",
       "unmatched_reason": null
     },
     "Beat the Streets Roseland": {
@@ -4730,11 +4730,11 @@
     "Bulldog Wrestling Club": {
       "event_team_name": "Bulldog Wrestling Club",
       "club_name": null,
-      "unmatched_reason": null
+      "unmatched_reason": "Out of State - Indiana"
     },
     "Callan Wrestling": {
       "event_team_name": "Callan Wrestling",
-      "club_name": null,
+      "club_name": "Callan Wrestling Academy",
       "unmatched_reason": null
     },
     "Celtic Wrestling Academy": {
@@ -4815,7 +4815,7 @@
     "Howe Wrestling Club": {
       "event_team_name": "Howe Wrestling Club",
       "club_name": null,
-      "unmatched_reason": null
+      "unmatched_reason": "Out of State - Indiana"
     },
     "Huskie Wrestling Club": {
       "event_team_name": "Huskie Wrestling Club",
@@ -4825,7 +4825,7 @@
     "Indiana Outlaws": {
       "event_team_name": "Indiana Outlaws",
       "club_name": null,
-      "unmatched_reason": null
+      "unmatched_reason": "Out of State - Indiana"
     },
     "Izzy Style Wrestling": {
       "event_team_name": "Izzy Style Wrestling",
@@ -4854,7 +4854,7 @@
     },
     "Martínez Fox Valley Elite Wres": {
       "event_team_name": "Martínez Fox Valley Elite Wres",
-      "club_name": null,
+      "club_name": "Martinez Fox Valley Elite Wrestling Club",
       "unmatched_reason": null
     },
     "Mission Wrestling": {
@@ -4920,7 +4920,7 @@
     "Saldate wrestling academy": {
       "event_team_name": "Saldate wrestling academy",
       "club_name": null,
-      "unmatched_reason": null
+      "unmatched_reason": "Out of State - Indiana"
     },
     "Sandwich Wrestling Club": {
       "event_team_name": "Sandwich Wrestling Club",
@@ -4939,7 +4939,7 @@
     },
     "SJO Wrestling Club": {
       "event_team_name": "SJO Wrestling Club",
-      "club_name": null,
+      "club_name": "SJO Spartan YWC",
       "unmatched_reason": null
     },
     "Sot-C WC": {
@@ -4970,7 +4970,7 @@
     "THWC": {
       "event_team_name": "THWC",
       "club_name": null,
-      "unmatched_reason": null
+      "unmatched_reason": "Out of State - Wisconsin"
     },
     "Tinley Park Bulldogs Wrestling Club": {
       "event_team_name": "Tinley Park Bulldogs Wrestling Club",
@@ -4994,7 +4994,7 @@
     },
     "Vanguard Legacy Wrestling Aca": {
       "event_team_name": "Vanguard Legacy Wrestling Aca",
-      "club_name": null,
+      "club_name": "Vanguard Legacy Wrestling Academy",
       "unmatched_reason": null
     },
     "Victory Elite": {
@@ -5026,7 +5026,7 @@
     },
     "Barrington Broncos Wrestling C": {
       "event_team_name": "Barrington Broncos Wrestling C",
-      "club_name": null,
+      "club_name": "Barrington Broncos Wrestling Club",
       "unmatched_reason": null
     },
     "Batavia Wrestling Club": {
@@ -5101,7 +5101,7 @@
     },
     "Frankfort Gladiators": {
       "event_team_name": "Frankfort Gladiators",
-      "club_name": null,
+      "club_name": "Frankfort Gladiator Wrestling",
       "unmatched_reason": null
     },
     "Golden Eagles Wrestling Club": {
@@ -5116,7 +5116,7 @@
     },
     "Headlock Wrestling": {
       "event_team_name": "Headlock Wrestling",
-      "club_name": null,
+      "club_name": "Headlock Wrestling Academy",
       "unmatched_reason": null
     },
     "Impact Wrestling Academy": {
@@ -5156,7 +5156,7 @@
     },
     "Little Reapers Wrestling club": {
       "event_team_name": "Little Reapers Wrestling club",
-      "club_name": null,
+      "club_name": "Lil Reaper Wrestling Club",
       "unmatched_reason": null
     },
     "Marengo Youth Wrestling Club": {
@@ -5201,7 +5201,7 @@
     },
     "Rolling Meadows Park District": {
       "event_team_name": "Rolling Meadows Park District",
-      "club_name": null,
+      "club_name": "Rolling Meadows Park District Mustangs Wrestling",
       "unmatched_reason": null
     },
     "SCN Youth WC": {
@@ -5266,7 +5266,7 @@
     },
     "Wolfpack Wrestling Club": {
       "event_team_name": "Wolfpack Wrestling Club",
-      "club_name": null,
+      "club_name": "Wolfpak Wrestling Club",
       "unmatched_reason": null
     },
     "Wolves Wrestling Club": {
@@ -5283,7 +5283,7 @@
     },
     "Back Yard Brawlers MW": {
       "event_team_name": "Back Yard Brawlers MW",
-      "club_name": null,
+      "club_name": "Backyard Brawlers Midwest WC",
       "unmatched_reason": null
     },
     "Chatham Wrestling Club": {
@@ -5308,7 +5308,7 @@
     },
     "East Peoria River Bandits Wres": {
       "event_team_name": "East Peoria River Bandits Wres",
-      "club_name": null,
+      "club_name": "East Peoria River Bandits Wrestling",
       "unmatched_reason": null
     },
     "Falcon Youth Wrestling Club": {
@@ -5323,7 +5323,7 @@
     },
     "Iguana Athletics Wrestling Clu": {
       "event_team_name": "Iguana Athletics Wrestling Clu",
-      "club_name": null,
+      "club_name": "Iguana Athletics Wrestling Club",
       "unmatched_reason": null
     },
     "Lincoln Youth Wrestling": {
@@ -5338,7 +5338,7 @@
     },
     "Monticello Youth Wrestling Clu": {
       "event_team_name": "Monticello Youth Wrestling Clu",
-      "club_name": null,
+      "club_name": "Monticello Youth Wrestling Club",
       "unmatched_reason": null
     },
     "Mt. Zion Kids Wrestling Club": {
@@ -5388,7 +5388,7 @@
     },
     "TJ Trained Clinton": {
       "event_team_name": "TJ Trained Clinton",
-      "club_name": null,
+      "club_name": "TJ Trained WC-Clinton",
       "unmatched_reason": null
     },
     "TJ Trained Wrestling": {
@@ -5398,7 +5398,7 @@
     },
     "Warrensburg-latham jr. cardina": {
       "event_team_name": "Warrensburg-latham jr. cardina",
-      "club_name": null,
+      "club_name": "Warrensburg-Latham Jr. Cardinals Wrestling Club",
       "unmatched_reason": null
     },
     "Westville Youth Wrestling Club": {
@@ -5518,7 +5518,7 @@
     "Union County Wrestling Club": {
       "event_team_name": "Union County Wrestling Club",
       "club_name": null,
-      "unmatched_reason": null
+      "unmatched_reason": "Out of State - Kentucky"
     },
     "West Frankfort Jr. Redbirds WC": {
       "event_team_name": "West Frankfort Jr. Redbirds WC",
@@ -5571,7 +5571,7 @@
     },
     "Amboy Clipper Wrestling Club": {
       "event_team_name": "Amboy Clipper Wrestling Club",
-      "club_name": null,
+      "club_name": "Clipper Wrestling Club",
       "unmatched_reason": null
     },
     "Belvidere Bandits": {
@@ -5621,7 +5621,7 @@
     },
     "LAW Lena Area Wrestlers": {
       "event_team_name": "LAW Lena Area Wrestlers",
-      "club_name": null,
+      "club_name": "The Law Wrestling Club",
       "unmatched_reason": null
     },
     "McHenry Wrestling Club": {
@@ -5850,7 +5850,7 @@
     },
     "Lil' Trojan Wrestling Club": {
       "event_team_name": "Lil' Trojan Wrestling Club",
-      "club_name": null,
+      "club_name": "Li'L Trojan Wrestling Club",
       "unmatched_reason": null
     },
     "Limestone Wrestling Club": {
@@ -5895,7 +5895,7 @@
     },
     "Prairie central": {
       "event_team_name": "Prairie central",
-      "club_name": null,
+      "club_name": "Prairie Central Youth Wrestling",
       "unmatched_reason": null
     },
     "Sot-c": {
@@ -5962,7 +5962,7 @@
     },
     "Ge JR Rams": {
       "event_team_name": "Ge JR Rams",
-      "club_name": null,
+      "club_name": "Glenbard East Jr Rams Wrestling Club",
       "unmatched_reason": null
     },
     "Geneva Junior Vikings": {
@@ -5977,7 +5977,7 @@
     },
     "Hinsdale Red Devils WC": {
       "event_team_name": "Hinsdale Red Devils WC",
-      "club_name": null,
+      "club_name": "Hinsdale Red Devil WC",
       "unmatched_reason": null
     },
     "Izzy Style": {
@@ -5992,7 +5992,7 @@
     },
     "Junior Bulldogs Wrestling Club": {
       "event_team_name": "Junior Bulldogs Wrestling Club",
-      "club_name": null,
+      "club_name": "Junior Bulldog Wrestling Club",
       "unmatched_reason": null
     },
     "Maine Eagles WC": {
@@ -6206,7 +6206,7 @@
     },
     "EWC": {
       "event_team_name": "EWC",
-      "club_name": null,
+      "club_name": "Edwardsville Wrestling Club",
       "unmatched_reason": null
     },
     "FH Jr Vikings Wrestling Club": {
@@ -6266,7 +6266,7 @@
     },
     "Petersburg Wrestling Club (Central)": {
       "event_team_name": "Petersburg Wrestling Club (Central)",
-      "club_name": null,
+      "club_name": "Petersburg Wrestling Club",
       "unmatched_reason": null
     },
     "PSF": {
@@ -6403,7 +6403,7 @@
     },
     "Jr. Titans (Glenview)": {
       "event_team_name": "Jr. Titans (Glenview)",
-      "club_name": null,
+      "club_name": "Junior Titans Wrestling",
       "unmatched_reason": null
     },
     "Libertyville Wrestling Club": {

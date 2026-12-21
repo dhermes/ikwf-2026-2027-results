@@ -3049,7 +3049,13 @@
       "event_team_name": "Orland Park Pioneers Wrestling Club",
       "club_name": "Orland Park Pioneers Wrestling Club",
       "weight": "86",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "1905265901",
+        "name": "Adam Jaber",
+        "ikwf_age": 12,
+        "club_name": "Orland Park Pioneers Wrestling Club",
+        "sectional": "South Chicago"
+      },
       "unmatched_reason": null
     },
     "Adrian Alvarado::Mission Wrestling": {
@@ -3289,7 +3295,13 @@
       "event_team_name": "Orland Park Pioneers Wrestling Club",
       "club_name": "Orland Park Pioneers Wrestling Club",
       "weight": "113.5",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2404325801",
+        "name": "Alyse Sparacino",
+        "ikwf_age": 14,
+        "club_name": "Orland Park Pioneers Wrestling Club",
+        "sectional": "South Chicago"
+      },
       "unmatched_reason": null
     },
     "Amelia Cook::Reed-Custer Wrestling Club": {
@@ -3995,7 +4007,13 @@
       "event_team_name": "Barrington Broncos Wrestling Club",
       "club_name": "Barrington Broncos Wrestling Club",
       "weight": "68.4",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2303151301",
+        "name": "Bryce Muniz",
+        "ikwf_age": 9,
+        "club_name": "Barrington Broncos Wrestling Club",
+        "sectional": "North Chicago"
+      },
       "unmatched_reason": null
     },
     "Caden Stanton::Lincoln-Way Wrestling Club": {
@@ -4059,7 +4077,13 @@
       "event_team_name": "Celtic Wrestling Academy",
       "club_name": "Celtic Wrestling Academy",
       "weight": "73.3",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2006254301",
+        "name": "Camden Fitzgerald",
+        "ikwf_age": 11,
+        "club_name": "Celtic Wrestling Academy",
+        "sectional": "South Chicago"
+      },
       "unmatched_reason": null
     },
     "Cameron Wirth::Lemont Bears WC": {
@@ -4727,7 +4751,13 @@
       "event_team_name": "Huskie Wrestling Club",
       "club_name": "Huskie Wrestling Club",
       "weight": "163",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2003478501",
+        "name": "Diarmaid McGuire",
+        "ikwf_age": 12,
+        "club_name": "Huskie Wrestling Club",
+        "sectional": "Central Chicago"
+      },
       "unmatched_reason": null
     },
     "Domenico Damato Gonzalez::Team 312": {
@@ -4861,7 +4891,13 @@
       "event_team_name": "Orland Park Pioneers Wrestling Club",
       "club_name": "Orland Park Pioneers Wrestling Club",
       "weight": "71.4",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2401892601",
+        "name": "Dylan Abbs",
+        "ikwf_age": 11,
+        "club_name": "Orland Park Pioneers Wrestling Club",
+        "sectional": "South Chicago"
+      },
       "unmatched_reason": null
     },
     "Easton Sumila::SCN Youth Wrestling Club": {
@@ -5929,7 +5965,13 @@
       "event_team_name": "Demolition Wrestling Club",
       "club_name": "Demolition Wrestling Club",
       "weight": "210",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2620104701",
+        "name": "Jaxson Spies",
+        "ikwf_age": 13,
+        "club_name": "Demolition Wrestling Club",
+        "sectional": "South Chicago"
+      },
       "unmatched_reason": null
     },
     "Jaxon Sullivan::Built by Brunson": {
@@ -6477,7 +6519,13 @@
       "event_team_name": "Orland Park Pioneers Wrestling Club",
       "club_name": "Orland Park Pioneers Wrestling Club",
       "weight": "79",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2604858601",
+        "name": "Kevin Kowalski",
+        "ikwf_age": 12,
+        "club_name": "Orland Park Pioneers Wrestling Club",
+        "sectional": "South Chicago"
+      },
       "unmatched_reason": null
     },
     "Kevin Solis::Beat the Streets Chicago-Midwa": {
@@ -6513,7 +6561,13 @@
       "event_team_name": "Thunder Wrestling Club",
       "club_name": "Thunder Wrestling Club",
       "weight": "73.9",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2205129101",
+        "name": "Kingston Smith",
+        "ikwf_age": 9,
+        "club_name": "Thunder Wrestling Club",
+        "sectional": "South Chicago"
+      },
       "unmatched_reason": null
     },
     "Knox Ferry::Alber Athletics Wrestling Club": {
@@ -6913,7 +6967,13 @@
       "event_team_name": "Orland Park Pioneers Wrestling Club",
       "club_name": "Orland Park Pioneers Wrestling Club",
       "weight": "130.7",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2503364901",
+        "name": "Louai Suleiman",
+        "ikwf_age": 14,
+        "club_name": "Orland Park Pioneers Wrestling Club",
+        "sectional": "South Chicago"
+      },
       "unmatched_reason": null
     },
     "Louie Tuason::Saldate wrestling academy": {
@@ -7063,7 +7123,13 @@
       "event_team_name": "Orland Park Pioneers Wrestling Club",
       "club_name": "Orland Park Pioneers Wrestling Club",
       "weight": "68.6",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2203613001",
+        "name": "Martin Groark",
+        "ikwf_age": 10,
+        "club_name": "Orland Park Pioneers Wrestling Club",
+        "sectional": "South Chicago"
+      },
       "unmatched_reason": null
     },
     "Mason Akileh::Lincoln-Way Wrestling Club": {
@@ -7465,7 +7531,13 @@
       "event_team_name": "Orland Park Pioneers Wrestling Club",
       "club_name": "Orland Park Pioneers Wrestling Club",
       "weight": "94.3",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2208524201",
+        "name": "Michael O'Connor",
+        "ikwf_age": 12,
+        "club_name": "Orland Park Pioneers Wrestling Club",
+        "sectional": "South Chicago"
+      },
       "unmatched_reason": null
     },
     "Mincere White::Beat the Streets Roseland": {
@@ -7487,7 +7559,13 @@
       "event_team_name": "Orland Park Pioneers Wrestling Club",
       "club_name": "Orland Park Pioneers Wrestling Club",
       "weight": "69.7",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2300773301",
+        "name": "Nathan Abbs",
+        "ikwf_age": 11,
+        "club_name": "Orland Park Pioneers Wrestling Club",
+        "sectional": "South Chicago"
+      },
       "unmatched_reason": null
     },
     "Nathan Lyons::Demolition Wrestling Club": {
@@ -8079,7 +8157,13 @@
       "event_team_name": "Lincoln-Way Wrestling Club",
       "club_name": "Lincoln-Way Wrestling Club",
       "weight": "115.5",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2005133401",
+        "name": "Ricky Olszta Jr",
+        "ikwf_age": 13,
+        "club_name": "Lincoln-Way Wrestling Club",
+        "sectional": "South Chicago"
+      },
       "unmatched_reason": null
     },
     "River Couture::Mission Wrestling": {
@@ -11629,7 +11713,13 @@
       "event_team_name": "Alber Athletics",
       "club_name": "Alber Athletics Wrestling Club",
       "weight": "72.9",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2305966301",
+        "name": "Hiro Hongmoungkhoune",
+        "ikwf_age": 11,
+        "club_name": "Alber Athletics Wrestling Club",
+        "sectional": "North"
+      },
       "unmatched_reason": null
     },
     "Holden Powell::Stockton Renegades": {
@@ -96793,7 +96883,13 @@
       "event_team_name": "Meridian Hawks Youth Wrestling",
       "club_name": "Meridian Hawks Youth Wrestling Club",
       "weight": "87.8",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2501574001",
+        "name": "Dominick Hight",
+        "ikwf_age": 11,
+        "club_name": "Meridian Hawks Youth Wrestling Club",
+        "sectional": "Central"
+      },
       "unmatched_reason": null
     },
     "Dominic Sidwell::Clinton Wrestling Club": {
@@ -99267,7 +99363,13 @@
       "event_team_name": "CICC",
       "club_name": "CICC Wrestling Club",
       "weight": "49.7",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2703828501",
+        "name": "Nathea Crumb",
+        "ikwf_age": 6,
+        "club_name": "CICC Wrestling Club",
+        "sectional": "Central"
+      },
       "unmatched_reason": null
     },
     "Naviee Sullivan::Westville Youth Wrestling Club": {
@@ -111803,7 +111905,13 @@
       "event_team_name": "Mat Rat Wrestling Club",
       "club_name": "Mat Rat Wrestling Club",
       "weight": "74.5",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2407318501",
+        "name": "Apollo Sanchez",
+        "ikwf_age": 9,
+        "club_name": "Mat Rat Wrestling Club",
+        "sectional": "North Chicago"
+      },
       "unmatched_reason": null
     },
     "Archer Jorgensen::Kaneland Knights WC": {
@@ -114667,7 +114775,13 @@
       "event_team_name": "DeKalb WC",
       "club_name": "DeKalb Wrestling Club",
       "weight": "119.8",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2305322301",
+        "name": "Elliott Collins",
+        "ikwf_age": 11,
+        "club_name": "DeKalb Wrestling Club",
+        "sectional": "North"
+      },
       "unmatched_reason": null
     },
     "Elliot Hoots::Mat Rat Wrestling Club": {
@@ -115585,7 +115699,13 @@
       "event_team_name": "Mat Rat Wrestling Club",
       "club_name": "Mat Rat Wrestling Club",
       "weight": "139.2",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2304336801",
+        "name": "Giovanni Bolognini",
+        "ikwf_age": 10,
+        "club_name": "Mat Rat Wrestling Club",
+        "sectional": "North Chicago"
+      },
       "unmatched_reason": null
     },
     "Gio Malik::Red Raiders Wrestling": {
@@ -118631,7 +118751,13 @@
       "event_team_name": "Mat Rat Wrestling Club",
       "club_name": "Mat Rat Wrestling Club",
       "weight": "115.8",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2003492001",
+        "name": "Kristopher Mallinder",
+        "ikwf_age": 13,
+        "club_name": "Mat Rat Wrestling Club",
+        "sectional": "North Chicago"
+      },
       "unmatched_reason": null
     },
     "Kyle Nickson::Caravan Kids WC": {
@@ -119059,7 +119185,13 @@
       "event_team_name": "Celtic Wrestling Academy",
       "club_name": "Celtic Wrestling Academy",
       "weight": "151.4",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2705053301",
+        "name": "Lillian White",
+        "ikwf_age": 11,
+        "club_name": "Celtic Wrestling Academy",
+        "sectional": "South Chicago"
+      },
       "unmatched_reason": null
     },
     "Liliana Perez::Kaneland Knights WC": {
@@ -119809,7 +119941,13 @@
       "event_team_name": "Mat Rat Wrestling Club",
       "club_name": "Mat Rat Wrestling Club",
       "weight": "101.2",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2611336801",
+        "name": "Madelin Ball",
+        "ikwf_age": 11,
+        "club_name": "Mat Rat Wrestling Club",
+        "sectional": "North Chicago"
+      },
       "unmatched_reason": null
     },
     "Maddie Larson::DeKalb WC": {
@@ -120237,7 +120375,13 @@
       "event_team_name": "Cory Clark Wrestling",
       "club_name": "Cory Clark Wrestling",
       "weight": "48",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2502129501",
+        "name": "Mateo Avila",
+        "ikwf_age": 6,
+        "club_name": "Cory Clark Wrestling",
+        "sectional": "West Chicago"
+      },
       "unmatched_reason": null
     },
     "Matthew Henry::Headlock Wrestling": {
@@ -123213,7 +123357,13 @@
       "event_team_name": "Mat Rat Wrestling Club",
       "club_name": "Mat Rat Wrestling Club",
       "weight": "68.3",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2402212101",
+        "name": "Thomas Montgomery",
+        "ikwf_age": 10,
+        "club_name": "Mat Rat Wrestling Club",
+        "sectional": "North Chicago"
+      },
       "unmatched_reason": null
     },
     "Tj Newman::Red Raiders Wrestling": {
@@ -123389,7 +123539,13 @@
       "event_team_name": "Fox Lake Wrestling Club",
       "club_name": "Fox Lake Wrestling Club",
       "weight": "93",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2404331501",
+        "name": "TrinityGrace Larsen",
+        "ikwf_age": 11,
+        "club_name": "Fox Lake Wrestling Club",
+        "sectional": "North Chicago"
+      },
       "unmatched_reason": null
     },
     "Tucker Wyman::SCN Youth WC": {
@@ -123509,7 +123665,13 @@
       "event_team_name": "Mat Rat Wrestling Club",
       "club_name": "Mat Rat Wrestling Club",
       "weight": "58",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2407318401",
+        "name": "Vincent Bucaro",
+        "ikwf_age": 8,
+        "club_name": "Mat Rat Wrestling Club",
+        "sectional": "North Chicago"
+      },
       "unmatched_reason": null
     },
     "Vincent Poro::Arlington Cardinals Wrestling": {
@@ -123923,7 +124085,13 @@
       "event_team_name": "Lemont Bears",
       "club_name": "Lemont Bears WC",
       "weight": "135",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "1903785001",
+        "name": "Zachary Laga",
+        "ikwf_age": 12,
+        "club_name": "Lemont Bears WC",
+        "sectional": "Central Chicago"
+      },
       "unmatched_reason": null
     },
     "Zach Adams::Mat Rat Wrestling Club": {
@@ -149697,7 +149865,13 @@
       "event_team_name": "Centralia WC",
       "club_name": "Centralia Wrestling Club",
       "weight": "89.8",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2306158201",
+        "name": "Alex Long-Meredith",
+        "ikwf_age": 13,
+        "club_name": "Centralia Wrestling Club",
+        "sectional": "South"
+      },
       "unmatched_reason": null
     },
     "Allyric Mangrum::Carbondale Wrestling Club": {
@@ -150425,7 +150599,13 @@
       "event_team_name": "Herrin Tiger Wrestling",
       "club_name": "Herrin Tiger Wrestling",
       "weight": "95",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2406158701",
+        "name": "Dominic Thomas",
+        "ikwf_age": 11,
+        "club_name": "Herrin Tiger Wrestling",
+        "sectional": "South"
+      },
       "unmatched_reason": null
     },
     "Easton Flentge::Carbondale Wrestling Club": {
@@ -150489,7 +150669,13 @@
       "event_team_name": "Centralia WC",
       "club_name": "Centralia Wrestling Club",
       "weight": "45.8",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2704848401",
+        "name": "Elenora Hast",
+        "ikwf_age": 5,
+        "club_name": "Centralia Wrestling Club",
+        "sectional": "South"
+      },
       "unmatched_reason": null
     },
     "Elliemae Nail::West Frankfort Jr. Redbirds WC": {
@@ -150589,7 +150775,13 @@
       "event_team_name": "West Frankfort Jr. Redbirds WC",
       "club_name": "West Frankfort Jr. Redbirds WC",
       "weight": "59",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2504215201",
+        "name": "Finnigan Porritt",
+        "ikwf_age": 9,
+        "club_name": "West Frankfort Jr. Redbirds WC",
+        "sectional": "South"
+      },
       "unmatched_reason": null
     },
     "Fischer Williams::Benton Wrestling Club": {
@@ -150611,7 +150803,13 @@
       "event_team_name": "Carbondale Wrestling Club",
       "club_name": "Carbondale Wrestling Club",
       "weight": "89.6",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2305339101",
+        "name": "Gabriella Garza",
+        "ikwf_age": 12,
+        "club_name": "Carbondale Wrestling Club",
+        "sectional": "South"
+      },
       "unmatched_reason": null
     },
     "Gabe Cheatham::Union County Wrestling Club": {
@@ -150817,7 +151015,13 @@
       "event_team_name": "Harrisburg Jr Bulldogs",
       "club_name": "Harrisburg Jr. Bulldogs Wrestling ",
       "weight": "96.6",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2609198101",
+        "name": "Hawkins Resczenski",
+        "ikwf_age": 8,
+        "club_name": "Harrisburg Jr. Bulldogs Wrestling ",
+        "sectional": "South"
+      },
       "unmatched_reason": null
     },
     "Hudson Basenberg::Benton Wrestling Club": {
@@ -151247,7 +151451,13 @@
       "event_team_name": "Carbondale Wrestling Club",
       "club_name": "Carbondale Wrestling Club",
       "weight": "45.7",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2709719601",
+        "name": "Kaiden Gunkel",
+        "ikwf_age": 6,
+        "club_name": "Carbondale Wrestling Club",
+        "sectional": "South"
+      },
       "unmatched_reason": null
     },
     "Kaiser Miller::Centralia WC": {
@@ -151815,7 +152025,13 @@
       "event_team_name": "Centralia WC",
       "club_name": "Centralia Wrestling Club",
       "weight": "71.5",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2411822901",
+        "name": "Maverick Chapman",
+        "ikwf_age": 10,
+        "club_name": "Centralia Wrestling Club",
+        "sectional": "South"
+      },
       "unmatched_reason": null
     },
     "McKinlee Anderson::AJ Jr. Wildcats Wrestling Club": {
@@ -151951,7 +152167,13 @@
       "event_team_name": "Centralia WC",
       "club_name": "Centralia Wrestling Club",
       "weight": "100.8",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2707314801",
+        "name": "Nova Enriquez",
+        "ikwf_age": 9,
+        "club_name": "Centralia Wrestling Club",
+        "sectional": "South"
+      },
       "unmatched_reason": null
     },
     "Oliver Helton::Carbondale Wrestling Club": {
@@ -152323,7 +152545,13 @@
       "event_team_name": "Centralia WC",
       "club_name": "Centralia Wrestling Club",
       "weight": "139.5",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2505635001",
+        "name": "TaLeigha Taylor",
+        "ikwf_age": 12,
+        "club_name": "Centralia Wrestling Club",
+        "sectional": "South"
+      },
       "unmatched_reason": null
     },
     "Tallen Hulett::Union County Wrestling Club": {
@@ -152573,7 +152801,13 @@
       "event_team_name": "Centralia WC",
       "club_name": "Centralia Wrestling Club",
       "weight": "59.8",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2606849401",
+        "name": "Xaelynn Hast",
+        "ikwf_age": 7,
+        "club_name": "Centralia Wrestling Club",
+        "sectional": "South"
+      },
       "unmatched_reason": null
     },
     "Xaler Hast::Centralia WC": {
@@ -159329,7 +159563,13 @@
       "event_team_name": "Dwight wrestling club",
       "club_name": "Dwight Wrestling Club",
       "weight": "52.2",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2402779801",
+        "name": "Benjamin Medema",
+        "ikwf_age": 8,
+        "club_name": "Dwight Wrestling Club",
+        "sectional": "Central"
+      },
       "unmatched_reason": null
     },
     "Benjamin Koprowski::Peotone Little Devils Wrestlin": {
@@ -159463,7 +159703,13 @@
       "event_team_name": "Lil` Coalers WC",
       "club_name": "Lil' Coalers Wrestling Club",
       "weight": "81.8",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2706003701",
+        "name": "Brant Kratochvil",
+        "ikwf_age": 9,
+        "club_name": "Lil' Coalers Wrestling Club",
+        "sectional": "South Chicago"
+      },
       "unmatched_reason": null
     },
     "Brant Wagner::Demolition WC": {
@@ -161053,7 +161299,13 @@
       "event_team_name": "EPTC Midway WC",
       "club_name": "EPTC Midway WC",
       "weight": "95.8",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2500120001",
+        "name": "Edward Baley",
+        "ikwf_age": 7,
+        "club_name": "EPTC Midway WC",
+        "sectional": "Central Chicago"
+      },
       "unmatched_reason": null
     },
     "Elijah Pradel::Yorkville Wrestling Club": {
@@ -162041,7 +162293,13 @@
       "event_team_name": "Will County Warriors",
       "club_name": "Will County Warriors Wrestling Club",
       "weight": "79.9",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2307731401",
+        "name": "Jairo Casillas",
+        "ikwf_age": 9,
+        "club_name": "Will County Warriors Wrestling Club",
+        "sectional": "South Chicago"
+      },
       "unmatched_reason": null
     },
     "Jase Briscoe::Morris Wrestling Club": {
@@ -162525,7 +162783,13 @@
       "event_team_name": "NWO Wrestling Club",
       "club_name": "nWo Wrestling Club",
       "weight": "130",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "1907123101",
+        "name": "Kainan Considine",
+        "ikwf_age": 13,
+        "club_name": "nWo Wrestling Club",
+        "sectional": "West"
+      },
       "unmatched_reason": null
     },
     "Kaizer Figueroa::Kaneland Knights WC": {
@@ -162575,7 +162839,13 @@
       "event_team_name": "Illinois Valley Wrestling Club",
       "club_name": "Illinois Valley Wrestling Club",
       "weight": "78.1",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2601006401",
+        "name": "Kameron Jackson",
+        "ikwf_age": 9,
+        "club_name": "Illinois Valley Wrestling Club",
+        "sectional": "West"
+      },
       "unmatched_reason": null
     },
     "Kameren Hernandez::Sandwich WC": {
@@ -163157,7 +163427,13 @@
       "event_team_name": "Demolition WC",
       "club_name": "Demolition Wrestling Club",
       "weight": "146.5",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2703255901",
+        "name": "Leonard Smith",
+        "ikwf_age": 9,
+        "club_name": "Demolition Wrestling Club",
+        "sectional": "South Chicago"
+      },
       "unmatched_reason": null
     },
     "Leonard Morgan::Wilmington Wrestling Club": {
@@ -163249,7 +163525,13 @@
       "event_team_name": "Demolition WC",
       "club_name": "Demolition Wrestling Club",
       "weight": "99.8",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2608719101",
+        "name": "Lillian Wilhelmi",
+        "ikwf_age": 13,
+        "club_name": "Demolition Wrestling Club",
+        "sectional": "South Chicago"
+      },
       "unmatched_reason": null
     },
     "Lily Trost::Demolition WC": {
@@ -163937,7 +164219,13 @@
       "event_team_name": "Will County Warriors",
       "club_name": "Will County Warriors Wrestling Club",
       "weight": "108.2",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2307731501",
+        "name": "Maximiliano Casillas",
+        "ikwf_age": 11,
+        "club_name": "Will County Warriors Wrestling Club",
+        "sectional": "South Chicago"
+      },
       "unmatched_reason": null
     },
     "Maxten James::Yorkville Wrestling Club": {
@@ -210083,7 +210371,13 @@
       "event_team_name": "Gladiator Elite",
       "club_name": "Gladiator Elite Wrestling Club",
       "weight": null,
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "1908533601",
+        "name": "Drasyn Stanley",
+        "ikwf_age": 13,
+        "club_name": "Gladiator Elite Wrestling Club",
+        "sectional": "South"
+      },
       "unmatched_reason": null
     },
     "Drew Zimmermann::Sparta Jr Bulldogs Wrestling": {
@@ -211953,7 +212247,13 @@
       "event_team_name": "Team Mascoutah",
       "club_name": "Team Mascoutah Wrestling Club",
       "weight": null,
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2308797701",
+        "name": "Kaeden Miller-Green",
+        "ikwf_age": 14,
+        "club_name": "Team Mascoutah Wrestling Club",
+        "sectional": "South"
+      },
       "unmatched_reason": null
     },
     "Kaitlyn Wade::Iguanas Wrestling Club": {
@@ -248847,7 +249147,13 @@
       "event_team_name": "Rantoul youth wrestling",
       "club_name": "Rantoul Youth Wrestling",
       "weight": "86.5",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2304488601",
+        "name": "Axle Miller",
+        "ikwf_age": 11,
+        "club_name": "Rantoul Youth Wrestling",
+        "sectional": "Central"
+      },
       "unmatched_reason": null
     },
     "Axel Patnaude::Doom Wrestling": {
@@ -256495,7 +256801,13 @@
       "event_team_name": "Grayslake Wrestling Club",
       "club_name": "Grayslake Youth Wrestling Club",
       "weight": "123.4",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2608373401",
+        "name": "Rennan David",
+        "ikwf_age": 12,
+        "club_name": "Grayslake Youth Wrestling Club",
+        "sectional": "North Chicago"
+      },
       "unmatched_reason": null
     },
     "Rexford Monroe::McHenry Wrestling Club": {
@@ -287467,7 +287779,13 @@
       "event_team_name": "Sharks WC",
       "club_name": "Sharks Wrestling Club",
       "weight": "53.4",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2608604001",
+        "name": "Francisco Passini De Oliveira",
+        "ikwf_age": 7,
+        "club_name": "Sharks Wrestling Club",
+        "sectional": "North Chicago"
+      },
       "unmatched_reason": null
     },
     "Frankie Belfiore::Rockets Wrestling Club": {
@@ -287559,7 +287877,13 @@
       "event_team_name": "Villa Park Young Warriors",
       "club_name": "Villa Park Young Warriors Wrestling Club",
       "weight": "132.8",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2613257601",
+        "name": "George Domingez",
+        "ikwf_age": 13,
+        "club_name": "Villa Park Young Warriors Wrestling Club",
+        "sectional": "West Chicago"
+      },
       "unmatched_reason": null
     },
     "George Ricchio::Maine Eagles WC": {
@@ -298587,7 +298911,13 @@
       "event_team_name": "Fox Lake Wrestling Club",
       "club_name": "Fox Lake Wrestling Club",
       "weight": "217.5",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2310741901",
+        "name": "Liam Ramirez",
+        "ikwf_age": 13,
+        "club_name": "Fox Lake Wrestling Club",
+        "sectional": "North Chicago"
+      },
       "unmatched_reason": null
     },
     "Liam Skala::Lake Zurich Cubs": {

@@ -1,0 +1,2277 @@
+[
+  {
+    "name": "Abel Allison",
+    "group": "Int",
+    "team": "Hoopeston Area Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Abel Saupe",
+    "group": "Nov",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Abel Wilson",
+    "group": "Sen",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Abriella Saldaris",
+    "group": "Sen",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Aceton Clark",
+    "group": "Sen",
+    "team": "Twin City Tigers",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Aiden Smith",
+    "group": "Bantam",
+    "team": "Hoopeston Area Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Aja Hicks",
+    "group": "Tots",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Alaina Linton",
+    "group": "Nov",
+    "team": "Oakwood Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Alekai Perez",
+    "group": "Nov",
+    "team": "Lionheart intense wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Aliza Richardson",
+    "group": "Int",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Amante O'Neal",
+    "group": "Tots",
+    "team": "Wildcats Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Andrew Golish",
+    "group": "Bantam",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Andrew Steele",
+    "group": "Sen",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Anniston Robertson",
+    "group": "Bantam",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Antoni Mendoza",
+    "group": "Sen",
+    "team": "Hoopeston Area Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Antwon Knight",
+    "group": "Sen",
+    "team": "Lionheart intense wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Archer Atwood",
+    "group": "Bantam",
+    "team": "Williamsville Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Arthur DeLoriea",
+    "group": "Int",
+    "team": "Champaign wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Asher Brown",
+    "group": "Bantam",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ashton Chatman",
+    "group": "Bantam",
+    "team": "Champaign wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ashton Dickey",
+    "group": "Nov",
+    "team": "Twin City Tigers",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Austin Miller",
+    "group": "Sen",
+    "team": "Storm Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Avery Goodrum",
+    "group": "Sen",
+    "team": "Hoopeston Area Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Axel Evans",
+    "group": "Bantam",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Axel Graves",
+    "group": "Int",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Axel Koss",
+    "group": "Bantam",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Azell Rodgers",
+    "group": "Int",
+    "team": "Sabers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Barrett Stotz",
+    "group": "Bantam",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Barrett Walters",
+    "group": "Bantam",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Beau Ducey",
+    "group": "Bantam",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Bennett Brooks",
+    "group": "Tots",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Bennett Stotz",
+    "group": "Bantam",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Bentley Ayres",
+    "group": "Tots",
+    "team": "Twin City Tigers",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Bentley Bell",
+    "group": "Int",
+    "team": "Hoopeston Area Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Blaine Brooks",
+    "group": "Bantam",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Bonnie Marcotte",
+    "group": "Int",
+    "team": "Oakwood Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Boone Allison",
+    "group": "Bantam",
+    "team": "Hoopeston Area Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Braden Baker",
+    "group": "Sen",
+    "team": "Champaign wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Brady Roark",
+    "group": "Bantam",
+    "team": "Storm Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Braedyn Ayres",
+    "group": "Tots",
+    "team": "Twin City Tigers",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Brandon Rexroad",
+    "group": "Bantam",
+    "team": "Sabers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Bransyn Von Behren",
+    "group": "Sen",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Brayden Duitsman",
+    "group": "Nov",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Braylin Harris-Howard",
+    "group": "Tots",
+    "team": "Twin City Tigers",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Bretley Harper",
+    "group": "Int",
+    "team": "Storm Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Bronson Fink",
+    "group": "Nov",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Brooks Whitt",
+    "group": "Bantam",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Brynnlee Dickey",
+    "group": "Tots",
+    "team": "Twin City Tigers",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Caleb Craig",
+    "group": "Bantam",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Caleb Wade",
+    "group": "Tots",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Calvin Moran",
+    "group": "Nov",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Calvin Ragle",
+    "group": "Bantam",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Cambri Winslow",
+    "group": "Bantam",
+    "team": "Oakwood Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Camdyn Cudney",
+    "group": "Int",
+    "team": "Oakwood Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Camoni Zarate",
+    "group": "Bantam",
+    "team": "Hoopeston Area Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Canelo Alvarez",
+    "group": "Int",
+    "team": "Hoopeston Area Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Caroline Lindsey",
+    "group": "Nov",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Carson McElhoe",
+    "group": "Bantam",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Case Force",
+    "group": "Sen",
+    "team": "Argenta-Oreana Kids Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Caysen Beard",
+    "group": "Int",
+    "team": "Gators Elite WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Caysen Owen",
+    "group": "Bantam",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Chaske Hoffman",
+    "group": "Bantam",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Chevi Sanchez",
+    "group": "Sen",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Cheyenne Richardson",
+    "group": "Sen",
+    "team": "Oakwood Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Christian Johnson",
+    "group": "Sen",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Christopher Smith",
+    "group": "Int",
+    "team": "Lionheart intense wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Cohen Barnes",
+    "group": "Bantam",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Cohen Browne",
+    "group": "Int",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Cohen Coffey",
+    "group": "Tots",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Cohen Jones",
+    "group": "Tots",
+    "team": "Hoopeston Area Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Colden Becker",
+    "group": "Bantam",
+    "team": "Storm Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Cole Dickey",
+    "group": "Int",
+    "team": "Twin City Tigers",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Cole Lindsey",
+    "group": "Bantam",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Cole McClain",
+    "group": "Bantam",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Colt Richmond",
+    "group": "Bantam",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Colton Pankow",
+    "group": "Tots",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Cooper Cooksey",
+    "group": "Int",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Cooper Deem",
+    "group": "Nov",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Cooper Leith",
+    "group": "Sen",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Corrin Force",
+    "group": "Int",
+    "team": "Argenta-Oreana Kids Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Crimsyn Robertson",
+    "group": "Tots",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Cyrus Cheesman",
+    "group": "Tots",
+    "team": "Oakwood Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Dakobe Summers",
+    "group": "Int",
+    "team": "Lionheart intense wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Dakoda Summers",
+    "group": "Tots",
+    "team": "Lionheart intense wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Dawson Boyett",
+    "group": "Nov",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Dawson Hicks",
+    "group": "Int",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Dax Correll",
+    "group": "Bantam",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Dax Lane",
+    "group": "Bantam",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Daxon Ramm",
+    "group": "Bantam",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Devin Villarreal",
+    "group": "Bantam",
+    "team": "Gators Elite WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Diehentae Summers",
+    "group": "Nov",
+    "team": "Lionheart intense wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Dmitri Furman",
+    "group": "Bantam",
+    "team": "Champaign wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Dominic Barber",
+    "group": "Nov",
+    "team": "Oakwood Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Dominic Hoyt",
+    "group": "Int",
+    "team": "Oakwood Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Drake Edrington",
+    "group": "Sen",
+    "team": "Storm Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Drew Cooksey",
+    "group": "Bantam",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Dynver McMahan",
+    "group": "Bantam",
+    "team": "Storm Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Eddie Palermo",
+    "group": "Nov",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Eli Krisman",
+    "group": "Bantam",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Eli Ross",
+    "group": "Int",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Eli Warmbier",
+    "group": "Bantam",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Elias Prause",
+    "group": "Tots",
+    "team": "Champaign wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Eliza Lindsey",
+    "group": "Tots",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ella Maxwell",
+    "group": "Bantam",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Em'mari Wright",
+    "group": "Bantam",
+    "team": "Lionheart intense wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Emilia Higgins",
+    "group": "Nov",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Emmitt Coon",
+    "group": "Tots",
+    "team": "Hoopeston Area Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Emory Walker",
+    "group": "Sen",
+    "team": "Twin City Tigers",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ender Espinoza",
+    "group": "Tots",
+    "team": "Hoopeston Area Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Eric Clark",
+    "group": "Int",
+    "team": "Gators Elite WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Evan Finkelman",
+    "group": "Int",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Everett Hicks",
+    "group": "Tots",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ezekiel Prause",
+    "group": "Tots",
+    "team": "Champaign wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Finley Biggs",
+    "group": "Bantam",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Frederick DeLoriea",
+    "group": "Nov",
+    "team": "Champaign wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Gabriel Krumrie",
+    "group": "Int",
+    "team": "Sabers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Gabriel Lopez",
+    "group": "Bantam",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Gage Howell",
+    "group": "Sen",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Gavin Chitwood",
+    "group": "Tots",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "George Steele",
+    "group": "Int",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Graydon Young",
+    "group": "Bantam",
+    "team": "Hoopeston Area Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Grayson Goodrum",
+    "group": "Nov",
+    "team": "Hoopeston Area Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Griffin Bateman",
+    "group": "Int",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Griffin Seaman",
+    "group": "Bantam",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Harrison Hockersmith",
+    "group": "Tots",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Hayden Hicks",
+    "group": "Nov",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Hayes Hipsher",
+    "group": "Tots",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Henry Dunker",
+    "group": "Int",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Hudson Blackburn",
+    "group": "Int",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Hudson Moreno",
+    "group": "Nov",
+    "team": "Mt Zion kids club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Hudson Robinson",
+    "group": "Int",
+    "team": "Storm Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Hudson Welch",
+    "group": "Bantam",
+    "team": "Oakwood Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Hunter Reardon",
+    "group": "Nov",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Hunter Roseman",
+    "group": "Sen",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ila Espinoza",
+    "group": "Int",
+    "team": "Hoopeston Area Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Issiac Garrison",
+    "group": "Nov",
+    "team": "Champaign wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Iva Dibenedetto",
+    "group": "Nov",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ivey Day",
+    "group": "Sen",
+    "team": "Oakwood Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "J'Cieon Gouard",
+    "group": "Int",
+    "team": "Gators Elite WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jacayla Thomas",
+    "group": "Nov",
+    "team": "Champaign wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jace Boyett",
+    "group": "Sen",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jaceon Suggs",
+    "group": "Int",
+    "team": "Lionheart intense wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jack Daugherty",
+    "group": "Tots",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jack O'Herron",
+    "group": "Sen",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jacob Hicks",
+    "group": "Nov",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "James Holt",
+    "group": "Tots",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jameson Tauras",
+    "group": "Sen",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jamie Garrison",
+    "group": "Int",
+    "team": "Hoopeston Area Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jamison Heath",
+    "group": "Bantam",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jaquera Noyes",
+    "group": "Int",
+    "team": "Lionheart intense wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jasper Park",
+    "group": "Int",
+    "team": "Hoopeston Area Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jaxon Spires",
+    "group": "Int",
+    "team": "Oakwood Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jayden White",
+    "group": "Sen",
+    "team": "Twin City Tigers",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jayla Jefferson",
+    "group": "Tots",
+    "team": "Oakwood Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jed Lane",
+    "group": "Bantam",
+    "team": "Hoopeston Area Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Johnathon Kuhn",
+    "group": "Bantam",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jordan Romo Jr",
+    "group": "Int",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jorge Rivera",
+    "group": "Sen",
+    "team": "Hoopeston Area Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Joseph Everett",
+    "group": "Sen",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Jude Langston",
+    "group": "Sen",
+    "team": "Champaign wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Judson Messmer",
+    "group": "Tots",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Julian Rogers",
+    "group": "Nov",
+    "team": "Champaign wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Justin Jones",
+    "group": "Tots",
+    "team": "Lionheart intense wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Justin Park",
+    "group": "Nov",
+    "team": "Hoopeston Area Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kadain Joyner",
+    "group": "Nov",
+    "team": "Gators Elite WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kahner Hill",
+    "group": "Int",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kai'mier Beard",
+    "group": "Int",
+    "team": "Gators Elite WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kaison Johnson",
+    "group": "Int",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kamdyn Smith",
+    "group": "Nov",
+    "team": "Twin City Tigers",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kamptyn Finefield-Millar",
+    "group": "Tots",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kane Harris",
+    "group": "Nov",
+    "team": "Champaign wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kanyn Hilson",
+    "group": "Bantam",
+    "team": "Twin City Tigers",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kasten Henninger",
+    "group": "Int",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kaven White",
+    "group": "Nov",
+    "team": "Twin City Tigers",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kaydence Lane",
+    "group": "Nov",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kayelyn Lee",
+    "group": "Int",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Keegan Lane",
+    "group": "Int",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Keegan Little",
+    "group": "Nov",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Keene Carl",
+    "group": "Tots",
+    "team": "Hoopeston Area Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kellan Nierenhausen",
+    "group": "Bantam",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kelley Swaim",
+    "group": "Int",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Khalil Leek",
+    "group": "Tots",
+    "team": "Lionheart intense wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kieston McGee",
+    "group": "Bantam",
+    "team": "Wildcats Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kingston Clark",
+    "group": "Int",
+    "team": "Twin City Tigers",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kingston Hamilton",
+    "group": "Nov",
+    "team": "Wildcats Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kingston Wilson",
+    "group": "Tots",
+    "team": "Lionheart intense wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kinley Cramer",
+    "group": "Tots",
+    "team": "Storm Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Knox Ghazi-Moradi",
+    "group": "Nov",
+    "team": "Champaign wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Knox Lane",
+    "group": "Nov",
+    "team": "Hoopeston Area Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Knox Patient",
+    "group": "Sen",
+    "team": "Champaign wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Knox Thrasher",
+    "group": "Bantam",
+    "team": "Oakwood Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kohen Henninger",
+    "group": "Int",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kolt Greene",
+    "group": "Tots",
+    "team": "Oakwood Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kolten Fiedler",
+    "group": "Int",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Korbyn Corum",
+    "group": "Sen",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kyler Little",
+    "group": "Int",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Kylynn Becker",
+    "group": "Nov",
+    "team": "Storm Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Lai'La Hamilton",
+    "group": "Tots",
+    "team": "Wildcats Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "LaiLani Cruz",
+    "group": "Int",
+    "team": "Lionheart intense wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Landon Roberts",
+    "group": "Tots",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Landon Westbrook",
+    "group": "Sen",
+    "team": "Champaign wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Lavez Fleming",
+    "group": "Nov",
+    "team": "Twin City Tigers",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Layton Linder",
+    "group": "Tots",
+    "team": "Hoopeston Area Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "LeAsia Rush",
+    "group": "Sen",
+    "team": "Champaign wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Lena Barber",
+    "group": "Nov",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Lennox Flint",
+    "group": "Int",
+    "team": "Storm Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Leo Christhilf",
+    "group": "Int",
+    "team": "Champaign wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Levi Butzow",
+    "group": "Bantam",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Levi Cler",
+    "group": "Tots",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Levi Conerly",
+    "group": "Int",
+    "team": "Twin City Tigers",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Leyiah Jones",
+    "group": "Nov",
+    "team": "Lionheart intense wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Liam Anderson",
+    "group": "Nov",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Liam Butts",
+    "group": "Nov",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Liam Watson",
+    "group": "Nov",
+    "team": "Storm Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Lincoln Saldaris",
+    "group": "Bantam",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Lucas Lebo",
+    "group": "Nov",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Luciana Rangel",
+    "group": "Int",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Luke Messman",
+    "group": "Tots",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "MacKenzie Krumrie",
+    "group": "Tots",
+    "team": "Sabers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Maddox Reed",
+    "group": "Nov",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Maisyn Tranchant",
+    "group": "Bantam",
+    "team": "Westville",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Marcella Brady",
+    "group": "Bantam",
+    "team": "Oakwood Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Mark Christhilf",
+    "group": "Bantam",
+    "team": "Champaign wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Markel Davey",
+    "group": "Sen",
+    "team": "Champaign wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Mason Ginger",
+    "group": "Int",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Mason Krisman",
+    "group": "Int",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Mason Poll",
+    "group": "Sen",
+    "team": "Sabers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Mateo Jimenez",
+    "group": "Tots",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Matthias Walker",
+    "group": "Int",
+    "team": "Twin City Tigers",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Maverick Higginbotham",
+    "group": "Tots",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Maximus Oyler",
+    "group": "Bantam",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Maxton Blankenship",
+    "group": "Bantam",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Mckena Poll-Hutchison",
+    "group": "Int",
+    "team": "Sabers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Mila Griffith",
+    "group": "Int",
+    "team": "Storm Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Miles Davis",
+    "group": "Sen",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Monteen Gray",
+    "group": "Nov",
+    "team": "Champaign wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Myla Smith",
+    "group": "Sen",
+    "team": "Hoopeston Area Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Mylee Swaim",
+    "group": "Nov",
+    "team": "Oakwood Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Myles Mitchell",
+    "group": "Int",
+    "team": "Oakwood Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Naleigha Mitchell",
+    "group": "Nov",
+    "team": "Oakwood Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Nash Fitzsimmons",
+    "group": "Tots",
+    "team": "Storm Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Nathan Simons",
+    "group": "Sen",
+    "team": "Sabers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Nathan Tranchant",
+    "group": "Tots",
+    "team": "Westville",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Niko Brown-Dillard",
+    "group": "Bantam",
+    "team": "Champaign wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Niko Ramirez",
+    "group": "Tots",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Nimiah Sanchez",
+    "group": "Bantam",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "NyZir Greer",
+    "group": "Bantam",
+    "team": "Champaign wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Nyzir Williams",
+    "group": "Sen",
+    "team": "Champaign wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Oliver Seaman",
+    "group": "Tots",
+    "team": "Twin City Tigers",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ollyver Romo",
+    "group": "Bantam",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Otto Sanderson",
+    "group": "Bantam",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Owen McElhoe",
+    "group": "Bantam",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Paxton Browne",
+    "group": "Tots",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Paxton Taylor",
+    "group": "Sen",
+    "team": "Storm Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Pedro Jesus Rangel",
+    "group": "Bantam",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Pemberley Blackburn",
+    "group": "Nov",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Phoenix Keenan",
+    "group": "Nov",
+    "team": "Champaign wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Quentin Smith",
+    "group": "Bantam",
+    "team": "Gators Elite WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "R'asahd Butler",
+    "group": "Tots",
+    "team": "Gators Elite WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Reeve Pilotte",
+    "group": "Sen",
+    "team": "Hoopeston Area Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Remington Casad",
+    "group": "Bantam",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Rhett Culbertson",
+    "group": "Nov",
+    "team": "Champaign wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Rolyn Tarter",
+    "group": "Bantam",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Roman Lane",
+    "group": "Tots",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Roman Walker",
+    "group": "Bantam",
+    "team": "Twin City Tigers",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ronda Reed",
+    "group": "Sen",
+    "team": "Oakwood Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Russell Olson",
+    "group": "Bantam",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ryder Richmond",
+    "group": "Int",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ryker Dees",
+    "group": "Bantam",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ryker Lyons",
+    "group": "Tots",
+    "team": "Oakwood Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Salem Harris",
+    "group": "Nov",
+    "team": "Champaign wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Samuel Bundy",
+    "group": "Tots",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Sander Sullivan",
+    "group": "Tots",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Santiago Perez",
+    "group": "Tots",
+    "team": "Lionheart intense wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Sayer Hinchman",
+    "group": "Sen",
+    "team": "Oakwood Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Scott Adams",
+    "group": "Int",
+    "team": "Lionheart intense wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Semaj Woods",
+    "group": "Bantam",
+    "team": "Twin City Tigers",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Serenity Smith",
+    "group": "Int",
+    "team": "Champaign wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Shawn Freeman",
+    "group": "Nov",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Silas Silver",
+    "group": "Bantam",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Slade Hutcheson",
+    "group": "Nov",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Spencer Krisman",
+    "group": "Nov",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Stella Gabbard",
+    "group": "Bantam",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Sylvie Richardson",
+    "group": "Int",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Terrion Liggins Jr",
+    "group": "Nov",
+    "team": "Lionheart intense wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Tessa Lyons",
+    "group": "Bantam",
+    "team": "Oakwood Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Theodore Barnhart",
+    "group": "Int",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Theori Walker",
+    "group": "Tots",
+    "team": "Twin City Tigers",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Thurlow Grimm",
+    "group": "Sen",
+    "team": "Oakwood Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Timothy Kang",
+    "group": "Nov",
+    "team": "Champaign wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Trenton Johnson III",
+    "group": "Bantam",
+    "team": "Lionheart intense wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Trenton Olson",
+    "group": "Sen",
+    "team": "Champaign wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Tyler Field",
+    "group": "Int",
+    "team": "Hoopeston Area Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Tyreese Griffin",
+    "group": "Nov",
+    "team": "Twin City Tigers",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Tyrese Tinsley",
+    "group": "Int",
+    "team": "Gators Elite WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Tyron Smith",
+    "group": "Int",
+    "team": "Champaign wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Tyshawn Cunningham",
+    "group": "Nov",
+    "team": "Hoopeston Area Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Vitoria Mendoza",
+    "group": "Nov",
+    "team": "Hoopeston Area Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Walker Chitwood",
+    "group": "Bantam",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Wayde Schull",
+    "group": "Int",
+    "team": "Oakwood Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Waylon Cler",
+    "group": "Bantam",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Wesley Switzer",
+    "group": "Bantam",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Weston Miner",
+    "group": "Tots",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Weston Sanders",
+    "group": "Int",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Will Aebischer",
+    "group": "Bantam",
+    "team": "Champaign wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Will Gallo",
+    "group": "Sen",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "William Brown",
+    "group": "Int",
+    "team": "Oakwood Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "William Kolakowski",
+    "group": "Tots",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "William Laurent",
+    "group": "Bantam",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "William Peters",
+    "group": "Bantam",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Wyatt Johnson",
+    "group": "Bantam",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Wyatt Laurent",
+    "group": "Tots",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Wyatt Lindsey",
+    "group": "Bantam",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Wyatt Tomblin",
+    "group": "Nov",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Xander Krumrie",
+    "group": "Nov",
+    "team": "Sabers WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Xavier Briggs",
+    "group": "Sen",
+    "team": "Storm Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "ZaMaree Michael",
+    "group": "Tots",
+    "team": "Wildcats Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Zadok Collier",
+    "group": "Sen",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Zander Barcus",
+    "group": "Tots",
+    "team": "Monticello Youth",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Zayden Elam",
+    "group": "Int",
+    "team": "Champaign wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Zeke Correll",
+    "group": "Bantam",
+    "team": "SJO Spartan YWC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "ZyRel Randle",
+    "group": "Bantam",
+    "team": "Gators Elite WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "ZyYon Randle",
+    "group": "Bantam",
+    "team": "Gators Elite WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Zyler Tarter",
+    "group": "Tots",
+    "team": "Unity Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "adden johnson",
+    "group": "Int",
+    "team": "Storm Youth Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  }
+]

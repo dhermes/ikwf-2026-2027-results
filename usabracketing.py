@@ -28,6 +28,7 @@ _ALLOWED_TEAM_EXTRA = {
     "IL": "Illinois",
     "IL - Male": "Illinois",
     "IN": "Indiana",
+    "IN - Male": "Indiana",
     "KY": "Kentucky",
     "MO": "Missouri",
     "MO - Female": "Missouri",
@@ -111,6 +112,23 @@ _WEIGHTS_HEADERS6 = (
     "Weights",
     "Actual Weight",
     "Grade",
+)
+_WEIGHTS_HEADERS7 = (
+    "",  # Heart emoji
+    "First Name",
+    "Last Name",
+    "Team",
+    "Divisions",
+    "Weights",
+    "Skill",
+)
+_WEIGHTS_HEADERS8 = (
+    "",  # Heart emoji
+    "First Name",
+    "Last Name",
+    "Team",
+    "Divisions",
+    "Weights",
 )
 
 
@@ -707,6 +725,24 @@ def _extract_wrestlers_columns6(
     return first_name, last_name, team, group, weight_str
 
 
+def _extract_wrestlers_columns7(
+    columns: tuple[str, ...],
+) -> tuple[str, str, str, str, str]:
+    """Extract values for `_WEIGHTS_HEADERS7`"""
+    _, first_name, last_name, team, group, _, _ = columns
+    weight_str = ""
+    return first_name, last_name, team, group, weight_str
+
+
+def _extract_wrestlers_columns8(
+    columns: tuple[str, ...],
+) -> tuple[str, str, str, str, str]:
+    """Extract values for `_WEIGHTS_HEADERS8`"""
+    _, first_name, last_name, team, group, _ = columns
+    weight_str = ""
+    return first_name, last_name, team, group, weight_str
+
+
 def _parse_weight_value(weight_str: str, info: str) -> decimal.Decimal | None:
     if weight_str == "":
         return None
@@ -766,6 +802,10 @@ def _parse_athlete_weights(
         extract_func = _extract_wrestlers_columns5
     elif headers == _WEIGHTS_HEADERS6:
         extract_func = _extract_wrestlers_columns6
+    elif headers == _WEIGHTS_HEADERS7:
+        extract_func = _extract_wrestlers_columns7
+    elif headers == _WEIGHTS_HEADERS8:
+        extract_func = _extract_wrestlers_columns8
     else:
         raise RuntimeError("Unexpected headers for table", info, headers)
 

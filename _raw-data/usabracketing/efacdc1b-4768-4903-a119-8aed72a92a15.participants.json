@@ -1,0 +1,2907 @@
+[
+  {
+    "name": "Aaden Denizman",
+    "group": "ONOV - 84-92.5",
+    "team": "Maine Eagles WC",
+    "team_state": "Illinois",
+    "weight": "84"
+  },
+  {
+    "name": "Aaron Garcia",
+    "group": "OSEN - 181.8-207.3",
+    "team": "Crystal Lake Wizards",
+    "team_state": "Illinois",
+    "weight": "181.8"
+  },
+  {
+    "name": "Adalyn Albavera",
+    "group": "GINT - 62.4-67.9",
+    "team": "JRW Wrestling",
+    "team_state": "Illinois",
+    "weight": "67.9"
+  },
+  {
+    "name": "Adrian Laba",
+    "group": "OBAN - 51.6-54.9",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "54.9"
+  },
+  {
+    "name": "Aedan Perez",
+    "group": "OINT - 93.8-104.2",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "104.2"
+  },
+  {
+    "name": "Aero Aguinaldo",
+    "group": "OINT - 59.6-63.8",
+    "team": "JRW Wrestling",
+    "team_state": "Illinois",
+    "weight": "63.8"
+  },
+  {
+    "name": "Aiden Andrews",
+    "group": "ONOV - 96.2-104.4",
+    "team": "Cary Trojans WC",
+    "team_state": "Illinois",
+    "weight": "96.2"
+  },
+  {
+    "name": "Alec Downs",
+    "group": "OINT - 107-119.6",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "119.6"
+  },
+  {
+    "name": "Alejandro Rivera",
+    "group": "ONOV - 96.2-104.4",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "101.8"
+  },
+  {
+    "name": "Aleksandar Djurdjevic",
+    "group": "OSEN - 159.4-173.1",
+    "team": "Team EL1TE",
+    "team_state": "Illinois",
+    "weight": "161"
+  },
+  {
+    "name": "Alexander Aguirre",
+    "group": "ONOV - 93-96.4",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "96.4"
+  },
+  {
+    "name": "Alexander Bartoszuk",
+    "group": "OSEN - 124.6-136.4",
+    "team": "Maine Eagles WC",
+    "team_state": "Illinois",
+    "weight": "124.6"
+  },
+  {
+    "name": "Alexander Holtz",
+    "group": "OBAN - 51.6-54.9",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "51.6"
+  },
+  {
+    "name": "Alexander Lopez",
+    "group": "OBAN - 48.2-53.8",
+    "team": "JRW Wrestling",
+    "team_state": "Illinois",
+    "weight": "52"
+  },
+  {
+    "name": "Ali Stepney",
+    "group": "OINT - 75-76.6",
+    "team": "Harvey Twisters",
+    "team_state": "Illinois",
+    "weight": "75"
+  },
+  {
+    "name": "Ambrose Kissel",
+    "group": "OSEN - 148-154",
+    "team": "Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "152.3"
+  },
+  {
+    "name": "Amir Cusic",
+    "group": "OINT - 75-78",
+    "team": "Harvey Twisters",
+    "team_state": "Illinois",
+    "weight": "77.4"
+  },
+  {
+    "name": "Andrea Becker",
+    "group": "ONOV - 96.7-103.5",
+    "team": "Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "103.5"
+  },
+  {
+    "name": "Andrew Heading",
+    "group": "OBAN - 45.4-49.2",
+    "team": "Cary Trojans WC",
+    "team_state": "Illinois",
+    "weight": "45.8"
+  },
+  {
+    "name": "Andrew Hobus",
+    "group": "OBAN - 63.5-69.6",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "69.3"
+  },
+  {
+    "name": "Andrew Schweikhofer",
+    "group": "OINT - 66.9-74.7",
+    "team": "Crystal Lake Wizards",
+    "team_state": "Illinois",
+    "weight": "67.4"
+  },
+  {
+    "name": "Angel Martinez",
+    "group": "ONOV - 98.8-106.5",
+    "team": "Sharks WC",
+    "team_state": "Illinois",
+    "weight": "98.8"
+  },
+  {
+    "name": "Angela Swerlyk",
+    "group": "GINT - 72.4-79.5",
+    "team": "Sharks WC",
+    "team_state": "Illinois",
+    "weight": "74.2"
+  },
+  {
+    "name": "Angelo Best",
+    "group": "OBAN - 43-47.6",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "47.6"
+  },
+  {
+    "name": "Angelo Malizzio",
+    "group": "OBAN - 43-47.6",
+    "team": "Team EL1TE",
+    "team_state": "Illinois",
+    "weight": "43"
+  },
+  {
+    "name": "Anna Garcia",
+    "group": "",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Annie Jalowiecki",
+    "group": "GINT - 62.4-67.9",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "64.8"
+  },
+  {
+    "name": "Anthony AJ Licciardi",
+    "group": "OSEN - 159.4-173.1",
+    "team": "Notre Dame Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "173.1"
+  },
+  {
+    "name": "Anthony LiFonti",
+    "group": "OINT - 71.2-72.2",
+    "team": "Izzy Style",
+    "team_state": "Illinois",
+    "weight": "71.2"
+  },
+  {
+    "name": "Anthony Miranda Tamayo",
+    "group": "OSEN - 109.1-120",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "110.8"
+  },
+  {
+    "name": "Anthony Pekic",
+    "group": "ONOV - 101.2-104",
+    "team": "Notre Dame Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "102"
+  },
+  {
+    "name": "Anthony Serrano",
+    "group": "OBAN - 63.5-69.6",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "69.6"
+  },
+  {
+    "name": "Anthony Tuminaro",
+    "group": "OTOT - 40-45.5",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "40"
+  },
+  {
+    "name": "Antonella Burke",
+    "group": "GINT - 87-94.1",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "94.1"
+  },
+  {
+    "name": "Antonio Gallegos III",
+    "group": "OSEN - 144-155",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "144"
+  },
+  {
+    "name": "Antonio Garcia",
+    "group": "OBAN - 49-52",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "52"
+  },
+  {
+    "name": "Arthur Espinosa",
+    "group": "ONOV - 93-96.4",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "93"
+  },
+  {
+    "name": "Asher Ericson",
+    "group": "OSEN - 144-155",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "153.2"
+  },
+  {
+    "name": "Ashton Kline",
+    "group": "OBAN - 74.1-78.4",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "78.4"
+  },
+  {
+    "name": "Austin Lancer",
+    "group": "OSEN - 111.1-120.8",
+    "team": "Crystal Lake Wizards",
+    "team_state": "Illinois",
+    "weight": "120.8"
+  },
+  {
+    "name": "Ava Willock",
+    "group": "ONOV - 73.4-79.4",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "73.4"
+  },
+  {
+    "name": "Avery McCabe",
+    "group": "GINT - 87-94.1",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "87"
+  },
+  {
+    "name": "Avi Sinha",
+    "group": "ONOV - 62-69",
+    "team": "Hinsdale Red Devils WC",
+    "team_state": "Illinois",
+    "weight": "63"
+  },
+  {
+    "name": "Beau Bartholow",
+    "group": "ONOV - 61.4-68",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "66.2"
+  },
+  {
+    "name": "Benjamin D'Auria",
+    "group": "ONOV - 62-69",
+    "team": "Trevian Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "63.2"
+  },
+  {
+    "name": "Benjamin Johnson",
+    "group": "ONOV - 78.6-84",
+    "team": "Trevian Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "82.2"
+  },
+  {
+    "name": "Benjamin Melzer",
+    "group": "OTOT - 43.4-47",
+    "team": "Geneva Junior Vikings",
+    "team_state": "Illinois",
+    "weight": "47"
+  },
+  {
+    "name": "Benjamin Reuillon",
+    "group": "ONOV - 102.5-109.2",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "109.2"
+  },
+  {
+    "name": "Benjamin Townsend",
+    "group": "ONOV - 86-90.2",
+    "team": "Mission Wrestling",
+    "team_state": "Illinois",
+    "weight": "90.2"
+  },
+  {
+    "name": "Bjorn Romesburg",
+    "group": "OINT - 92.6-102.2",
+    "team": "Geneva Junior Vikings",
+    "team_state": "Illinois",
+    "weight": "93.1"
+  },
+  {
+    "name": "Blake Bazan",
+    "group": "OSEN - 95.7-106",
+    "team": "Hinsdale Red Devils WC",
+    "team_state": "Illinois",
+    "weight": "105"
+  },
+  {
+    "name": "Blake Westberg",
+    "group": "OSEN - 109.1-120",
+    "team": "Hinsdale Red Devils WC",
+    "team_state": "Illinois",
+    "weight": "120"
+  },
+  {
+    "name": "Bo Mikulec",
+    "group": "OINT - 52.9-55",
+    "team": "Crystal Lake Wizards",
+    "team_state": "Illinois",
+    "weight": "52.9"
+  },
+  {
+    "name": "Bodhi Lavin",
+    "group": "OINT - 111.2-120.9",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "111.2"
+  },
+  {
+    "name": "Bradley Becker",
+    "group": "OTOT - 43.4-47",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "43.4"
+  },
+  {
+    "name": "Bradley Harman",
+    "group": "OINT - 52-58.2",
+    "team": "Maine Eagles WC",
+    "team_state": "Illinois",
+    "weight": "58.2"
+  },
+  {
+    "name": "Brandon Murphy",
+    "group": "OSEN - 79.3-88.4",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "82"
+  },
+  {
+    "name": "Braxton Cirone",
+    "group": "OINT - 66.9-74.7",
+    "team": "Hinsdale Red Devils WC",
+    "team_state": "Illinois",
+    "weight": "69"
+  },
+  {
+    "name": "Brayden Harman",
+    "group": "OSEN - 107.6-115.4",
+    "team": "Maine Eagles WC",
+    "team_state": "Illinois",
+    "weight": "107.6"
+  },
+  {
+    "name": "Brayden Swierk",
+    "group": "ONOV - 73.4-79.4",
+    "team": "Crystal Lake Wizards",
+    "team_state": "Illinois",
+    "weight": "75.1"
+  },
+  {
+    "name": "Braylen Dugas",
+    "group": "ONOV - 113-122",
+    "team": "Harvey Twisters",
+    "team_state": "Illinois",
+    "weight": "119.4"
+  },
+  {
+    "name": "Brendan McCarthy",
+    "group": "ONOV - 102.5-109.2",
+    "team": "Maine Eagles WC",
+    "team_state": "Illinois",
+    "weight": "102.5"
+  },
+  {
+    "name": "Brendan Trac",
+    "group": "ONOV - 84-92.5",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "90.2"
+  },
+  {
+    "name": "Brennan Edwards",
+    "group": "OBAN - 49-52",
+    "team": "Cary Trojans WC",
+    "team_state": "Illinois",
+    "weight": "49.4"
+  },
+  {
+    "name": "Brianna Evans",
+    "group": "GNOV - 89-95.4",
+    "team": "Cary Trojans WC",
+    "team_state": "Illinois",
+    "weight": "95.4"
+  },
+  {
+    "name": "Briggs Bauer",
+    "group": "OTOT - 50.3-53.3",
+    "team": "Notre Dame Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "50.3"
+  },
+  {
+    "name": "Bronko Gavina",
+    "group": "OBAN - 52.6-58.8",
+    "team": "Cary Trojans WC",
+    "team_state": "Illinois",
+    "weight": "58.8"
+  },
+  {
+    "name": "Brooke Myers",
+    "group": "GSEN - 137-159.2",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "137"
+  },
+  {
+    "name": "Brooks Bazan",
+    "group": "OINT - 92.6-102.2",
+    "team": "Hinsdale Red Devils WC",
+    "team_state": "Illinois",
+    "weight": "95.5"
+  },
+  {
+    "name": "Bryant Vanderhulst",
+    "group": "OINT - 75-78",
+    "team": "Geneva Junior Vikings",
+    "team_state": "Illinois",
+    "weight": "75.4"
+  },
+  {
+    "name": "Bryson Berry",
+    "group": "OINT - 111.2-120.9",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "120.9"
+  },
+  {
+    "name": "CJ Swinton",
+    "group": "OBAN - 67.2-73.2",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "72"
+  },
+  {
+    "name": "Ca'marion Lloyd",
+    "group": "OINT - 93.8-104.2",
+    "team": "Harvey Twisters",
+    "team_state": "Illinois",
+    "weight": "99.5"
+  },
+  {
+    "name": "Camden Caifano",
+    "group": "OSEN - 107.6-115.4",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "115.2"
+  },
+  {
+    "name": "Camden Cortino",
+    "group": "ONOV - 102.5-109.2",
+    "team": "Oswego Wrestling",
+    "team_state": "Illinois",
+    "weight": "107"
+  },
+  {
+    "name": "Cameron Mika",
+    "group": "OTOT - 50.3-53.3",
+    "team": "Sharks WC",
+    "team_state": "Illinois",
+    "weight": "52"
+  },
+  {
+    "name": "Camila Rodriguez",
+    "group": "",
+    "team": "Mission Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Carmine Robles",
+    "group": "OBAN - 53-58",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "58"
+  },
+  {
+    "name": "Carter Airey",
+    "group": "OSEN - 122.9-129.9",
+    "team": "Geneva Junior Vikings",
+    "team_state": "Illinois",
+    "weight": "122.9"
+  },
+  {
+    "name": "Carter Murphy",
+    "group": "OTOT - 44.4-48.6",
+    "team": "Harvey Twisters",
+    "team_state": "Illinois",
+    "weight": "48.1"
+  },
+  {
+    "name": "Carter Starks",
+    "group": "ONOV - 69.8-73.1",
+    "team": "Harvey Twisters",
+    "team_state": "Illinois",
+    "weight": "73.1"
+  },
+  {
+    "name": "Case Airey",
+    "group": "OBAN - 47.9-53.4",
+    "team": "Geneva Junior Vikings",
+    "team_state": "Illinois",
+    "weight": "50.9"
+  },
+  {
+    "name": "Caseon Cruz",
+    "group": "ONOV - 96.2-104.4",
+    "team": "Maine Eagles WC",
+    "team_state": "Illinois",
+    "weight": "101.2"
+  },
+  {
+    "name": "Charlie Bollhoefer",
+    "group": "OINT - 66-73.7",
+    "team": "Trevian Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "73.2"
+  },
+  {
+    "name": "Charlie Eifrid",
+    "group": "ONOV - 92.4-102.4",
+    "team": "Mission Wrestling",
+    "team_state": "Illinois",
+    "weight": "102.4"
+  },
+  {
+    "name": "Charlie Pohlman",
+    "group": "OTOT - 44.4-48.6",
+    "team": "Mission Wrestling",
+    "team_state": "Illinois",
+    "weight": "48.6"
+  },
+  {
+    "name": "Charlie Smrz",
+    "group": "OSEN - 122.9-129.9",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "124"
+  },
+  {
+    "name": "Charlotte Serafin",
+    "group": "GINT - 87-94.1",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "94"
+  },
+  {
+    "name": "Chase Pool",
+    "group": "ONOV - 69.8-73.1",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "72.7"
+  },
+  {
+    "name": "Chloe Wojcik",
+    "group": "OTOT - 46.6-53.4",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "46.6"
+  },
+  {
+    "name": "Christian Leung",
+    "group": "ONOV - 102.5-109.2",
+    "team": "Team EL1TE",
+    "team_state": "Illinois",
+    "weight": "107"
+  },
+  {
+    "name": "Cillian Dexl",
+    "group": "OBAN - 59-63.1",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "59"
+  },
+  {
+    "name": "Clyde Mills",
+    "group": "OSEN - 114-120.9",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "118"
+  },
+  {
+    "name": "Cody Crist",
+    "group": "OBAN - 67.2-73.2",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "67.2"
+  },
+  {
+    "name": "Colin Cwynar",
+    "group": "OTOT - 61-69.7",
+    "team": "Crystal Lake Wizards",
+    "team_state": "Illinois",
+    "weight": "66.5"
+  },
+  {
+    "name": "Collin Anderson",
+    "group": "OSEN - 148-154",
+    "team": "Hinsdale Red Devils WC",
+    "team_state": "Illinois",
+    "weight": "148"
+  },
+  {
+    "name": "Colton Doroba",
+    "group": "OBAN - 59-65",
+    "team": "Crystal Lake Wizards",
+    "team_state": "Illinois",
+    "weight": "59"
+  },
+  {
+    "name": "Connor Creed",
+    "group": "ONOV - 80.2-87.4",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "87.4"
+  },
+  {
+    "name": "Connor Gerke",
+    "group": "OBAN - 51.6-54.9",
+    "team": "Crystal Lake Wizards",
+    "team_state": "Illinois",
+    "weight": "54.8"
+  },
+  {
+    "name": "Conrad Meyer",
+    "group": "OINT - 75-76.6",
+    "team": "Crystal Lake Wizards",
+    "team_state": "Illinois",
+    "weight": "75.4"
+  },
+  {
+    "name": "Conrad Walsh",
+    "group": "OSEN - 89.2-95.1",
+    "team": "Cory Clark",
+    "team_state": "Illinois",
+    "weight": "94.5"
+  },
+  {
+    "name": "Cooper Stumbaugh",
+    "group": "ONOV - 67.8-73",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "67.8"
+  },
+  {
+    "name": "Cora Pool",
+    "group": "GBAN - 68-75.4",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "68"
+  },
+  {
+    "name": "Courtney Serafin",
+    "group": "GNOV - 113-117",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "117"
+  },
+  {
+    "name": "Damian Lopez",
+    "group": "OINT - 74.4-78",
+    "team": "JRW Wrestling",
+    "team_state": "Illinois",
+    "weight": "76.3"
+  },
+  {
+    "name": "Daniella Evans",
+    "group": "GINT - 87-97",
+    "team": "Cary Trojans WC",
+    "team_state": "Illinois",
+    "weight": "94"
+  },
+  {
+    "name": "Danny Hobbs",
+    "group": "ONOV - 78.6-84",
+    "team": "Geneva Junior Vikings",
+    "team_state": "Illinois",
+    "weight": "78.6"
+  },
+  {
+    "name": "Danny O'Malley",
+    "group": "ONOV - 112-115",
+    "team": "Hinsdale Red Devils WC",
+    "team_state": "Illinois",
+    "weight": "115"
+  },
+  {
+    "name": "Darian Keller",
+    "group": "OINT - 59.6-63.8",
+    "team": "Crystal Lake Wizards",
+    "team_state": "Illinois",
+    "weight": "63.5"
+  },
+  {
+    "name": "Darius Jr. Thomas",
+    "group": "OINT - 65.4-73",
+    "team": "Harvey Twisters",
+    "team_state": "Illinois",
+    "weight": "69"
+  },
+  {
+    "name": "David Dejohnette",
+    "group": "OINT - 70.8-77.8",
+    "team": "Harvey Twisters",
+    "team_state": "Illinois",
+    "weight": "72.1"
+  },
+  {
+    "name": "Declan O'Leary",
+    "group": "OSEN - 101.5-112.8",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "112"
+  },
+  {
+    "name": "Demetrius Stevenson",
+    "group": "ONOV - 73.4-79.4",
+    "team": "Harvey Twisters",
+    "team_state": "Illinois",
+    "weight": "79.4"
+  },
+  {
+    "name": "Derek Keller",
+    "group": "ONOV - 85.1-92.8",
+    "team": "Crystal Lake Wizards",
+    "team_state": "Illinois",
+    "weight": "92.8"
+  },
+  {
+    "name": "Dominic Caifano",
+    "group": "OINT - 93.8-104.2",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "93.8"
+  },
+  {
+    "name": "Dominic Gryzlak",
+    "group": "OINT - 66.9-74.7",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "74.7"
+  },
+  {
+    "name": "Dominic Ofenlock",
+    "group": "ONOV - 80-87",
+    "team": "Team EL1TE",
+    "team_state": "Illinois",
+    "weight": "80"
+  },
+  {
+    "name": "Douglas Martin",
+    "group": "OINT - 92-93",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "92.2"
+  },
+  {
+    "name": "Easton Herrera",
+    "group": "OTOT - 44.4-48.6",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "44.4"
+  },
+  {
+    "name": "Eli Mlade",
+    "group": "ONOV - 113-122",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "113"
+  },
+  {
+    "name": "Elijah Salvino",
+    "group": "OINT - 65.8-73.6",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "72.2"
+  },
+  {
+    "name": "Elijah Vazquez",
+    "group": "OTOT - 75-77",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "75"
+  },
+  {
+    "name": "Ella McKenzie",
+    "group": "GBAN - 63.8-67.8",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "67.6"
+  },
+  {
+    "name": "Ellie Schweikhofer",
+    "group": "GTOT - 46.9-51.5",
+    "team": "Crystal Lake Wizards",
+    "team_state": "Illinois",
+    "weight": "49.1"
+  },
+  {
+    "name": "Elliott Bain",
+    "group": "OSEN - 90.7-96",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "90.7"
+  },
+  {
+    "name": "Ellis Hajduk",
+    "group": "OINT - 75-78",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "75"
+  },
+  {
+    "name": "Emersyn McCabe",
+    "group": "GNOV - 93.4-103.3",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "97.6"
+  },
+  {
+    "name": "Emily Rivera",
+    "group": "GBAN - 68-75.4",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "72.8"
+  },
+  {
+    "name": "Emin Kubatbekov",
+    "group": "OBAN - 83.5-93",
+    "team": "Team EL1TE",
+    "team_state": "Illinois",
+    "weight": "87"
+  },
+  {
+    "name": "Emmett Osborne",
+    "group": "OINT - 81.2-90.4",
+    "team": "Maine Eagles WC",
+    "team_state": "Illinois",
+    "weight": "87.5"
+  },
+  {
+    "name": "Emmett Vine",
+    "group": "OSEN - 124.6-136.4",
+    "team": "Mission Wrestling",
+    "team_state": "Illinois",
+    "weight": "129.8"
+  },
+  {
+    "name": "Eric De Leon",
+    "group": "OINT - 61.3-63.1",
+    "team": "Notre Dame Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "63.1"
+  },
+  {
+    "name": "Eric Eifrid",
+    "group": "OBAN - 44.3-47.7",
+    "team": "Mission Wrestling",
+    "team_state": "Illinois",
+    "weight": "47.6"
+  },
+  {
+    "name": "Esteban Romani",
+    "group": "OINT - 66.9-74.7",
+    "team": "JRW Wrestling",
+    "team_state": "Illinois",
+    "weight": "66.9"
+  },
+  {
+    "name": "Ethan Bransen",
+    "group": "ONOV - 67.8-73",
+    "team": "Maine Eagles WC",
+    "team_state": "Illinois",
+    "weight": "71"
+  },
+  {
+    "name": "Ethan Dumovich",
+    "group": "OBAN - 82-82.3",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "82.3"
+  },
+  {
+    "name": "Ethan Rivera",
+    "group": "OSEN - 114-120.9",
+    "team": "Cary Trojans WC",
+    "team_state": "Illinois",
+    "weight": "115.6"
+  },
+  {
+    "name": "Ethyn Robinson",
+    "group": "OBAN - 83.5-93",
+    "team": "Harvey Twisters",
+    "team_state": "Illinois",
+    "weight": "93"
+  },
+  {
+    "name": "Eva Schweikhofer",
+    "group": "GTOT - 46.9-51.5",
+    "team": "Crystal Lake Wizards",
+    "team_state": "Illinois",
+    "weight": "51.5"
+  },
+  {
+    "name": "Evan Geyer",
+    "group": "OSEN - 95.8-103",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "95.8"
+  },
+  {
+    "name": "Everett Denizman",
+    "group": "OINT - 93.7-104.6",
+    "team": "Maine Eagles WC",
+    "team_state": "Illinois",
+    "weight": "101.2"
+  },
+  {
+    "name": "Evrhett Bartholow",
+    "group": "OBAN - 47.9-53.4",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "47.9"
+  },
+  {
+    "name": "Ezekiel Aguirre",
+    "group": "OTOT - 48-51.8",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "48"
+  },
+  {
+    "name": "Ezra Svoboda",
+    "group": "OBAN - 67.2-73.2",
+    "team": "Mission Wrestling",
+    "team_state": "Illinois",
+    "weight": "72.2"
+  },
+  {
+    "name": "Finn Murphy",
+    "group": "OSEN - 124.6-136.4",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "136.4"
+  },
+  {
+    "name": "Fiona O'Connor",
+    "group": "GNOV - 93.4-103.3",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "103.3"
+  },
+  {
+    "name": "Florence Hildreth",
+    "group": "GSEN - 96.2-102.2",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "102.2"
+  },
+  {
+    "name": "Francisco Passini",
+    "group": "OBAN - 47.9-53.4",
+    "team": "Sharks WC",
+    "team_state": "Illinois",
+    "weight": "53.4"
+  },
+  {
+    "name": "Frankie Belfiore",
+    "group": "OINT - 66-73.7",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "73.6"
+  },
+  {
+    "name": "Fred Coleman, III",
+    "group": "OINT - 92.6-102.2",
+    "team": "Harvey Twisters",
+    "team_state": "Illinois",
+    "weight": "92.6"
+  },
+  {
+    "name": "Freya Pennix",
+    "group": "GINT - 57-60.7",
+    "team": "Harvey Twisters",
+    "team_state": "Illinois",
+    "weight": "59.9"
+  },
+  {
+    "name": "Gavin Flickinger",
+    "group": "ONOV - 69.8-73.1",
+    "team": "Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "72.1"
+  },
+  {
+    "name": "Gavin Lukensmeyer",
+    "group": "ONOV - 96.7-103.5",
+    "team": "Mission Wrestling",
+    "team_state": "Illinois",
+    "weight": "96.7"
+  },
+  {
+    "name": "George Danilkowicz",
+    "group": "OTOT - 55.5-61.2",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "56.8"
+  },
+  {
+    "name": "George Dominguez",
+    "group": "OSEN - 132.8-147.5",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "132.8"
+  },
+  {
+    "name": "George Ricchio",
+    "group": "OINT - 65.4-73",
+    "team": "Maine Eagles WC",
+    "team_state": "Illinois",
+    "weight": "71"
+  },
+  {
+    "name": "Geovanni Giardino",
+    "group": "ONOV - 74-78.5",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "74.2"
+  },
+  {
+    "name": "Giancarlo Albavera",
+    "group": "OSEN - 181.8-207.3",
+    "team": "JRW Wrestling",
+    "team_state": "Illinois",
+    "weight": "207.3"
+  },
+  {
+    "name": "Graham Nabholz",
+    "group": "OINT - 75-76.6",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "75.4"
+  },
+  {
+    "name": "Graham Yoo",
+    "group": "OTOT - 50.3-53.3",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "53.3"
+  },
+  {
+    "name": "Harrison Duraski",
+    "group": "OSEN - 101.5-112.8",
+    "team": "Mission Wrestling",
+    "team_state": "Illinois",
+    "weight": "109"
+  },
+  {
+    "name": "Harrison Fornear",
+    "group": "OINT - 65.8-73.6",
+    "team": "Cary Trojans WC",
+    "team_state": "Illinois",
+    "weight": "71.6"
+  },
+  {
+    "name": "Harrison Swantek",
+    "group": "OTOT - 48-51.8",
+    "team": "Maine Eagles WC",
+    "team_state": "Illinois",
+    "weight": "51.8"
+  },
+  {
+    "name": "Henry Garrett",
+    "group": "ONOV - 84-92.5",
+    "team": "Oswego Wrestling",
+    "team_state": "Illinois",
+    "weight": "92"
+  },
+  {
+    "name": "Henry Rioch",
+    "group": "ONOV - 98.8-106.5",
+    "team": "Maine Eagles WC",
+    "team_state": "Illinois",
+    "weight": "106.5"
+  },
+  {
+    "name": "Henry Swantek",
+    "group": "OBAN - 63.5-69.6",
+    "team": "Maine Eagles WC",
+    "team_state": "Illinois",
+    "weight": "63.5"
+  },
+  {
+    "name": "Holden Hastings",
+    "group": "OBAN - 47.9-53.4",
+    "team": "Crystal Lake Wizards",
+    "team_state": "Illinois",
+    "weight": "53"
+  },
+  {
+    "name": "Hudson Fornear",
+    "group": "OINT - 74.4-78",
+    "team": "Cary Trojans WC",
+    "team_state": "Illinois",
+    "weight": "74.4"
+  },
+  {
+    "name": "Hudson Henderson",
+    "group": "OBAN - 48.2-53.8",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "48.2"
+  },
+  {
+    "name": "Hudson Mayer",
+    "group": "OSEN - 95.7-106",
+    "team": "Trevian Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "95.7"
+  },
+  {
+    "name": "Hudson Poirier",
+    "group": "ONOV - 98.8-106.5",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "101.5"
+  },
+  {
+    "name": "Hunter Whamond",
+    "group": "ONOV - 101.2-104",
+    "team": "Maine Eagles WC",
+    "team_state": "Illinois",
+    "weight": "101.2"
+  },
+  {
+    "name": "Idan Satinsky",
+    "group": "OTOT - 46.6-53.4",
+    "team": "JRW Wrestling",
+    "team_state": "Illinois",
+    "weight": "53.4"
+  },
+  {
+    "name": "Idris Shahen",
+    "group": "OINT - 81.2-90.4",
+    "team": "Hinsdale Red Devils WC",
+    "team_state": "Illinois",
+    "weight": "90"
+  },
+  {
+    "name": "Ignatius Olson",
+    "group": "OINT - 84.8-90.4",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "84.8"
+  },
+  {
+    "name": "Ioanna Kokkinos",
+    "group": "OBAN - 50-52",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "52"
+  },
+  {
+    "name": "Isaac Shahen",
+    "group": "OINT - 92-93",
+    "team": "Hinsdale Red Devils WC",
+    "team_state": "Illinois",
+    "weight": "93"
+  },
+  {
+    "name": "Isabel Padilla",
+    "group": "GINT - 87-97",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "87"
+  },
+  {
+    "name": "Isabella Jimenez",
+    "group": "GINT - 57-60.7",
+    "team": "JRW Wrestling",
+    "team_state": "Illinois",
+    "weight": "57"
+  },
+  {
+    "name": "Isadora Passini",
+    "group": "ONOV - 61.4-68",
+    "team": "Sharks WC",
+    "team_state": "Illinois",
+    "weight": "68"
+  },
+  {
+    "name": "Isiah Clair",
+    "group": "OBAN - 74.1-78.4",
+    "team": "Harvey Twisters",
+    "team_state": "Illinois",
+    "weight": "74.1"
+  },
+  {
+    "name": "Ivar Pano",
+    "group": "OINT - 81.2-90.4",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "81.2"
+  },
+  {
+    "name": "Izael Vences",
+    "group": "OSEN - 110-120",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "120"
+  },
+  {
+    "name": "Jace Flahive",
+    "group": "OINT - 70.8-77.8",
+    "team": "JRW Wrestling",
+    "team_state": "Illinois",
+    "weight": "77.8"
+  },
+  {
+    "name": "Jace Fraedrich",
+    "group": "ONOV - 62-69",
+    "team": "Team EL1TE",
+    "team_state": "Illinois",
+    "weight": "69"
+  },
+  {
+    "name": "Jack Basile",
+    "group": "OBAN - 53-58",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "56.8"
+  },
+  {
+    "name": "Jack Dempster",
+    "group": "OTOT - 48.2-50.2",
+    "team": "Mission Wrestling",
+    "team_state": "Illinois",
+    "weight": "50.2"
+  },
+  {
+    "name": "Jack McGrath",
+    "group": "OSEN - 109.1-120",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "109.1"
+  },
+  {
+    "name": "Jack Stallings",
+    "group": "OBAN - 94.4-105.4",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "100.2"
+  },
+  {
+    "name": "Jackson Deering",
+    "group": "ONOV - 80-87",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "83.4"
+  },
+  {
+    "name": "Jackson Tuminaro",
+    "group": "OINT - 65.8-73.6",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "73.6"
+  },
+  {
+    "name": "Jacob Bauer",
+    "group": "OINT - 81.2-90.4",
+    "team": "Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "90.4"
+  },
+  {
+    "name": "Jacob Serafin",
+    "group": "OSEN - 124.8-136",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "130"
+  },
+  {
+    "name": "Jamal Davis, Jr",
+    "group": "OSEN - 122.9-129.9",
+    "team": "Harvey Twisters",
+    "team_state": "Illinois",
+    "weight": "129.9"
+  },
+  {
+    "name": "James (Hank) Kolzow",
+    "group": "OBAN - 50-52",
+    "team": "Hinsdale Red Devils WC",
+    "team_state": "Illinois",
+    "weight": "50"
+  },
+  {
+    "name": "James Brooks",
+    "group": "OBAN - 52.6-58.8",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "54.6"
+  },
+  {
+    "name": "James Fredrich",
+    "group": "ONOV - 92.4-102.4",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "101.2"
+  },
+  {
+    "name": "James Stephens",
+    "group": "OTOT - 55.5-61.2",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "57.8"
+  },
+  {
+    "name": "Jase Imlah",
+    "group": "ONOV - 80.2-87.4",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "85"
+  },
+  {
+    "name": "Jason Callahan Jr.",
+    "group": "OBAN - 74.1-78.4",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "77"
+  },
+  {
+    "name": "Jason Cook",
+    "group": "OBAN - 59-65",
+    "team": "Oswego Wrestling",
+    "team_state": "Illinois",
+    "weight": "61"
+  },
+  {
+    "name": "Jason Dwyer",
+    "group": "ONOV - 96.2-104.4",
+    "team": "Sharks WC",
+    "team_state": "Illinois",
+    "weight": "104.4"
+  },
+  {
+    "name": "Jaxon Holtzman",
+    "group": "ONOV - 85.1-92.8",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "91.1"
+  },
+  {
+    "name": "Jay Bosworth",
+    "group": "OTOT - 43.4-47",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "45.5"
+  },
+  {
+    "name": "Jaylen Wheeler",
+    "group": "OSEN - 90.7-96",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "95.4"
+  },
+  {
+    "name": "Jeremiah Aboraia",
+    "group": "OBAN - 56-62.4",
+    "team": "Harvey Twisters",
+    "team_state": "Illinois",
+    "weight": "62.2"
+  },
+  {
+    "name": "Jeremy Smith Jr.",
+    "group": "OINT - 65.4-73",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "73"
+  },
+  {
+    "name": "Jesse Wituk",
+    "group": "ONOV - 127.2-135",
+    "team": "Geneva Junior Vikings",
+    "team_state": "Illinois",
+    "weight": "133.8"
+  },
+  {
+    "name": "Jimmy McKernin",
+    "group": "OTOT - 75-77",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "77"
+  },
+  {
+    "name": "John Malizzio Jr.",
+    "group": "OINT - 52.9-55",
+    "team": "Team EL1TE",
+    "team_state": "Illinois",
+    "weight": "55"
+  },
+  {
+    "name": "John Mayer",
+    "group": "OSEN - 79.3-88.4",
+    "team": "Trevian Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "79.3"
+  },
+  {
+    "name": "John Rodriguez",
+    "group": "OINT - 52-58.2",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "56"
+  },
+  {
+    "name": "Jonah Samuel",
+    "group": "OSEN - 107.6-115.4",
+    "team": "JRW Wrestling",
+    "team_state": "Illinois",
+    "weight": "115.4"
+  },
+  {
+    "name": "Jonathan Leonard",
+    "group": "ONOV - 73.4-79.4",
+    "team": "Sharks WC",
+    "team_state": "Illinois",
+    "weight": "78.2"
+  },
+  {
+    "name": "Jordan Maraffino",
+    "group": "ONOV - 113-122",
+    "team": "Notre Dame Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "122"
+  },
+  {
+    "name": "Joseph Haugh",
+    "group": "OSEN - 114-120.9",
+    "team": "Notre Dame Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "120.9"
+  },
+  {
+    "name": "Joseph Healy",
+    "group": "OBAN - 74.1-78.4",
+    "team": "Maine Eagles WC",
+    "team_state": "Illinois",
+    "weight": "76.6"
+  },
+  {
+    "name": "Joseph Knapp",
+    "group": "ONOV - 74-78.5",
+    "team": "Team EL1TE",
+    "team_state": "Illinois",
+    "weight": "74"
+  },
+  {
+    "name": "Joseph Lacoppola",
+    "group": "",
+    "team": "Sharks WC",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Joseph Martin",
+    "group": "OINT - 92-93",
+    "team": "Harvey Twisters",
+    "team_state": "Illinois",
+    "weight": "92"
+  },
+  {
+    "name": "Joseph Smelko",
+    "group": "OSEN - 114-120.9",
+    "team": "Oswego Wrestling",
+    "team_state": "Illinois",
+    "weight": "114"
+  },
+  {
+    "name": "Josh Cagle",
+    "group": "",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Julian Alvarado",
+    "group": "ONOV - 151.4-156",
+    "team": "Mission Wrestling",
+    "team_state": "Illinois",
+    "weight": "154.2"
+  },
+  {
+    "name": "Julian Garcia",
+    "group": "ONOV - 67.8-73",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "73"
+  },
+  {
+    "name": "Julian Scanlon",
+    "group": "ONOV - 78.6-84",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "83"
+  },
+  {
+    "name": "Julianna Oceguera",
+    "group": "GSEN - 96.2-102.2",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "96.2"
+  },
+  {
+    "name": "Kaleb Boyce",
+    "group": "OSEN - 110-120",
+    "team": "Harvey Twisters",
+    "team_state": "Illinois",
+    "weight": "119.5"
+  },
+  {
+    "name": "Kalyx Groll",
+    "group": "OTOT - 40-45.5",
+    "team": "Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "45.5"
+  },
+  {
+    "name": "Keatin Trinka",
+    "group": "OINT - 58.8-64",
+    "team": "Crystal Lake Wizards",
+    "team_state": "Illinois",
+    "weight": "59.1"
+  },
+  {
+    "name": "Kevin Pett",
+    "group": "OBAN - 59-63.1",
+    "team": "Crystal Lake Wizards",
+    "team_state": "Illinois",
+    "weight": "63.1"
+  },
+  {
+    "name": "Kevin Vega",
+    "group": "OTOT - 48.2-50.2",
+    "team": "Crystal Lake Wizards",
+    "team_state": "Illinois",
+    "weight": "48.2"
+  },
+  {
+    "name": "Kilian Hunt",
+    "group": "OBAN - 50-55.6",
+    "team": "Cary Trojans WC",
+    "team_state": "Illinois",
+    "weight": "50"
+  },
+  {
+    "name": "Kristijan Djurdjevic",
+    "group": "OINT - 107-119.6",
+    "team": "Team EL1TE",
+    "team_state": "Illinois",
+    "weight": "110"
+  },
+  {
+    "name": "Kya Cirks",
+    "group": "GBAN - 63.8-67.8",
+    "team": "Crystal Lake Wizards",
+    "team_state": "Illinois",
+    "weight": "67.8"
+  },
+  {
+    "name": "Laila Vance",
+    "group": "GINT - 57-60.7",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "60.7"
+  },
+  {
+    "name": "Laith Sanduka",
+    "group": "OSEN - 101.5-112.8",
+    "team": "Maine Eagles WC",
+    "team_state": "Illinois",
+    "weight": "101.5"
+  },
+  {
+    "name": "Landon Woods",
+    "group": "OINT - 58.8-64",
+    "team": "Harvey Twisters",
+    "team_state": "Illinois",
+    "weight": "60.1"
+  },
+  {
+    "name": "Lauren Bernardo",
+    "group": "GNOV - 89-95.4",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "90.1"
+  },
+  {
+    "name": "Leidina Delisi",
+    "group": "GINT - 62.4-67.9",
+    "team": "JRW Wrestling",
+    "team_state": "Illinois",
+    "weight": "63.4"
+  },
+  {
+    "name": "Lemar Moore",
+    "group": "OTOT - 46.6-53.4",
+    "team": "Geneva Junior Vikings",
+    "team_state": "Illinois",
+    "weight": "50"
+  },
+  {
+    "name": "Lennon Pano",
+    "group": "OBAN - 59-63.1",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "60"
+  },
+  {
+    "name": "Leo Padilla",
+    "group": "OSEN - 124.6-136.4",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "126.2"
+  },
+  {
+    "name": "Leo Rioch",
+    "group": "OSEN - 122.9-129.9",
+    "team": "Maine Eagles WC",
+    "team_state": "Illinois",
+    "weight": "123.2"
+  },
+  {
+    "name": "Leonardo Morelli",
+    "group": "OTOT - 75-77",
+    "team": "Geneva Junior Vikings",
+    "team_state": "Illinois",
+    "weight": "75.8"
+  },
+  {
+    "name": "Leonardo Rivera",
+    "group": "OINT - 75-76.6",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "76.6"
+  },
+  {
+    "name": "Levi Jeffrey",
+    "group": "ONOV - 96.7-103.5",
+    "team": "Team EL1TE",
+    "team_state": "Illinois",
+    "weight": "97"
+  },
+  {
+    "name": "Levi Selvik",
+    "group": "OBAN - 56-62.4",
+    "team": "Mission Wrestling",
+    "team_state": "Illinois",
+    "weight": "57.2"
+  },
+  {
+    "name": "Levi Starz",
+    "group": "OSEN - 141-156.3",
+    "team": "Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "156.3"
+  },
+  {
+    "name": "Liam Ross",
+    "group": "OSEN - 89.2-95.1",
+    "team": "Maine Eagles WC",
+    "team_state": "Illinois",
+    "weight": "93.5"
+  },
+  {
+    "name": "Lincoln Landberg",
+    "group": "OBAN - 44.3-47.7",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "47.7"
+  },
+  {
+    "name": "Lincoln Roto",
+    "group": "OTOT - 48.2-50.2",
+    "team": "Cary Trojans WC",
+    "team_state": "Illinois",
+    "weight": "49"
+  },
+  {
+    "name": "Lincoln Sebesta",
+    "group": "OTOT - 43.4-47",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "46.4"
+  },
+  {
+    "name": "Logan Biggs",
+    "group": "OSEN - 107.6-115.4",
+    "team": "Oswego Wrestling",
+    "team_state": "Illinois",
+    "weight": "110"
+  },
+  {
+    "name": "Logan O'Neill",
+    "group": "ONOV - 112-115",
+    "team": "Maine Eagles WC",
+    "team_state": "Illinois",
+    "weight": "112.5"
+  },
+  {
+    "name": "Logan Santacaterina",
+    "group": "OTOT - 50.6-51.8",
+    "team": "Geneva Junior Vikings",
+    "team_state": "Illinois",
+    "weight": "51.6"
+  },
+  {
+    "name": "Logan Weiss",
+    "group": "OSEN - 111.1-120.8",
+    "team": "Geneva Junior Vikings",
+    "team_state": "Illinois",
+    "weight": "118"
+  },
+  {
+    "name": "Louis Berger",
+    "group": "OSEN - 95.8-103",
+    "team": "Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "103"
+  },
+  {
+    "name": "Louis Ricchio",
+    "group": "ONOV - 74-78.5",
+    "team": "Maine Eagles WC",
+    "team_state": "Illinois",
+    "weight": "78.5"
+  },
+  {
+    "name": "Luca Pillado",
+    "group": "OTOT - 35.4-40",
+    "team": "Team EL1TE",
+    "team_state": "Illinois",
+    "weight": "40"
+  },
+  {
+    "name": "Luca Wenholz",
+    "group": "OINT - 93.7-104.6",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "98.2"
+  },
+  {
+    "name": "Lucas Cortez",
+    "group": "ONOV - 80-87",
+    "team": "Elmhurst Titans",
+    "team_state": "Illinois",
+    "weight": "87"
+  },
+  {
+    "name": "Lucas Lee",
+    "group": "ONOV - 151.4-156",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "156"
+  },
+  {
+    "name": "Lucas O'Neill",
+    "group": "OINT - 65.8-73.6",
+    "team": "Maine Eagles WC",
+    "team_state": "Illinois",
+    "weight": "65.8"
+  },
+  {
+    "name": "Lucca Gross",
+    "group": "OTOT - 35.4-40",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "39.8"
+  },
+  {
+    "name": "Luciano Giardino",
+    "group": "ONOV - 61.4-68",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "61.4"
+  },
+  {
+    "name": "Lukas Curran",
+    "group": "OBAN - 50-55.6",
+    "team": "Crystal Lake Wizards",
+    "team_state": "Illinois",
+    "weight": "55.1"
+  },
+  {
+    "name": "Lukas Lovelace",
+    "group": "ONOV - 78.6-84",
+    "team": "Team EL1TE",
+    "team_state": "Illinois",
+    "weight": "84"
+  },
+  {
+    "name": "Luke Pennisi",
+    "group": "OINT - 93.7-104.6",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "93.7"
+  },
+  {
+    "name": "Lux Deringer",
+    "group": "GTOT - 46.9-51.5",
+    "team": "Geneva Junior Vikings",
+    "team_state": "Illinois",
+    "weight": "50"
+  },
+  {
+    "name": "Maci Beavers",
+    "group": "OSEN - 124.8-136",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "124.8"
+  },
+  {
+    "name": "Maddox Spooner",
+    "group": "OINT - 107-119.6",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "107"
+  },
+  {
+    "name": "Madison Meyers",
+    "group": "GNOV - 89-95.4",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "89"
+  },
+  {
+    "name": "Madison Trac",
+    "group": "OBAN - 49-52",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "49"
+  },
+  {
+    "name": "Marcelo Magana",
+    "group": "OINT - 61.3-63.1",
+    "team": "Crystal Lake Wizards",
+    "team_state": "Illinois",
+    "weight": "61.4"
+  },
+  {
+    "name": "Mario Aliano",
+    "group": "OSEN - 89.2-95.1",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "89.2"
+  },
+  {
+    "name": "Mario Giardino",
+    "group": "OBAN - 48.2-53.8",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "53.8"
+  },
+  {
+    "name": "Martin Sanchez",
+    "group": "OBAN - 59-65",
+    "team": "JRW Wrestling",
+    "team_state": "Illinois",
+    "weight": "64.9"
+  },
+  {
+    "name": "Marty Quirk",
+    "group": "OINT - 70.8-77.8",
+    "team": "Hinsdale Red Devils WC",
+    "team_state": "Illinois",
+    "weight": "74.5"
+  },
+  {
+    "name": "Mason Seiler",
+    "group": "OSEN - 144-155",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "155"
+  },
+  {
+    "name": "Mason Sieber",
+    "group": "ONOV - 86-90.2",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "89.7"
+  },
+  {
+    "name": "Mateo Romani",
+    "group": "ONOV - 85.1-92.8",
+    "team": "JRW Wrestling",
+    "team_state": "Illinois",
+    "weight": "85.1"
+  },
+  {
+    "name": "Matthew Hobus",
+    "group": "OTOT - 61-69.7",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "61"
+  },
+  {
+    "name": "Matthew Tomaras",
+    "group": "OBAN - 52.6-58.8",
+    "team": "Geneva Junior Vikings",
+    "team_state": "Illinois",
+    "weight": "52.6"
+  },
+  {
+    "name": "Max Villacis",
+    "group": "OSEN - 148-154",
+    "team": "Sharks WC",
+    "team_state": "Illinois",
+    "weight": "154"
+  },
+  {
+    "name": "Maya Moore",
+    "group": "GNOV - 113-117",
+    "team": "Mission Wrestling",
+    "team_state": "Illinois",
+    "weight": "113"
+  },
+  {
+    "name": "Michael Borsellino",
+    "group": "OBAN - 59-63.1",
+    "team": "Cory Clark",
+    "team_state": "Illinois",
+    "weight": "60.4"
+  },
+  {
+    "name": "Michael Heilmann",
+    "group": "OBAN - 82-82.3",
+    "team": "Mission Wrestling",
+    "team_state": "Illinois",
+    "weight": "82"
+  },
+  {
+    "name": "Michael Lydon",
+    "group": "OINT - 71.2-72.2",
+    "team": "Maine Eagles WC",
+    "team_state": "Illinois",
+    "weight": "72.2"
+  },
+  {
+    "name": "Michael Maher",
+    "group": "OTOT - 40-45.5",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "43"
+  },
+  {
+    "name": "Michael May",
+    "group": "OSEN - 95.7-106",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "106"
+  },
+  {
+    "name": "Michael Ziccarelli",
+    "group": "ONOV - 86-90.2",
+    "team": "Maine Eagles WC",
+    "team_state": "Illinois",
+    "weight": "89.7"
+  },
+  {
+    "name": "Michelangelo Greco",
+    "group": "OSEN - 124.8-136",
+    "team": "Sharks WC",
+    "team_state": "Illinois",
+    "weight": "136"
+  },
+  {
+    "name": "Mila Pannos",
+    "group": "GSEN - 96.2-102.2",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "97.1"
+  },
+  {
+    "name": "Milan Bozic",
+    "group": "ONOV - 114.8-119.6",
+    "team": "Cary Trojans WC",
+    "team_state": "Illinois",
+    "weight": "115"
+  },
+  {
+    "name": "Miles O'Neill",
+    "group": "OTOT - 50.6-51.8",
+    "team": "Maine Eagles WC",
+    "team_state": "Illinois",
+    "weight": "51.8"
+  },
+  {
+    "name": "Milo Swerlyk",
+    "group": "OINT - 52-58.2",
+    "team": "Sharks WC",
+    "team_state": "Illinois",
+    "weight": "52"
+  },
+  {
+    "name": "Molly Byrne",
+    "group": "GSEN - 137-159.2",
+    "team": "Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "159.2"
+  },
+  {
+    "name": "Molly Flahive",
+    "group": "GBAN - 63.8-67.8",
+    "team": "JRW Wrestling",
+    "team_state": "Illinois",
+    "weight": "63.8"
+  },
+  {
+    "name": "Mylo Gross",
+    "group": "OBAN - 45.4-49.2",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "46.6"
+  },
+  {
+    "name": "Nate Filas",
+    "group": "OSEN - 110-120",
+    "team": "Cary Trojans WC",
+    "team_state": "Illinois",
+    "weight": "110"
+  },
+  {
+    "name": "Nathan Giroux",
+    "group": "OBAN - 56-62.4",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "62.4"
+  },
+  {
+    "name": "Nathan Johnson",
+    "group": "OINT - 61.3-63.1",
+    "team": "Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "61.3"
+  },
+  {
+    "name": "Nathaniel Amparan",
+    "group": "OSEN - 141-156.3",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "149.4"
+  },
+  {
+    "name": "Nathaniel Ostrowski",
+    "group": "OBAN - 53-58",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "53"
+  },
+  {
+    "name": "Neal Hardy",
+    "group": "OBAN - 63.5-69.6",
+    "team": "Harvey Twisters",
+    "team_state": "Illinois",
+    "weight": "64.8"
+  },
+  {
+    "name": "Niall Reilly",
+    "group": "",
+    "team": "Oswego Wrestling",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Nicholas Geyer",
+    "group": "OINT - 66-73.7",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "73.7"
+  },
+  {
+    "name": "Nicholas Smelko",
+    "group": "OINT - 75-78",
+    "team": "Oswego Wrestling",
+    "team_state": "Illinois",
+    "weight": "78"
+  },
+  {
+    "name": "Nickolas Tomaras",
+    "group": "OINT - 65.4-73",
+    "team": "Geneva Junior Vikings",
+    "team_state": "Illinois",
+    "weight": "65.4"
+  },
+  {
+    "name": "Nicky Licht",
+    "group": "OINT - 66-73.7",
+    "team": "Hinsdale Red Devils WC",
+    "team_state": "Illinois",
+    "weight": "66"
+  },
+  {
+    "name": "Nico Ortiz",
+    "group": "OINT - 84.8-90.4",
+    "team": "Crystal Lake Wizards",
+    "team_state": "Illinois",
+    "weight": "86.6"
+  },
+  {
+    "name": "Nicolas Gutierrez",
+    "group": "OSEN - 159.4-173.1",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "159.4"
+  },
+  {
+    "name": "Nicolette Giardino",
+    "group": "ONOV - 62-69",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "62"
+  },
+  {
+    "name": "Niko Laba",
+    "group": "ONOV - 80-87",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "81.7"
+  },
+  {
+    "name": "Nina Gerke",
+    "group": "OBAN - 45.4-49.2",
+    "team": "Crystal Lake Wizards",
+    "team_state": "Illinois",
+    "weight": "49.2"
+  },
+  {
+    "name": "Noah A. Garcia",
+    "group": "OSEN - 95.8-103",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "99.4"
+  },
+  {
+    "name": "Noah Cervantes",
+    "group": "ONOV - 80.2-87.4",
+    "team": "JRW Wrestling",
+    "team_state": "Illinois",
+    "weight": "80.2"
+  },
+  {
+    "name": "Noah Gilbert",
+    "group": "ONOV - 151.4-156",
+    "team": "Sharks WC",
+    "team_state": "Illinois",
+    "weight": "151.4"
+  },
+  {
+    "name": "Noah Hampton",
+    "group": "ONOV - 101.2-104",
+    "team": "Crystal Lake Wizards",
+    "team_state": "Illinois",
+    "weight": "102.1"
+  },
+  {
+    "name": "Noah Santiago",
+    "group": "OBAN - 44.3-47.7",
+    "team": "Geneva Junior Vikings",
+    "team_state": "Illinois",
+    "weight": "44.4"
+  },
+  {
+    "name": "Noah Spickerman",
+    "group": "OSEN - 101.5-112.8",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "112.8"
+  },
+  {
+    "name": "Nola Svoboda",
+    "group": "GNOV - 93.4-103.3",
+    "team": "Mission Wrestling",
+    "team_state": "Illinois",
+    "weight": "93.4"
+  },
+  {
+    "name": "Nolan Hickey",
+    "group": "OBAN - 43-47.6",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "46.6"
+  },
+  {
+    "name": "Nolan Jones",
+    "group": "OSEN - 90.7-96",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "93.6"
+  },
+  {
+    "name": "Oakland Castro",
+    "group": "OTOT - 55.5-61.2",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "55.5"
+  },
+  {
+    "name": "Oliver Conley",
+    "group": "OINT - 61.3-63.1",
+    "team": "Hinsdale Red Devils WC",
+    "team_state": "Illinois",
+    "weight": "62"
+  },
+  {
+    "name": "Oliver Flaar",
+    "group": "OSEN - 181.8-207.3",
+    "team": "Oswego Wrestling",
+    "team_state": "Illinois",
+    "weight": "207"
+  },
+  {
+    "name": "Oliver Garcia",
+    "group": "OTOT - 61-69.7",
+    "team": "Notre Dame Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "69.7"
+  },
+  {
+    "name": "Oliver Olsen",
+    "group": "OTOT - 35.4-40",
+    "team": "Maine Eagles WC",
+    "team_state": "Illinois",
+    "weight": "35.4"
+  },
+  {
+    "name": "Onyx Groll",
+    "group": "OBAN - 83.5-93",
+    "team": "Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "88.2"
+  },
+  {
+    "name": "Otto Heading",
+    "group": "OBAN - 50-52",
+    "team": "Cary Trojans WC",
+    "team_state": "Illinois",
+    "weight": "51.8"
+  },
+  {
+    "name": "Owen Moon",
+    "group": "ONOV - 98.8-106.5",
+    "team": "Hinsdale Red Devils WC",
+    "team_state": "Illinois",
+    "weight": "106"
+  },
+  {
+    "name": "Owen Palumbo",
+    "group": "OINT - 71.2-72.2",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "71.8"
+  },
+  {
+    "name": "Owen Pardilla",
+    "group": "OINT - 74.4-78",
+    "team": "Team EL1TE",
+    "team_state": "Illinois",
+    "weight": "78"
+  },
+  {
+    "name": "Parker Collings",
+    "group": "OBAN - 51.6-54.9",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "52.8"
+  },
+  {
+    "name": "Parker Deering",
+    "group": "OBAN - 50-55.6",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "55.6"
+  },
+  {
+    "name": "Parker Hudson",
+    "group": "OINT - 59.6-63.8",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "63"
+  },
+  {
+    "name": "Parker Nabholz",
+    "group": "ONOV - 112-115",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "114.4"
+  },
+  {
+    "name": "Patrick Creed",
+    "group": "OBAN - 59-65",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "65"
+  },
+  {
+    "name": "Patrick Lawlor",
+    "group": "OSEN - 111.1-120.8",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "120.6"
+  },
+  {
+    "name": "Patrick Tutuianu",
+    "group": "OSEN - 132.8-147.5",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "138"
+  },
+  {
+    "name": "Peyton Murphy",
+    "group": "OINT - 52.9-55",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "54.7"
+  },
+  {
+    "name": "Piper Bloom",
+    "group": "OBAN - 56-62.4",
+    "team": "Oswego Wrestling",
+    "team_state": "Illinois",
+    "weight": "56"
+  },
+  {
+    "name": "Quinn Alper",
+    "group": "OSEN - 141-156.3",
+    "team": "JRW Wrestling",
+    "team_state": "Illinois",
+    "weight": "149.8"
+  },
+  {
+    "name": "Reed Tatroe",
+    "group": "ONOV - 93-96.4",
+    "team": "Cary Trojans WC",
+    "team_state": "Illinois",
+    "weight": "95.2"
+  },
+  {
+    "name": "Remington Crawford",
+    "group": "OINT - 111.2-120.9",
+    "team": "Mission Wrestling",
+    "team_state": "Illinois",
+    "weight": "119.4"
+  },
+  {
+    "name": "Remington Foreman",
+    "group": "GINT - 72.4-79.5",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "79.5"
+  },
+  {
+    "name": "Remy Moore",
+    "group": "OBAN - 94.4-105.4",
+    "team": "Mission Wrestling",
+    "team_state": "Illinois",
+    "weight": "97"
+  },
+  {
+    "name": "Reza Gallo",
+    "group": "OBAN - 50-55.6",
+    "team": "Maine Eagles WC",
+    "team_state": "Illinois",
+    "weight": "53.8"
+  },
+  {
+    "name": "Riley Alguire",
+    "group": "ONOV - 93-96.4",
+    "team": "Mission Wrestling",
+    "team_state": "Illinois",
+    "weight": "94.4"
+  },
+  {
+    "name": "Robert Adrahtas Jr.",
+    "group": "OBAN - 94.4-105.4",
+    "team": "Sharks WC",
+    "team_state": "Illinois",
+    "weight": "105.4"
+  },
+  {
+    "name": "Robert Kretchmer",
+    "group": "OINT - 93.7-104.6",
+    "team": "Crystal Lake Wizards",
+    "team_state": "Illinois",
+    "weight": "104.6"
+  },
+  {
+    "name": "Robert Meyer jr.",
+    "group": "ONOV - 84-92.5",
+    "team": "Crystal Lake Wizards",
+    "team_state": "Illinois",
+    "weight": "92.5"
+  },
+  {
+    "name": "Rocco Fiore",
+    "group": "OBAN - 50-52",
+    "team": "Fit & Fight",
+    "team_state": "Illinois",
+    "weight": "52"
+  },
+  {
+    "name": "Rocco Flood",
+    "group": "OSEN - 111.1-120.8",
+    "team": "Notre Dame Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "111.1"
+  },
+  {
+    "name": "Ronald Mccluskey III",
+    "group": "ONOV - 114.8-119.6",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "119.6"
+  },
+  {
+    "name": "Rory O'Leary",
+    "group": "OTOT - 35.4-40",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "40"
+  },
+  {
+    "name": "Rosemary Healy",
+    "group": "GINT - 87-97",
+    "team": "Notre Dame Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "97"
+  },
+  {
+    "name": "Ruby Sacomano",
+    "group": "ONOV - 69.8-73.1",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "69.8"
+  },
+  {
+    "name": "Ryan Magee",
+    "group": "OINT - 92.6-102.2",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "102.2"
+  },
+  {
+    "name": "Ryan Sacomano",
+    "group": "OSEN - 79.3-88.4",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "88.4"
+  },
+  {
+    "name": "Ryan Tunney",
+    "group": "OTOT - 48.2-50.2",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "50"
+  },
+  {
+    "name": "Ryker Woodworth",
+    "group": "OINT - 58.8-64",
+    "team": "Mission Wrestling",
+    "team_state": "Illinois",
+    "weight": "58.8"
+  },
+  {
+    "name": "Sam Vechiola",
+    "group": "ONOV - 101.2-104",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "104"
+  },
+  {
+    "name": "Samm Granda",
+    "group": "ONOV - 114.8-119.6",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "114.8"
+  },
+  {
+    "name": "Sammie Parr",
+    "group": "ONOV - 96.7-103.5",
+    "team": "Harvey Twisters",
+    "team_state": "Illinois",
+    "weight": "96.9"
+  },
+  {
+    "name": "Santino Krupiczowicz",
+    "group": "OTOT - 44.4-48.6",
+    "team": "Maine Eagles WC",
+    "team_state": "Illinois",
+    "weight": "45.8"
+  },
+  {
+    "name": "Sawyer Castillo",
+    "group": "OSEN - 89.2-95.1",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "95.1"
+  },
+  {
+    "name": "Scarlett Olson",
+    "group": "GBAN - 68-75.4",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "75.4"
+  },
+  {
+    "name": "Scott Lutzow",
+    "group": "OTOT - 46.6-53.4",
+    "team": "Maine Eagles WC",
+    "team_state": "Illinois",
+    "weight": "51.4"
+  },
+  {
+    "name": "Seamus Towey",
+    "group": "OSEN - 95.8-103",
+    "team": "Notre Dame Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "96.8"
+  },
+  {
+    "name": "Sebastian Smith",
+    "group": "OTOT - 50.6-51.8",
+    "team": "Cary Trojans WC",
+    "team_state": "Illinois",
+    "weight": "50.6"
+  },
+  {
+    "name": "Sebastian Soriano",
+    "group": "OSEN - 109.1-120",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "115.6"
+  },
+  {
+    "name": "Seth Castillo",
+    "group": "OBAN - 48.2-53.8",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "52.8"
+  },
+  {
+    "name": "Sienna Magana",
+    "group": "GTOT - 46.9-51.5",
+    "team": "Crystal Lake Wizards",
+    "team_state": "Illinois",
+    "weight": "46.9"
+  },
+  {
+    "name": "Simone Schafer",
+    "group": "GSEN - 137-159.2",
+    "team": "Mission Wrestling",
+    "team_state": "Illinois",
+    "weight": "143.6"
+  },
+  {
+    "name": "Sloane Smith",
+    "group": "GINT - 62.4-67.9",
+    "team": "Cary Trojans WC",
+    "team_state": "Illinois",
+    "weight": "62.4"
+  },
+  {
+    "name": "Tamyrion Baker",
+    "group": "OSEN - 132.8-147.5",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "147.5"
+  },
+  {
+    "name": "Tate Tatroe",
+    "group": "OSEN - 79.3-88.4",
+    "team": "Cary Trojans WC",
+    "team_state": "Illinois",
+    "weight": "87.8"
+  },
+  {
+    "name": "Teddy Ducommun",
+    "group": "OBAN - 44.3-47.7",
+    "team": "Trevian Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "44.3"
+  },
+  {
+    "name": "Teddy Martin",
+    "group": "ONOV - 112-115",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "112"
+  },
+  {
+    "name": "Tess Willock",
+    "group": "GINT - 72.4-79.5",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "72.4"
+  },
+  {
+    "name": "Theo Mysel",
+    "group": "OINT - 84.8-90.4",
+    "team": "JRW Wrestling",
+    "team_state": "Illinois",
+    "weight": "90.4"
+  },
+  {
+    "name": "Thomas Alper",
+    "group": "ONOV - 74-78.5",
+    "team": "JRW Wrestling",
+    "team_state": "Illinois",
+    "weight": "78.1"
+  },
+  {
+    "name": "Thomas Dulaney",
+    "group": "ONOV - 127.2-135",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "135"
+  },
+  {
+    "name": "Thomas Lytle",
+    "group": "OBAN - 94.4-105.4",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "94.4"
+  },
+  {
+    "name": "Thomas Wisniewski",
+    "group": "ONOV - 86-90.2",
+    "team": "Team EL1TE",
+    "team_state": "Illinois",
+    "weight": "86"
+  },
+  {
+    "name": "Timothy McKenzie",
+    "group": "OINT - 93.8-104.2",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "98.6"
+  },
+  {
+    "name": "Tomas Reynoso",
+    "group": "OINT - 70.8-77.8",
+    "team": "Maine Eagles WC",
+    "team_state": "Illinois",
+    "weight": "70.8"
+  },
+  {
+    "name": "Tommy Walsh",
+    "group": "ONOV - 92.4-102.4",
+    "team": "Notre Dame Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "92.4"
+  },
+  {
+    "name": "Travis Hammons, Jr",
+    "group": "OINT - 59.6-63.8",
+    "team": "Harvey Twisters",
+    "team_state": "Illinois",
+    "weight": "59.6"
+  },
+  {
+    "name": "Trent Kamilis",
+    "group": "OSEN - 95.7-106",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "102.8"
+  },
+  {
+    "name": "Tristan Cortez",
+    "group": "ONOV - 127.2-135",
+    "team": "Mission Wrestling",
+    "team_state": "Illinois",
+    "weight": "127.2"
+  },
+  {
+    "name": "Tristian Clair",
+    "group": "OSEN - 181.8-207.3",
+    "team": "Harvey Twisters",
+    "team_state": "Illinois",
+    "weight": "189"
+  },
+  {
+    "name": "Ty Butikofer",
+    "group": "ONOV - 67.8-73",
+    "team": "Mission Wrestling",
+    "team_state": "Illinois",
+    "weight": "71.6"
+  },
+  {
+    "name": "Tyler Wellman",
+    "group": "ONOV - 85.1-92.8",
+    "team": "Team EL1TE",
+    "team_state": "Illinois",
+    "weight": "88"
+  },
+  {
+    "name": "Usman Abdusalamov",
+    "group": "OBAN - 49-52",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "49"
+  },
+  {
+    "name": "Victor Wyttenbach",
+    "group": "",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Viktor Pennix",
+    "group": "OSEN - 90.7-96",
+    "team": "Harvey Twisters",
+    "team_state": "Illinois",
+    "weight": "96"
+  },
+  {
+    "name": "Vincent Jimenez",
+    "group": "ONOV - 80.2-87.4",
+    "team": "Crystal Lake Wizards",
+    "team_state": "Illinois",
+    "weight": "85.5"
+  },
+  {
+    "name": "Warren Kuehl",
+    "group": "OINT - 58.8-64",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "64"
+  },
+  {
+    "name": "Webb Martini",
+    "group": "ONOV - 61.4-68",
+    "team": "Team EL1TE",
+    "team_state": "Illinois",
+    "weight": "62"
+  },
+  {
+    "name": "Weston Atkinson",
+    "group": "OSEN - 124.8-136",
+    "team": "Crystal Lake Wizards",
+    "team_state": "Illinois",
+    "weight": "132.7"
+  },
+  {
+    "name": "Weston Cruz",
+    "group": "OBAN - 83.5-93",
+    "team": "Maine Eagles WC",
+    "team_state": "Illinois",
+    "weight": "83.5"
+  },
+  {
+    "name": "Weston Doroba",
+    "group": "OTOT - 48-51.8",
+    "team": "Crystal Lake Wizards",
+    "team_state": "Illinois",
+    "weight": "50.1"
+  },
+  {
+    "name": "Weston Korf",
+    "group": "OINT - 74.4-78",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "77.2"
+  },
+  {
+    "name": "Weston Wargo",
+    "group": "OTOT - 55.5-61.2",
+    "team": "Crystal Lake Wizards",
+    "team_state": "Illinois",
+    "weight": "61.2"
+  },
+  {
+    "name": "Will Quirk",
+    "group": "ONOV - 92.4-102.4",
+    "team": "Hinsdale Red Devils WC",
+    "team_state": "Illinois",
+    "weight": "98"
+  },
+  {
+    "name": "William Gerny",
+    "group": "OSEN - 132.8-147.5",
+    "team": "Junior Bulldogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "135.9"
+  },
+  {
+    "name": "William Wituk",
+    "group": "",
+    "team": "Geneva Junior Vikings",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Wyatt Anderson",
+    "group": "OBAN - 45.4-49.2",
+    "team": "Ge JR Rams",
+    "team_state": "Illinois",
+    "weight": "45.4"
+  },
+  {
+    "name": "Wyatt Robinson",
+    "group": "ONOV - 113-122",
+    "team": "Harvey Twisters",
+    "team_state": "Illinois",
+    "weight": "120.9"
+  },
+  {
+    "name": "Xander Spooner",
+    "group": "OSEN - 141-156.3",
+    "team": "Downers Grove Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "141"
+  },
+  {
+    "name": "Zachary spychalski",
+    "group": "OSEN - 110-120",
+    "team": "Geneva Junior Vikings",
+    "team_state": "Illinois",
+    "weight": "110.8"
+  },
+  {
+    "name": "Zayden Delgado",
+    "group": "OBAN - 67.2-73.2",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "73.2"
+  }
+]

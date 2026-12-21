@@ -203,6 +203,36 @@ def get_events() -> list[Event]:
             name="Wilbur Borrero Classic",
             event_date="2026-12-13",
         ),
+        Event(
+            event_id="0f74068f-9fd1-4376-b38a-5c6967be6efc",
+            name="2026 Rocket Blast",
+            event_date="2026-12-20",
+        ),
+        Event(
+            event_id="0678c96b-aff6-43aa-9fb5-c401dfacfa65",
+            name="309 Winter Classic",
+            event_date="2026-12-20",
+        ),
+        Event(
+            event_id="efacdc1b-4768-4903-a119-8aed72a92a15",
+            name="Darby Pool",
+            event_date="2026-12-20",
+        ),
+        Event(
+            event_id="6f27f183-8fa3-4adc-aac3-6089a2090abc",
+            name="Jr. Porter Invite",
+            event_date="2026-12-20",
+        ),
+        Event(
+            event_id="1300ceda-6cc6-413e-af22-24156c0e21db",
+            name="Southern Illinois Bulldogs, Bulldog Brawl",
+            event_date="2026-12-20",
+        ),
+        Event(
+            event_id="952aa6bb-36d2-4c92-beb8-37a8002979c0",
+            name="Spartan Beginner Tournament",
+            event_date="2026-12-20",
+        ),
     ]
 
 

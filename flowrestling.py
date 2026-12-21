@@ -128,6 +128,47 @@ def get_events() -> list[Event]:
             name="John Nagy Throwdown 2026",
             event_date="2026-12-13",
         ),
+        Event(event_id="2tGG8IKVYVaIqNwq", name="Yeti Bash", event_date="2026-12-19"),
+        Event(
+            event_id="2HvBLPzlOlSwjyWP",
+            name="Edwardsville Open",
+            event_date="2026-12-19",
+        ),
+        Event(
+            event_id="27PJQdC1RcWvU6wO",
+            name="2026 Joe Tholl Sr. ELITE/OPEN",
+            event_date="2026-12-20",
+        ),
+        Event(
+            event_id="2dj8tEgNCkSI314T",
+            name="2026 Mat Rat Invitational",
+            event_date="2026-12-20",
+        ),
+        Event(
+            event_id="2a6AUc4XZdmQeoso",
+            name="Clinton Christmas Challenge Wrestle for the Ring",
+            event_date="2026-12-20",
+        ),
+        Event(
+            event_id="2iwrlxTSCp5y9Fwf",
+            name="Cumberland Kids Open 2026",
+            event_date="2026-12-20",
+        ),
+        Event(
+            event_id="2n4uz7z2vDWoVJbK",
+            name="Peyton Smith Kids Open",
+            event_date="2026-12-20",
+        ),
+        Event(
+            event_id="2n6jQWL3UHLy0oam",
+            name="Pop Keeler Tournament",
+            event_date="2026-12-20",
+        ),
+        Event(
+            event_id="28L783jFDRngpFoJ",
+            name="Stillman Valley Holiday Tournament",
+            event_date="2026-12-20",
+        ),
     ]
 
 

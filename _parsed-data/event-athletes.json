@@ -56717,7 +56717,13 @@
       "event_team_name": "East St. Louis Wrestling Club",
       "club_name": "East St. Louis Wrestling Club",
       "weight": "184.8",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "1805426801",
+        "name": "Cleotha Spearman lll",
+        "ikwf_age": 13,
+        "club_name": "East St. Louis Wrestling Club",
+        "sectional": "South"
+      },
       "unmatched_reason": null
     },
     "Clinton Kinworthy::STCWC": {
@@ -64035,7 +64041,13 @@
       "event_team_name": "Lawrence County wrestling club",
       "club_name": "Lawrence County Wrestling Club Inc.",
       "weight": "57.3",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2405972101",
+        "name": "Tristan Atkins",
+        "ikwf_age": 10,
+        "club_name": "Lawrence County Wrestling Club Inc.",
+        "sectional": "South"
+      },
       "unmatched_reason": null
     },
     "Tristen Thomas::O`Fallon Little Panthers WC": {
@@ -79534,7 +79546,7 @@
       "club_name": "St. Charles WC",
       "weight": "107",
       "athlete": null,
-      "unmatched_reason": null
+      "unmatched_reason": "[TEAM]: Out of State - Missouri"
     },
     "Roman Williams::Bulls WC": {
       "event_athlete_name": "Roman Williams",
@@ -99053,7 +99065,13 @@
       "event_team_name": "Panther Paw WC",
       "club_name": "Panther Paw Wrestling Club",
       "weight": "82.5",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2505796901",
+        "name": "Kenzie Reynolds",
+        "ikwf_age": 11,
+        "club_name": "Panther Paw Wrestling Club",
+        "sectional": "Central"
+      },
       "unmatched_reason": null
     },
     "Malachi Constant::Lincoln Youth Wrestling": {
@@ -100063,7 +100081,13 @@
       "event_team_name": "Doom",
       "club_name": "Doom Wrestling",
       "weight": "65",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2403412201",
+        "name": "Savannah-Grace Harding-Perkins",
+        "ikwf_age": 8,
+        "club_name": "Doom Wrestling",
+        "sectional": "Central"
+      },
       "unmatched_reason": null
     },
     "Savannah-Grace Harding-Perkins::Doom": {
@@ -163539,7 +163563,13 @@
       "event_team_name": "Demolition WC",
       "club_name": "Demolition Wrestling Club",
       "weight": "108.4",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2404364001",
+        "name": "Lillian Trost",
+        "ikwf_age": 13,
+        "club_name": "Demolition Wrestling Club",
+        "sectional": "South Chicago"
+      },
       "unmatched_reason": null
     },
     "Lily Turyna::Kaneland Knights WC": {
@@ -272845,7 +272875,13 @@
       "event_team_name": "Southern Illinois Bulldogs",
       "club_name": "Southern Illinois Bulldogs WC",
       "weight": null,
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2504470701",
+        "name": "Zander Viglasky",
+        "ikwf_age": 6,
+        "club_name": "Southern Illinois Bulldogs WC",
+        "sectional": "South"
+      },
       "unmatched_reason": null
     }
   },

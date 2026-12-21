@@ -30,6 +30,12 @@ _USABRACKETING_INVALID_ATHLETE_TEXT = {
     "Walker Brehm  K": "Walker Brehm::",
     "Waylon Brehm  1st": "Waylon Brehm::",
 }
+_CUSTOM_DIVISION_MAPPINGS = {
+    "flowrestling::27PJQdC1RcWvU6wO": {
+        "Elite": bracket_util.Division.SENIOR,
+        "Open": bracket_util.Division.SENIOR,
+    }
+}
 
 
 def _handle_flowrestling_event(
@@ -44,12 +50,15 @@ def _handle_flowrestling_event(
     participants = flowrestling.load_all_participants(event.event_id)
     participant_map = flowrestling.make_participant_map(participants)
     csv_results = flowrestling.load_results_csv(event.event_id)
+    custom_division_mapping = _CUSTOM_DIVISION_MAPPINGS.get(prefixed_event_id, {})
 
     print(f"Mapping matches: {prefixed_event_id} ...")
     mapped_results[prefixed_event_id] = []
     event_mapped_results = mapped_results[prefixed_event_id]
     for csv_result in csv_results:
-        mapped_result = flowrestling.map_csv_result(csv_result, participant_map)
+        mapped_result = flowrestling.map_csv_result(
+            csv_result, participant_map, custom_division_mapping=custom_division_mapping
+        )
         if mapped_result is not None:
             event_mapped_results.append(mapped_result)
 

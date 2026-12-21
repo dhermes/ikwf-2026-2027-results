@@ -587,8 +587,7 @@ def load_results_csv(event_id: str) -> list[CSVResult]:
 
 
 def _get_division_from_csv(
-    csv_result: CSVResult,
-    participant_map: dict[str, list[Participant]],
+    csv_result: CSVResult, participant_map: dict[str, list[Participant]]
 ) -> tuple[str, str, str] | None:
     if csv_result.win_type in _IGNORED_WIN_TYPES:
         return None
@@ -694,7 +693,7 @@ def _normalize_division_part(part: str) -> str:
     if part == "13&14":
         return "senior"
 
-    if part == "open":
+    if part in ("ikwf", "open"):
         return ""
 
     if part == "gilrs":
@@ -703,23 +702,43 @@ def _normalize_division_part(part: str) -> str:
     return part
 
 
-def _normalize_division(division_str: str) -> bracket_util.Division:
+def _normalize_division(
+    division_str: str, *, custom_division_mapping: dict[str, bracket_util.Division]
+) -> bracket_util.Division:
+    custom_mapped = custom_division_mapping.get(division_str)
+    if custom_mapped is not None:
+        return custom_mapped
+
     normalized = division_str.lower()
 
     normalized = normalized.replace("6 & under", "tot")
+    normalized = normalized.replace("6 and under", "tot")
+    normalized = normalized.replace("6 & younger", "tot")
     normalized = normalized.replace("6, 7, 8", "bantam")
     normalized = normalized.replace("6/7/8", "bantam")
+    normalized = normalized.replace("7-8 year olds", "bantam")
+    normalized = normalized.replace("6, 7, & 8", "bantam")
+    normalized = normalized.replace("6,7, & 8", "bantam")
     normalized = normalized.replace("8, 9, 10", "intermediate")
     normalized = normalized.replace("8/9/10", "intermediate")
+    normalized = normalized.replace("9-10 year olds", "intermediate")
+    normalized = normalized.replace("8, 9, & 10", "intermediate")
     normalized = normalized.replace("10, 11, 12", "novice")
     normalized = normalized.replace("10/11/12", "novice")
+    normalized = normalized.replace("10,11, & 12", "novice")
+    normalized = normalized.replace("11-12 year olds", "novice")
+    normalized = normalized.replace("10,11, &12", "novice")
     normalized = normalized.replace("12, 13, 14", "senior")
     normalized = normalized.replace("12/13/14", "senior")
+    normalized = normalized.replace("13-14 year olds", "senior")
+    normalized = normalized.replace("12,13 & 14", "senior")
+    normalized = normalized.replace("12, 13, & 14", "senior")
 
     normalized = normalized.replace("-", " ")
     normalized = normalized.replace("(", " ")
     normalized = normalized.replace(")", " ")
     normalized = normalized.replace("/", " ")
+    normalized = normalized.replace(":", " ")
 
     parts: list[str] = []
     for part in normalized.split():
@@ -763,7 +782,7 @@ def _normalize_division(division_str: str) -> bracket_util.Division:
     if normalized in ("girls senior", "girls novice senior"):
         return bracket_util.Division.GIRLS_SENIOR
 
-    if normalized in ("girls",):
+    if normalized in ("girls", "1 girls group", "2 girls group"):
         return bracket_util.Division.GIRLS_OPEN
 
     raise NotImplementedError("Unknown division", normalized, division_str)
@@ -772,13 +791,17 @@ def _normalize_division(division_str: str) -> bracket_util.Division:
 def map_csv_result(
     csv_result: CSVResult,
     participant_map: dict[str, list[Participant]],
+    *,
+    custom_division_mapping: dict[str, bracket_util.Division],
 ) -> bracket_util.Result | None:
     division_tuple = _get_division_from_csv(csv_result, participant_map)
     if division_tuple is None:
         return division_tuple
 
     winning_participant, losing_participant, division_str = division_tuple
-    division = _normalize_division(division_str)
+    division = _normalize_division(
+        division_str, custom_division_mapping=custom_division_mapping
+    )
     return bracket_util.Result(
         weight=csv_result.weight,
         round=csv_result.round,

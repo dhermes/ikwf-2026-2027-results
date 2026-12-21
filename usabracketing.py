@@ -1067,6 +1067,27 @@ def _normalize_division_part(part: str) -> str:
     if part == "&":
         return ""
 
+    if part in ("8u", "ban"):
+        return "bantam"
+
+    if part in ("10u", "int"):
+        return "intermediate"
+
+    if part in ("12u", "nov"):
+        return "novice"
+
+    if part in ("14u", "sen"):
+        return "senior"
+
+    if part == "open":
+        return ""
+
+    if part == "b":
+        return "boys"
+
+    if part == "g":
+        return "girls"
+
     return part
 
 
@@ -1074,10 +1095,15 @@ def _normalize_division(division_str: str) -> bracket_util.Division:
     normalized = division_str.lower()
 
     normalized = normalized.replace("1/1/2020 & after", "tot")
+    normalized = normalized.replace("6 & younger", "tot")
     normalized = normalized.replace("1/1/2018 - 12/31/2019", "bantam")
+    normalized = normalized.replace("6, 7, & 8", "bantam")
     normalized = normalized.replace("1/1/2016 - 12/31/2017", "intermediate")
+    normalized = normalized.replace("8, 9, & 10", "intermediate")
     normalized = normalized.replace("1/1/2014 - 12/31/2015", "novice")
+    normalized = normalized.replace("10, 11, & 12", "novice")
     normalized = normalized.replace("9/1/2011 - 12/31/2013", "senior")
+    normalized = normalized.replace("12, 13, & 14", "senior")
 
     normalized = normalized.replace("-", " ")
     normalized = normalized.replace("(", " ")

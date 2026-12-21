@@ -95631,7 +95631,13 @@
       "event_team_name": "Falcon Youth Wrestling Club",
       "club_name": "Falcon Youth Wrestling",
       "weight": "88",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "1902116101",
+        "name": "Beau Fields",
+        "ikwf_age": 12,
+        "club_name": "Backyard Brawlers Midwest WC",
+        "sectional": "Central"
+      },
       "unmatched_reason": null
     },
     "Beau Huffman::Pekin boys & girls club": {
@@ -97159,7 +97165,13 @@
       "event_team_name": "TJ Trained Clinton",
       "club_name": "TJ Trained WC-Clinton",
       "weight": null,
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2304472801",
+        "name": "Ezra Wettstein",
+        "ikwf_age": 11,
+        "club_name": "TJ Trained Wrestling",
+        "sectional": "West"
+      },
       "unmatched_reason": null
     },
     "Fallyn Dallas::Clinton Wrestling Club": {
@@ -97209,7 +97221,13 @@
       "event_team_name": "TJ Trained Wrestling",
       "club_name": "TJ Trained Wrestling",
       "weight": "74.4",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2306886901",
+        "name": "Garrett Graham",
+        "ikwf_age": 11,
+        "club_name": "TJ Trained WC-Clinton",
+        "sectional": "Central"
+      },
       "unmatched_reason": null
     },
     "Garrett Wernsman::TJ Trained Wrestling": {
@@ -98295,7 +98313,13 @@
       "event_team_name": "Back Yard Brawlers MW",
       "club_name": "Backyard Brawlers Midwest WC",
       "weight": null,
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "1904484501",
+        "name": "Kasen Cargo",
+        "ikwf_age": 12,
+        "club_name": "Fisher Wrestling Club",
+        "sectional": "Central"
+      },
       "unmatched_reason": null
     },
     "Kasen Cargo::Fisher WC": {
@@ -98695,7 +98719,13 @@
       "event_team_name": "TJ Trained Wrestling",
       "club_name": "TJ Trained Wrestling",
       "weight": "67.2",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2409511101",
+        "name": "Lowell Graham",
+        "ikwf_age": 10,
+        "club_name": "TJ Trained WC-Clinton",
+        "sectional": "Central"
+      },
       "unmatched_reason": null
     },
     "LuElla Highley::Taylorville Wrestling Club": {
@@ -99215,7 +99245,13 @@
       "event_team_name": "Falcon Youth Wrestling Club",
       "club_name": "Falcon Youth Wrestling",
       "weight": "89.1",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2403660401",
+        "name": "Millie Fields",
+        "ikwf_age": 10,
+        "club_name": "Backyard Brawlers Midwest WC",
+        "sectional": "Central"
+      },
       "unmatched_reason": null
     },
     "Molly Miller::Panther Youth WC": {
@@ -100129,7 +100165,13 @@
       "event_team_name": "Panther Youth WC",
       "club_name": "Panther Youth WC",
       "weight": null,
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2305506401",
+        "name": "Tate Black",
+        "ikwf_age": 9,
+        "club_name": "TJ Trained WC-Clinton",
+        "sectional": "Central"
+      },
       "unmatched_reason": null
     },
     "Tate Black::TJ Trained Clinton": {
@@ -100305,7 +100347,13 @@
       "event_team_name": "East Peoria River Bandits Wres",
       "club_name": "East Peoria River Bandits Wrestling",
       "weight": null,
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2207920101",
+        "name": "Traxton Renfroe",
+        "ikwf_age": 10,
+        "club_name": "TJ Trained Wrestling",
+        "sectional": "West"
+      },
       "unmatched_reason": null
     },
     "Tripp Ernst::MS youth wrestling club": {
@@ -212305,7 +212353,13 @@
       "event_team_name": "Salem youth wrestling",
       "club_name": "Salem Youth Wrestling",
       "weight": null,
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2405529601",
+        "name": "Lance Davis",
+        "ikwf_age": 10,
+        "club_name": "PSF Wrestling Academy",
+        "sectional": "South"
+      },
       "unmatched_reason": null
     },
     "Landon Adams::Alton Little Redbirds Wrestling Club": {
@@ -214935,7 +214989,13 @@
       "event_team_name": "Gladiator Elite",
       "club_name": "Gladiator Elite Wrestling Club",
       "weight": null,
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2006873501",
+        "name": "Zachary Porch",
+        "ikwf_age": 14,
+        "club_name": "PSF Wrestling Academy",
+        "sectional": "South"
+      },
       "unmatched_reason": null
     },
     "Zachary Sikorski::Southern Illinois Bulldogs": {
@@ -285537,7 +285597,13 @@
       "event_team_name": "JRW Wrestling",
       "club_name": "JRW Wrestling",
       "weight": "52",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "114650401",
+        "name": "Alexander Lopez",
+        "ikwf_age": 14,
+        "club_name": "Beat the Streets Chicago-Avondale",
+        "sectional": "North Chicago"
+      },
       "unmatched_reason": null
     },
     "Ali Stepney::Harvey Twisters": {
@@ -288817,7 +288883,13 @@
       "event_team_name": "Ge JR Rams",
       "club_name": "Glenbard East Jr Rams Wrestling Club",
       "weight": "47.7",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2601073401",
+        "name": "Lincoln Landberg",
+        "ikwf_age": 7,
+        "club_name": "Villa Park Young Warriors Wrestling Club",
+        "sectional": "West Chicago"
+      },
       "unmatched_reason": null
     },
     "Lincoln Roto::Cary Trojans WC": {

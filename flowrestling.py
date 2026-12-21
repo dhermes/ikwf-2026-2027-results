@@ -19,7 +19,7 @@ _HERE = pathlib.Path(__file__).resolve().parent
 _CONTENT_TYPE_HTML = "text/html; charset=utf-8"
 _CONTENT_TYPE_PLAINTEXT = "text/plain;charset=UTF-8"
 _CONTENT_TYPE_XCOMPONENT = "text/x-component"
-_NEXT_ACTION_PARTICIPANTS = "7f1b3bd8487a1843da034e8403c882f6d074e0e002"
+_NEXT_ACTION_PARTICIPANTS = "7fcfc2ea64337d1685f5d3030f3829078ca202e0a0"
 _NEXT_ACTION_RESULTS_CSV = "7ffd8ccdf0f5ba3a07cd1f92dfb58144db0b80351c"
 _FORFEIT_KEY = "Forfeit::"
 _EMPTY_LOSER_KEY = "::"
@@ -128,10 +128,14 @@ def get_events() -> list[Event]:
             name="John Nagy Throwdown 2026",
             event_date="2026-12-13",
         ),
-        Event(event_id="2tGG8IKVYVaIqNwq", name="Yeti Bash", event_date="2026-12-19"),
+        Event(
+            event_id="2tGG8IKVYVaIqNwq",
+            name="2026 Yeti Bash/Morris Kids WC",
+            event_date="2026-12-19",
+        ),
         Event(
             event_id="2HvBLPzlOlSwjyWP",
-            name="Edwardsville Open",
+            name="2026 Edwardsville Open",
             event_date="2026-12-19",
         ),
         Event(

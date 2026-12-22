@@ -14,10 +14,11 @@ uv run python -m entrypoints.update_matched_athletes
 uv run python -m entrypoints.match_athlete_any_club
 uv run python -m entrypoints.join_matches
 uv run python -m entrypoints.validate_age
+uv run python -m entrypoints.store_weigh_ins
 
 # Remaining tasks needed
 # - Validate gender against `division`
-# - Store a mapping from USAW number to weigh-ins + a projected weight +
+# - Store a mapping from USAW number to a projected weight +
 #   all possible weight classes
 # - Store a mapping from USAW number to WIN-LOSS record
 # - Store a mapping from USAW number to SOS (strength of schedule); TBD how

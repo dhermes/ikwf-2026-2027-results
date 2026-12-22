@@ -4,6 +4,7 @@ import pathlib
 
 import pydantic
 
+import bracket_util
 import club_util
 
 _HERE = pathlib.Path(__file__).resolve().parent
@@ -133,3 +134,129 @@ def _project_weight(
         decimal.Decimal("0.01"),
     )
     return projected_weight
+
+
+def _get_age_groups(
+    gender: club_util.Gender, ikwf_age: int
+) -> tuple[bracket_util.Division, ...]:
+    if gender == club_util.Gender.MALE:
+        if ikwf_age in (6, 7):
+            return (bracket_util.Division.BANTAM,)
+
+        if ikwf_age == 8:
+            return (bracket_util.Division.BANTAM, bracket_util.Division.INTERMEDIATE)
+
+        if ikwf_age == 9:
+            return (bracket_util.Division.INTERMEDIATE,)
+
+        if ikwf_age == 10:
+            return (bracket_util.Division.INTERMEDIATE, bracket_util.Division.NOVICE)
+
+        if ikwf_age == 11:
+            return (bracket_util.Division.NOVICE,)
+
+        if ikwf_age == 12:
+            return (bracket_util.Division.NOVICE, bracket_util.Division.SENIOR)
+
+        if ikwf_age in (13, 14):
+            return (bracket_util.Division.SENIOR,)
+
+        return ()
+
+    if gender == club_util.Gender.FEMALE:
+        if ikwf_age in (6, 7):
+            return (bracket_util.Division.GIRLS_BANTAM,)
+
+        if ikwf_age == 8:
+            return (
+                bracket_util.Division.GIRLS_BANTAM,
+                bracket_util.Division.GIRLS_INTERMEDIATE,
+            )
+
+        if ikwf_age == 9:
+            return (bracket_util.Division.GIRLS_INTERMEDIATE,)
+
+        if ikwf_age == 10:
+            return (
+                bracket_util.Division.GIRLS_INTERMEDIATE,
+                bracket_util.Division.GIRLS_NOVICE,
+            )
+
+        if ikwf_age == 11:
+            return (bracket_util.Division.GIRLS_NOVICE,)
+
+        if ikwf_age == 12:
+            return (
+                bracket_util.Division.GIRLS_NOVICE,
+                bracket_util.Division.GIRLS_SENIOR,
+            )
+
+        if ikwf_age in (13, 14):
+            return (bracket_util.Division.GIRLS_SENIOR,)
+
+        return ()
+
+    raise NotImplementedError("Unknown gender", gender)
+
+
+def _get_weight_classes(division: bracket_util.Division) -> tuple[int, ...]:
+    if division == bracket_util.Division.BANTAM:
+        return (43, 46, 49, 52, 55, 58, 62, 66, 70, 76, 84, 95, 120)
+
+    if division == bracket_util.Division.INTERMEDIATE:
+        return (55, 59, 64, 69, 74, 79, 84, 90, 98, 108, 122, 148, 177)
+
+    if division == bracket_util.Division.NOVICE:
+        return (60, 64, 69, 74, 80, 86, 93, 100, 108, 116, 125, 134, 154, 178, 215)
+
+    if division == bracket_util.Division.SENIOR:
+        return (
+            74,
+            79,
+            84,
+            90,
+            96,
+            103,
+            110,
+            118,
+            126,
+            135,
+            144,
+            154,
+            164,
+            176,
+            188,
+            215,
+            275,
+        )
+
+    if division == bracket_util.Division.GIRLS_BANTAM:
+        return (45, 50, 55, 61, 67, 74, 85, 95, 115)
+
+    if division == bracket_util.Division.GIRLS_INTERMEDIATE:
+        return (53, 57, 62, 67, 72, 77, 82, 88, 95, 115, 135)
+
+    if division == bracket_util.Division.GIRLS_NOVICE:
+        return (63, 68, 74, 80, 85, 90, 96, 102, 108, 115, 125, 140, 185)
+
+    if division == bracket_util.Division.GIRLS_SENIOR:
+        return (
+            75,
+            80,
+            85,
+            90,
+            95,
+            100,
+            105,
+            110,
+            115,
+            120,
+            125,
+            130,
+            135,
+            145,
+            185,
+            240,
+        )
+
+    raise NotImplementedError("Unknown division", division)

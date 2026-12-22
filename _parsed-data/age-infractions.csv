@@ -1,10 +1,25 @@
 Infraction Type,IKWF Name,USAW Number,IKWF Team Name,Division,IKWF Age,Event ID,Event Name,Event Date
 Wrestled up,Cove Swetlik,2702114701,Crosstown Spartan Elite WC,Tot,3,flowrestling::2RYrTCXrr2ixDg7p,2026 Orland Park Pioneer KickOff Classic,2026-12-13
 Wrestled up,Rocco Ramos,2705037301,Celtic Wrestling Academy,Tot,3,flowrestling::2akC1JCGOlxAWaXR,2026 Big Bash Beginner Bash,2026-12-13
+Wrestled up,Nora Williams,2608470001,Alton Little Redbirds Wrestling Club,Girls Bantam,5,usabracketing::1300ceda-6cc6-413e-af22-24156c0e21db,"Southern Illinois Bulldogs, Bulldog Brawl",2026-12-20
+Wrestled up,Kayvinn Alexander,2500963701,Alber Athletics Wrestling Club,Senior,6,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Hendrix Beebe,2503928901,Lemont Bears WC,Senior,6,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Brady Fitzgerald,2304708301,Celtic Wrestling Academy,Senior,7,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Levi Flores,2400027501,Crystal Lake Wizards Wrestling Club,Senior,7,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Clayton Trotter,2400506301,Lincoln-Way Wrestling Club,Senior,7,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Roy Westerberg,2402535901,Tinley Park Bulldogs Wrestling Club,Senior,7,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Paul Augle,2403133201,Tinley Park Bulldogs Wrestling Club,Senior,7,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Isaac Champ,2406214801,Beat the Streets Chicago-Avondale,Senior,7,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Finbarr Strode,2407061201,Demolition Wrestling Club,Senior,7,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
 Wrestled up,Julia Daugherty,2503829301,Taylorville wrestling club,Girls Intermediate,7,usabracketing::fe8065dc-b62b-489e-a265-d3783da92b18,Warrensburg-Latham Cardinal Cradle Classic / Tim Wittmer Memorial,2026-12-06
+Wrestled up,Ezequiel Rodriguez,2504842401,JRW Wrestling,Senior,7,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Trust Seay,2508414301,Beat the Streets Roseland,Senior,7,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
 Wrestled up,Kara Sutton,2510345401,Jacksonville area wrestling,Girls Intermediate,7,usabracketing::fe8065dc-b62b-489e-a265-d3783da92b18,Warrensburg-Latham Cardinal Cradle Classic / Tim Wittmer Memorial,2026-12-06
+Invalid age,Brandon Poulos Jr.,2601905501,SCN Youth WC,Tot,7,flowrestling::2dj8tEgNCkSI314T,2026 Mat Rat Invitational,2026-12-20
+Wrestled up,Lorenzo Perez,2602218301,Crystal Lake Wizards Wrestling Club,Senior,7,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
 Invalid age,Jordan Daehler,2603147401,Belvidere Bandits,Tot,7,flowrestling::2Uo4ZhHBg4NnLo4l,Belvidere Bandit Brawl,2026-12-13
 Invalid age,Spencer Tewell,2604810701,Chatham Wrestling Club,Tot,7,usabracketing::9c6f682e-9d13-4c07-9d2f-1f2cc6ea9770,Railer Rumble,2026-12-06
+Invalid age,Ethan McGady,2608898601,Dungeon Wrestling Club,Tot,7,flowrestling::2dj8tEgNCkSI314T,2026 Mat Rat Invitational,2026-12-20
 Invalid age,Archer Atwood,2701445901,Williamsville WC,Tot,7,usabracketing::9c6f682e-9d13-4c07-9d2f-1f2cc6ea9770,Railer Rumble,2026-12-06
 Invalid age,Archer Atwood,2701445901,Williamsville Wrestling Club,Tot,7,usabracketing::1139be59-79de-4699-a0e7-b7477c78e70d,CICC Classic,2026-12-13
 Invalid age,Timothy Maul,2703961301,Tinley Park Bulldogs,Tot,7,flowrestling::2yWflIDS1P1Zxtz5,2026 Oak Forest Green and White,2026-12-06
@@ -13,53 +28,242 @@ Invalid age,Edracio Crumb Jr.,2704140901,CICC Wrestling Club,Tot,7,usabracketing
 Invalid age,Kingston Perkins,2705226001,Thunder Wrestling Club,Tot,7,flowrestling::2akC1JCGOlxAWaXR,2026 Big Bash Beginner Bash,2026-12-13
 Wrestled up,Mateo Carrillo,2706353601,Badger Wrestling Club,Novice,7,flowrestling::2yWflIDS1P1Zxtz5,2026 Oak Forest Green and White,2026-12-06
 Invalid age,Ty Whitaker,2706536301,Edwardsville WC,Tot,7,flowrestling::2N8qEqcrLV6HPmaZ,2026 O`Fallon Beginners/Girls Open,2026-12-12
+Invalid age,Emma Hilderbrand,2706699001,Effingham Youth Wrestling,Girls Tot,7,usabracketing::1300ceda-6cc6-413e-af22-24156c0e21db,"Southern Illinois Bulldogs, Bulldog Brawl",2026-12-20
+Wrestled up,Nolan King,2300088501,Tinley Park Bulldogs Wrestling Club,Senior,8,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Shane Troy,2301076901,Tinley Park Bulldogs Wrestling Club,Senior,8,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Knox Kucala,2303042401,Celtic Wrestling Academy,Senior,8,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Hunter Beebe,2303934301,Lemont Bears WC,Senior,8,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Invalid age,Dakoda Summers,2306465001,Lionheart intense wrestling,Tot,8,usabracketing::0f74068f-9fd1-4376-b38a-5c6967be6efc,2026 Rocket Blast,2026-12-20
+Wrestled up,Dominic Seper,2307456501,Tinley Park Bulldogs Wrestling Club,Senior,8,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Leyton Wicinski,2401565501,Fox lake wrestling club,Senior,8,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Mattix Leombruni,2403018401,Alber Athletics Wrestling Club,Senior,8,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Kellan Wenger,2403660301,Alber Athletics Wrestling Club,Senior,8,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Tommy Hohenadel,2404232101,Lake Zurich Cubs Wrestling Club,Senior,8,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Leo Brolley,2405741501,TJ Trained Wrestling,Senior,8,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Connor Check,2500469701,Lake Zurich Cubs Wrestling Club,Senior,8,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Zeppelin Pfanz,2504663201,TJ Trained Wrestling,Senior,8,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Noah Nunez,2508182801,Thunder Wrestling Club,Senior,8,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Luca Paolella,2508832401,Beat the Streets Chicago-Avondale,Senior,8,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Aiden Moritz,2510354401,Lemont Bears WC,Senior,8,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Jezrah Lopez Hernandez,2600038201,Beat the Streets Chicago-Midwa,Senior,8,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
 Invalid age,Raigyn LeVine,2710336201,West Frankfort Jr. Redbirds WC,Tot,8,usabracketing::ae67bc73-062b-4590-8dfb-df5360628f3b,Murphysboro Beginners Bash,2026-12-12
+Wrestled up,Brayden Smith,2200085501,Celtic Wrestling Academy,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Kelley Cirks,2200393901,Crystal Lake Wizards Wrestling Club,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Thomas Merlo,2200486701,Tinley Park Bulldogs Wrestling Club,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Jeremiah Hosman,2201455901,Celtic Wrestling Academy,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Logan Soloff,2203400801,nWo Wrestling Club,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Elias Andronic,2203685801,Rochelle Wrestling Club,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Emmett Gellings,2204357001,Barrington Broncos Wrestling Club,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Kingston Smith,2205129101,Thunder Wrestling Club,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Kasyn Gonzalez,2205734301,Tinley Park Bulldogs Wrestling Club,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Emery Westerberg,2205741701,Tinley Park Bulldogs Wrestling Club,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Noah Reyes,2206731001,Beat the Streets Chicago-Avondale,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Oliver Smart,2300056301,Huskie Wrestling Club,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Brayden Sebastian,2300585701,Tinley Park Bulldogs Wrestling Club,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Charles McGlennon,2300809001,Lemont Bears WC,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Jase Hernandez,2301206401,Sandwich Wrestling Club,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Gemma Wagner,2301253101,Tinley Park Bulldogs Wrestling Club,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Jaxson Green,2301592601,Sandwich Wrestling Club,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
 Wrestled up,Violet Petersen,2301856701,Oak Forest Warriors,Girls Novice,9,flowrestling::2yWflIDS1P1Zxtz5,2026 Oak Forest Green and White,2026-12-06
+Wrestled up,Violet Petersen,2301856701,Oak Forest Park District Warriors Wrestling,Girls Novice,9,usabracketing::6f27f183-8fa3-4adc-aac3-6089a2090abc,Jr. Porter Invite,2026-12-20
+Wrestled up,Jack McDonough,2302725801,Lake Zurich Cubs Wrestling Club,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Bryce Muniz,2303151301,Barrington Broncos Wrestling Club,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Hudson Beebe,2303934001,Lemont Bears WC,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Raynen Palmer,2304164201,Demolition Wrestling Club,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Grady Kohlhorst,2304327101,Alber Athletics Wrestling Club,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
 Wrestled up,Nicholas Bailey,2305328101,Lemont Bears,Novice,9,flowrestling::2Ae7hSb1Lj7AQlvi,2026 Mick Ruettiger Invitational,2026-12-06
+Wrestled up,Nicholas Bailey,2305328101,Lemont Bears WC,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
 Wrestled up,Elizabeth Kustok,2305621301,Arlington Cardinals Wrestling,Girls Novice,9,flowrestling::2Ae7hSb1Lj7AQlvi,2026 Mick Ruettiger Invitational,2026-12-06
+Wrestled up,Andre Ivy,2305890401,Thunder Wrestling Club,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Jairo Casillas,2307731401,Will County Warriors,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,David Bohlen,2400506101,Crystal Lake Wizards Wrestling Club,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Connor Hand,2401354501,Tinley Park Bulldogs Wrestling Club,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,James Gawla,2402209801,Lemont Bears WC,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
 Wrestled up,damien Givhan,2402957701,Beat the Streets Chicago-Midway,Novice,9,flowrestling::2jlecJT0qFgu21dd,2026 Beat the Streets Youth Brawl,2026-12-13
+Wrestled up,damien Givhan,2402957701,Beat the Streets Chicago-Midwa,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Ronan Kelly,2403968101,Tinley Park Bulldogs Wrestling Club,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Antonio Paredes,2404193701,Barrington Broncos Wrestling Club,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Bodhi Volpi,2404806301,Yorkville Wrestling Club,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
 Invalid age,Alaric Rankin,2405527801,Olympia Wrestling Club,Bantam,9,usabracketing::1139be59-79de-4699-a0e7-b7477c78e70d,CICC Classic,2026-12-13
 Wrestled up,Daniel Runge,2405528101,Iguanas Wrestling Club,Novice,9,usabracketing::ead3e15d-232c-41d4-a3d9-9a75197b9ca1,Clash of the Titans,2026-12-06
+Wrestled up,Daniel Runge,2405528101,Iguanas Wrestling Club,Novice,9,usabracketing::1300ceda-6cc6-413e-af22-24156c0e21db,"Southern Illinois Bulldogs, Bulldog Brawl",2026-12-20
 Wrestled up,Paxton Walker,2405798201,Fox Valley Wrestling Club,Novice,9,flowrestling::2CREUZuxztwFHuRg,Countdown to Christmas DGWC,2026-12-13
+Wrestled up,Aiden Murphy,2406340201,Martínez Fox Valley Elite Wres,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Leonardo Berrini,2406801601,Thunder Wrestling Club,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Fitz Styczynski,2406953301,Dinamo,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Lewin Suggs,2407880601,Lemont Bears WC,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Eli Ivory,2408150101,Beat the Streets Austin,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Liam Rachmaciej,2409446201,Team 312,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Jenesis Powell,2501660901,Beat the Streets Roseland,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
 Invalid age,John Marshall,2502365201,Clinton Wrestling Club,Bantam,9,usabracketing::9c6f682e-9d13-4c07-9d2f-1f2cc6ea9770,Railer Rumble,2026-12-06
+Wrestled up,Braxton Wilmuth,2503879301,Alber Athletics Wrestling Club,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
 Invalid age,Lincoln Little,2506203701,Pekin Boys & Girls Club WC,Bantam,9,usabracketing::9c6f682e-9d13-4c07-9d2f-1f2cc6ea9770,Railer Rumble,2026-12-06
 Invalid age,Julian Gallegos,2507579801,Riot room,Bantam,9,usabracketing::4e4e9a9c-36cb-4aa1-8d45-1b5aac1cc18a,Capture The Eagle,2026-12-06
+Wrestled up,Harvey Nunez,2508810001,Thunder Wrestling Club,Senior,9,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
 Invalid age,Casey Knous,2509577201,CICC Wrestling Club,Bantam,9,usabracketing::1139be59-79de-4699-a0e7-b7477c78e70d,CICC Classic,2026-12-13
+Invalid age,Kameron Jackson,2601006401,Illinois Valley Wrestling Club,Bantam,9,flowrestling::2tGG8IKVYVaIqNwq,2026 Yeti Bash/Morris Kids WC,2026-12-19
 Invalid age,Emma Molitoris,2602479301,Clinton Wrestling Club,Girls Bantam,9,usabracketing::9c6f682e-9d13-4c07-9d2f-1f2cc6ea9770,Railer Rumble,2026-12-06
+Invalid age,Bodhi Pender,2603169001,Centralia WC,Bantam,9,flowrestling::2n4uz7z2vDWoVJbK,Peyton Smith Kids Open,2026-12-20
 Wrestled up,James Arroyo,2606004201,Mat Rat Wrestling Club,Novice,9,flowrestling::2CREUZuxztwFHuRg,Countdown to Christmas DGWC,2026-12-13
 Wrestled up,Theodore Holesko,2701905601,Triad Wrestling club,Novice,9,usabracketing::4fa1b4ba-5f02-4899-bd38-56cde9a63cce,2026 EWC Beginners and Girls Tournament Sponsored by Koibito Poke,2026-12-05
+Wrestled up,Gavin Walker,2704389201,Granite City Young Warriors Wrestling,Novice,9,usabracketing::1300ceda-6cc6-413e-af22-24156c0e21db,"Southern Illinois Bulldogs, Bulldog Brawl",2026-12-20
 Invalid age,Dakoda Jackson-Lutes,2706262701,Pekin Boys & Girls Club WC,Bantam,9,usabracketing::9c6f682e-9d13-4c07-9d2f-1f2cc6ea9770,Railer Rumble,2026-12-06
 Wrestled up,Maelee Glandon,2706355501,Olympia wrestling club,Girls Novice,9,usabracketing::9c6f682e-9d13-4c07-9d2f-1f2cc6ea9770,Railer Rumble,2026-12-06
 Wrestled up,Mateo Arroyo,2707466601,Wolfpak,Novice,9,usabracketing::5b1c55e8-dc00-4e0a-a425-ef7103e8a644,Fox Lake Beginners Tournament,2026-12-06
+Wrestled up,Kamden Lewis,2707490301,Peoria Razorbacks Wrestling Club,Novice,9,usabracketing::0678c96b-aff6-43aa-9fb5-c401dfacfa65,309 Winter Classic,2026-12-20
+Invalid age,Maisyn Tranchant,2707748401,Westville,Bantam,9,usabracketing::0f74068f-9fd1-4376-b38a-5c6967be6efc,2026 Rocket Blast,2026-12-20
+Wrestled up,William Fitzgerald,2101271401,Celtic Wrestling Academy,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,William Moore,2101838301,Dinamo,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Jack Gorman,2102744701,SJO Wrestling Club,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Taylan Morandi,2103101601,Orland Park Pioneers Wrestling Club,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Gavin Garrity,2103510801,Orland Park Pioneers Wrestling Club,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Tre'Lyn Morrow,2104716501,Crystal Lake Wizards Wrestling Club,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Oliver Tasnic,2105491601,Demolition Wrestling Club,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Alexander Cid,2200212901,Toss Em Up Wrestling Academy,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Jack Kappas,2200579001,Lemont Bears WC,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Brody Czarnecki,2200788101,Lake Zurich Cubs Wrestling Club,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Nico Poeta,2202617701,Built by Brunson,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,JT Tsokolas,2202951901,Mustang WC,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,James Klockowski,2202958001,Mustang WC,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Hunter Shomaker,2203055701,Alber Athletics Wrestling Club,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Beckam Velarde,2203059601,Cory Clark wrestling,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Jaxtyn LeConte,2203300801,Alber Athletics Wrestling Club,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Brek Alexander,2203402001,Alber Athletics Wrestling Club,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Wyatt Kohlhorst,2203402701,Alber Athletics Wrestling Club,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,John Pieper,2203403501,Alber Athletics Wrestling Club,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Martin Groark,2203613001,Orland Park Pioneers Wrestling Club,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Domenico Damato Gonzalez,2203709901,Team 312,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Jace Young,2203717201,Sandwich Wrestling Club,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Cohen Frederick,2204354001,Alber Athletics Wrestling Club,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Mason Manning,2204594601,Lincoln-Way Wrestling Club,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Cooper Corona,2206469301,Celtic Wrestling Academy,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Carson Morton,2214068901,SCN Youth Wrestling Club,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Parker Lilas,2301989701,Lemont Bears WC,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Timmy Goodwin,2302802401,Celtic Wrestling Academy,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Declan Roach,2304162401,Panther Wrestling Club,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Hunter Favero,2304162901,Reed-Custer Wrestling Club,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Easton Sumila,2304327901,SCN Youth Wrestling Club,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Colin Carey,2304962701,Dinamo,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Henry Erwinski,2304963701,Dinamo,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Aiden Sherman,2305524001,Taylorville Wrestling Club,Senior,10,flowrestling::2a6AUc4XZdmQeoso,Clinton Christmas Challenge Wrestle for the Ring,2026-12-20
+Wrestled up,Jayce Moon,2311575101,Demolition Wrestling Club,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Augustine Martinez,2312602301,Force Elite Wrestling Club,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Christofer Blum,2401034101,Demolition Wrestling Club,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Joey Bonkowski,2403930301,Lemont Bears WC,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Billy Hohenadel,2404231801,Lake Zurich Cubs Wrestling Club,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Hadley Slabaugh,2406338601,Alber Athletics Wrestling Club,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Julius Berrini,2406801501,Thunder Wrestling Club,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Ethan Gholston,2415642901,Beat the Streets Chicago-Midwa,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Taylor Wicinski,2511021401,Fox lake wrestling club,Senior,10,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
 Invalid age,Chance Dorado,2706072701,Fox Lake Wrestling Club,Bantam,10,usabracketing::5b1c55e8-dc00-4e0a-a425-ef7103e8a644,Fox Lake Beginners Tournament,2026-12-06
+Wrestled up,Beau Ozee,2708977901,Harrisburg Jr Bulldogs,Senior,10,flowrestling::2n4uz7z2vDWoVJbK,Peyton Smith Kids Open,2026-12-20
+Wrestled up,Jordan Benefiel,1902731101,Force Elite Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,AJ Marti,1904459901,Cory Clark wrestling,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Nehemiah Andronic,1905705701,Rochelle Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Padraig Brady,2000140701,Demolition Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Justin-Carter Jones,2000215401,Toss Em Up Wrestling Academy,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Axel Ramos,2000639601,Toss Em Up Wrestling Academy,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Danny Strode,2001764601,Demolition Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Pedro Legend Rangel,2002047201,SJO Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Knox Ferry,2002677801,Alber Athletics Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
 Wrestled up,Joseph Englese,2004154501,St Charles,Senior,11,usabracketing::4e4e9a9c-36cb-4aa1-8d45-1b5aac1cc18a,Capture The Eagle,2026-12-06
+Wrestled up,Joseph Englese,2004154501,St. Charles WC,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
 Wrestled up,Vincent Englese,2004154601,St Charles,Senior,11,usabracketing::4e4e9a9c-36cb-4aa1-8d45-1b5aac1cc18a,Capture The Eagle,2026-12-06
+Wrestled up,Vincent Englese,2004154601,St. Charles WC,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Briggs Whiting,2005039801,Greg Gomez Trained,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Cohen McCarron,2005133201,Lincoln-Way Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Declan Potempa,2005628701,JRW Wrestling,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Camden Fitzgerald,2006254301,Celtic Wrestling Academy,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Evan Ross,2008895901,Alber Athletics Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Anthony Ragona,2100094701,JRW Wrestling,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
 Invalid age,Immanuel Garza,2101227601,Junior Titans,Intermediate,11,flowrestling::2Gnic3VWuywyNy1B,Elias George Kids Club Tournament,2026-12-06
+Wrestled up,Mickey Salem,2101276301,Celtic Wrestling Academy,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Daniel Johnson,2105649401,Tinley Park Bulldogs Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Declan Wargo,2200153701,Crystal Lake Wizards Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Joshua Scott,2200318301,Crystal Lake Wizards Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
 Wrestled up,Camila S Rodriguez,2200470301,Beat the Streets Chicago-Midway,Girls Senior,11,flowrestling::2jlecJT0qFgu21dd,2026 Beat the Streets Youth Brawl,2026-12-13
+Wrestled up,Michael Merlo,2200486601,Tinley Park Bulldogs Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Tyler Wirth,2200550101,Lemont Bears WC,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Shane McNulty,2201117201,Demolition Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Gavin Snodgrass,2201117501,Demolition Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Alexander Martinez,2201238201,Red Raiders Wrestling Team,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Isaiah Hosman,2201455701,Celtic Wrestling Academy,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Caden Stanton,2202039301,Lincoln-Way Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Logan Linton,2202120001,Force Elite Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Blake Davis,2202366601,Fox lake wrestling club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Brody Flores,2202602201,Crystal Lake Wizards Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Julian Orozco,2202679101,Beat the Streets Chicago-Midwa,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Grayson Temple,2203282401,Fox lake wrestling club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Brody Miller,2203403301,Alber Athletics Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Aiden Kalchbrenner,2203601901,Panther Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Lane Kesler,2203606001,Fisher WC,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Wells Kustok,2203771101,Arlington Cardinals Wrestling,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Thomas Tovello,2204594801,Lincoln-Way Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Aaron Munks,2205874401,Sot-C WC,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,River Couture,2206306801,Mission Wrestling,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Owen Beach,2207310501,Hononegah Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
 Wrestled up,Peyton Murphy,2207412301,Downers Grove Wrestling Club,Senior,11,flowrestling::2CREUZuxztwFHuRg,Countdown to Christmas DGWC,2026-12-13
+Invalid age,Peyton Murphy,2207412301,Downers Grove Wrestling Club,Intermediate,11,usabracketing::efacdc1b-4768-4903-a119-8aed72a92a15,Darby Pool,2026-12-20
+Wrestled up,Jack Wishnevski,2207434601,Mission Wrestling,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
 Wrestled up,Axe Marin,2212845101,EPTC Midway WC,Senior,11,flowrestling::2akC1JCGOlxAWaXR,2026 Big Bash Beginner Bash,2026-12-13
+Wrestled up,KAYDIN Feliciano,2213147001,Beat the Streets Chicago-Midwa,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Nathan Abbs,2300773301,Orland Park Pioneers Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
 Wrestled up,Hunter Walls,2301785001,Demolition Wrestling Club,Senior,11,flowrestling::2Uo4ZhHBg4NnLo4l,Belvidere Bandit Brawl,2026-12-13
+Wrestled up,Brody Connolly,2302131901,Crystal Lake Wizards Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Jackson Mateo,2302228601,JRW Wrestling,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
 Invalid age,Christian Hernandez,2302922201,Callan Wrestling Academy,Intermediate,11,flowrestling::2mYNRGtM3QJQuQQj,2026 Force Challenge 20,2026-12-13
+Wrestled up,Bishop Edmond,2303030201,Huskie Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Francesco Faso,2303110301,Barrington Broncos Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Jackson Moreno,2304155901,Alber Athletics Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Donnie Nowakowski,2304494101,Demolition Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
 Invalid age,Aiden Baker,2304786001,Dixon Wrestling Club,Intermediate,11,flowrestling::2v1yw7Pm3AtLnSIR,John Nagy Throwdown 2026,2026-12-13
+Wrestled up,John Siebert,2304788701,Alber Athletics Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Declan O'Malley,2304965701,Dinamo,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Macallan Styczynski,2304966701,Dinamo,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
 Invalid age,Clara Lauer,2306896901,Petersburg Youth Wrestling,Girls Intermediate,11,usabracketing::1139be59-79de-4699-a0e7-b7477c78e70d,CICC Classic,2026-12-13
+Wrestled up,Rhys Aguinaldo,2307917901,JRW Wrestling,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
 Wrestled up,Tony Hess,2310493101,Mt. Zion Kids Wrestling Club,Senior,11,flowrestling::2cSntACDa59GwyGy,Rumble On The Red 2026,2026-12-13
+Wrestled up,Alex Champ,2310901701,Beat the Streets Chicago-Avondale,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Caleb Scott,2400708801,Crystal Lake Wizards Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Tobias Otto,2400783501,Crystal Lake Wizards Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
 Wrestled up,Liam Mack,2401472601,Morris Wrestling Club,Senior,11,flowrestling::2EI8aEvo0RSDNnLN,Lil` Coalers Clash,2026-12-06
+Wrestled up,Dylan Abbs,2401892601,Orland Park Pioneers Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Levi Palmer,2402505501,Hononegah Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Genevieve Augle,2403131901,Tinley Park Bulldogs Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
 Wrestled up,Aria Torres,2403498001,Fox Valley Wrestling Club,Girls Senior,11,flowrestling::2CREUZuxztwFHuRg,Countdown to Christmas DGWC,2026-12-13
+Wrestled up,Zander Graika,2403659401,Alber Athletics Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Kyla Kucala,2404268201,Celtic Wrestling Academy,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Colton Howland,2404575001,Meridian Hawks Youth Wrestling,Senior,11,flowrestling::2a6AUc4XZdmQeoso,Clinton Christmas Challenge Wrestle for the Ring,2026-12-20
 Invalid age,Logan Bieniek,2404791301,Harvard Wrestling Club,Intermediate,11,usabracketing::4e4e9a9c-36cb-4aa1-8d45-1b5aac1cc18a,Capture The Eagle,2026-12-06
+Wrestled up,Kaden Whitton,2404933601,TJ Trained Wrestling,Senior,11,flowrestling::2a6AUc4XZdmQeoso,Clinton Christmas Challenge Wrestle for the Ring,2026-12-20
 Invalid age,Rozae Benavidez,2405299201,Taylorville Wrestling Team,Intermediate,11,flowrestling::2cSntACDa59GwyGy,Rumble On The Red 2026,2026-12-13
+Wrestled up,Jonathan Bond,2405787201,Celtic Wrestling Academy,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Zachary Folk,2405971301,Alber Athletics Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Brennan Keeler,2406167801,Jr Maroons,Senior,11,flowrestling::2n6jQWL3UHLy0oam,Pop Keeler Tournament,2026-12-20
 Invalid age,Malcolm Simpson,2406259101,Harvey Twisters,Intermediate,11,flowrestling::2Gnic3VWuywyNy1B,Elias George Kids Club Tournament,2026-12-06
+Wrestled up,Jackson McLean,2408399201,Crystal Lake Wizards Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Louis Rachmaciej,2409446001,Team 312,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Hrystoffer Radev,2412241801,Lake Zurich Cubs Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
 Wrestled up,Buvaisar Saiev,2501111901,Fit & Fight,Senior,11,flowrestling::2akC1JCGOlxAWaXR,2026 Big Bash Beginner Bash,2026-12-13
+Wrestled up,Matteo Russo,2503407601,Huskie Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Azalea De La Torre,2505829101,Fox lake wrestling club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Ravell Perkins,2512600101,Dinamo,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
 Wrestled up,Chip Dillard,2600922001,Lincoln Way Wrestling,Senior,11,flowrestling::2akC1JCGOlxAWaXR,2026 Big Bash Beginner Bash,2026-12-13
+Wrestled up,Tristan Perez,2602218201,Crystal Lake Wizards Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
+Wrestled up,Michael McGlennon,2602487401,Lemont Bears WC,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
 Wrestled up,Ava Simon,2602992201,Celtic Wrestling Academy,Girls Senior,11,flowrestling::2akC1JCGOlxAWaXR,2026 Big Bash Beginner Bash,2026-12-13
 Wrestled up,Ioannis Lalezas,2603117301,Celtic Wrestling Academy,Senior,11,flowrestling::2akC1JCGOlxAWaXR,2026 Big Bash Beginner Bash,2026-12-13
 Wrestled up,Lucas Runyon,2604177401,Aces wrestling club,Senior,11,flowrestling::26A8Kch0ulPnWwaL,Aces Rumble `26,2026-12-13
 Wrestled up,Aiden Cesek,2604682301,Celtic Wrestling Academy,Senior,11,flowrestling::2akC1JCGOlxAWaXR,2026 Big Bash Beginner Bash,2026-12-13
+Wrestled up,Isaiah Popoola,2605704301,Alber Athletics Wrestling Club,Senior,11,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
 Wrestled up,Molly Fridrych,2605892601,Celtic Wrestling Academy,Girls Senior,11,flowrestling::2akC1JCGOlxAWaXR,2026 Big Bash Beginner Bash,2026-12-13
 Wrestled up,Sammie Parr,2607183501,Harvey Twisters WC,Senior,11,flowrestling::2mYNRGtM3QJQuQQj,2026 Force Challenge 20,2026-12-13
 Invalid age,Payzlee Anderson,2610935101,AJ Jr. Wildcats Wrestling Club,Intermediate,11,flowrestling::2L2p69DTiIkEM0nD,Tiger Takedown,2026-12-06
+Invalid age,Payzlee Anderson,2610935101,AJ Jr. Wildcats Wrestling Club,Intermediate,11,flowrestling::2n4uz7z2vDWoVJbK,Peyton Smith Kids Open,2026-12-20
 Wrestled up,Nick Turacek,2613794701,Blooimgdale Bears Wrestling Club,Senior,11,flowrestling::2akC1JCGOlxAWaXR,2026 Big Bash Beginner Bash,2026-12-13
 Wrestled up,Luke Tronnes,2700940801,Lincoln Way Wrestling,Senior,11,flowrestling::2akC1JCGOlxAWaXR,2026 Big Bash Beginner Bash,2026-12-13
 Wrestled up,Gage Reed,2701900701,AJ Jr. Wildcats Wrestling Club,Senior,11,usabracketing::ae67bc73-062b-4590-8dfb-df5360628f3b,Murphysboro Beginners Bash,2026-12-12
+Wrestled up,Rayleigh Lockard,2703516401,Clinton Wrestling Club,Senior,11,flowrestling::2a6AUc4XZdmQeoso,Clinton Christmas Challenge Wrestle for the Ring,2026-12-20
 Invalid age,Denver Brown,2704087501,Warrensburg-Latham Jr. Cardinals Wrestling Club,Intermediate,11,flowrestling::2JmaFOJEiEwxZ0vC,Mattoon Beginner Tournament,2026-12-12
 Wrestled up,Lillian White,2705053301,Celtic Wrestling Academy,Girls Senior,11,flowrestling::2akC1JCGOlxAWaXR,2026 Big Bash Beginner Bash,2026-12-13
 Invalid age,Danny Hobbs,2706192601,Geneva Junior Vikings Wrestling Club,Intermediate,11,usabracketing::4e4e9a9c-36cb-4aa1-8d45-1b5aac1cc18a,Capture The Eagle,2026-12-06
@@ -69,8 +273,10 @@ Invalid age,Ahzele Prince,2706834101,CICC WC,Bantam,11,usabracketing::9c6f682e-9
 Invalid age,Ahzele Prince,2706834101,CICC Wrestling Club,Girls Intermediate,11,usabracketing::1139be59-79de-4699-a0e7-b7477c78e70d,CICC Classic,2026-12-13
 Invalid age,Bo Brandenburg,2707058601,Cardinal wrestling club,Intermediate,11,usabracketing::9c6f682e-9d13-4c07-9d2f-1f2cc6ea9770,Railer Rumble,2026-12-06
 Invalid age,Jack Ranalli,2708142901,Fox Lake Wrestling Club,Intermediate,11,usabracketing::5b1c55e8-dc00-4e0a-a425-ef7103e8a644,Fox Lake Beginners Tournament,2026-12-06
+Wrestled up,Molly Byrne,2709049001,Junior Bulldogs Wrestling Club,Girls Senior,11,usabracketing::efacdc1b-4768-4903-a119-8aed72a92a15,Darby Pool,2026-12-20
 Invalid age,Victor Mateo Rosales Ocampo,2709100001,MadDog Wrestling Academy,Intermediate,11,flowrestling::2CREUZuxztwFHuRg,Countdown to Christmas DGWC,2026-12-13
 Wrestled up,Juan Martinez,2710086001,Wolfpak,Senior,11,usabracketing::5b1c55e8-dc00-4e0a-a425-ef7103e8a644,Fox Lake Beginners Tournament,2026-12-06
+Invalid age,Guanda (Darvin) Lu,2710222901,Carbondale Wrestling Club,Intermediate,11,flowrestling::2n4uz7z2vDWoVJbK,Peyton Smith Kids Open,2026-12-20
 Invalid age,Sawyer Thomas,2710246201,Morris Wrestling Club,Girls Intermediate,11,flowrestling::2mYNRGtM3QJQuQQj,2026 Force Challenge 20,2026-12-13
 Invalid age,Jailyn LeVine,2710336001,West Frankfort Jr. Redbirds WC,Intermediate,11,flowrestling::2L2p69DTiIkEM0nD,Tiger Takedown,2026-12-06
 Wrestled up,Michael Barnett III,2710757701,Gladiator,Senior,11,usabracketing::ae67bc73-062b-4590-8dfb-df5360628f3b,Murphysboro Beginners Bash,2026-12-12
@@ -78,21 +284,28 @@ Invalid age,Darren Suman,1904542701,Richmond wrestling club,Novice,13,usabracket
 Invalid age,Aiden Corral,2001068101,Blackhawk Wrestling Club,Novice,13,flowrestling::2mYNRGtM3QJQuQQj,2026 Force Challenge 20,2026-12-13
 Invalid age,Ezekiel Everly,2204186601,Pekin Boys & Girls Club WC,Novice,13,usabracketing::1139be59-79de-4699-a0e7-b7477c78e70d,CICC Classic,2026-12-13
 Invalid age,Kalab Staley,2305525301,CICC Wrestling Club,Novice,13,usabracketing::1139be59-79de-4699-a0e7-b7477c78e70d,CICC Classic,2026-12-13
+Invalid age,Avi Sinha,2309613101,Hinsdale Red Devils WC,Novice,13,usabracketing::efacdc1b-4768-4903-a119-8aed72a92a15,Darby Pool,2026-12-20
+Invalid age,Ava Willock,2402406301,Rockets Wrestling Club,Novice,13,usabracketing::efacdc1b-4768-4903-a119-8aed72a92a15,Darby Pool,2026-12-20
 Invalid age,Camryn Ciepley,2503926301,Dundee Highlanders,Girls Novice,13,usabracketing::fd01baff-7c33-4578-9882-be55249fdf34,Wilbur Borrero Classic,2026-12-13
 Invalid age,Isaiah Chihuahua,2607468001,Wheeling Wildcats,Novice,13,usabracketing::5b1c55e8-dc00-4e0a-a425-ef7103e8a644,Fox Lake Beginners Tournament,2026-12-06
+Invalid age,Carter Jones,2608045801,Edwardsville Wrestling Club,Novice,13,flowrestling::2HvBLPzlOlSwjyWP,2026 Edwardsville Open,2026-12-19
 Invalid age,Delaney Cox,2611234001,Grayslake Wrestling Club,Girls Novice,13,usabracketing::5b1c55e8-dc00-4e0a-a425-ef7103e8a644,Fox Lake Beginners Tournament,2026-12-06
 Invalid age,Shelby Wolski,2705643001,Marengo Youth Wrestling Club,Girls Novice,13,usabracketing::5b1c55e8-dc00-4e0a-a425-ef7103e8a644,Fox Lake Beginners Tournament,2026-12-06
 Invalid age,Julia Martinez,2707064501,Jr Patriots Wrestling Club,Girls Novice,13,usabracketing::5b1c55e8-dc00-4e0a-a425-ef7103e8a644,Fox Lake Beginners Tournament,2026-12-06
 Invalid age,Chance Sonsedek,2707114501,Belvidere Bandits,Novice,13,flowrestling::2Uo4ZhHBg4NnLo4l,Belvidere Bandit Brawl,2026-12-13
 Invalid age,Faraday Karim,2707617401,Jr Patriots Wrestling Club,Girls Novice,13,usabracketing::5b1c55e8-dc00-4e0a-a425-ef7103e8a644,Fox Lake Beginners Tournament,2026-12-06
 Invalid age,Grayson Wilson,2708975501,Harrisburg Bulldogs,Novice,13,usabracketing::ae67bc73-062b-4590-8dfb-df5360628f3b,Murphysboro Beginners Bash,2026-12-12
+Invalid age,Alexander Lopez,114650401,JRW Wrestling,Bantam,14,usabracketing::efacdc1b-4768-4903-a119-8aed72a92a15,Darby Pool,2026-12-20
 Invalid age,Levi Griffin,2001733301,Lions WC,Intermediate,14,flowrestling::2CREUZuxztwFHuRg,Countdown to Christmas DGWC,2026-12-13
 Invalid age,Giovonni Nix,2006895801,Englewood Live Wire,Senior,15,flowrestling::2yWflIDS1P1Zxtz5,2026 Oak Forest Green and White,2026-12-06
 Invalid age,Giovonni Nix,2006895801,Englewood Live Wire,Senior,15,flowrestling::2mYNRGtM3QJQuQQj,2026 Force Challenge 20,2026-12-13
+Invalid age,Giovonni Nix,2006895801,Englewood Live Wire,Senior,15,flowrestling::27PJQdC1RcWvU6wO,2026 Joe Tholl Sr. ELITE/OPEN,2026-12-20
 Invalid age,John Remke,2201357501,Barrington Broncos WC,Senior,15,usabracketing::fd01baff-7c33-4578-9882-be55249fdf34,Wilbur Borrero Classic,2026-12-13
 Invalid age,Michael Petersen,2206063401,Oak Forest Warriors,Senior,15,flowrestling::2yWflIDS1P1Zxtz5,2026 Oak Forest Green and White,2026-12-06
 Invalid age,Michael Petersen,2206063401,OAK FOREST PD WARRIORS,Senior,15,flowrestling::2RYrTCXrr2ixDg7p,2026 Orland Park Pioneer KickOff Classic,2026-12-13
+Invalid age,Michael Petersen,2206063401,Oak Forest Park District Warriors Wrestling,Senior,15,usabracketing::6f27f183-8fa3-4adc-aac3-6089a2090abc,Jr. Porter Invite,2026-12-20
 Invalid age,Benjamin May,2504757401,Argenta-Oreana Kids Wrestling Club,Senior,15,usabracketing::fe8065dc-b62b-489e-a265-d3783da92b18,Warrensburg-Latham Cardinal Cradle Classic / Tim Wittmer Memorial,2026-12-06
 Invalid age,Benjamin May,2504757401,Argenta-Oreana Kids Wrestling,Senior,15,flowrestling::2cSntACDa59GwyGy,Rumble On The Red 2026,2026-12-13
+Invalid age,Benjamin May,2504757401,Argenta-Oreana Kids Wrestling,Senior,15,flowrestling::2a6AUc4XZdmQeoso,Clinton Christmas Challenge Wrestle for the Ring,2026-12-20
 Invalid age,Zachary De Groot,2704760501,Jr. Cyclones,Senior,15,usabracketing::1139be59-79de-4699-a0e7-b7477c78e70d,CICC Classic,2026-12-13
 Invalid age,Landon Solomon,2711138201,Herrin Tigers,Senior,15,usabracketing::ae67bc73-062b-4590-8dfb-df5360628f3b,Murphysboro Beginners Bash,2026-12-12

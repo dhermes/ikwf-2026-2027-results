@@ -1,17 +1,39 @@
 import bracket_util
+import club_util
 import flowrestling
 import usabracketing
 
 _USABRACKETING_INVALID_ATHLETE_TEXT = {
+    "Alanah Furman (Petersburg Wrestling Club (Central))": (
+        "Alanah Furman::Petersburg Wrestling Club (Central)"
+    ),
     "Anastasia  Aschbrenner": "Anastasia Aschbrenner::",
     "Ariana Aschbrenner": "Ariana Aschbrenner::",
+    "Baron Furman (Petersburg Wrestling Club (Central))": (
+        "Baron Furman::Petersburg Wrestling Club (Central)"
+    ),
     "Blaise Womas  PreK": "Blaise Womas::",
+    "Clara Lauer (Petersburg Wrestling Club (Central))": (
+        "Clara Lauer::Petersburg Wrestling Club (Central)"
+    ),
     "Colin Burk  1st": "Colin Burk::",
+    "Dalton Torkelson ((unattached))": "Dalton Torkelson::(unattached)",
+    "Dominick Gould (Jr. Titans (Glenview))": "Dominick Gould::Jr. Titans (Glenview)",
     "ERNEST (ERNIE) PESCATORE (Rockets Wrestling Club)": (
         "ERNEST (ERNIE) PESCATORE::Rockets Wrestling Club"
     ),
+    "Harper Saunders ((unattached))": "Harper Saunders::(unattached)",
     "IOANNA (JOJO) KOKKINOS (Rockets Wrestling Club)": (
         "IOANNA (JOJO) KOKKINOS::Rockets Wrestling Club"
+    ),
+    "James (Hank) Kolzow (Hinsdale Red Devils WC)": (
+        "James (Hank) Kolzow::Hinsdale Red Devils WC"
+    ),
+    "Joseph (JJ) Leopold (Rockford Wrestling Club)": (
+        "Joseph (JJ) Leopold::Rockford Wrestling Club"
+    ),
+    "Keaton Lauer (Petersburg Wrestling Club (Central))": (
+        "Keaton Lauer::Petersburg Wrestling Club (Central)"
     ),
     "Madalyn Edwards( (Dupo Quarterback WC)  8th": (
         "Madalyn Edwards(::Dupo Quarterback WC"
@@ -23,12 +45,19 @@ _USABRACKETING_INVALID_ATHLETE_TEXT = {
     "Peter (PJ) Willis (Arlington Cardinals Wrestling Club)": (
         "Peter (PJ) Willis::Arlington Cardinals Wrestling Club"
     ),
+    "Rhett Lauer (Petersburg Wrestling Club (Central))": (
+        "Rhett Lauer::Petersburg Wrestling Club (Central)"
+    ),
+    "Ronnie Furman (Petersburg Wrestling Club (Central))": (
+        "Ronnie Furman::Petersburg Wrestling Club (Central)"
+    ),
     "Sage Aschbrenner": "Sage Aschbrenner::",
     "VICTOR (LEVI) WYTTENBACH (Rockets Wrestling Club)": (
         "VICTOR (LEVI) WYTTENBACH::Rockets Wrestling Club"
     ),
     "Walker Brehm  K": "Walker Brehm::",
     "Waylon Brehm  1st": "Waylon Brehm::",
+    "Wyatt Saunders ((unattached))": "Wyatt Saunders::(unattached)",
 }
 _CUSTOM_DIVISION_MAPPINGS = {
     "flowrestling::27PJQdC1RcWvU6wO": {
@@ -104,9 +133,22 @@ def _handle_usabracketing_events(
 
 def main() -> None:
     mapped_results = bracket_util.load_mapped_results()
+    mapped_athletes = club_util.load_mapped_athletes()
 
     _handle_flowrestling_events(mapped_results)
     _handle_usabracketing_events(mapped_results)
+
+    for event_id, result_rows in mapped_results.items():
+        event_mapped_athletes = mapped_athletes[event_id]
+        for result in result_rows:
+            if result.winning_participant not in event_mapped_athletes:
+                raise ValueError(
+                    "Unknown participant", result.winning_participant, event_id
+                )
+            if result.losing_participant not in event_mapped_athletes:
+                raise ValueError(
+                    "Unknown participant", result.losing_participant, event_id
+                )
 
     bracket_util.save_mapped_results(mapped_results)
 

@@ -1182,14 +1182,10 @@ def _to_result(
     )
 
     if winning_participant not in participant_keys:
-        # breakpoint()
-        # raise ValueError("Unknown participant", winning_participant)
-        print(f"Unknown participant:{repr(winner_text)}")
+        raise ValueError("Unknown participant", winner_text, winning_participant)
 
     if losing_participant not in participant_keys:
-        # breakpoint()
-        # raise ValueError("Unknown participant", losing_participant)
-        print(f"Unknown participant:{repr(loser_text)}")
+        raise ValueError("Unknown participant", loser_text, losing_participant)
 
     division = _normalize_division(match_entry.division)
     return bracket_util.Result(

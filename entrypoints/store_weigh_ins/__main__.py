@@ -28,10 +28,12 @@ class _WeighIn(_ForbidExtra):
 
 
 class _WrestlerInfo(_ForbidExtra):
+    ikwf_age: int
     weigh_ins: dict[_WeighInKey, _WeighIn]
 
 
 class _ListWrestlerInfo(_ForbidExtra):
+    ikwf_age: int
     weigh_ins: list[_WeighIn]
 
 
@@ -44,14 +46,23 @@ def _add_weigh_in(
     event_date: datetime.date,
     usaw_number: str | None,
     weight: decimal.Decimal | None,
+    ikwf_age: int | None,
 ) -> None:
     if usaw_number is None or weight is None:
         return
 
+    if ikwf_age is None:
+        raise ValueError("Unexpected missing age", usaw_number)
+
     if usaw_number not in wrestler_info_by_usaw:
-        wrestler_info_by_usaw[usaw_number] = _WrestlerInfo(weigh_ins={})
+        wrestler_info_by_usaw[usaw_number] = _WrestlerInfo(
+            ikwf_age=ikwf_age, weigh_ins={}
+        )
 
     wrestler_info = wrestler_info_by_usaw[usaw_number]
+    if wrestler_info.ikwf_age != ikwf_age:
+        raise ValueError("Unexpected IKWF age mismatch", usaw_number)
+
     weigh_in = _WeighIn(event_date=event_date, weight=weight)
     key = weigh_in.to_key()
     wrestler_info.weigh_ins[key] = weigh_in
@@ -64,12 +75,13 @@ def _save_wrestler_info(wrestler_info_by_usaw: dict[str, _WrestlerInfo]) -> None
     sorted_usaw = sorted(wrestler_info_by_usaw.keys())
     sorted_output: dict[str, _ListWrestlerInfo] = {}
     for key in sorted_usaw:
-        as_dict = wrestler_info_by_usaw[key]
-        weigh_in_keys = sorted(as_dict.weigh_ins.keys())
+        wrestler_info = wrestler_info_by_usaw[key]
+        weigh_in_keys = sorted(wrestler_info.weigh_ins.keys())
         sorted_output[key] = _ListWrestlerInfo(
+            ikwf_age=wrestler_info.ikwf_age,
             weigh_ins=[
-                as_dict.weigh_ins[weigh_in_key] for weigh_in_key in weigh_in_keys
-            ]
+                wrestler_info.weigh_ins[weigh_in_key] for weigh_in_key in weigh_in_keys
+            ],
         )
 
     as_root = _SerializeWrestlerInfo(root=sorted_output)
@@ -91,12 +103,14 @@ def main() -> None:
             joined_result.event_date,
             joined_result.winner_usaw_number,
             joined_result.winner_weight,
+            joined_result.winner_ikwf_age,
         )
         _add_weigh_in(
             wrestler_info_by_usaw,
             joined_result.event_date,
             joined_result.loser_usaw_number,
             joined_result.loser_weight,
+            joined_result.loser_ikwf_age,
         )
 
     _save_wrestler_info(wrestler_info_by_usaw)

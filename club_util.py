@@ -171,3 +171,21 @@ def save_mapped_athletes(mapped_athletes: dict[str, dict[str, MappedAthlete]]) -
     with open(filename, "w") as file_obj:
         json.dump(to_store, file_obj, indent=2)
         file_obj.write("\n")
+
+
+class Gender(enum.Enum):
+    MALE = "Male"
+    FEMALE = "Female"
+
+
+class _MaleFemaleMap(pydantic.RootModel[dict[str, Gender]]):
+    pass
+
+
+def load_male_female() -> dict[str, Gender]:
+    filename = _HERE / "_parsed-data" / "male-female.json"
+    with open(filename, "rb") as file_obj:
+        as_json = file_obj.read()
+
+    validated = _MaleFemaleMap.model_validate_json(as_json)
+    return validated.root

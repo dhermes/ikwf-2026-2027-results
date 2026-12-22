@@ -5,6 +5,7 @@ import pathlib
 import pydantic
 
 import bracket_util
+import club_util
 
 _HERE = pathlib.Path(__file__).resolve().parent
 _ROOT = _HERE.parent.parent
@@ -29,11 +30,13 @@ class _WeighIn(_ForbidExtra):
 
 class _WrestlerInfo(_ForbidExtra):
     ikwf_age: int
+    gender: club_util.Gender
     weigh_ins: dict[_WeighInKey, _WeighIn]
 
 
 class _ListWrestlerInfo(_ForbidExtra):
     ikwf_age: int
+    gender: club_util.Gender
     weigh_ins: list[_WeighIn]
 
 
@@ -47,6 +50,8 @@ def _add_weigh_in(
     usaw_number: str | None,
     weight: decimal.Decimal | None,
     ikwf_age: int | None,
+    *,
+    male_female: dict[str, club_util.Gender],
 ) -> None:
     if usaw_number is None or weight is None:
         return
@@ -54,14 +59,18 @@ def _add_weigh_in(
     if ikwf_age is None:
         raise ValueError("Unexpected missing age", usaw_number)
 
+    gender = male_female[usaw_number]
     if usaw_number not in wrestler_info_by_usaw:
         wrestler_info_by_usaw[usaw_number] = _WrestlerInfo(
-            ikwf_age=ikwf_age, weigh_ins={}
+            ikwf_age=ikwf_age, gender=gender, weigh_ins={}
         )
 
     wrestler_info = wrestler_info_by_usaw[usaw_number]
     if wrestler_info.ikwf_age != ikwf_age:
         raise ValueError("Unexpected IKWF age mismatch", usaw_number)
+
+    if wrestler_info.gender != gender:
+        raise ValueError("Unexpected IKWF gender mismatch", usaw_number)
 
     weigh_in = _WeighIn(event_date=event_date, weight=weight)
     key = weigh_in.to_key()
@@ -79,6 +88,7 @@ def _save_wrestler_info(wrestler_info_by_usaw: dict[str, _WrestlerInfo]) -> None
         weigh_in_keys = sorted(wrestler_info.weigh_ins.keys())
         sorted_output[key] = _ListWrestlerInfo(
             ikwf_age=wrestler_info.ikwf_age,
+            gender=wrestler_info.gender,
             weigh_ins=[
                 wrestler_info.weigh_ins[weigh_in_key] for weigh_in_key in weigh_in_keys
             ],
@@ -94,6 +104,7 @@ def _save_wrestler_info(wrestler_info_by_usaw: dict[str, _WrestlerInfo]) -> None
 
 
 def main() -> None:
+    male_female = club_util.load_male_female()
     joined_results = bracket_util.load_joined_results()
 
     wrestler_info_by_usaw: dict[str, _WrestlerInfo] = {}
@@ -104,6 +115,7 @@ def main() -> None:
             joined_result.winner_usaw_number,
             joined_result.winner_weight,
             joined_result.winner_ikwf_age,
+            male_female=male_female,
         )
         _add_weigh_in(
             wrestler_info_by_usaw,
@@ -111,6 +123,7 @@ def main() -> None:
             joined_result.loser_usaw_number,
             joined_result.loser_weight,
             joined_result.loser_ikwf_age,
+            male_female=male_female,
         )
 
     _save_wrestler_info(wrestler_info_by_usaw)

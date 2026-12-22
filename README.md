@@ -17,9 +17,9 @@ uv run python -m entrypoints.validate_age
 uv run python -m entrypoints.store_weigh_ins
 
 # Remaining tasks needed
-# - Validate gender against `division`
 # - Store a mapping from USAW number to a projected weight +
 #   all possible weight classes
+# - Validate gender against `division`
 # - Store a mapping from USAW number to WIN-LOSS record
 # - Store a mapping from USAW number to SOS (strength of schedule); TBD how
 # - Try to deal with `GIRLS_OPEN` (define the classes)
@@ -27,8 +27,8 @@ uv run python -m entrypoints.store_weigh_ins
 
 Supporting data:
 
-- `_parsed-data/2026-state-qualifiers.json`: List of all state placers from
-  2026, indexed by USAW number
+- `_parsed-data/2026-state-qualifiers.json`: List of all state qualifiers
+  (including placements) from 2026, indexed by USAW number
 - `_parsed-data/male-female.json`: Mapping by USAW number to gender (Male /
   Female)
 - `_parsed-data/rosters.json`: "Living" document of club rosters throughout the

@@ -36,6 +36,7 @@ class WrestlerInfo(_ForbidExtra):
     ikwf_age: int
     gender: club_util.Gender
     weigh_ins: list[WeighIn]
+    projected_weight: decimal.Decimal
 
 
 class _SerializeWrestlerInfo(pydantic.RootModel[dict[str, WrestlerInfo]]):
@@ -84,12 +85,16 @@ def save_wrestler_info(wrestler_info_by_usaw: dict[str, MapWrestlerInfo]) -> Non
     for key in sorted_usaw:
         wrestler_info = wrestler_info_by_usaw[key]
         weigh_in_keys = sorted(wrestler_info.weigh_ins.keys())
+        weigh_ins = [
+            wrestler_info.weigh_ins[weigh_in_key] for weigh_in_key in weigh_in_keys
+        ]
+        projected_weight = _project_weight(weigh_ins)
+
         sorted_output[key] = WrestlerInfo(
             ikwf_age=wrestler_info.ikwf_age,
             gender=wrestler_info.gender,
-            weigh_ins=[
-                wrestler_info.weigh_ins[weigh_in_key] for weigh_in_key in weigh_in_keys
-            ],
+            weigh_ins=weigh_ins,
+            projected_weight=projected_weight,
         )
 
     as_root = _SerializeWrestlerInfo(root=sorted_output)
@@ -99,3 +104,32 @@ def save_wrestler_info(wrestler_info_by_usaw: dict[str, MapWrestlerInfo]) -> Non
     with open(filename, "w") as file_obj:
         file_obj.write(as_json)
         file_obj.write("\n")
+
+
+def _project_weight(
+    weigh_ins: list[WeighIn], *, _half_life_days: float = 30.0
+) -> decimal.Decimal:
+    if not weigh_ins:
+        raise ValueError("Need at least one weigh-in")
+
+    latest_date = max(w.event_date for w in weigh_ins)
+
+    weighted_sum = 0.0
+    weight_total = 0.0
+
+    for weigh_in in weigh_ins:
+        age_days = (latest_date - weigh_in.event_date).days
+        half_life_period = age_days / _half_life_days
+
+        weight = 0.5**half_life_period
+        if not isinstance(weight, float):
+            raise NotImplementedError("Invariant violation", weight, half_life_period)
+
+        weighted_sum += float(weigh_in.weight) * weight
+        weight_total += weight
+
+    weighted_projection = weighted_sum / weight_total
+    projected_weight = decimal.Decimal(str(weighted_projection)).quantize(
+        decimal.Decimal("0.01"),
+    )
+    return projected_weight

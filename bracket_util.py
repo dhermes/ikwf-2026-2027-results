@@ -48,6 +48,34 @@ class Division(enum.Enum):
     GIRLS_OPEN = "girls_open"
 
 
+def division_display(division: Division) -> str:
+    if division == Division.BANTAM:
+        return "Bantam"
+
+    if division == Division.INTERMEDIATE:
+        return "Intermediate"
+
+    if division == Division.NOVICE:
+        return "Novice"
+
+    if division == Division.SENIOR:
+        return "Senior"
+
+    if division == Division.GIRLS_BANTAM:
+        return "Girls Bantam"
+
+    if division == Division.GIRLS_INTERMEDIATE:
+        return "Girls Intermediate"
+
+    if division == Division.GIRLS_NOVICE:
+        return "Girls Novice"
+
+    if division == Division.GIRLS_SENIOR:
+        return "Girls Senior"
+
+    raise NotImplementedError("Unknown division", division)
+
+
 class WinType(enum.Enum):
     DECISION = "decision"
     MAJOR_DECISION = "major_decision"

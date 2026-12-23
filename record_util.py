@@ -69,40 +69,35 @@ def _division_sort(division: bracket_util.Division) -> str:
     return division.value
 
 
-def _division_numeric(division: bracket_util.Division) -> int:
+def _division_weight(division: bracket_util.Division) -> float:
     if division == bracket_util.Division.GIRLS_TOT:
-        return 1
+        return 1.5
 
-    if division == bracket_util.Division.TOT:
-        return 2
+    if division in (bracket_util.Division.TOT, bracket_util.Division.GIRLS_BANTAM):
+        return 2.25
 
-    if division == bracket_util.Division.GIRLS_BANTAM:
-        return 2
+    if division in (
+        bracket_util.Division.BANTAM,
+        bracket_util.Division.GIRLS_INTERMEDIATE,
+    ):
+        return 3.375
 
-    if division == bracket_util.Division.BANTAM:
-        return 3
+    if division in (
+        bracket_util.Division.INTERMEDIATE,
+        bracket_util.Division.GIRLS_NOVICE,
+    ):
+        return 5.0625
 
-    if division == bracket_util.Division.GIRLS_INTERMEDIATE:
-        return 3
-
-    if division == bracket_util.Division.INTERMEDIATE:
-        return 4
-
-    if division == bracket_util.Division.GIRLS_NOVICE:
-        return 4
-
-    if division == bracket_util.Division.NOVICE:
-        return 5
-
-    if division == bracket_util.Division.GIRLS_SENIOR:
-        return 5
+    if division in (
+        bracket_util.Division.NOVICE,
+        bracket_util.Division.GIRLS_SENIOR,
+        # TODO: We really need to sort out `GIRLS_OPEN`
+        bracket_util.Division.GIRLS_OPEN,
+    ):
+        return 7.59375
 
     if division == bracket_util.Division.SENIOR:
-        return 6
-
-    # TODO: We really need to sort these out
-    if division == bracket_util.Division.GIRLS_OPEN:
-        return 5
+        return 11.390625
 
     raise NotImplementedError("Unsupported division", division)
 
@@ -110,14 +105,10 @@ def _division_numeric(division: bracket_util.Division) -> int:
 def _get_record_weighted_score(records: Records) -> float:
     total_score = 0.0
     for division, division_record in records.by_division.items():
-        division_up = _division_numeric(division)
+        weight = _division_weight(division)
         division_winning_percentage = division_record.win / (
             division_record.win + division_record.loss
         )
-        weight = (1.5) ** division_up
-        if not isinstance(weight, float):
-            raise NotImplementedError("Unexpected weight", type(weight), weight)
-
         total_score += weight * division_winning_percentage
 
     total_score_decimal = decimal.Decimal(str(total_score)).quantize(

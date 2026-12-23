@@ -19,7 +19,10 @@ class _DivisionRecord(_ForbidExtra):
     loss: int
 
 
-_Records = dict[bracket_util.Division, _DivisionRecord]
+class _Records(_ForbidExtra):
+    win: int
+    loss: int
+    by_division: dict[bracket_util.Division, _DivisionRecord]
 
 
 class _AllRecords(pydantic.RootModel[dict[str, _Records]]):
@@ -37,16 +40,18 @@ def _add_result(
         return
 
     if usaw_number not in record_by_usaw:
-        record_by_usaw[usaw_number] = {}
+        record_by_usaw[usaw_number] = _Records(win=0, loss=0, by_division={})
 
     wrestler_records = record_by_usaw[usaw_number]
-    if division not in wrestler_records:
-        wrestler_records[division] = _DivisionRecord(win=0, loss=0)
+    if division not in wrestler_records.by_division:
+        wrestler_records.by_division[division] = _DivisionRecord(win=0, loss=0)
 
-    division_record = wrestler_records[division]
+    division_record = wrestler_records.by_division[division]
     if win:
+        wrestler_records.win += 1
         division_record.win += 1
     else:
+        wrestler_records.loss += 1
         division_record.loss += 1
 
 
@@ -55,9 +60,9 @@ def _division_sort(division: bracket_util.Division) -> str:
 
 
 def _sort_records(records: _Records) -> _Records:
-    # _Records = dict[bracket_util.Division, _DivisionRecord]
-    sorted_keys = sorted(records.keys(), key=_division_sort)
-    return {key: records[key] for key in sorted_keys}
+    sorted_keys = sorted(records.by_division.keys(), key=_division_sort)
+    by_division = {key: records.by_division[key] for key in sorted_keys}
+    return _Records(win=records.win, loss=records.loss, by_division=by_division)
 
 
 def _save_records(record_by_usaw: dict[str, _Records]) -> None:

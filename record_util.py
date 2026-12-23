@@ -1,3 +1,4 @@
+import decimal
 import pathlib
 
 import pydantic
@@ -21,6 +22,8 @@ class DivisionRecord(_ForbidExtra):
 class Records(_ForbidExtra):
     win: int
     loss: int
+    winning_percentage: decimal.Decimal
+    adjusted_percentage: decimal.Decimal
     by_division: dict[bracket_util.Division, DivisionRecord]
 
 
@@ -39,7 +42,13 @@ def add_result(
         return
 
     if usaw_number not in record_by_usaw:
-        record_by_usaw[usaw_number] = Records(win=0, loss=0, by_division={})
+        record_by_usaw[usaw_number] = Records(
+            win=0,
+            loss=0,
+            winning_percentage="0",
+            adjusted_percentage="0",
+            by_division={},
+        )
 
     wrestler_records = record_by_usaw[usaw_number]
     if division not in wrestler_records.by_division:
@@ -61,7 +70,21 @@ def _division_sort(division: bracket_util.Division) -> str:
 def _sort_records(records: Records) -> Records:
     sorted_keys = sorted(records.by_division.keys(), key=_division_sort)
     by_division = {key: records.by_division[key] for key in sorted_keys}
-    return Records(win=records.win, loss=records.loss, by_division=by_division)
+    winning_percentage_float = records.win / (records.win + records.loss)
+    adjusted_percentage_float = (records.win + 5) / (records.win + records.loss + 10)
+    winning_percentage = decimal.Decimal(str(winning_percentage_float)).quantize(
+        decimal.Decimal("0.001")
+    )
+    adjusted_percentage = decimal.Decimal(str(adjusted_percentage_float)).quantize(
+        decimal.Decimal("0.001")
+    )
+    return Records(
+        win=records.win,
+        loss=records.loss,
+        winning_percentage=winning_percentage,
+        adjusted_percentage=adjusted_percentage,
+        by_division=by_division,
+    )
 
 
 def save_records(record_by_usaw: dict[str, Records]) -> None:

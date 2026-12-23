@@ -59,10 +59,8 @@ class _RootWeightClassMap(pydantic.RootModel[_WeightClassMap]):
     pass
 
 
-def _athlete_key(athlete: _AthleteWinLoss) -> tuple[float, str]:
-    adjusted_win = athlete.records.win + 5
-    adjusted_loss = athlete.records.loss + 5
-    adjusted_percentage = adjusted_win / (adjusted_win + adjusted_loss)
+def _athlete_key(athlete: _AthleteWinLoss) -> tuple[decimal.Decimal, str]:
+    adjusted_percentage = athlete.records.adjusted_percentage
     return -adjusted_percentage, athlete.name
 
 

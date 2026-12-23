@@ -150,7 +150,7 @@ def _project_weight(
 
     weighted_projection = weighted_sum / weight_total
     projected_weight = decimal.Decimal(str(weighted_projection)).quantize(
-        decimal.Decimal("0.01"),
+        decimal.Decimal("0.01")
     )
     return projected_weight
 

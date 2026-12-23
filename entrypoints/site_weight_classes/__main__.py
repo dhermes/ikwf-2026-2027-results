@@ -48,6 +48,7 @@ class _AthleteWinLoss(_ForbidExtra):
     ikwf_age: int
     projected_weight: decimal.Decimal
     records: record_util.Records
+    record_weighted_score: decimal.Decimal
 
 
 _SectionalMap = dict[club_util.Sectional, list[_AthleteWinLoss]]
@@ -60,7 +61,7 @@ class _RootWeightMap(pydantic.RootModel[_WeightMap]):
 
 
 def _athlete_key(athlete: _AthleteWinLoss) -> tuple[decimal.Decimal, str]:
-    record_weighted_score = athlete.records.record_weighted_score
+    record_weighted_score = athlete.record_weighted_score
     return -record_weighted_score, athlete.name
 
 
@@ -123,6 +124,9 @@ def main() -> None:
                 within_weight[sectional] = []
 
             within_sectional_weight = within_weight[sectional]
+            record_weighted_score = record_util.get_record_weighted_score(
+                division, records
+            )
             within_sectional_weight.append(
                 _AthleteWinLoss(
                     name=athlete_info.name,
@@ -130,6 +134,7 @@ def main() -> None:
                     ikwf_age=wrestler_info.ikwf_age,
                     projected_weight=wrestler_info.projected_weight,
                     records=records,
+                    record_weighted_score=record_weighted_score,
                 )
             )
 

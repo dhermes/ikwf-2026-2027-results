@@ -38,6 +38,7 @@ class WrestlerInfo(_ForbidExtra):
     gender: club_util.Gender
     weigh_ins: list[WeighIn]
     projected_weight: decimal.Decimal
+    projected_weight_classes: tuple[str, ...]
 
 
 class _SerializeWrestlerInfo(pydantic.RootModel[dict[str, WrestlerInfo]]):
@@ -90,12 +91,16 @@ def save_wrestler_info(wrestler_info_by_usaw: dict[str, MapWrestlerInfo]) -> Non
             wrestler_info.weigh_ins[weigh_in_key] for weigh_in_key in weigh_in_keys
         ]
         projected_weight = _project_weight(weigh_ins)
+        projected_weight_classes = _get_projected_weight_classes(
+            wrestler_info.gender, wrestler_info.ikwf_age, projected_weight
+        )
 
         sorted_output[key] = WrestlerInfo(
             ikwf_age=wrestler_info.ikwf_age,
             gender=wrestler_info.gender,
             weigh_ins=weigh_ins,
             projected_weight=projected_weight,
+            projected_weight_classes=projected_weight_classes,
         )
 
     as_root = _SerializeWrestlerInfo(root=sorted_output)
@@ -260,3 +265,48 @@ def _get_weight_classes(division: bracket_util.Division) -> tuple[int, ...]:
         )
 
     raise NotImplementedError("Unknown division", division)
+
+
+def _match_weights(
+    projected_weight: decimal.Decimal,
+    weight_classes: tuple[int, ...],
+    *,
+    _tolerance: decimal.Decimal = decimal.Decimal("1.05"),
+) -> list[int]:
+    # NOTE: Assume `weight_classes` is ordered
+    for i, upper in enumerate(weight_classes):
+        if projected_weight > upper:
+            continue
+
+        if i == 0:
+            return [upper]
+
+        lower = weight_classes[i - 1]
+        lower_buffer = _tolerance * lower
+        if projected_weight > lower_buffer:
+            return [upper]
+
+        return [lower, upper]
+
+    lower = weight_classes[-1]
+    lower_buffer = _tolerance * lower
+    if projected_weight <= lower_buffer:
+        return [lower]
+
+    return []
+
+
+def _get_projected_weight_classes(
+    gender: club_util.Gender, ikwf_age: int, projected_weight: decimal.Decimal
+) -> tuple[str, ...]:
+    divisions = _get_age_groups(gender, ikwf_age)
+
+    projected_weight_classes: list[str] = []
+    for division in divisions:
+        weight_classes = _get_weight_classes(division)
+        matched_weights = _match_weights(projected_weight, weight_classes)
+        for weight in matched_weights:
+            division_str = bracket_util.division_display(division)
+            projected_weight_classes.append(f"{division_str} {weight}")
+
+    return tuple(projected_weight_classes)

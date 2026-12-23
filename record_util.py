@@ -1,0 +1,89 @@
+import pathlib
+
+import pydantic
+
+import bracket_util
+
+_HERE = pathlib.Path(__file__).resolve().parent
+
+
+class _ForbidExtra(pydantic.BaseModel):
+    model_config = pydantic.ConfigDict(
+        extra="forbid", validate_by_name=True, validate_by_alias=True
+    )
+
+
+class DivisionRecord(_ForbidExtra):
+    win: int
+    loss: int
+
+
+class Records(_ForbidExtra):
+    win: int
+    loss: int
+    by_division: dict[bracket_util.Division, DivisionRecord]
+
+
+class _AllRecords(pydantic.RootModel[dict[str, Records]]):
+    pass
+
+
+def add_result(
+    record_by_usaw: dict[str, Records],
+    division: bracket_util.Division,
+    usaw_number: str | None,
+    *,
+    win: bool,
+) -> None:
+    if usaw_number is None:
+        return
+
+    if usaw_number not in record_by_usaw:
+        record_by_usaw[usaw_number] = Records(win=0, loss=0, by_division={})
+
+    wrestler_records = record_by_usaw[usaw_number]
+    if division not in wrestler_records.by_division:
+        wrestler_records.by_division[division] = DivisionRecord(win=0, loss=0)
+
+    division_record = wrestler_records.by_division[division]
+    if win:
+        wrestler_records.win += 1
+        division_record.win += 1
+    else:
+        wrestler_records.loss += 1
+        division_record.loss += 1
+
+
+def _division_sort(division: bracket_util.Division) -> str:
+    return division.value
+
+
+def _sort_records(records: Records) -> Records:
+    sorted_keys = sorted(records.by_division.keys(), key=_division_sort)
+    by_division = {key: records.by_division[key] for key in sorted_keys}
+    return Records(win=records.win, loss=records.loss, by_division=by_division)
+
+
+def save_records(record_by_usaw: dict[str, Records]) -> None:
+    if not record_by_usaw:
+        raise NotImplementedError("No records found")
+
+    sorted_usaw = sorted(record_by_usaw.keys(), key=int)
+    sorted_output = {key: _sort_records(record_by_usaw[key]) for key in sorted_usaw}
+
+    as_root = _AllRecords(root=sorted_output)
+    as_json = as_root.model_dump_json(indent=2)
+
+    filename = _HERE / "_parsed-data" / "win-loss.json"
+    with open(filename, "w") as file_obj:
+        file_obj.write(as_json)
+        file_obj.write("\n")
+
+
+def load_records() -> dict[str, Records]:
+    filename = _HERE / "_parsed-data" / "win-loss.json"
+    with open(filename, "rb") as file_obj:
+        as_json = file_obj.read()
+
+    validated = _AllRecords.model_validate_json(as_json)
+    return validated.root

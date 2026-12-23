@@ -112,6 +112,15 @@ def save_wrestler_info(wrestler_info_by_usaw: dict[str, MapWrestlerInfo]) -> Non
         file_obj.write("\n")
 
 
+def load_wrestler_info() -> dict[str, WrestlerInfo]:
+    filename = _HERE / "_parsed-data" / "weigh-ins.json"
+    with open(filename, "rb") as file_obj:
+        as_json = file_obj.read()
+
+    validated = _SerializeWrestlerInfo.model_validate_json(as_json)
+    return validated.root
+
+
 def _project_weight(
     weigh_ins: list[WeighIn], *, _half_life_days: float = 30.0
 ) -> decimal.Decimal:

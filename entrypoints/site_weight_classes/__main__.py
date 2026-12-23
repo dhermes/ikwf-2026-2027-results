@@ -1,4 +1,5 @@
 import decimal
+import pathlib
 
 import pydantic
 
@@ -6,6 +7,9 @@ import bracket_util
 import club_util
 import record_util
 import weight_util
+
+_HERE = pathlib.Path(__file__).resolve().parent
+_ROOT = _HERE.parent.parent
 
 
 class _ForbidExtra(pydantic.BaseModel):
@@ -46,9 +50,58 @@ class _AthleteWinLoss(_ForbidExtra):
     records: record_util.Records
 
 
-_WeightClassMap = dict[
-    bracket_util.Division, dict[int, dict[club_util.Sectional, list[_AthleteWinLoss]]]
-]
+_SectionalMap = dict[club_util.Sectional, list[_AthleteWinLoss]]
+_WeightMap = dict[int, _SectionalMap]
+_WeightClassMap = dict[bracket_util.Division, _WeightMap]
+
+
+class _RootWeightClassMap(pydantic.RootModel[_WeightClassMap]):
+    pass
+
+
+def _athlete_key(athlete: _AthleteWinLoss) -> tuple[float, str]:
+    adjusted_win = athlete.records.win + 5
+    adjusted_loss = athlete.records.loss + 5
+    adjusted_percentage = adjusted_win / (adjusted_win + adjusted_loss)
+    return -adjusted_percentage, athlete.name
+
+
+def _sort_athletes(athletes: list[_AthleteWinLoss]) -> list[_AthleteWinLoss]:
+    return sorted(athletes, key=_athlete_key)
+
+
+def _sectional_key(sectional: club_util.Sectional) -> str:
+    return sectional.value
+
+
+def _sort_sectional_map(sectional_map: _SectionalMap) -> _SectionalMap:
+    sorted_keys = sorted(sectional_map.keys(), key=_sectional_key)
+    sorted_output = {key: _sort_athletes(sectional_map[key]) for key in sorted_keys}
+    return sorted_output
+
+
+def _sort_weight_map(weight_map: _WeightMap) -> _WeightMap:
+    sorted_weights = sorted(weight_map.keys())
+    return {key: _sort_sectional_map(weight_map[key]) for key in sorted_weights}
+
+
+def _division_key(division: bracket_util.Division) -> str:
+    return division.value
+
+
+def _save_all_weights(weight_class_map: _WeightClassMap) -> None:
+    sorted_keys = sorted(weight_class_map.keys(), key=_division_key)
+    sorted_output = {
+        key: _sort_weight_map(weight_class_map[key]) for key in sorted_keys
+    }
+
+    as_root = _RootWeightClassMap(root=sorted_output)
+    as_json = as_root.model_dump_json(indent=2)
+
+    filename = _ROOT / "_parsed-data" / "classes-for-site.json"
+    with open(filename, "w") as file_obj:
+        file_obj.write(as_json)
+        file_obj.write("\n")
 
 
 def main() -> None:
@@ -86,6 +139,8 @@ def main() -> None:
                     records=records,
                 )
             )
+
+    _save_all_weights(weight_class_map)
 
 
 if __name__ == "__main__":

@@ -17,8 +17,6 @@ uv run python -m entrypoints.validate_age
 uv run python -m entrypoints.store_weigh_ins
 
 # Remaining tasks needed
-# - Store a mapping from USAW number to a projected weight +
-#   all possible weight classes
 # - Validate gender against `division`
 # - Store a mapping from USAW number to WIN-LOSS record
 # - Store a mapping from USAW number to SOS (strength of schedule); TBD how

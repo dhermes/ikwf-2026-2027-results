@@ -10,6 +10,7 @@ import weight_util
 
 _HERE = pathlib.Path(__file__).resolve().parent
 _ROOT = _HERE.parent.parent
+_MAX_PER_WEIGHT = 10
 
 
 class _ForbidExtra(pydantic.BaseModel):
@@ -65,7 +66,20 @@ def _athlete_key(athlete: _AthleteWinLoss) -> tuple[decimal.Decimal, str]:
 
 
 def _sort_athletes(athletes: list[_AthleteWinLoss]) -> list[_AthleteWinLoss]:
-    return sorted(athletes, key=_athlete_key)
+    sorted_athletes = sorted(athletes, key=_athlete_key)
+    if len(sorted_athletes) <= _MAX_PER_WEIGHT:
+        return sorted_athletes
+
+    to_return = sorted_athletes[:_MAX_PER_WEIGHT]
+    record_weighted_score = to_return[-1].records.record_weighted_score
+    for i in range(_MAX_PER_WEIGHT, len(sorted_athletes)):
+        athlete_wl = sorted_athletes[i]
+        if athlete_wl.records.record_weighted_score < record_weighted_score:
+            break
+
+        to_return.append(athlete_wl)
+
+    return to_return
 
 
 def _sectional_key(sectional: club_util.Sectional) -> str:

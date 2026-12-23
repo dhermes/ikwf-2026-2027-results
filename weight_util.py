@@ -33,12 +33,17 @@ class MapWrestlerInfo(_ForbidExtra):
     weigh_ins: dict[WeighInKey, WeighIn]
 
 
+class WeightClass(_ForbidExtra):
+    division: bracket_util.Division
+    weight: int
+
+
 class WrestlerInfo(_ForbidExtra):
     ikwf_age: int
     gender: club_util.Gender
     weigh_ins: list[WeighIn]
     projected_weight: decimal.Decimal
-    projected_weight_classes: tuple[str, ...]
+    projected_weight_classes: list[WeightClass]
 
 
 class _SerializeWrestlerInfo(pydantic.RootModel[dict[str, WrestlerInfo]]):
@@ -307,15 +312,16 @@ def _match_weights(
 
 def _get_projected_weight_classes(
     gender: club_util.Gender, ikwf_age: int, projected_weight: decimal.Decimal
-) -> tuple[str, ...]:
+) -> list[WeightClass]:
     divisions = _get_age_groups(gender, ikwf_age)
 
-    projected_weight_classes: list[str] = []
+    projected_weight_classes: list[WeightClass] = []
     for division in divisions:
         weight_classes = _get_weight_classes(division)
         matched_weights = _match_weights(projected_weight, weight_classes)
         for weight in matched_weights:
-            division_str = bracket_util.division_display(division)
-            projected_weight_classes.append(f"{division_str} {weight}")
+            projected_weight_classes.append(
+                WeightClass(division=division, weight=weight)
+            )
 
-    return tuple(projected_weight_classes)
+    return projected_weight_classes

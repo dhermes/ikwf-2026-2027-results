@@ -15,10 +15,10 @@ uv run python -m entrypoints.match_athlete_any_club
 uv run python -m entrypoints.join_matches
 uv run python -m entrypoints.validate_age
 uv run python -m entrypoints.store_weigh_ins
+uv run python -m entrypoints.store_win_loss
 
 # Remaining tasks needed
 # - Validate gender against `division`
-# - Store a mapping from USAW number to WIN-LOSS record
 # - Store a mapping from USAW number to SOS (strength of schedule); TBD how
 # - Try to deal with `GIRLS_OPEN` (define the classes)
 ```

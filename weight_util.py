@@ -82,7 +82,7 @@ def save_wrestler_info(wrestler_info_by_usaw: dict[str, MapWrestlerInfo]) -> Non
     if not wrestler_info_by_usaw:
         raise NotImplementedError("No wrestler info found")
 
-    sorted_usaw = sorted(wrestler_info_by_usaw.keys())
+    sorted_usaw = sorted(wrestler_info_by_usaw.keys(), key=int)
     sorted_output: dict[str, WrestlerInfo] = {}
     for key in sorted_usaw:
         wrestler_info = wrestler_info_by_usaw[key]

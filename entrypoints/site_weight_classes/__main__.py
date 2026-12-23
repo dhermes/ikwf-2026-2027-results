@@ -60,8 +60,8 @@ class _RootWeightClassMap(pydantic.RootModel[_WeightClassMap]):
 
 
 def _athlete_key(athlete: _AthleteWinLoss) -> tuple[decimal.Decimal, str]:
-    adjusted_percentage = athlete.records.adjusted_percentage
-    return -adjusted_percentage, athlete.name
+    record_weighted_score = athlete.records.record_weighted_score
+    return -record_weighted_score, athlete.name
 
 
 def _sort_athletes(athletes: list[_AthleteWinLoss]) -> list[_AthleteWinLoss]:

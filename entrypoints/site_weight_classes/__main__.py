@@ -56,7 +56,7 @@ _WeightMap = dict[int, _SectionalMap]
 _WeightClassMap = dict[bracket_util.Division, _WeightMap]
 
 
-class _RootWeightClassMap(pydantic.RootModel[_WeightClassMap]):
+class _RootWeightMap(pydantic.RootModel[_WeightMap]):
     pass
 
 
@@ -97,23 +97,18 @@ def _sort_weight_map(weight_map: _WeightMap) -> _WeightMap:
     return {key: _sort_sectional_map(weight_map[key]) for key in sorted_weights}
 
 
-def _division_key(division: bracket_util.Division) -> str:
-    return division.value
-
-
 def _save_all_weights(weight_class_map: _WeightClassMap) -> None:
-    sorted_keys = sorted(weight_class_map.keys(), key=_division_key)
-    sorted_output = {
-        key: _sort_weight_map(weight_class_map[key]) for key in sorted_keys
-    }
+    for division, weight_map in weight_class_map.items():
+        sorted_output = _sort_weight_map(weight_map)
 
-    as_root = _RootWeightClassMap(root=sorted_output)
-    as_json = as_root.model_dump_json(indent=2)
+        as_root = _RootWeightMap(root=sorted_output)
+        as_json = as_root.model_dump_json(indent=2)
 
-    filename = _ROOT / "_parsed-data" / "classes-for-site.json"
-    with open(filename, "w") as file_obj:
-        file_obj.write(as_json)
-        file_obj.write("\n")
+        filename = f"{division.value}.json"
+        filename = _ROOT / "_parsed-data" / "classes-for-site" / filename
+        with open(filename, "w") as file_obj:
+            file_obj.write(as_json)
+            file_obj.write("\n")
 
 
 def main() -> None:
@@ -157,3 +152,6 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+
+# TODO: Include 2026 state results

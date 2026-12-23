@@ -7395,16 +7395,6 @@
       }
     }
   },
-  "2008772001": {
-    "win": 2,
-    "loss": 0,
-    "by_division": {
-      "novice": {
-        "win": 2,
-        "loss": 0
-      }
-    }
-  },
   "2008772101": {
     "win": 5,
     "loss": 2,
@@ -97788,16 +97778,6 @@
     "loss": 0,
     "by_division": {
       "tot": {
-        "win": 2,
-        "loss": 0
-      }
-    }
-  },
-  "2705127701": {
-    "win": 2,
-    "loss": 0,
-    "by_division": {
-      "intermediate": {
         "win": 2,
         "loss": 0
       }

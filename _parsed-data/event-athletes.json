@@ -53511,14 +53511,8 @@
       "event_team_name": "Beat the Streets - Austin",
       "club_name": "Beat the Streets Chicago-Austin",
       "weight": "165.6",
-      "athlete": {
-        "usaw_number": "2705127701",
-        "name": "Malaki Bradley",
-        "ikwf_age": 9,
-        "club_name": "[ATHLETE]: No longer on a roster",
-        "sectional": "Central Chicago"
-      },
-      "unmatched_reason": null
+      "athlete": null,
+      "unmatched_reason": "[ATHLETE]: No longer on a roster (2705127701)"
     },
     "Malcolm Simpson::Harvey Twisters": {
       "event_athlete_name": "Malcolm Simpson",
@@ -169669,14 +169663,8 @@
       "event_team_name": "Hawk Wrestling Club",
       "club_name": "Hawk Wrestling Club",
       "weight": "83.6",
-      "athlete": {
-        "usaw_number": "2008772001",
-        "name": "Karson Shafer",
-        "ikwf_age": 12,
-        "club_name": "[ATHLETE]: No longer on a roster",
-        "sectional": "North"
-      },
-      "unmatched_reason": null
+      "athlete": null,
+      "unmatched_reason": "[ATHLETE]: No longer on a roster (2008772001)"
     },
     "Kasen Bell::Sauk Valley Wrestling Club": {
       "event_athlete_name": "Kasen Bell",

@@ -17639,31 +17639,6 @@
       }
     ]
   },
-  "2008772001": {
-    "ikwf_age": 12,
-    "gender": "Male",
-    "weigh_ins": [
-      {
-        "event_date": "2026-12-13",
-        "weight": "83.6"
-      }
-    ],
-    "projected_weight": "83.60",
-    "projected_weight_classes": [
-      {
-        "division": "novice",
-        "weight": 80
-      },
-      {
-        "division": "novice",
-        "weight": 86
-      },
-      {
-        "division": "senior",
-        "weight": 84
-      }
-    ]
-  },
   "2008772101": {
     "ikwf_age": 13,
     "gender": "Female",
@@ -226557,23 +226532,6 @@
       {
         "division": "bantam",
         "weight": 62
-      }
-    ]
-  },
-  "2705127701": {
-    "ikwf_age": 9,
-    "gender": "Male",
-    "weigh_ins": [
-      {
-        "event_date": "2026-12-06",
-        "weight": "165.6"
-      }
-    ],
-    "projected_weight": "165.60",
-    "projected_weight_classes": [
-      {
-        "division": "intermediate",
-        "weight": 177
       }
     ]
   },

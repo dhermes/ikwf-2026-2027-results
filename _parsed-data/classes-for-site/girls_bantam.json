@@ -1389,6 +1389,67 @@
             }
           }
         }
+      },
+      {
+        "name": "Jillian Chapman",
+        "club_name": "RWC",
+        "ikwf_age": 8,
+        "projected_weight": "50.60",
+        "records": {
+          "win": 3,
+          "loss": 7,
+          "winning_percentage": "0.300",
+          "adjusted_percentage": "0.400",
+          "record_weighted_score": "0.964",
+          "by_division": {
+            "bantam": {
+              "win": 0,
+              "loss": 3
+            },
+            "girls_bantam": {
+              "win": 3,
+              "loss": 4
+            }
+          }
+        }
+      },
+      {
+        "name": "Elsie Davidson",
+        "club_name": "Cumberland Youth Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "48.83",
+        "records": {
+          "win": 1,
+          "loss": 5,
+          "winning_percentage": "0.167",
+          "adjusted_percentage": "0.375",
+          "record_weighted_score": "0.562",
+          "by_division": {
+            "bantam": {
+              "win": 1,
+              "loss": 5
+            }
+          }
+        }
+      },
+      {
+        "name": "Beckett Cole",
+        "club_name": "Li'L Trojan Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "48.89",
+        "records": {
+          "win": 1,
+          "loss": 5,
+          "winning_percentage": "0.167",
+          "adjusted_percentage": "0.375",
+          "record_weighted_score": "0.375",
+          "by_division": {
+            "girls_bantam": {
+              "win": 1,
+              "loss": 5
+            }
+          }
+        }
       }
     ],
     "Central Chicago": [
@@ -1828,6 +1889,197 @@
             }
           }
         }
+      },
+      {
+        "name": "Eva Schweikhofer",
+        "club_name": "Crystal Lake Wizards Wrestling Club",
+        "ikwf_age": 6,
+        "projected_weight": "51.67",
+        "records": {
+          "win": 4,
+          "loss": 5,
+          "winning_percentage": "0.444",
+          "adjusted_percentage": "0.474",
+          "record_weighted_score": "1.000",
+          "by_division": {
+            "girls_tot": {
+              "win": 4,
+              "loss": 2
+            },
+            "tot": {
+              "win": 0,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Dahlia Malik",
+        "club_name": "Red Raiders Wrestling Team",
+        "ikwf_age": 7,
+        "projected_weight": "52.46",
+        "records": {
+          "win": 3,
+          "loss": 5,
+          "winning_percentage": "0.375",
+          "adjusted_percentage": "0.444",
+          "record_weighted_score": "0.844",
+          "by_division": {
+            "girls_bantam": {
+              "win": 3,
+              "loss": 5
+            }
+          }
+        }
+      },
+      {
+        "name": "Selena Medina",
+        "club_name": "Spartan Wrestling Club",
+        "ikwf_age": 6,
+        "projected_weight": "49.60",
+        "records": {
+          "win": 1,
+          "loss": 1,
+          "winning_percentage": "0.500",
+          "adjusted_percentage": "0.500",
+          "record_weighted_score": "0.750",
+          "by_division": {
+            "girls_tot": {
+              "win": 1,
+              "loss": 1
+            }
+          }
+        }
+      },
+      {
+        "name": "Sienna Magana",
+        "club_name": "Crystal Lake Wizards Wrestling Club",
+        "ikwf_age": 6,
+        "projected_weight": "47.07",
+        "records": {
+          "win": 2,
+          "loss": 3,
+          "winning_percentage": "0.400",
+          "adjusted_percentage": "0.467",
+          "record_weighted_score": "0.600",
+          "by_division": {
+            "girls_tot": {
+              "win": 2,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Ellie Schweikhofer",
+        "club_name": "Crystal Lake Wizards Wrestling Club",
+        "ikwf_age": 6,
+        "projected_weight": "49.53",
+        "records": {
+          "win": 1,
+          "loss": 8,
+          "winning_percentage": "0.111",
+          "adjusted_percentage": "0.316",
+          "record_weighted_score": "0.250",
+          "by_division": {
+            "girls_tot": {
+              "win": 1,
+              "loss": 5
+            },
+            "tot": {
+              "win": 0,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Athena Gronewold",
+        "club_name": "Polo Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "50.50",
+        "records": {
+          "win": 0,
+          "loss": 3,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.385",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "bantam": {
+              "win": 0,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "MADISON TRAC",
+        "club_name": "Rockets Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "49.48",
+        "records": {
+          "win": 0,
+          "loss": 8,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.278",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "bantam": {
+              "win": 0,
+              "loss": 5
+            },
+            "girls_bantam": {
+              "win": 0,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Nina Gerke",
+        "club_name": "Crystal Lake Wizards Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "48.91",
+        "records": {
+          "win": 0,
+          "loss": 5,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.333",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "bantam": {
+              "win": 0,
+              "loss": 3
+            },
+            "girls_bantam": {
+              "win": 0,
+              "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Reagan DeCoste",
+        "club_name": "Dundee Highlanders WC",
+        "ikwf_age": 7,
+        "projected_weight": "49.44",
+        "records": {
+          "win": 0,
+          "loss": 7,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.294",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "bantam": {
+              "win": 0,
+              "loss": 5
+            },
+            "girls_bantam": {
+              "win": 0,
+              "loss": 2
+            }
+          }
+        }
       }
     ],
     "North Chicago": [
@@ -2029,6 +2281,63 @@
             "girls_bantam": {
               "win": 2,
               "loss": 4
+            }
+          }
+        }
+      },
+      {
+        "name": "Celia Burgess",
+        "club_name": "Grayslake Youth Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "50.40",
+        "records": {
+          "win": 0,
+          "loss": 2,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.417",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Jamison Cybul",
+        "club_name": "Antioch Predators Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "51.00",
+        "records": {
+          "win": 0,
+          "loss": 3,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.385",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Mia Janke",
+        "club_name": "Fox Lake Wrestling Club",
+        "ikwf_age": 6,
+        "projected_weight": "50.60",
+        "records": {
+          "win": 0,
+          "loss": 1,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.455",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_tot": {
+              "win": 0,
+              "loss": 1
             }
           }
         }
@@ -2257,6 +2566,86 @@
             "tot": {
               "win": 2,
               "loss": 7
+            }
+          }
+        }
+      },
+      {
+        "name": "Emma Hosna",
+        "club_name": "Dupo Quarterback Wrestling Club",
+        "ikwf_age": 8,
+        "projected_weight": "49.50",
+        "records": {
+          "win": 0,
+          "loss": 3,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.385",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_open": {
+              "win": 0,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Hadley Brooks",
+        "club_name": "Bulls Wrestling Club",
+        "ikwf_age": 8,
+        "projected_weight": "45.45",
+        "records": {
+          "win": 0,
+          "loss": 7,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.294",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "bantam": {
+              "win": 0,
+              "loss": 5
+            },
+            "girls_bantam": {
+              "win": 0,
+              "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Layah Moore",
+        "club_name": "PSF Wrestling Academy",
+        "ikwf_age": 6,
+        "projected_weight": "48.30",
+        "records": {
+          "win": 0,
+          "loss": 2,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.417",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_open": {
+              "win": 0,
+              "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Talynn Edwards",
+        "club_name": "Team Piasa Wrestling Club",
+        "ikwf_age": 6,
+        "projected_weight": "46.90",
+        "records": {
+          "win": 0,
+          "loss": 2,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.417",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "tot": {
+              "win": 0,
+              "loss": 2
             }
           }
         }
@@ -2736,6 +3125,63 @@
             }
           }
         }
+      },
+      {
+        "name": "Daisy Bodi",
+        "club_name": "Yorkville Wrestling Club",
+        "ikwf_age": 6,
+        "projected_weight": "50.20",
+        "records": {
+          "win": 0,
+          "loss": 1,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.455",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "tot": {
+              "win": 0,
+              "loss": 1
+            }
+          }
+        }
+      },
+      {
+        "name": "Karson McCaslin",
+        "club_name": "Sandwich Wrestling Club",
+        "ikwf_age": 8,
+        "projected_weight": "50.80",
+        "records": {
+          "win": 0,
+          "loss": 3,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.385",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Louada Schertz",
+        "club_name": "Tiger Town Tanglers Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "50.40",
+        "records": {
+          "win": 0,
+          "loss": 3,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.385",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 3
+            }
+          }
+        }
       }
     ],
     "West Chicago": [
@@ -3116,6 +3562,124 @@
             }
           }
         }
+      },
+      {
+        "name": "Blakely Trudeau",
+        "club_name": "Marshall Red Rush Wrestling",
+        "ikwf_age": 8,
+        "projected_weight": "52.00",
+        "records": {
+          "win": 2,
+          "loss": 4,
+          "winning_percentage": "0.333",
+          "adjusted_percentage": "0.438",
+          "record_weighted_score": "1.125",
+          "by_division": {
+            "bantam": {
+              "win": 2,
+              "loss": 4
+            }
+          }
+        }
+      },
+      {
+        "name": "Jillian Chapman",
+        "club_name": "RWC",
+        "ikwf_age": 8,
+        "projected_weight": "50.60",
+        "records": {
+          "win": 3,
+          "loss": 7,
+          "winning_percentage": "0.300",
+          "adjusted_percentage": "0.400",
+          "record_weighted_score": "0.964",
+          "by_division": {
+            "bantam": {
+              "win": 0,
+              "loss": 3
+            },
+            "girls_bantam": {
+              "win": 3,
+              "loss": 4
+            }
+          }
+        }
+      },
+      {
+        "name": "Kora Hunter",
+        "club_name": "Li'L Trojan Wrestling Club",
+        "ikwf_age": 8,
+        "projected_weight": "55.08",
+        "records": {
+          "win": 3,
+          "loss": 6,
+          "winning_percentage": "0.333",
+          "adjusted_percentage": "0.421",
+          "record_weighted_score": "0.750",
+          "by_division": {
+            "girls_bantam": {
+              "win": 3,
+              "loss": 6
+            }
+          }
+        }
+      },
+      {
+        "name": "Parker Metzroth",
+        "club_name": "Cardinals Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "54.30",
+        "records": {
+          "win": 1,
+          "loss": 2,
+          "winning_percentage": "0.333",
+          "adjusted_percentage": "0.462",
+          "record_weighted_score": "0.750",
+          "by_division": {
+            "girls_bantam": {
+              "win": 1,
+              "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Kaysey Honkala",
+        "club_name": "Petersburg Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "54.00",
+        "records": {
+          "win": 0,
+          "loss": 2,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.417",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Tatum Cooper",
+        "club_name": "Clinton Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "54.90",
+        "records": {
+          "win": 0,
+          "loss": 3,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.385",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "bantam": {
+              "win": 0,
+              "loss": 3
+            }
+          }
+        }
       }
     ],
     "Central Chicago": [
@@ -3460,6 +4024,261 @@
             }
           }
         }
+      },
+      {
+        "name": "Zuzu Schmalz",
+        "club_name": "Wolves Wrestling Club",
+        "ikwf_age": 8,
+        "projected_weight": "52.50",
+        "records": {
+          "win": 5,
+          "loss": 1,
+          "winning_percentage": "0.833",
+          "adjusted_percentage": "0.625",
+          "record_weighted_score": "1.875",
+          "by_division": {
+            "girls_bantam": {
+              "win": 5,
+              "loss": 1
+            }
+          }
+        }
+      },
+      {
+        "name": "Eleanor O'Brien",
+        "club_name": "Dundee Highlanders WC",
+        "ikwf_age": 6,
+        "projected_weight": "57.05",
+        "records": {
+          "win": 7,
+          "loss": 2,
+          "winning_percentage": "0.778",
+          "adjusted_percentage": "0.632",
+          "record_weighted_score": "1.750",
+          "by_division": {
+            "tot": {
+              "win": 7,
+              "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Mia Topolewski",
+        "club_name": "DeKalb Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "54.35",
+        "records": {
+          "win": 5,
+          "loss": 2,
+          "winning_percentage": "0.714",
+          "adjusted_percentage": "0.588",
+          "record_weighted_score": "1.607",
+          "by_division": {
+            "girls_bantam": {
+              "win": 5,
+              "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Eva Schweikhofer",
+        "club_name": "Crystal Lake Wizards Wrestling Club",
+        "ikwf_age": 6,
+        "projected_weight": "51.67",
+        "records": {
+          "win": 4,
+          "loss": 5,
+          "winning_percentage": "0.444",
+          "adjusted_percentage": "0.474",
+          "record_weighted_score": "1.000",
+          "by_division": {
+            "girls_tot": {
+              "win": 4,
+              "loss": 2
+            },
+            "tot": {
+              "win": 0,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Dahlia Malik",
+        "club_name": "Red Raiders Wrestling Team",
+        "ikwf_age": 7,
+        "projected_weight": "52.46",
+        "records": {
+          "win": 3,
+          "loss": 5,
+          "winning_percentage": "0.375",
+          "adjusted_percentage": "0.444",
+          "record_weighted_score": "0.844",
+          "by_division": {
+            "girls_bantam": {
+              "win": 3,
+              "loss": 5
+            }
+          }
+        }
+      },
+      {
+        "name": "Josie Litwiler",
+        "club_name": "McHenry Wrestling Club",
+        "ikwf_age": 8,
+        "projected_weight": "57.20",
+        "records": {
+          "win": 1,
+          "loss": 2,
+          "winning_percentage": "0.333",
+          "adjusted_percentage": "0.462",
+          "record_weighted_score": "0.750",
+          "by_division": {
+            "girls_bantam": {
+              "win": 1,
+              "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Colbie Lucas",
+        "club_name": "Dundee Highlanders WC",
+        "ikwf_age": 8,
+        "projected_weight": "52.65",
+        "records": {
+          "win": 1,
+          "loss": 3,
+          "winning_percentage": "0.250",
+          "adjusted_percentage": "0.429",
+          "record_weighted_score": "0.562",
+          "by_division": {
+            "girls_bantam": {
+              "win": 1,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Dorothy Otto",
+        "club_name": "Crystal Lake Wizards Wrestling Club",
+        "ikwf_age": 8,
+        "projected_weight": "57.65",
+        "records": {
+          "win": 1,
+          "loss": 5,
+          "winning_percentage": "0.167",
+          "adjusted_percentage": "0.375",
+          "record_weighted_score": "0.562",
+          "by_division": {
+            "bantam": {
+              "win": 1,
+              "loss": 5
+            }
+          }
+        }
+      },
+      {
+        "name": "Athena Gronewold",
+        "club_name": "Polo Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "50.50",
+        "records": {
+          "win": 0,
+          "loss": 3,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.385",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "bantam": {
+              "win": 0,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Layla Abitua",
+        "club_name": "Crystal Lake Wizards Wrestling Club",
+        "ikwf_age": 6,
+        "projected_weight": "56.00",
+        "records": {
+          "win": 0,
+          "loss": 3,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.385",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_tot": {
+              "win": 0,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Penelope Ebany",
+        "club_name": "Belvidere Bandits Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "55.12",
+        "records": {
+          "win": 0,
+          "loss": 9,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.263",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "bantam": {
+              "win": 0,
+              "loss": 6
+            },
+            "girls_bantam": {
+              "win": 0,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Reagan Grove",
+        "club_name": "Xtreme Wrestling Club",
+        "ikwf_age": 8,
+        "projected_weight": "57.40",
+        "records": {
+          "win": 0,
+          "loss": 3,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.385",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Sadie Haltom",
+        "club_name": "Woodstock Cyclones WC",
+        "ikwf_age": 6,
+        "projected_weight": "55.60",
+        "records": {
+          "win": 0,
+          "loss": 2,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.417",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 2
+            }
+          }
+        }
       }
     ],
     "North Chicago": [
@@ -3665,6 +4484,158 @@
             "girls_bantam": {
               "win": 2,
               "loss": 5
+            }
+          }
+        }
+      },
+      {
+        "name": "Scarlett Reyes",
+        "club_name": "Beat the Streets Chicago-Avondale",
+        "ikwf_age": 8,
+        "projected_weight": "54.69",
+        "records": {
+          "win": 1,
+          "loss": 3,
+          "winning_percentage": "0.250",
+          "adjusted_percentage": "0.429",
+          "record_weighted_score": "0.562",
+          "by_division": {
+            "girls_bantam": {
+              "win": 1,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Elliot Hoots",
+        "club_name": "Mat Rat Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "54.92",
+        "records": {
+          "win": 1,
+          "loss": 4,
+          "winning_percentage": "0.200",
+          "adjusted_percentage": "0.400",
+          "record_weighted_score": "0.450",
+          "by_division": {
+            "girls_bantam": {
+              "win": 1,
+              "loss": 4
+            }
+          }
+        }
+      },
+      {
+        "name": "Emmaleen McKenzie",
+        "club_name": "Mat Rat Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "52.77",
+        "records": {
+          "win": 1,
+          "loss": 4,
+          "winning_percentage": "0.200",
+          "adjusted_percentage": "0.400",
+          "record_weighted_score": "0.450",
+          "by_division": {
+            "girls_bantam": {
+              "win": 1,
+              "loss": 4
+            }
+          }
+        }
+      },
+      {
+        "name": "Celia Burgess",
+        "club_name": "Grayslake Youth Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "50.40",
+        "records": {
+          "win": 0,
+          "loss": 2,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.417",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Jamison Cybul",
+        "club_name": "Antioch Predators Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "51.00",
+        "records": {
+          "win": 0,
+          "loss": 3,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.385",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Lucia Sherko",
+        "club_name": "Fox Lake Wrestling Club",
+        "ikwf_age": 8,
+        "projected_weight": "57.60",
+        "records": {
+          "win": 0,
+          "loss": 2,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.417",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Maria Howard",
+        "club_name": "Toss Em Up Wrestling Academy",
+        "ikwf_age": 7,
+        "projected_weight": "56.80",
+        "records": {
+          "win": 0,
+          "loss": 2,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.417",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Mia Janke",
+        "club_name": "Fox Lake Wrestling Club",
+        "ikwf_age": 6,
+        "projected_weight": "50.60",
+        "records": {
+          "win": 0,
+          "loss": 1,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.455",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_tot": {
+              "win": 0,
+              "loss": 1
             }
           }
         }
@@ -3900,6 +4871,216 @@
             }
           }
         }
+      },
+      {
+        "name": "Skylar Lee",
+        "club_name": "Belleville Little Devils Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "52.29",
+        "records": {
+          "win": 3,
+          "loss": 4,
+          "winning_percentage": "0.429",
+          "adjusted_percentage": "0.471",
+          "record_weighted_score": "2.025",
+          "by_division": {
+            "bantam": {
+              "win": 3,
+              "loss": 2
+            },
+            "girls_bantam": {
+              "win": 0,
+              "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Kyler Villa",
+        "club_name": "Crawford County Wrestling Club",
+        "ikwf_age": 8,
+        "projected_weight": "53.63",
+        "records": {
+          "win": 5,
+          "loss": 4,
+          "winning_percentage": "0.556",
+          "adjusted_percentage": "0.526",
+          "record_weighted_score": "1.875",
+          "by_division": {
+            "bantam": {
+              "win": 5,
+              "loss": 4
+            }
+          }
+        }
+      },
+      {
+        "name": "Alexis Harris",
+        "club_name": "O'Fallon Little Panthers WC",
+        "ikwf_age": 7,
+        "projected_weight": "57.08",
+        "records": {
+          "win": 1,
+          "loss": 8,
+          "winning_percentage": "0.111",
+          "adjusted_percentage": "0.316",
+          "record_weighted_score": "1.266",
+          "by_division": {
+            "bantam": {
+              "win": 0,
+              "loss": 3
+            },
+            "girls_open": {
+              "win": 1,
+              "loss": 5
+            }
+          }
+        }
+      },
+      {
+        "name": "McKenzie Keppler",
+        "club_name": "Edwardsville Wrestling Club",
+        "ikwf_age": 6,
+        "projected_weight": "53.48",
+        "records": {
+          "win": 5,
+          "loss": 4,
+          "winning_percentage": "0.556",
+          "adjusted_percentage": "0.526",
+          "record_weighted_score": "1.250",
+          "by_division": {
+            "tot": {
+              "win": 5,
+              "loss": 4
+            }
+          }
+        }
+      },
+      {
+        "name": "Annie Galey",
+        "club_name": "Crawford County Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "52.15",
+        "records": {
+          "win": 2,
+          "loss": 4,
+          "winning_percentage": "0.333",
+          "adjusted_percentage": "0.438",
+          "record_weighted_score": "1.125",
+          "by_division": {
+            "bantam": {
+              "win": 2,
+              "loss": 4
+            }
+          }
+        }
+      },
+      {
+        "name": "Hadley Kamp",
+        "club_name": "Bulls Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "54.90",
+        "records": {
+          "win": 1,
+          "loss": 5,
+          "winning_percentage": "0.167",
+          "adjusted_percentage": "0.375",
+          "record_weighted_score": "0.750",
+          "by_division": {
+            "girls_bantam": {
+              "win": 1,
+              "loss": 2
+            },
+            "girls_open": {
+              "win": 0,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Gemma Kennedy",
+        "club_name": "O'Fallon Little Panthers WC",
+        "ikwf_age": 6,
+        "projected_weight": "51.91",
+        "records": {
+          "win": 2,
+          "loss": 9,
+          "winning_percentage": "0.182",
+          "adjusted_percentage": "0.333",
+          "record_weighted_score": "0.500",
+          "by_division": {
+            "girls_tot": {
+              "win": 0,
+              "loss": 2
+            },
+            "tot": {
+              "win": 2,
+              "loss": 7
+            }
+          }
+        }
+      },
+      {
+        "name": "Alana O'Neal",
+        "club_name": "Edwardsville Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "53.83",
+        "records": {
+          "win": 0,
+          "loss": 6,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.312",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_open": {
+              "win": 0,
+              "loss": 6
+            }
+          }
+        }
+      },
+      {
+        "name": "Brooklyn Engle",
+        "club_name": "Junior Kahoks-Tribe Fellowship",
+        "ikwf_age": 7,
+        "projected_weight": "52.72",
+        "records": {
+          "win": 0,
+          "loss": 5,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.333",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_open": {
+              "win": 0,
+              "loss": 5
+            }
+          }
+        }
+      },
+      {
+        "name": "Halle Ross",
+        "club_name": "Murphysboro Wrestling",
+        "ikwf_age": 7,
+        "projected_weight": "53.60",
+        "records": {
+          "win": 0,
+          "loss": 6,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.312",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "bantam": {
+              "win": 0,
+              "loss": 2
+            },
+            "girls_bantam": {
+              "win": 0,
+              "loss": 4
+            }
+          }
+        }
       }
     ],
     "South Chicago": [
@@ -4131,6 +5312,101 @@
             "girls_bantam": {
               "win": 2,
               "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Ava Hardee",
+        "club_name": "Celtic Wrestling Academy",
+        "ikwf_age": 7,
+        "projected_weight": "52.48",
+        "records": {
+          "win": 1,
+          "loss": 3,
+          "winning_percentage": "0.250",
+          "adjusted_percentage": "0.429",
+          "record_weighted_score": "0.562",
+          "by_division": {
+            "girls_bantam": {
+              "win": 1,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Makenna Paver",
+        "club_name": "Lincoln-Way Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "56.71",
+        "records": {
+          "win": 1,
+          "loss": 3,
+          "winning_percentage": "0.250",
+          "adjusted_percentage": "0.429",
+          "record_weighted_score": "0.562",
+          "by_division": {
+            "girls_bantam": {
+              "win": 1,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Kennedy Barrow",
+        "club_name": "Reed-Custer Wrestling Club",
+        "ikwf_age": 8,
+        "projected_weight": "51.70",
+        "records": {
+          "win": 0,
+          "loss": 2,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.417",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Layna Pasteris",
+        "club_name": "Demolition Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "52.30",
+        "records": {
+          "win": 0,
+          "loss": 2,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.417",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "bantam": {
+              "win": 0,
+              "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Maci Conrath",
+        "club_name": "Lil' Coalers Wrestling Club",
+        "ikwf_age": 8,
+        "projected_weight": "51.00",
+        "records": {
+          "win": 0,
+          "loss": 4,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.357",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 4
             }
           }
         }
@@ -4808,6 +6084,52 @@
             }
           }
         }
+      },
+      {
+        "name": "Addy Knous",
+        "club_name": "CICC Wrestling Club",
+        "ikwf_age": 6,
+        "projected_weight": "63.18",
+        "records": {
+          "win": 2,
+          "loss": 6,
+          "winning_percentage": "0.250",
+          "adjusted_percentage": "0.389",
+          "record_weighted_score": "0.600",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 3
+            },
+            "girls_tot": {
+              "win": 2,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Lola Hunter",
+        "club_name": "Li'L Trojan Wrestling Club",
+        "ikwf_age": 6,
+        "projected_weight": "62.60",
+        "records": {
+          "win": 2,
+          "loss": 6,
+          "winning_percentage": "0.250",
+          "adjusted_percentage": "0.389",
+          "record_weighted_score": "0.600",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 3
+            },
+            "girls_tot": {
+              "win": 2,
+              "loss": 3
+            }
+          }
+        }
       }
     ],
     "Central Chicago": [
@@ -5016,6 +6338,82 @@
             "girls_bantam": {
               "win": 1,
               "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Isabella Milazzo",
+        "club_name": "Springs Elite Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "60.87",
+        "records": {
+          "win": 1,
+          "loss": 6,
+          "winning_percentage": "0.143",
+          "adjusted_percentage": "0.353",
+          "record_weighted_score": "0.321",
+          "by_division": {
+            "girls_bantam": {
+              "win": 1,
+              "loss": 6
+            }
+          }
+        }
+      },
+      {
+        "name": "Allyson Cervantes",
+        "club_name": "Beat the Streets Chicago-Midway",
+        "ikwf_age": 7,
+        "projected_weight": "58.50",
+        "records": {
+          "win": 0,
+          "loss": 2,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.417",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Isla Krizan",
+        "club_name": "Huskie Wrestling Club",
+        "ikwf_age": 8,
+        "projected_weight": "57.80",
+        "records": {
+          "win": 0,
+          "loss": 2,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.417",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "bantam": {
+              "win": 0,
+              "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Noelle Crenshaw",
+        "club_name": "Englewood Live Wire Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "59.00",
+        "records": {
+          "win": 0,
+          "loss": 2,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.417",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 2
             }
           }
         }
@@ -5288,6 +6686,227 @@
             }
           }
         }
+      },
+      {
+        "name": "Josie Litwiler",
+        "club_name": "McHenry Wrestling Club",
+        "ikwf_age": 8,
+        "projected_weight": "57.20",
+        "records": {
+          "win": 1,
+          "loss": 2,
+          "winning_percentage": "0.333",
+          "adjusted_percentage": "0.462",
+          "record_weighted_score": "0.750",
+          "by_division": {
+            "girls_bantam": {
+              "win": 1,
+              "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "June Rzepecki",
+        "club_name": "Wolves Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "60.67",
+        "records": {
+          "win": 1,
+          "loss": 4,
+          "winning_percentage": "0.200",
+          "adjusted_percentage": "0.400",
+          "record_weighted_score": "0.750",
+          "by_division": {
+            "bantam": {
+              "win": 0,
+              "loss": 2
+            },
+            "girls_bantam": {
+              "win": 1,
+              "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Raelynn Ruiz",
+        "club_name": "Rockford Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "59.10",
+        "records": {
+          "win": 1,
+          "loss": 2,
+          "winning_percentage": "0.333",
+          "adjusted_percentage": "0.462",
+          "record_weighted_score": "0.750",
+          "by_division": {
+            "girls_bantam": {
+              "win": 1,
+              "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Dorothy Otto",
+        "club_name": "Crystal Lake Wizards Wrestling Club",
+        "ikwf_age": 8,
+        "projected_weight": "57.65",
+        "records": {
+          "win": 1,
+          "loss": 5,
+          "winning_percentage": "0.167",
+          "adjusted_percentage": "0.375",
+          "record_weighted_score": "0.562",
+          "by_division": {
+            "bantam": {
+              "win": 1,
+              "loss": 5
+            }
+          }
+        }
+      },
+      {
+        "name": "Hensley Hughes",
+        "club_name": "Dundee Highlanders WC",
+        "ikwf_age": 7,
+        "projected_weight": "60.84",
+        "records": {
+          "win": 1,
+          "loss": 3,
+          "winning_percentage": "0.250",
+          "adjusted_percentage": "0.429",
+          "record_weighted_score": "0.562",
+          "by_division": {
+            "girls_bantam": {
+              "win": 1,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Charlize Precht",
+        "club_name": "Spartan Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "59.60",
+        "records": {
+          "win": 0,
+          "loss": 6,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.312",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "bantam": {
+              "win": 0,
+              "loss": 3
+            },
+            "girls_bantam": {
+              "win": 0,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Layla Abitua",
+        "club_name": "Crystal Lake Wizards Wrestling Club",
+        "ikwf_age": 6,
+        "projected_weight": "56.00",
+        "records": {
+          "win": 0,
+          "loss": 3,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.385",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_tot": {
+              "win": 0,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Penelope Ebany",
+        "club_name": "Belvidere Bandits Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "55.12",
+        "records": {
+          "win": 0,
+          "loss": 9,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.263",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "bantam": {
+              "win": 0,
+              "loss": 6
+            },
+            "girls_bantam": {
+              "win": 0,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Reagan Grove",
+        "club_name": "Xtreme Wrestling Club",
+        "ikwf_age": 8,
+        "projected_weight": "57.40",
+        "records": {
+          "win": 0,
+          "loss": 3,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.385",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Sadie Haltom",
+        "club_name": "Woodstock Cyclones WC",
+        "ikwf_age": 6,
+        "projected_weight": "55.60",
+        "records": {
+          "win": 0,
+          "loss": 2,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.417",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Vana Aguilar",
+        "club_name": "Sycamore Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "62.20",
+        "records": {
+          "win": 0,
+          "loss": 2,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.417",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 2
+            }
+          }
+        }
       }
     ],
     "North Chicago": [
@@ -5489,6 +7108,139 @@
             "girls_bantam": {
               "win": 2,
               "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Madelyn Krause",
+        "club_name": "Barrington Broncos Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "58.10",
+        "records": {
+          "win": 2,
+          "loss": 4,
+          "winning_percentage": "0.333",
+          "adjusted_percentage": "0.438",
+          "record_weighted_score": "0.750",
+          "by_division": {
+            "girls_bantam": {
+              "win": 2,
+              "loss": 4
+            }
+          }
+        }
+      },
+      {
+        "name": "Sophia Ochoa",
+        "club_name": "JRW Wrestling",
+        "ikwf_age": 7,
+        "projected_weight": "60.20",
+        "records": {
+          "win": 1,
+          "loss": 2,
+          "winning_percentage": "0.333",
+          "adjusted_percentage": "0.462",
+          "record_weighted_score": "0.750",
+          "by_division": {
+            "girls_bantam": {
+              "win": 1,
+              "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Nora Larsson",
+        "club_name": "MadDog Wrestling Academy",
+        "ikwf_age": 7,
+        "projected_weight": "58.43",
+        "records": {
+          "win": 1,
+          "loss": 4,
+          "winning_percentage": "0.200",
+          "adjusted_percentage": "0.400",
+          "record_weighted_score": "0.450",
+          "by_division": {
+            "girls_bantam": {
+              "win": 1,
+              "loss": 4
+            }
+          }
+        }
+      },
+      {
+        "name": "Lucia Sherko",
+        "club_name": "Fox Lake Wrestling Club",
+        "ikwf_age": 8,
+        "projected_weight": "57.60",
+        "records": {
+          "win": 0,
+          "loss": 2,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.417",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Maria Howard",
+        "club_name": "Toss Em Up Wrestling Academy",
+        "ikwf_age": 7,
+        "projected_weight": "56.80",
+        "records": {
+          "win": 0,
+          "loss": 2,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.417",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Natalie Wagner",
+        "club_name": "Barrington Broncos Wrestling Club",
+        "ikwf_age": 8,
+        "projected_weight": "58.32",
+        "records": {
+          "win": 0,
+          "loss": 8,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.278",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 8
+            }
+          }
+        }
+      },
+      {
+        "name": "Talia Grossman",
+        "club_name": "Evanston School of Wrestling",
+        "ikwf_age": 8,
+        "projected_weight": "57.90",
+        "records": {
+          "win": 0,
+          "loss": 4,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.357",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 4
             }
           }
         }
@@ -5717,6 +7469,236 @@
             "girls_open": {
               "win": 3,
               "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Amoura White",
+        "club_name": "Alton Little Redbirds Wrestling Club",
+        "ikwf_age": 8,
+        "projected_weight": "62.85",
+        "records": {
+          "win": 5,
+          "loss": 11,
+          "winning_percentage": "0.312",
+          "adjusted_percentage": "0.385",
+          "record_weighted_score": "3.696",
+          "by_division": {
+            "girls_bantam": {
+              "win": 1,
+              "loss": 6
+            },
+            "girls_open": {
+              "win": 4,
+              "loss": 5
+            }
+          }
+        }
+      },
+      {
+        "name": "Meadow Specogni",
+        "club_name": "Sparta Junior Bulldogs Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "60.55",
+        "records": {
+          "win": 3,
+          "loss": 7,
+          "winning_percentage": "0.300",
+          "adjusted_percentage": "0.400",
+          "record_weighted_score": "3.094",
+          "by_division": {
+            "girls_bantam": {
+              "win": 1,
+              "loss": 3
+            },
+            "girls_open": {
+              "win": 2,
+              "loss": 4
+            }
+          }
+        }
+      },
+      {
+        "name": "Charlotte Hogg",
+        "club_name": "Highland Bulldog Jr. Wrestling Club",
+        "ikwf_age": 8,
+        "projected_weight": "57.72",
+        "records": {
+          "win": 3,
+          "loss": 5,
+          "winning_percentage": "0.375",
+          "adjusted_percentage": "0.444",
+          "record_weighted_score": "2.625",
+          "by_division": {
+            "bantam": {
+              "win": 1,
+              "loss": 2
+            },
+            "girls_bantam": {
+              "win": 2,
+              "loss": 1
+            },
+            "girls_open": {
+              "win": 0,
+              "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Cora Lowe",
+        "club_name": "Alton Little Redbirds Wrestling Club",
+        "ikwf_age": 8,
+        "projected_weight": "55.63",
+        "records": {
+          "win": 2,
+          "loss": 12,
+          "winning_percentage": "0.143",
+          "adjusted_percentage": "0.292",
+          "record_weighted_score": "2.531",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 8
+            },
+            "girls_open": {
+              "win": 2,
+              "loss": 4
+            }
+          }
+        }
+      },
+      {
+        "name": "Hazel Wheeler",
+        "club_name": "Integrity Elite Wrestling",
+        "ikwf_age": 8,
+        "projected_weight": "58.00",
+        "records": {
+          "win": 1,
+          "loss": 5,
+          "winning_percentage": "0.167",
+          "adjusted_percentage": "0.375",
+          "record_weighted_score": "2.531",
+          "by_division": {
+            "bantam": {
+              "win": 0,
+              "loss": 3
+            },
+            "girls_open": {
+              "win": 1,
+              "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Sophia Spink",
+        "club_name": "Alton Little Redbirds Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "61.04",
+        "records": {
+          "win": 2,
+          "loss": 4,
+          "winning_percentage": "0.333",
+          "adjusted_percentage": "0.438",
+          "record_weighted_score": "2.531",
+          "by_division": {
+            "girls_open": {
+              "win": 2,
+              "loss": 4
+            }
+          }
+        }
+      },
+      {
+        "name": "Sienna Marchiori",
+        "club_name": "Carlinville Wrestling Club",
+        "ikwf_age": 6,
+        "projected_weight": "58.00",
+        "records": {
+          "win": 3,
+          "loss": 2,
+          "winning_percentage": "0.600",
+          "adjusted_percentage": "0.533",
+          "record_weighted_score": "2.250",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 2
+            },
+            "tot": {
+              "win": 3,
+              "loss": 0
+            }
+          }
+        }
+      },
+      {
+        "name": "Alexis Harris",
+        "club_name": "O'Fallon Little Panthers WC",
+        "ikwf_age": 7,
+        "projected_weight": "57.08",
+        "records": {
+          "win": 1,
+          "loss": 8,
+          "winning_percentage": "0.111",
+          "adjusted_percentage": "0.316",
+          "record_weighted_score": "1.266",
+          "by_division": {
+            "bantam": {
+              "win": 0,
+              "loss": 3
+            },
+            "girls_open": {
+              "win": 1,
+              "loss": 5
+            }
+          }
+        }
+      },
+      {
+        "name": "Arabella Nolte",
+        "club_name": "Belleville Little Devils Wrestling Club",
+        "ikwf_age": 8,
+        "projected_weight": "62.75",
+        "records": {
+          "win": 0,
+          "loss": 5,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.333",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "bantam": {
+              "win": 0,
+              "loss": 2
+            },
+            "girls_open": {
+              "win": 0,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Emily Crase",
+        "club_name": "Dupo Quarterback Wrestling Club",
+        "ikwf_age": 8,
+        "projected_weight": "59.16",
+        "records": {
+          "win": 0,
+          "loss": 8,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.278",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 2
+            },
+            "girls_open": {
+              "win": 0,
+              "loss": 6
             }
           }
         }
@@ -6142,6 +8124,143 @@
           "by_division": {
             "tot": {
               "win": 2,
+              "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Evie Bittner",
+        "club_name": "Dixon Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "58.90",
+        "records": {
+          "win": 1,
+          "loss": 2,
+          "winning_percentage": "0.333",
+          "adjusted_percentage": "0.462",
+          "record_weighted_score": "0.750",
+          "by_division": {
+            "girls_bantam": {
+              "win": 1,
+              "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Parker Taraboletti",
+        "club_name": "Limestone Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "63.10",
+        "records": {
+          "win": 1,
+          "loss": 2,
+          "winning_percentage": "0.333",
+          "adjusted_percentage": "0.462",
+          "record_weighted_score": "0.750",
+          "by_division": {
+            "girls_bantam": {
+              "win": 1,
+              "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Aurora Bailey",
+        "club_name": "Fighting Farmers Wrestling Club",
+        "ikwf_age": 6,
+        "projected_weight": "56.20",
+        "records": {
+          "win": 0,
+          "loss": 2,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.417",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_tot": {
+              "win": 0,
+              "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Bostyn Gillette",
+        "club_name": "Sandwich Wrestling Club",
+        "ikwf_age": 8,
+        "projected_weight": "62.00",
+        "records": {
+          "win": 0,
+          "loss": 3,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.385",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "bantam": {
+              "win": 0,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Eloise Little",
+        "club_name": "Pekin Boys & Girls Club WC",
+        "ikwf_age": 7,
+        "projected_weight": "61.50",
+        "records": {
+          "win": 0,
+          "loss": 3,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.385",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Josie Denning",
+        "club_name": "Sauk Valley Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "58.70",
+        "records": {
+          "win": 0,
+          "loss": 3,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.385",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Rafaela Alvarado",
+        "club_name": "Sauk Valley Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "62.68",
+        "records": {
+          "win": 0,
+          "loss": 5,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.333",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "bantam": {
+              "win": 0,
+              "loss": 3
+            },
+            "girls_bantam": {
+              "win": 0,
               "loss": 2
             }
           }
@@ -6943,6 +9062,63 @@
             }
           }
         }
+      },
+      {
+        "name": "Emily Marban",
+        "club_name": "Wheeling Wildcat WC",
+        "ikwf_age": 8,
+        "projected_weight": "68.00",
+        "records": {
+          "win": 2,
+          "loss": 3,
+          "winning_percentage": "0.400",
+          "adjusted_percentage": "0.467",
+          "record_weighted_score": "0.900",
+          "by_division": {
+            "girls_bantam": {
+              "win": 2,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Nuraiym Mamatzhanova",
+        "club_name": "MadDog Wrestling Academy",
+        "ikwf_age": 8,
+        "projected_weight": "67.52",
+        "records": {
+          "win": 0,
+          "loss": 3,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.385",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Olivia Dusek",
+        "club_name": "Barrington Broncos Wrestling Club",
+        "ikwf_age": 8,
+        "projected_weight": "67.20",
+        "records": {
+          "win": 0,
+          "loss": 3,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.385",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 3
+            }
+          }
+        }
       }
     ],
     "South": [
@@ -7218,6 +9394,90 @@
             "girls_open": {
               "win": 2,
               "loss": 4
+            }
+          }
+        }
+      },
+      {
+        "name": "Ruby Hoke",
+        "club_name": "Lawrence County Wrestling Club Inc.",
+        "ikwf_age": 7,
+        "projected_weight": "64.43",
+        "records": {
+          "win": 1,
+          "loss": 5,
+          "winning_percentage": "0.167",
+          "adjusted_percentage": "0.375",
+          "record_weighted_score": "0.562",
+          "by_division": {
+            "bantam": {
+              "win": 1,
+              "loss": 5
+            }
+          }
+        }
+      },
+      {
+        "name": "Arabella Nolte",
+        "club_name": "Belleville Little Devils Wrestling Club",
+        "ikwf_age": 8,
+        "projected_weight": "62.75",
+        "records": {
+          "win": 0,
+          "loss": 5,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.333",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "bantam": {
+              "win": 0,
+              "loss": 2
+            },
+            "girls_open": {
+              "win": 0,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Ava Stokes",
+        "club_name": "Vandalia Jr Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "68.20",
+        "records": {
+          "win": 0,
+          "loss": 3,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.385",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Dakota Thomas",
+        "club_name": "Edwardsville Wrestling Club",
+        "ikwf_age": 8,
+        "projected_weight": "65.10",
+        "records": {
+          "win": 0,
+          "loss": 5,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.333",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 2
+            },
+            "girls_open": {
+              "win": 0,
+              "loss": 3
             }
           }
         }
@@ -7556,6 +9816,67 @@
           "by_division": {
             "girls_bantam": {
               "win": 1,
+              "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Bostyn Gillette",
+        "club_name": "Sandwich Wrestling Club",
+        "ikwf_age": 8,
+        "projected_weight": "62.00",
+        "records": {
+          "win": 0,
+          "loss": 3,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.385",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "bantam": {
+              "win": 0,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Eloise Little",
+        "club_name": "Pekin Boys & Girls Club WC",
+        "ikwf_age": 7,
+        "projected_weight": "61.50",
+        "records": {
+          "win": 0,
+          "loss": 3,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.385",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Rafaela Alvarado",
+        "club_name": "Sauk Valley Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "62.68",
+        "records": {
+          "win": 0,
+          "loss": 5,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.333",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "bantam": {
+              "win": 0,
+              "loss": 3
+            },
+            "girls_bantam": {
+              "win": 0,
               "loss": 2
             }
           }
@@ -8211,6 +10532,86 @@
             }
           }
         }
+      },
+      {
+        "name": "Molly Sieck",
+        "club_name": "Harvard Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "67.20",
+        "records": {
+          "win": 1,
+          "loss": 2,
+          "winning_percentage": "0.333",
+          "adjusted_percentage": "0.462",
+          "record_weighted_score": "0.750",
+          "by_division": {
+            "girls_bantam": {
+              "win": 1,
+              "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Liliana Miletta",
+        "club_name": "Marengo Youth Wrestling Club",
+        "ikwf_age": 8,
+        "projected_weight": "72.93",
+        "records": {
+          "win": 1,
+          "loss": 4,
+          "winning_percentage": "0.200",
+          "adjusted_percentage": "0.400",
+          "record_weighted_score": "0.450",
+          "by_division": {
+            "girls_bantam": {
+              "win": 1,
+              "loss": 4
+            }
+          }
+        }
+      },
+      {
+        "name": "Ella McKenzie",
+        "club_name": "Rockets Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "67.43",
+        "records": {
+          "win": 0,
+          "loss": 5,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.333",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 5
+            }
+          }
+        }
+      },
+      {
+        "name": "Olive Provancher",
+        "club_name": "Stillman Valley Wrestling Club",
+        "ikwf_age": 8,
+        "projected_weight": "68.90",
+        "records": {
+          "win": 0,
+          "loss": 6,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.312",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "bantam": {
+              "win": 0,
+              "loss": 3
+            },
+            "girls_bantam": {
+              "win": 0,
+              "loss": 3
+            }
+          }
+        }
       }
     ],
     "North Chicago": [
@@ -8575,6 +10976,200 @@
             "girls_open": {
               "win": 1,
               "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Rhett Loyd",
+        "club_name": "Murphysboro Wrestling",
+        "ikwf_age": 8,
+        "projected_weight": "72.77",
+        "records": {
+          "win": 5,
+          "loss": 2,
+          "winning_percentage": "0.714",
+          "adjusted_percentage": "0.588",
+          "record_weighted_score": "2.411",
+          "by_division": {
+            "bantam": {
+              "win": 5,
+              "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Eleanor Hargan",
+        "club_name": "Herrin Tiger Wrestling",
+        "ikwf_age": 8,
+        "projected_weight": "74.00",
+        "records": {
+          "win": 1,
+          "loss": 2,
+          "winning_percentage": "0.333",
+          "adjusted_percentage": "0.462",
+          "record_weighted_score": "1.688",
+          "by_division": {
+            "intermediate": {
+              "win": 1,
+              "loss": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "Aarhianna Williams",
+        "club_name": "Team Mascoutah Wrestling Club",
+        "ikwf_age": 8,
+        "projected_weight": "75.42",
+        "records": {
+          "win": 1,
+          "loss": 4,
+          "winning_percentage": "0.200",
+          "adjusted_percentage": "0.400",
+          "record_weighted_score": "1.519",
+          "by_division": {
+            "girls_open": {
+              "win": 1,
+              "loss": 4
+            }
+          }
+        }
+      },
+      {
+        "name": "Keira Degler",
+        "club_name": "Triad Knights Wrestling Club",
+        "ikwf_age": 6,
+        "projected_weight": "74.31",
+        "records": {
+          "win": 6,
+          "loss": 3,
+          "winning_percentage": "0.667",
+          "adjusted_percentage": "0.579",
+          "record_weighted_score": "1.500",
+          "by_division": {
+            "tot": {
+              "win": 6,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Keylee Arnold",
+        "club_name": "Junior Maroons WC",
+        "ikwf_age": 8,
+        "projected_weight": "72.26",
+        "records": {
+          "win": 3,
+          "loss": 5,
+          "winning_percentage": "0.375",
+          "adjusted_percentage": "0.444",
+          "record_weighted_score": "1.266",
+          "by_division": {
+            "bantam": {
+              "win": 3,
+              "loss": 5
+            }
+          }
+        }
+      },
+      {
+        "name": "McKinlee Anderson",
+        "club_name": "AJ Jr. Wildcats Wrestling Club",
+        "ikwf_age": 8,
+        "projected_weight": "71.17",
+        "records": {
+          "win": 1,
+          "loss": 8,
+          "winning_percentage": "0.111",
+          "adjusted_percentage": "0.316",
+          "record_weighted_score": "0.375",
+          "by_division": {
+            "bantam": {
+              "win": 1,
+              "loss": 8
+            }
+          }
+        }
+      },
+      {
+        "name": "Ava Stokes",
+        "club_name": "Vandalia Jr Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "68.20",
+        "records": {
+          "win": 0,
+          "loss": 3,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.385",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Kara Sutton",
+        "club_name": "Jacksonville Area Wrestling",
+        "ikwf_age": 7,
+        "projected_weight": "73.40",
+        "records": {
+          "win": 0,
+          "loss": 3,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.385",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_intermediate": {
+              "win": 0,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Knova Chaison",
+        "club_name": "East St. Louis Wrestling Club",
+        "ikwf_age": 7,
+        "projected_weight": "73.70",
+        "records": {
+          "win": 0,
+          "loss": 4,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.357",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_bantam": {
+              "win": 0,
+              "loss": 1
+            },
+            "girls_open": {
+              "win": 0,
+              "loss": 3
+            }
+          }
+        }
+      },
+      {
+        "name": "Maddison Crawford",
+        "club_name": "Alton Little Redbirds Wrestling Club",
+        "ikwf_age": 8,
+        "projected_weight": "72.80",
+        "records": {
+          "win": 0,
+          "loss": 3,
+          "winning_percentage": "0.000",
+          "adjusted_percentage": "0.385",
+          "record_weighted_score": "0.000",
+          "by_division": {
+            "girls_open": {
+              "win": 0,
+              "loss": 3
             }
           }
         }

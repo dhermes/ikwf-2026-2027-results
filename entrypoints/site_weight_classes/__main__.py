@@ -49,6 +49,7 @@ class _AthleteWinLoss(_ForbidExtra):
     projected_weight: decimal.Decimal
     records: record_util.Records
     record_weighted_score: decimal.Decimal
+    previous_year_result: str | None
 
 
 _SectionalMap = dict[club_util.Sectional, list[_AthleteWinLoss]]
@@ -98,16 +99,45 @@ def _save_all_weights(weight_class_map: _WeightClassMap) -> None:
             file_obj.write("\n")
 
 
+def _display_previous_year_result(
+    usaw_number: str, previous_year_results: dict[str, record_util.PreviousYearResult]
+) -> str | None:
+    result_info = previous_year_results.get(usaw_number)
+    if result_info is None:
+        return None
+
+    division_str = bracket_util.division_display(result_info.division)
+    bracket_str = f"{division_str} {result_info.weight}"
+
+    if result_info.placement_state == "":
+        if result_info.placement_sectional == "1st":
+            return f"Sectional Champion, {bracket_str}"
+
+        return f"State Qualifier, {bracket_str}"
+
+    if result_info.placement_state == "1st":
+        return f"State Champion, {bracket_str}"
+
+    if result_info.placement_state == "2nd":
+        return f"State Finalist (2nd), {bracket_str}"
+
+    return f"State Placer ({result_info.placement_state}), {bracket_str}"
+
+
 def main() -> None:
     usaw_roster_map = _get_usaw_roster_map()
     record_by_usaw = record_util.load_records()
     wrestler_info_by_usaw = weight_util.load_wrestler_info()
+    previous_year_results = record_util.load_previous_year_results()
 
     weight_class_map: _WeightClassMap = {}
     for usaw_number, wrestler_info in wrestler_info_by_usaw.items():
         records = record_by_usaw[usaw_number]
         athlete_info = usaw_roster_map[usaw_number]
         sectional = athlete_info.sectional
+        previous_year_result = _display_previous_year_result(
+            usaw_number, previous_year_results
+        )
 
         for projected_weight_class in wrestler_info.projected_weight_classes:
             division = projected_weight_class.division
@@ -135,6 +165,7 @@ def main() -> None:
                     projected_weight=wrestler_info.projected_weight,
                     records=records,
                     record_weighted_score=record_weighted_score,
+                    previous_year_result=previous_year_result,
                 )
             )
 
@@ -143,6 +174,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-
-
-# TODO: Include 2026 state results

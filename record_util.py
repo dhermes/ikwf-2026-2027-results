@@ -152,3 +152,27 @@ def get_record_weighted_score(
         decimal.Decimal("0.001")
     )
     return total_score_decimal
+
+
+class PreviousYearResult(_ForbidExtra):
+    division: bracket_util.Division
+    weight: int
+    name: str
+    club: str
+    placement_sectional: str
+    sectional: str
+    usaw_number: str
+    placement_state: str
+
+
+class _PreviousYearResults(pydantic.RootModel[dict[str, PreviousYearResult]]):
+    pass
+
+
+def load_previous_year_results() -> dict[str, PreviousYearResult]:
+    filename = _HERE / "_parsed-data" / "2026-state-qualifiers.json"
+    with open(filename, "rb") as file_obj:
+        as_json = file_obj.read()
+
+    validated = _PreviousYearResults.model_validate_json(as_json)
+    return validated.root

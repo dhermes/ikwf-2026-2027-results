@@ -36,6 +36,7 @@ class MapWrestlerInfo(_ForbidExtra):
 class WeightClass(_ForbidExtra):
     division: bracket_util.Division
     weight: int
+    primary: bool
 
 
 class WrestlerInfo(_ForbidExtra):
@@ -310,6 +311,37 @@ def _match_weights(
     return []
 
 
+def _set_primary_weight(weight_classes: list[WeightClass]) -> None:
+    if not weight_classes:
+        return
+
+    min_index: int | None = None
+    min_division: bracket_util.Division | None = None
+    by_division: dict[bracket_util.Division, list[int]] = {}
+    for weight_class in weight_classes:
+        index = bracket_util.division_index(weight_class.division)
+        by_division.setdefault(weight_class.division, [])
+        by_division[weight_class.division].append(weight_class.weight)
+        if min_index is None or index < min_index:
+            min_index = index
+            min_division = weight_class.division
+
+    if min_division is None:
+        raise NotImplementedError("Unexpected invariant violation")
+
+    primary_weight = max(by_division[min_division])
+    for weight_class in weight_classes:
+        if weight_class.division != min_division:
+            weight_class.primary = False
+            continue
+
+        if weight_class.weight != primary_weight:
+            weight_class.primary = False
+            continue
+
+        weight_class.primary = True
+
+
 def _get_projected_weight_classes(
     gender: club_util.Gender, ikwf_age: int, projected_weight: decimal.Decimal
 ) -> list[WeightClass]:
@@ -321,7 +353,9 @@ def _get_projected_weight_classes(
         matched_weights = _match_weights(projected_weight, weight_classes)
         for weight in matched_weights:
             projected_weight_classes.append(
-                WeightClass(division=division, weight=weight)
+                WeightClass(division=division, weight=weight, primary=False)
             )
+
+    _set_primary_weight(projected_weight_classes)
 
     return projected_weight_classes

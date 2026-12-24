@@ -76,6 +76,34 @@ def division_display(division: Division) -> str:
     raise NotImplementedError("Unknown division", division)
 
 
+def division_index(division: Division) -> int:
+    if division == Division.BANTAM:
+        return 1
+
+    if division == Division.INTERMEDIATE:
+        return 2
+
+    if division == Division.NOVICE:
+        return 3
+
+    if division == Division.SENIOR:
+        return 4
+
+    if division == Division.GIRLS_BANTAM:
+        return 5
+
+    if division == Division.GIRLS_INTERMEDIATE:
+        return 6
+
+    if division == Division.GIRLS_NOVICE:
+        return 7
+
+    if division == Division.GIRLS_SENIOR:
+        return 8
+
+    raise NotImplementedError("Unknown division", division)
+
+
 class WinType(enum.Enum):
     DECISION = "decision"
     MAJOR_DECISION = "major_decision"

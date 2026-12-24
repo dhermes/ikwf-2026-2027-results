@@ -48,6 +48,7 @@ class _AthleteWinLoss(_ForbidExtra):
     ikwf_age: int
     sectional: club_util.Sectional
     projected_weight: decimal.Decimal
+    primary: bool
     records: record_util.Records
     record_weighted_score: decimal.Decimal
     previous_year_result: str | None
@@ -156,6 +157,7 @@ def main() -> None:
                     ikwf_age=wrestler_info.ikwf_age,
                     sectional=sectional,
                     projected_weight=wrestler_info.projected_weight,
+                    primary=projected_weight_class.primary,
                     records=records,
                     record_weighted_score=record_weighted_score,
                     previous_year_result=previous_year_result,

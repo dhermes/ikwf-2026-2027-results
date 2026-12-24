@@ -46,14 +46,14 @@ class _AthleteWinLoss(_ForbidExtra):
     name: str
     club_name: str
     ikwf_age: int
+    sectional: club_util.Sectional
     projected_weight: decimal.Decimal
     records: record_util.Records
     record_weighted_score: decimal.Decimal
     previous_year_result: str | None
 
 
-_SectionalMap = dict[club_util.Sectional, list[_AthleteWinLoss]]
-_WeightMap = dict[int, _SectionalMap]
+_WeightMap = dict[int, list[_AthleteWinLoss]]
 _WeightClassMap = dict[bracket_util.Division, _WeightMap]
 
 
@@ -70,19 +70,9 @@ def _sort_athletes(athletes: list[_AthleteWinLoss]) -> list[_AthleteWinLoss]:
     return sorted(athletes, key=_athlete_key)
 
 
-def _sectional_key(sectional: club_util.Sectional) -> str:
-    return sectional.value
-
-
-def _sort_sectional_map(sectional_map: _SectionalMap) -> _SectionalMap:
-    sorted_keys = sorted(sectional_map.keys(), key=_sectional_key)
-    sorted_output = {key: _sort_athletes(sectional_map[key]) for key in sorted_keys}
-    return sorted_output
-
-
 def _sort_weight_map(weight_map: _WeightMap) -> _WeightMap:
     sorted_weights = sorted(weight_map.keys())
-    return {key: _sort_sectional_map(weight_map[key]) for key in sorted_weights}
+    return {key: _sort_athletes(weight_map[key]) for key in sorted_weights}
 
 
 def _division_key(division: bracket_util.Division) -> str:
@@ -152,21 +142,19 @@ def main() -> None:
             within_division = weight_class_map[division]
             weight = projected_weight_class.weight
             if weight not in within_division:
-                within_division[weight] = {}
+                within_division[weight] = []
 
             within_weight = within_division[weight]
-            if sectional not in within_weight:
-                within_weight[sectional] = []
 
-            within_sectional_weight = within_weight[sectional]
             record_weighted_score = record_util.get_record_weighted_score(
                 division, records
             )
-            within_sectional_weight.append(
+            within_weight.append(
                 _AthleteWinLoss(
                     name=athlete_info.name,
                     club_name=athlete_info.club_name,
                     ikwf_age=wrestler_info.ikwf_age,
+                    sectional=sectional,
                     projected_weight=wrestler_info.projected_weight,
                     records=records,
                     record_weighted_score=record_weighted_score,

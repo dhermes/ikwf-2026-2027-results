@@ -1,6 +1,8 @@
 {
   "bantam": {
     "43": {
+      "primary_count": 110,
+      "eligible_count": 227,
       "athletes": [
         {
           "name": "Dale Byrum",
@@ -5027,6 +5029,8 @@
       ]
     },
     "46": {
+      "primary_count": 202,
+      "eligible_count": 423,
       "athletes": [
         {
           "name": "Paul Augle",
@@ -14385,6 +14389,8 @@
       ]
     },
     "49": {
+      "primary_count": 294,
+      "eligible_count": 564,
       "athletes": [
         {
           "name": "Paul Augle",
@@ -26857,6 +26863,8 @@
       ]
     },
     "52": {
+      "primary_count": 340,
+      "eligible_count": 655,
       "athletes": [
         {
           "name": "Tommy Hohenadel",
@@ -41351,6 +41359,8 @@
       ]
     },
     "55": {
+      "primary_count": 383,
+      "eligible_count": 696,
       "athletes": [
         {
           "name": "Tommy Hohenadel",
@@ -56743,6 +56753,8 @@
       ]
     },
     "58": {
+      "primary_count": 341,
+      "eligible_count": 622,
       "athletes": [
         {
           "name": "Travis Hammons, Jr",
@@ -70483,6 +70495,8 @@
       ]
     },
     "62": {
+      "primary_count": 374,
+      "eligible_count": 594,
       "athletes": [
         {
           "name": "Leo Brolley",
@@ -83607,6 +83621,8 @@
       ]
     },
     "66": {
+      "primary_count": 288,
+      "eligible_count": 453,
       "athletes": [
         {
           "name": "Leo Brolley",
@@ -93625,6 +93641,8 @@
       ]
     },
     "70": {
+      "primary_count": 207,
+      "eligible_count": 355,
       "athletes": [
         {
           "name": "Gable Ladd",
@@ -101455,6 +101473,8 @@
       ]
     },
     "76": {
+      "primary_count": 219,
+      "eligible_count": 277,
       "athletes": [
         {
           "name": "Remington Casad",
@@ -107565,6 +107585,8 @@
       ]
     },
     "84": {
+      "primary_count": 113,
+      "eligible_count": 173,
       "athletes": [
         {
           "name": "Tyler Jones",
@@ -111411,6 +111433,8 @@
       ]
     },
     "95": {
+      "primary_count": 125,
+      "eligible_count": 158,
       "athletes": [
         {
           "name": "Violet Frazer",
@@ -114927,6 +114951,8 @@
       ]
     },
     "120": {
+      "primary_count": 92,
+      "eligible_count": 92,
       "athletes": [
         {
           "name": "Caysen Owen",
@@ -116969,6 +116995,8 @@
   },
   "girls_bantam": {
     "45": {
+      "primary_count": 31,
+      "eligible_count": 55,
       "athletes": [
         {
           "name": "McKenna Weckmann",
@@ -118295,6 +118323,8 @@
       ]
     },
     "50": {
+      "primary_count": 64,
+      "eligible_count": 105,
       "athletes": [
         {
           "name": "Quinn Adcock",
@@ -120769,6 +120799,8 @@
       ]
     },
     "55": {
+      "primary_count": 88,
+      "eligible_count": 122,
       "athletes": [
         {
           "name": "Bellamy Giffin",
@@ -123613,6 +123645,8 @@
       ]
     },
     "61": {
+      "primary_count": 91,
+      "eligible_count": 124,
       "athletes": [
         {
           "name": "Shelby Suits",
@@ -126501,6 +126535,8 @@
       ]
     },
     "67": {
+      "primary_count": 54,
+      "eligible_count": 79,
       "athletes": [
         {
           "name": "Shelby Suits",
@@ -128359,6 +128395,8 @@
       ]
     },
     "74": {
+      "primary_count": 51,
+      "eligible_count": 72,
       "athletes": [
         {
           "name": "Skylar Ford",
@@ -130063,6 +130101,8 @@
       ]
     },
     "85": {
+      "primary_count": 46,
+      "eligible_count": 57,
       "athletes": [
         {
           "name": "Skylar Ford",
@@ -131405,6 +131445,8 @@
       ]
     },
     "95": {
+      "primary_count": 18,
+      "eligible_count": 22,
       "athletes": [
         {
           "name": "Anniston Robertson",
@@ -131925,6 +131967,8 @@
       ]
     },
     "115": {
+      "primary_count": 13,
+      "eligible_count": 13,
       "athletes": [
         {
           "name": "Ronni Baker",
@@ -132257,6 +132301,8 @@
   },
   "girls_intermediate": {
     "53": {
+      "primary_count": 11,
+      "eligible_count": 82,
       "athletes": [
         {
           "name": "Amiyah Emery",
@@ -134185,6 +134231,8 @@
       ]
     },
     "57": {
+      "primary_count": 26,
+      "eligible_count": 103,
       "athletes": [
         {
           "name": "Mila Beasley",
@@ -136607,6 +136655,8 @@
       ]
     },
     "62": {
+      "primary_count": 42,
+      "eligible_count": 122,
       "athletes": [
         {
           "name": "Mila Beasley",
@@ -139487,6 +139537,8 @@
       ]
     },
     "67": {
+      "primary_count": 44,
+      "eligible_count": 111,
       "athletes": [
         {
           "name": "Stella Cox",
@@ -142097,6 +142149,8 @@
       ]
     },
     "72": {
+      "primary_count": 55,
+      "eligible_count": 141,
       "athletes": [
         {
           "name": "Jaide Waller",
@@ -145411,6 +145465,8 @@
       ]
     },
     "77": {
+      "primary_count": 63,
+      "eligible_count": 140,
       "athletes": [
         {
           "name": "Jaide Waller",
@@ -148679,6 +148735,8 @@
       ]
     },
     "82": {
+      "primary_count": 48,
+      "eligible_count": 101,
       "athletes": [
         {
           "name": "Avery Muyleart",
@@ -151033,6 +151091,8 @@
       ]
     },
     "88": {
+      "primary_count": 38,
+      "eligible_count": 73,
       "athletes": [
         {
           "name": "Britney Wade",
@@ -152739,6 +152799,8 @@
       ]
     },
     "95": {
+      "primary_count": 36,
+      "eligible_count": 67,
       "athletes": [
         {
           "name": "Cas'Lynn Rix",
@@ -154333,6 +154395,8 @@
       ]
     },
     "115": {
+      "primary_count": 56,
+      "eligible_count": 70,
       "athletes": [
         {
           "name": "Cas'Lynn Rix",
@@ -156001,6 +156065,8 @@
       ]
     },
     "135": {
+      "primary_count": 17,
+      "eligible_count": 17,
       "athletes": [
         {
           "name": "Ella Cook",
@@ -156417,6 +156483,8 @@
   },
   "girls_novice": {
     "63": {
+      "primary_count": 6,
+      "eligible_count": 47,
       "athletes": [
         {
           "name": "Tyler Winterhalter",
@@ -157543,6 +157611,8 @@
       ]
     },
     "68": {
+      "primary_count": 9,
+      "eligible_count": 53,
       "athletes": [
         {
           "name": "Cale Duckett",
@@ -158785,6 +158855,8 @@
       ]
     },
     "74": {
+      "primary_count": 28,
+      "eligible_count": 101,
       "athletes": [
         {
           "name": "Jaide Waller",
@@ -161151,6 +161223,8 @@
       ]
     },
     "80": {
+      "primary_count": 31,
+      "eligible_count": 104,
       "athletes": [
         {
           "name": "Makenna Austra",
@@ -163555,6 +163629,8 @@
       ]
     },
     "85": {
+      "primary_count": 28,
+      "eligible_count": 84,
       "athletes": [
         {
           "name": "Kaitlyn Geiger",
@@ -165535,6 +165611,8 @@
       ]
     },
     "90": {
+      "primary_count": 26,
+      "eligible_count": 90,
       "athletes": [
         {
           "name": "Lexi Suits",
@@ -167651,6 +167729,8 @@
       ]
     },
     "96": {
+      "primary_count": 48,
+      "eligible_count": 99,
       "athletes": [
         {
           "name": "Colette Gaitros",
@@ -169953,6 +170033,8 @@
       ]
     },
     "102": {
+      "primary_count": 37,
+      "eligible_count": 82,
       "athletes": [
         {
           "name": "Brinley Wrage",
@@ -171873,6 +171955,8 @@
       ]
     },
     "108": {
+      "primary_count": 25,
+      "eligible_count": 58,
       "athletes": [
         {
           "name": "Layla Giertych",
@@ -173245,6 +173329,8 @@
       ]
     },
     "115": {
+      "primary_count": 33,
+      "eligible_count": 62,
       "athletes": [
         {
           "name": "Layla Giertych",
@@ -174717,6 +174803,8 @@
       ]
     },
     "125": {
+      "primary_count": 37,
+      "eligible_count": 55,
       "athletes": [
         {
           "name": "Josie Fisher",
@@ -176011,6 +176099,8 @@
       ]
     },
     "140": {
+      "primary_count": 23,
+      "eligible_count": 36,
       "athletes": [
         {
           "name": "Penellope Cox",
@@ -176863,6 +176953,8 @@
       ]
     },
     "185": {
+      "primary_count": 29,
+      "eligible_count": 29,
       "athletes": [
         {
           "name": "Jocelyn Perez",
@@ -177559,6 +177651,8 @@
   },
   "girls_senior": {
     "75": {
+      "primary_count": 2,
+      "eligible_count": 15,
       "athletes": [
         {
           "name": "Raelynn Jadin",
@@ -177921,6 +178015,8 @@
       ]
     },
     "80": {
+      "primary_count": 3,
+      "eligible_count": 24,
       "athletes": [
         {
           "name": "Kayleigh Vest",
@@ -178489,6 +178585,8 @@
       ]
     },
     "85": {
+      "primary_count": 3,
+      "eligible_count": 22,
       "athletes": [
         {
           "name": "Kaitlyn Geiger",
@@ -179025,6 +179123,8 @@
       ]
     },
     "90": {
+      "primary_count": 5,
+      "eligible_count": 40,
       "athletes": [
         {
           "name": "Mia Andes",
@@ -179957,6 +180057,8 @@
       ]
     },
     "95": {
+      "primary_count": 12,
+      "eligible_count": 54,
       "athletes": [
         {
           "name": "Britton Miller",
@@ -181217,6 +181319,8 @@
       ]
     },
     "100": {
+      "primary_count": 21,
+      "eligible_count": 71,
       "athletes": [
         {
           "name": "Britton Miller",
@@ -182883,6 +182987,8 @@
       ]
     },
     "105": {
+      "primary_count": 26,
+      "eligible_count": 88,
       "athletes": [
         {
           "name": "Mia Corrales",
@@ -184931,6 +185037,8 @@
       ]
     },
     "110": {
+      "primary_count": 32,
+      "eligible_count": 78,
       "athletes": [
         {
           "name": "Mia Corrales",
@@ -186747,6 +186855,8 @@
       ]
     },
     "115": {
+      "primary_count": 24,
+      "eligible_count": 68,
       "athletes": [
         {
           "name": "Kynlea Doehring",
@@ -188355,6 +188465,8 @@
       ]
     },
     "120": {
+      "primary_count": 25,
+      "eligible_count": 64,
       "athletes": [
         {
           "name": "Josie Fisher",
@@ -189871,6 +189983,8 @@
       ]
     },
     "125": {
+      "primary_count": 16,
+      "eligible_count": 44,
       "athletes": [
         {
           "name": "Makayla Johnson",
@@ -190895,6 +191009,8 @@
       ]
     },
     "130": {
+      "primary_count": 11,
+      "eligible_count": 33,
       "athletes": [
         {
           "name": "Kaylynn Lewis",
@@ -191665,6 +191781,8 @@
       ]
     },
     "135": {
+      "primary_count": 13,
+      "eligible_count": 35,
       "athletes": [
         {
           "name": "Kaylynn Lewis",
@@ -192499,6 +192617,8 @@
       ]
     },
     "145": {
+      "primary_count": 15,
+      "eligible_count": 39,
       "athletes": [
         {
           "name": "Arianna Rogers",
@@ -193425,6 +193545,8 @@
       ]
     },
     "185": {
+      "primary_count": 31,
+      "eligible_count": 48,
       "athletes": [
         {
           "name": "Jordyn Alexander",
@@ -194537,6 +194659,8 @@
       ]
     },
     "240": {
+      "primary_count": 5,
+      "eligible_count": 5,
       "athletes": [
         {
           "name": "Joy Lee",
@@ -194657,6 +194781,8 @@
   },
   "intermediate": {
     "55": {
+      "primary_count": 82,
+      "eligible_count": 493,
       "athletes": [
         {
           "name": "Tommy Hohenadel",
@@ -205591,6 +205717,8 @@
       ]
     },
     "59": {
+      "primary_count": 111,
+      "eligible_count": 534,
       "athletes": [
         {
           "name": "Mason Manning",
@@ -217439,6 +217567,8 @@
       ]
     },
     "64": {
+      "primary_count": 266,
+      "eligible_count": 771,
       "athletes": [
         {
           "name": "Cooper Corona",
@@ -234549,6 +234679,8 @@
       ]
     },
     "69": {
+      "primary_count": 299,
+      "eligible_count": 747,
       "athletes": [
         {
           "name": "Cooper Corona",
@@ -251127,6 +251259,8 @@
       ]
     },
     "74": {
+      "primary_count": 284,
+      "eligible_count": 664,
       "athletes": [
         {
           "name": "William Godard",
@@ -265831,6 +265965,8 @@
       ]
     },
     "79": {
+      "primary_count": 268,
+      "eligible_count": 516,
       "athletes": [
         {
           "name": "Jack Gorman",
@@ -277251,6 +277387,8 @@
       ]
     },
     "84": {
+      "primary_count": 191,
+      "eligible_count": 374,
       "athletes": [
         {
           "name": "Jack Gorman",
@@ -285555,6 +285693,8 @@
       ]
     },
     "90": {
+      "primary_count": 160,
+      "eligible_count": 343,
       "athletes": [
         {
           "name": "Bennett Moseley",
@@ -293177,6 +293317,8 @@
       ]
     },
     "98": {
+      "primary_count": 169,
+      "eligible_count": 307,
       "athletes": [
         {
           "name": "Kingston Hamilton",
@@ -299987,6 +300129,8 @@
       ]
     },
     "108": {
+      "primary_count": 150,
+      "eligible_count": 227,
       "athletes": [
         {
           "name": "Kingston Hamilton",
@@ -305005,6 +305149,8 @@
       ]
     },
     "122": {
+      "primary_count": 108,
+      "eligible_count": 171,
       "athletes": [
         {
           "name": "Alexander Cid",
@@ -308811,6 +308957,8 @@
       ]
     },
     "148": {
+      "primary_count": 95,
+      "eligible_count": 106,
       "athletes": [
         {
           "name": "Cobain Goff",
@@ -311191,6 +311339,8 @@
       ]
     },
     "177": {
+      "primary_count": 20,
+      "eligible_count": 20,
       "athletes": [
         {
           "name": "Ledger Potter",
@@ -311653,6 +311803,8 @@
   },
   "novice": {
     "60": {
+      "primary_count": 7,
+      "eligible_count": 127,
       "athletes": [
         {
           "name": "Mason Manning",
@@ -314495,6 +314647,8 @@
       ]
     },
     "64": {
+      "primary_count": 30,
+      "eligible_count": 206,
       "athletes": [
         {
           "name": "Cooper Corona",
@@ -319091,6 +319245,8 @@
       ]
     },
     "69": {
+      "primary_count": 62,
+      "eligible_count": 348,
       "athletes": [
         {
           "name": "Maddox Dahlke",
@@ -326883,6 +327039,8 @@
       ]
     },
     "74": {
+      "primary_count": 122,
+      "eligible_count": 461,
       "athletes": [
         {
           "name": "Maddox Dahlke",
@@ -337169,6 +337327,8 @@
       ]
     },
     "80": {
+      "primary_count": 191,
+      "eligible_count": 585,
       "athletes": [
         {
           "name": "Logan Linton",
@@ -350227,6 +350387,8 @@
       ]
     },
     "86": {
+      "primary_count": 251,
+      "eligible_count": 543,
       "athletes": [
         {
           "name": "Dashane Thomas",
@@ -362337,6 +362499,8 @@
       ]
     },
     "93": {
+      "primary_count": 205,
+      "eligible_count": 474,
       "athletes": [
         {
           "name": "Peyton Ladd",
@@ -372937,6 +373101,8 @@
       ]
     },
     "100": {
+      "primary_count": 168,
+      "eligible_count": 426,
       "athletes": [
         {
           "name": "Kingston Hamilton",
@@ -382469,6 +382635,8 @@
       ]
     },
     "108": {
+      "primary_count": 193,
+      "eligible_count": 362,
       "athletes": [
         {
           "name": "Mason Cruz Glanville",
@@ -390573,6 +390741,8 @@
       ]
     },
     "116": {
+      "primary_count": 120,
+      "eligible_count": 240,
       "athletes": [
         {
           "name": "Carter Linville",
@@ -395933,6 +396103,8 @@
       ]
     },
     "125": {
+      "primary_count": 104,
+      "eligible_count": 228,
       "athletes": [
         {
           "name": "Carter Linville",
@@ -401013,6 +401185,8 @@
       ]
     },
     "134": {
+      "primary_count": 90,
+      "eligible_count": 164,
       "athletes": [
         {
           "name": "Abraham Thomas",
@@ -404657,6 +404831,8 @@
       ]
     },
     "154": {
+      "primary_count": 100,
+      "eligible_count": 149,
       "athletes": [
         {
           "name": "Abraham Thomas",
@@ -407975,6 +408151,8 @@
       ]
     },
     "178": {
+      "primary_count": 55,
+      "eligible_count": 83,
       "athletes": [
         {
           "name": "Colton Boland",
@@ -409861,6 +410039,8 @@
       ]
     },
     "215": {
+      "primary_count": 45,
+      "eligible_count": 46,
       "athletes": [
         {
           "name": "Julian Jacobson",
@@ -410915,6 +411095,8 @@
   },
   "senior": {
     "74": {
+      "primary_count": 19,
+      "eligible_count": 121,
       "athletes": [
         {
           "name": "Maddox Dahlke",
@@ -413621,6 +413803,8 @@
       ]
     },
     "79": {
+      "primary_count": 14,
+      "eligible_count": 157,
       "athletes": [
         {
           "name": "Kamden Cullen",
@@ -417127,6 +417311,8 @@
       ]
     },
     "84": {
+      "primary_count": 33,
+      "eligible_count": 223,
       "athletes": [
         {
           "name": "Kamden Cullen",
@@ -422097,6 +422283,8 @@
       ]
     },
     "90": {
+      "primary_count": 78,
+      "eligible_count": 281,
       "athletes": [
         {
           "name": "Jase Groves",
@@ -428343,6 +428531,8 @@
       ]
     },
     "96": {
+      "primary_count": 89,
+      "eligible_count": 278,
       "athletes": [
         {
           "name": "Conrad Walsh",
@@ -434511,6 +434701,8 @@
       ]
     },
     "103": {
+      "primary_count": 86,
+      "eligible_count": 307,
       "athletes": [
         {
           "name": "Damoni Ford",
@@ -441357,6 +441549,8 @@
       ]
     },
     "110": {
+      "primary_count": 115,
+      "eligible_count": 325,
       "athletes": [
         {
           "name": "Damoni Ford",
@@ -448579,6 +448773,8 @@
       ]
     },
     "118": {
+      "primary_count": 140,
+      "eligible_count": 343,
       "athletes": [
         {
           "name": "Maddox Birchler",
@@ -456169,6 +456365,8 @@
       ]
     },
     "126": {
+      "primary_count": 126,
+      "eligible_count": 309,
       "athletes": [
         {
           "name": "Franklin Cooley",
@@ -462999,6 +463197,8 @@
       ]
     },
     "135": {
+      "primary_count": 136,
+      "eligible_count": 281,
       "athletes": [
         {
           "name": "Alejandro Rocha",
@@ -469201,6 +469401,8 @@
       ]
     },
     "144": {
+      "primary_count": 92,
+      "eligible_count": 199,
       "athletes": [
         {
           "name": "Adric Becker",
@@ -473591,6 +473793,8 @@
       ]
     },
     "154": {
+      "primary_count": 84,
+      "eligible_count": 160,
       "athletes": [
         {
           "name": "Jacob Wilson",
@@ -477131,6 +477335,8 @@
       ]
     },
     "164": {
+      "primary_count": 52,
+      "eligible_count": 106,
       "athletes": [
         {
           "name": "Jensen Lerch",
@@ -479487,6 +479693,8 @@
       ]
     },
     "176": {
+      "primary_count": 43,
+      "eligible_count": 94,
       "athletes": [
         {
           "name": "Andrew Phillips",
@@ -481567,6 +481775,8 @@
       ]
     },
     "188": {
+      "primary_count": 37,
+      "eligible_count": 75,
       "athletes": [
         {
           "name": "Andrew Phillips",
@@ -483233,6 +483443,8 @@
       ]
     },
     "215": {
+      "primary_count": 39,
+      "eligible_count": 66,
       "athletes": [
         {
           "name": "Diezel Duvall",
@@ -484701,6 +484913,8 @@
       ]
     },
     "275": {
+      "primary_count": 26,
+      "eligible_count": 29,
       "athletes": [
         {
           "name": "Diezel Duvall",

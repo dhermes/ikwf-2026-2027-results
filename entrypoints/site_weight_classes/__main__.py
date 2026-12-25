@@ -38,6 +38,8 @@ class _AthleteWinLoss(_ForbidExtra):
 
 
 class _WeightClass(_ForbidExtra):
+    primary_count: int
+    eligible_count: int
     athletes: list[_AthleteWinLoss]
 
 
@@ -56,7 +58,11 @@ def _athlete_key(athlete: _AthleteWinLoss) -> tuple[decimal.Decimal, str]:
 
 def _sort_weight_class(weight_class: _WeightClass) -> _WeightClass:
     athletes = sorted(weight_class.athletes, key=_athlete_key)
-    return _WeightClass(athletes=athletes)
+    return _WeightClass(
+        primary_count=weight_class.primary_count,
+        eligible_count=weight_class.eligible_count,
+        athletes=athletes,
+    )
 
 
 def _sort_weight_map(weight_map: _WeightMap) -> _WeightMap:
@@ -164,7 +170,9 @@ def main() -> None:
             within_division = weight_class_map[division]
             weight = projected_weight_class.weight
             if weight not in within_division:
-                within_division[weight] = _WeightClass(athletes=[])
+                within_division[weight] = _WeightClass(
+                    primary_count=0, eligible_count=0, athletes=[]
+                )
 
             within_weight = within_division[weight]
 
@@ -172,6 +180,9 @@ def main() -> None:
                 division, records
             )
             winloss_by_division = _get_winloss_by_division(records)
+            within_weight.eligible_count += 1
+            if projected_weight_class.primary:
+                within_weight.primary_count += 1
             within_weight.athletes.append(
                 _AthleteWinLoss(
                     name=athlete_info.name,

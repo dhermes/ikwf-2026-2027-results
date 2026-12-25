@@ -49,8 +49,6 @@ class _AthleteWinLoss(_ForbidExtra):
 
 
 class _WeightClass(_ForbidExtra):
-    division: str
-    division_slug: str
     weight: int
     primary_count: int
     primary_bar_width: decimal.Decimal
@@ -67,12 +65,18 @@ def _athlete_key(athlete: _AthleteWinLoss) -> tuple[decimal.Decimal, str]:
     return -record_weighted_score, athlete.name
 
 
-class _RootWeightClasses(pydantic.RootModel[list[_WeightClass]]):
+class _WeightClassSummary(_ForbidExtra):
+    division: str
+    division_slug: str
+    weight_classes: list[_WeightClass]
+
+
+class _WeightClassSummaries(pydantic.RootModel[list[_WeightClassSummary]]):
     pass
 
 
-def _save_all_weights(weight_classes: list[_WeightClass]) -> None:
-    as_root = _RootWeightClasses(root=weight_classes)
+def _save_all_weights(weight_class_summaries: list[_WeightClassSummary]) -> None:
+    as_root = _WeightClassSummaries(root=weight_class_summaries)
     as_json = as_root.model_dump_json(indent=2)
 
     filename = _ROOT / "_parsed-data" / "classes-for-site.json"
@@ -124,7 +128,7 @@ def _extended_division_display(division: bracket_util.Division) -> str:
     return bracket_util.division_display(division)
 
 
-def _division_slug(division: bracket_util.Division) -> str:
+def _get_division_slug(division: bracket_util.Division) -> str:
     if division == bracket_util.Division.BANTAM:
         return "bantam"
 
@@ -191,8 +195,6 @@ def main() -> None:
             weight = projected_weight_class.weight
             if weight not in within_division:
                 within_division[weight] = _WeightClass(
-                    division=bracket_util.division_display(division),
-                    division_slug=_division_slug(division),
                     weight=weight,
                     primary_count=0,
                     primary_bar_width="100.0",
@@ -238,12 +240,19 @@ def main() -> None:
     # Convert into a list (in specific order) and ensure athletes are sorted
     # in every weight class
 
-    weight_classes: list[_WeightClass] = []
+    weight_class_summaries: list[_WeightClassSummary] = []
     for division in _DIVISIONS_ORDERED:
         weights = weight_util.get_weight_classes(division)
         weight_map = weight_class_map.pop(division, None)
         if weight_map is None:
             raise NotImplementedError("Missing key invariant violation")
+
+        weight_class_summary = _WeightClassSummary(
+            division=bracket_util.division_display(division),
+            division_slug=_get_division_slug(division),
+            weight_classes=[],
+        )
+        weight_class_summaries.append(weight_class_summary)
 
         for weight in weights:
             weight_class = weight_map.pop(weight, None)
@@ -251,7 +260,7 @@ def main() -> None:
                 raise ValueError("Missing weight class", division, weight)
 
             weight_class.athletes = sorted(weight_class.athletes, key=_athlete_key)
-            weight_classes.append(weight_class)
+            weight_class_summary.weight_classes.append(weight_class)
 
         if weight_map:
             raise ValueError("Not all weights were used", division)
@@ -259,7 +268,7 @@ def main() -> None:
     if weight_class_map:
         raise ValueError("Not all divisions were used")
 
-    _save_all_weights(weight_classes)
+    _save_all_weights(weight_class_summaries)
 
 
 if __name__ == "__main__":

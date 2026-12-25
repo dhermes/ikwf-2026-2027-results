@@ -10,6 +10,7 @@ import weight_util
 
 _HERE = pathlib.Path(__file__).resolve().parent
 _ROOT = _HERE.parent.parent
+_QUANTIZE_TENTH = decimal.Decimal("0.1")
 
 
 class _ForbidExtra(pydantic.BaseModel):
@@ -39,6 +40,7 @@ class _AthleteWinLoss(_ForbidExtra):
 
 class _WeightClass(_ForbidExtra):
     primary_count: int
+    primary_bar_width: decimal.Decimal
     eligible_count: int
     athletes: list[_AthleteWinLoss]
 
@@ -60,6 +62,7 @@ def _sort_weight_class(weight_class: _WeightClass) -> _WeightClass:
     athletes = sorted(weight_class.athletes, key=_athlete_key)
     return _WeightClass(
         primary_count=weight_class.primary_count,
+        primary_bar_width=weight_class.primary_bar_width,
         eligible_count=weight_class.eligible_count,
         athletes=athletes,
     )
@@ -171,7 +174,10 @@ def main() -> None:
             weight = projected_weight_class.weight
             if weight not in within_division:
                 within_division[weight] = _WeightClass(
-                    primary_count=0, eligible_count=0, athletes=[]
+                    primary_count=0,
+                    primary_bar_width="100.0",
+                    eligible_count=0,
+                    athletes=[],
                 )
 
             within_weight = within_division[weight]
@@ -198,6 +204,16 @@ def main() -> None:
                     previous_year_result=previous_year_result,
                 )
             )
+
+    for weight_map in weight_class_map.values():
+        max_primary = max(
+            weight_class.primary_count for weight_class in weight_map.values()
+        )
+        for weight_class in weight_map.values():
+            primary_bar_width = (100.0 * weight_class.primary_count) / max_primary
+            weight_class.primary_bar_width = decimal.Decimal(
+                primary_bar_width
+            ).quantize(_QUANTIZE_TENTH)
 
     _save_all_weights(weight_class_map)
 

@@ -39,6 +39,9 @@ class _AthleteWinLoss(_ForbidExtra):
 
 
 class _WeightClass(_ForbidExtra):
+    division: str
+    division_slug: str
+    weight: int
     primary_count: int
     primary_bar_width: decimal.Decimal
     eligible_count: int
@@ -59,13 +62,8 @@ def _athlete_key(athlete: _AthleteWinLoss) -> tuple[decimal.Decimal, str]:
 
 
 def _sort_weight_class(weight_class: _WeightClass) -> _WeightClass:
-    athletes = sorted(weight_class.athletes, key=_athlete_key)
-    return _WeightClass(
-        primary_count=weight_class.primary_count,
-        primary_bar_width=weight_class.primary_bar_width,
-        eligible_count=weight_class.eligible_count,
-        athletes=athletes,
-    )
+    weight_class.athletes = sorted(weight_class.athletes, key=_athlete_key)
+    return weight_class
 
 
 def _sort_weight_map(weight_map: _WeightMap) -> _WeightMap:
@@ -135,6 +133,34 @@ def _extended_division_display(division: bracket_util.Division) -> str:
     return bracket_util.division_display(division)
 
 
+def _division_slug(division: bracket_util.Division) -> str:
+    if division == bracket_util.Division.BANTAM:
+        return "bantam"
+
+    if division == bracket_util.Division.INTERMEDIATE:
+        return "intermediate"
+
+    if division == bracket_util.Division.NOVICE:
+        return "novice"
+
+    if division == bracket_util.Division.SENIOR:
+        return "senior"
+
+    if division == bracket_util.Division.GIRLS_BANTAM:
+        return "bantam-girls"
+
+    if division == bracket_util.Division.GIRLS_INTERMEDIATE:
+        return "intermediate-girls"
+
+    if division == bracket_util.Division.GIRLS_NOVICE:
+        return "novice-girls"
+
+    if division == bracket_util.Division.GIRLS_SENIOR:
+        return "senior-girls"
+
+    raise NotImplementedError("Unknown division", division)
+
+
 def _get_winloss_by_division(records: record_util.Records) -> list[_DivisionWinLoss]:
     all_divisions = [
         _DivisionWinLoss(division="Overall", record=f"{records.win}-{records.loss}")
@@ -174,6 +200,9 @@ def main() -> None:
             weight = projected_weight_class.weight
             if weight not in within_division:
                 within_division[weight] = _WeightClass(
+                    division=bracket_util.division_display(division),
+                    division_slug=_division_slug(division),
+                    weight=weight,
                     primary_count=0,
                     primary_bar_width="100.0",
                     eligible_count=0,

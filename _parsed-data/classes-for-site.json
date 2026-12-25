@@ -1,6 +1,9 @@
 {
   "bantam": {
     "43": {
+      "division": "Bantam",
+      "division_slug": "bantam",
+      "weight": 43,
       "primary_count": 110,
       "primary_bar_width": "28.7",
       "eligible_count": 227,
@@ -5030,6 +5033,9 @@
       ]
     },
     "46": {
+      "division": "Bantam",
+      "division_slug": "bantam",
+      "weight": 46,
       "primary_count": 202,
       "primary_bar_width": "52.7",
       "eligible_count": 423,
@@ -14391,6 +14397,9 @@
       ]
     },
     "49": {
+      "division": "Bantam",
+      "division_slug": "bantam",
+      "weight": 49,
       "primary_count": 294,
       "primary_bar_width": "76.8",
       "eligible_count": 564,
@@ -26866,6 +26875,9 @@
       ]
     },
     "52": {
+      "division": "Bantam",
+      "division_slug": "bantam",
+      "weight": 52,
       "primary_count": 340,
       "primary_bar_width": "88.8",
       "eligible_count": 655,
@@ -41363,6 +41375,9 @@
       ]
     },
     "55": {
+      "division": "Bantam",
+      "division_slug": "bantam",
+      "weight": 55,
       "primary_count": 383,
       "primary_bar_width": "100.0",
       "eligible_count": 696,
@@ -56758,6 +56773,9 @@
       ]
     },
     "58": {
+      "division": "Bantam",
+      "division_slug": "bantam",
+      "weight": 58,
       "primary_count": 341,
       "primary_bar_width": "89.0",
       "eligible_count": 622,
@@ -70501,6 +70519,9 @@
       ]
     },
     "62": {
+      "division": "Bantam",
+      "division_slug": "bantam",
+      "weight": 62,
       "primary_count": 374,
       "primary_bar_width": "97.7",
       "eligible_count": 594,
@@ -83628,6 +83649,9 @@
       ]
     },
     "66": {
+      "division": "Bantam",
+      "division_slug": "bantam",
+      "weight": 66,
       "primary_count": 288,
       "primary_bar_width": "75.2",
       "eligible_count": 453,
@@ -93649,6 +93673,9 @@
       ]
     },
     "70": {
+      "division": "Bantam",
+      "division_slug": "bantam",
+      "weight": 70,
       "primary_count": 207,
       "primary_bar_width": "54.0",
       "eligible_count": 355,
@@ -101482,6 +101509,9 @@
       ]
     },
     "76": {
+      "division": "Bantam",
+      "division_slug": "bantam",
+      "weight": 76,
       "primary_count": 219,
       "primary_bar_width": "57.2",
       "eligible_count": 277,
@@ -107595,6 +107625,9 @@
       ]
     },
     "84": {
+      "division": "Bantam",
+      "division_slug": "bantam",
+      "weight": 84,
       "primary_count": 113,
       "primary_bar_width": "29.5",
       "eligible_count": 173,
@@ -111444,6 +111477,9 @@
       ]
     },
     "95": {
+      "division": "Bantam",
+      "division_slug": "bantam",
+      "weight": 95,
       "primary_count": 125,
       "primary_bar_width": "32.6",
       "eligible_count": 158,
@@ -114963,6 +114999,9 @@
       ]
     },
     "120": {
+      "division": "Bantam",
+      "division_slug": "bantam",
+      "weight": 120,
       "primary_count": 92,
       "primary_bar_width": "24.0",
       "eligible_count": 92,
@@ -117008,6 +117047,9 @@
   },
   "girls_bantam": {
     "45": {
+      "division": "Girls Bantam",
+      "division_slug": "bantam-girls",
+      "weight": 45,
       "primary_count": 31,
       "primary_bar_width": "34.1",
       "eligible_count": 55,
@@ -118337,6 +118379,9 @@
       ]
     },
     "50": {
+      "division": "Girls Bantam",
+      "division_slug": "bantam-girls",
+      "weight": 50,
       "primary_count": 64,
       "primary_bar_width": "70.3",
       "eligible_count": 105,
@@ -120814,6 +120859,9 @@
       ]
     },
     "55": {
+      "division": "Girls Bantam",
+      "division_slug": "bantam-girls",
+      "weight": 55,
       "primary_count": 88,
       "primary_bar_width": "96.7",
       "eligible_count": 122,
@@ -123661,6 +123709,9 @@
       ]
     },
     "61": {
+      "division": "Girls Bantam",
+      "division_slug": "bantam-girls",
+      "weight": 61,
       "primary_count": 91,
       "primary_bar_width": "100.0",
       "eligible_count": 124,
@@ -126552,6 +126603,9 @@
       ]
     },
     "67": {
+      "division": "Girls Bantam",
+      "division_slug": "bantam-girls",
+      "weight": 67,
       "primary_count": 54,
       "primary_bar_width": "59.3",
       "eligible_count": 79,
@@ -128413,6 +128467,9 @@
       ]
     },
     "74": {
+      "division": "Girls Bantam",
+      "division_slug": "bantam-girls",
+      "weight": 74,
       "primary_count": 51,
       "primary_bar_width": "56.0",
       "eligible_count": 72,
@@ -130120,6 +130177,9 @@
       ]
     },
     "85": {
+      "division": "Girls Bantam",
+      "division_slug": "bantam-girls",
+      "weight": 85,
       "primary_count": 46,
       "primary_bar_width": "50.5",
       "eligible_count": 57,
@@ -131465,6 +131525,9 @@
       ]
     },
     "95": {
+      "division": "Girls Bantam",
+      "division_slug": "bantam-girls",
+      "weight": 95,
       "primary_count": 18,
       "primary_bar_width": "19.8",
       "eligible_count": 22,
@@ -131988,6 +132051,9 @@
       ]
     },
     "115": {
+      "division": "Girls Bantam",
+      "division_slug": "bantam-girls",
+      "weight": 115,
       "primary_count": 13,
       "primary_bar_width": "14.3",
       "eligible_count": 13,
@@ -132323,6 +132389,9 @@
   },
   "girls_intermediate": {
     "53": {
+      "division": "Girls Intermediate",
+      "division_slug": "intermediate-girls",
+      "weight": 53,
       "primary_count": 11,
       "primary_bar_width": "17.5",
       "eligible_count": 82,
@@ -134254,6 +134323,9 @@
       ]
     },
     "57": {
+      "division": "Girls Intermediate",
+      "division_slug": "intermediate-girls",
+      "weight": 57,
       "primary_count": 26,
       "primary_bar_width": "41.3",
       "eligible_count": 103,
@@ -136679,6 +136751,9 @@
       ]
     },
     "62": {
+      "division": "Girls Intermediate",
+      "division_slug": "intermediate-girls",
+      "weight": 62,
       "primary_count": 42,
       "primary_bar_width": "66.7",
       "eligible_count": 122,
@@ -139562,6 +139637,9 @@
       ]
     },
     "67": {
+      "division": "Girls Intermediate",
+      "division_slug": "intermediate-girls",
+      "weight": 67,
       "primary_count": 44,
       "primary_bar_width": "69.8",
       "eligible_count": 111,
@@ -142175,6 +142253,9 @@
       ]
     },
     "72": {
+      "division": "Girls Intermediate",
+      "division_slug": "intermediate-girls",
+      "weight": 72,
       "primary_count": 55,
       "primary_bar_width": "87.3",
       "eligible_count": 141,
@@ -145492,6 +145573,9 @@
       ]
     },
     "77": {
+      "division": "Girls Intermediate",
+      "division_slug": "intermediate-girls",
+      "weight": 77,
       "primary_count": 63,
       "primary_bar_width": "100.0",
       "eligible_count": 140,
@@ -148763,6 +148847,9 @@
       ]
     },
     "82": {
+      "division": "Girls Intermediate",
+      "division_slug": "intermediate-girls",
+      "weight": 82,
       "primary_count": 48,
       "primary_bar_width": "76.2",
       "eligible_count": 101,
@@ -151120,6 +151207,9 @@
       ]
     },
     "88": {
+      "division": "Girls Intermediate",
+      "division_slug": "intermediate-girls",
+      "weight": 88,
       "primary_count": 38,
       "primary_bar_width": "60.3",
       "eligible_count": 73,
@@ -152829,6 +152919,9 @@
       ]
     },
     "95": {
+      "division": "Girls Intermediate",
+      "division_slug": "intermediate-girls",
+      "weight": 95,
       "primary_count": 36,
       "primary_bar_width": "57.1",
       "eligible_count": 67,
@@ -154426,6 +154519,9 @@
       ]
     },
     "115": {
+      "division": "Girls Intermediate",
+      "division_slug": "intermediate-girls",
+      "weight": 115,
       "primary_count": 56,
       "primary_bar_width": "88.9",
       "eligible_count": 70,
@@ -156097,6 +156193,9 @@
       ]
     },
     "135": {
+      "division": "Girls Intermediate",
+      "division_slug": "intermediate-girls",
+      "weight": 135,
       "primary_count": 17,
       "primary_bar_width": "27.0",
       "eligible_count": 17,
@@ -156516,6 +156615,9 @@
   },
   "girls_novice": {
     "63": {
+      "division": "Girls Novice",
+      "division_slug": "novice-girls",
+      "weight": 63,
       "primary_count": 6,
       "primary_bar_width": "12.5",
       "eligible_count": 47,
@@ -157645,6 +157747,9 @@
       ]
     },
     "68": {
+      "division": "Girls Novice",
+      "division_slug": "novice-girls",
+      "weight": 68,
       "primary_count": 9,
       "primary_bar_width": "18.8",
       "eligible_count": 53,
@@ -158890,6 +158995,9 @@
       ]
     },
     "74": {
+      "division": "Girls Novice",
+      "division_slug": "novice-girls",
+      "weight": 74,
       "primary_count": 28,
       "primary_bar_width": "58.3",
       "eligible_count": 101,
@@ -161259,6 +161367,9 @@
       ]
     },
     "80": {
+      "division": "Girls Novice",
+      "division_slug": "novice-girls",
+      "weight": 80,
       "primary_count": 31,
       "primary_bar_width": "64.6",
       "eligible_count": 104,
@@ -163666,6 +163777,9 @@
       ]
     },
     "85": {
+      "division": "Girls Novice",
+      "division_slug": "novice-girls",
+      "weight": 85,
       "primary_count": 28,
       "primary_bar_width": "58.3",
       "eligible_count": 84,
@@ -165649,6 +165763,9 @@
       ]
     },
     "90": {
+      "division": "Girls Novice",
+      "division_slug": "novice-girls",
+      "weight": 90,
       "primary_count": 26,
       "primary_bar_width": "54.2",
       "eligible_count": 90,
@@ -167768,6 +167885,9 @@
       ]
     },
     "96": {
+      "division": "Girls Novice",
+      "division_slug": "novice-girls",
+      "weight": 96,
       "primary_count": 48,
       "primary_bar_width": "100.0",
       "eligible_count": 99,
@@ -170073,6 +170193,9 @@
       ]
     },
     "102": {
+      "division": "Girls Novice",
+      "division_slug": "novice-girls",
+      "weight": 102,
       "primary_count": 37,
       "primary_bar_width": "77.1",
       "eligible_count": 82,
@@ -171996,6 +172119,9 @@
       ]
     },
     "108": {
+      "division": "Girls Novice",
+      "division_slug": "novice-girls",
+      "weight": 108,
       "primary_count": 25,
       "primary_bar_width": "52.1",
       "eligible_count": 58,
@@ -173371,6 +173497,9 @@
       ]
     },
     "115": {
+      "division": "Girls Novice",
+      "division_slug": "novice-girls",
+      "weight": 115,
       "primary_count": 33,
       "primary_bar_width": "68.8",
       "eligible_count": 62,
@@ -174846,6 +174975,9 @@
       ]
     },
     "125": {
+      "division": "Girls Novice",
+      "division_slug": "novice-girls",
+      "weight": 125,
       "primary_count": 37,
       "primary_bar_width": "77.1",
       "eligible_count": 55,
@@ -176143,6 +176275,9 @@
       ]
     },
     "140": {
+      "division": "Girls Novice",
+      "division_slug": "novice-girls",
+      "weight": 140,
       "primary_count": 23,
       "primary_bar_width": "47.9",
       "eligible_count": 36,
@@ -176998,6 +177133,9 @@
       ]
     },
     "185": {
+      "division": "Girls Novice",
+      "division_slug": "novice-girls",
+      "weight": 185,
       "primary_count": 29,
       "primary_bar_width": "60.4",
       "eligible_count": 29,
@@ -177697,6 +177835,9 @@
   },
   "girls_senior": {
     "75": {
+      "division": "Girls Senior",
+      "division_slug": "senior-girls",
+      "weight": 75,
       "primary_count": 2,
       "primary_bar_width": "6.2",
       "eligible_count": 15,
@@ -178062,6 +178203,9 @@
       ]
     },
     "80": {
+      "division": "Girls Senior",
+      "division_slug": "senior-girls",
+      "weight": 80,
       "primary_count": 3,
       "primary_bar_width": "9.4",
       "eligible_count": 24,
@@ -178633,6 +178777,9 @@
       ]
     },
     "85": {
+      "division": "Girls Senior",
+      "division_slug": "senior-girls",
+      "weight": 85,
       "primary_count": 3,
       "primary_bar_width": "9.4",
       "eligible_count": 22,
@@ -179172,6 +179319,9 @@
       ]
     },
     "90": {
+      "division": "Girls Senior",
+      "division_slug": "senior-girls",
+      "weight": 90,
       "primary_count": 5,
       "primary_bar_width": "15.6",
       "eligible_count": 40,
@@ -180107,6 +180257,9 @@
       ]
     },
     "95": {
+      "division": "Girls Senior",
+      "division_slug": "senior-girls",
+      "weight": 95,
       "primary_count": 12,
       "primary_bar_width": "37.5",
       "eligible_count": 54,
@@ -181370,6 +181523,9 @@
       ]
     },
     "100": {
+      "division": "Girls Senior",
+      "division_slug": "senior-girls",
+      "weight": 100,
       "primary_count": 21,
       "primary_bar_width": "65.6",
       "eligible_count": 71,
@@ -183039,6 +183195,9 @@
       ]
     },
     "105": {
+      "division": "Girls Senior",
+      "division_slug": "senior-girls",
+      "weight": 105,
       "primary_count": 26,
       "primary_bar_width": "81.2",
       "eligible_count": 88,
@@ -185090,6 +185249,9 @@
       ]
     },
     "110": {
+      "division": "Girls Senior",
+      "division_slug": "senior-girls",
+      "weight": 110,
       "primary_count": 32,
       "primary_bar_width": "100.0",
       "eligible_count": 78,
@@ -186909,6 +187071,9 @@
       ]
     },
     "115": {
+      "division": "Girls Senior",
+      "division_slug": "senior-girls",
+      "weight": 115,
       "primary_count": 24,
       "primary_bar_width": "75.0",
       "eligible_count": 68,
@@ -188520,6 +188685,9 @@
       ]
     },
     "120": {
+      "division": "Girls Senior",
+      "division_slug": "senior-girls",
+      "weight": 120,
       "primary_count": 25,
       "primary_bar_width": "78.1",
       "eligible_count": 64,
@@ -190039,6 +190207,9 @@
       ]
     },
     "125": {
+      "division": "Girls Senior",
+      "division_slug": "senior-girls",
+      "weight": 125,
       "primary_count": 16,
       "primary_bar_width": "50.0",
       "eligible_count": 44,
@@ -191066,6 +191237,9 @@
       ]
     },
     "130": {
+      "division": "Girls Senior",
+      "division_slug": "senior-girls",
+      "weight": 130,
       "primary_count": 11,
       "primary_bar_width": "34.4",
       "eligible_count": 33,
@@ -191839,6 +192013,9 @@
       ]
     },
     "135": {
+      "division": "Girls Senior",
+      "division_slug": "senior-girls",
+      "weight": 135,
       "primary_count": 13,
       "primary_bar_width": "40.6",
       "eligible_count": 35,
@@ -192676,6 +192853,9 @@
       ]
     },
     "145": {
+      "division": "Girls Senior",
+      "division_slug": "senior-girls",
+      "weight": 145,
       "primary_count": 15,
       "primary_bar_width": "46.9",
       "eligible_count": 39,
@@ -193605,6 +193785,9 @@
       ]
     },
     "185": {
+      "division": "Girls Senior",
+      "division_slug": "senior-girls",
+      "weight": 185,
       "primary_count": 31,
       "primary_bar_width": "96.9",
       "eligible_count": 48,
@@ -194720,6 +194903,9 @@
       ]
     },
     "240": {
+      "division": "Girls Senior",
+      "division_slug": "senior-girls",
+      "weight": 240,
       "primary_count": 5,
       "primary_bar_width": "15.6",
       "eligible_count": 5,
@@ -194843,6 +195029,9 @@
   },
   "intermediate": {
     "55": {
+      "division": "Intermediate",
+      "division_slug": "intermediate",
+      "weight": 55,
       "primary_count": 82,
       "primary_bar_width": "27.4",
       "eligible_count": 493,
@@ -205780,6 +205969,9 @@
       ]
     },
     "59": {
+      "division": "Intermediate",
+      "division_slug": "intermediate",
+      "weight": 59,
       "primary_count": 111,
       "primary_bar_width": "37.1",
       "eligible_count": 534,
@@ -217631,6 +217823,9 @@
       ]
     },
     "64": {
+      "division": "Intermediate",
+      "division_slug": "intermediate",
+      "weight": 64,
       "primary_count": 266,
       "primary_bar_width": "89.0",
       "eligible_count": 771,
@@ -234744,6 +234939,9 @@
       ]
     },
     "69": {
+      "division": "Intermediate",
+      "division_slug": "intermediate",
+      "weight": 69,
       "primary_count": 299,
       "primary_bar_width": "100.0",
       "eligible_count": 747,
@@ -251325,6 +251523,9 @@
       ]
     },
     "74": {
+      "division": "Intermediate",
+      "division_slug": "intermediate",
+      "weight": 74,
       "primary_count": 284,
       "primary_bar_width": "95.0",
       "eligible_count": 664,
@@ -266032,6 +266233,9 @@
       ]
     },
     "79": {
+      "division": "Intermediate",
+      "division_slug": "intermediate",
+      "weight": 79,
       "primary_count": 268,
       "primary_bar_width": "89.6",
       "eligible_count": 516,
@@ -277455,6 +277659,9 @@
       ]
     },
     "84": {
+      "division": "Intermediate",
+      "division_slug": "intermediate",
+      "weight": 84,
       "primary_count": 191,
       "primary_bar_width": "63.9",
       "eligible_count": 374,
@@ -285762,6 +285969,9 @@
       ]
     },
     "90": {
+      "division": "Intermediate",
+      "division_slug": "intermediate",
+      "weight": 90,
       "primary_count": 160,
       "primary_bar_width": "53.5",
       "eligible_count": 343,
@@ -293387,6 +293597,9 @@
       ]
     },
     "98": {
+      "division": "Intermediate",
+      "division_slug": "intermediate",
+      "weight": 98,
       "primary_count": 169,
       "primary_bar_width": "56.5",
       "eligible_count": 307,
@@ -300200,6 +300413,9 @@
       ]
     },
     "108": {
+      "division": "Intermediate",
+      "division_slug": "intermediate",
+      "weight": 108,
       "primary_count": 150,
       "primary_bar_width": "50.2",
       "eligible_count": 227,
@@ -305221,6 +305437,9 @@
       ]
     },
     "122": {
+      "division": "Intermediate",
+      "division_slug": "intermediate",
+      "weight": 122,
       "primary_count": 108,
       "primary_bar_width": "36.1",
       "eligible_count": 171,
@@ -309030,6 +309249,9 @@
       ]
     },
     "148": {
+      "division": "Intermediate",
+      "division_slug": "intermediate",
+      "weight": 148,
       "primary_count": 95,
       "primary_bar_width": "31.8",
       "eligible_count": 106,
@@ -311413,6 +311635,9 @@
       ]
     },
     "177": {
+      "division": "Intermediate",
+      "division_slug": "intermediate",
+      "weight": 177,
       "primary_count": 20,
       "primary_bar_width": "6.7",
       "eligible_count": 20,
@@ -311878,6 +312103,9 @@
   },
   "novice": {
     "60": {
+      "division": "Novice",
+      "division_slug": "novice",
+      "weight": 60,
       "primary_count": 7,
       "primary_bar_width": "2.8",
       "eligible_count": 127,
@@ -314723,6 +314951,9 @@
       ]
     },
     "64": {
+      "division": "Novice",
+      "division_slug": "novice",
+      "weight": 64,
       "primary_count": 30,
       "primary_bar_width": "12.0",
       "eligible_count": 206,
@@ -319322,6 +319553,9 @@
       ]
     },
     "69": {
+      "division": "Novice",
+      "division_slug": "novice",
+      "weight": 69,
       "primary_count": 62,
       "primary_bar_width": "24.7",
       "eligible_count": 348,
@@ -327117,6 +327351,9 @@
       ]
     },
     "74": {
+      "division": "Novice",
+      "division_slug": "novice",
+      "weight": 74,
       "primary_count": 122,
       "primary_bar_width": "48.6",
       "eligible_count": 461,
@@ -337406,6 +337643,9 @@
       ]
     },
     "80": {
+      "division": "Novice",
+      "division_slug": "novice",
+      "weight": 80,
       "primary_count": 191,
       "primary_bar_width": "76.1",
       "eligible_count": 585,
@@ -350467,6 +350707,9 @@
       ]
     },
     "86": {
+      "division": "Novice",
+      "division_slug": "novice",
+      "weight": 86,
       "primary_count": 251,
       "primary_bar_width": "100.0",
       "eligible_count": 543,
@@ -362580,6 +362823,9 @@
       ]
     },
     "93": {
+      "division": "Novice",
+      "division_slug": "novice",
+      "weight": 93,
       "primary_count": 205,
       "primary_bar_width": "81.7",
       "eligible_count": 474,
@@ -373183,6 +373429,9 @@
       ]
     },
     "100": {
+      "division": "Novice",
+      "division_slug": "novice",
+      "weight": 100,
       "primary_count": 168,
       "primary_bar_width": "66.9",
       "eligible_count": 426,
@@ -382718,6 +382967,9 @@
       ]
     },
     "108": {
+      "division": "Novice",
+      "division_slug": "novice",
+      "weight": 108,
       "primary_count": 193,
       "primary_bar_width": "76.9",
       "eligible_count": 362,
@@ -390825,6 +391077,9 @@
       ]
     },
     "116": {
+      "division": "Novice",
+      "division_slug": "novice",
+      "weight": 116,
       "primary_count": 120,
       "primary_bar_width": "47.8",
       "eligible_count": 240,
@@ -396188,6 +396443,9 @@
       ]
     },
     "125": {
+      "division": "Novice",
+      "division_slug": "novice",
+      "weight": 125,
       "primary_count": 104,
       "primary_bar_width": "41.4",
       "eligible_count": 228,
@@ -401271,6 +401529,9 @@
       ]
     },
     "134": {
+      "division": "Novice",
+      "division_slug": "novice",
+      "weight": 134,
       "primary_count": 90,
       "primary_bar_width": "35.9",
       "eligible_count": 164,
@@ -404918,6 +405179,9 @@
       ]
     },
     "154": {
+      "division": "Novice",
+      "division_slug": "novice",
+      "weight": 154,
       "primary_count": 100,
       "primary_bar_width": "39.8",
       "eligible_count": 149,
@@ -408239,6 +408503,9 @@
       ]
     },
     "178": {
+      "division": "Novice",
+      "division_slug": "novice",
+      "weight": 178,
       "primary_count": 55,
       "primary_bar_width": "21.9",
       "eligible_count": 83,
@@ -410128,6 +410395,9 @@
       ]
     },
     "215": {
+      "division": "Novice",
+      "division_slug": "novice",
+      "weight": 215,
       "primary_count": 45,
       "primary_bar_width": "17.9",
       "eligible_count": 46,
@@ -411185,6 +411455,9 @@
   },
   "senior": {
     "74": {
+      "division": "Senior",
+      "division_slug": "senior",
+      "weight": 74,
       "primary_count": 19,
       "primary_bar_width": "13.6",
       "eligible_count": 121,
@@ -413894,6 +414167,9 @@
       ]
     },
     "79": {
+      "division": "Senior",
+      "division_slug": "senior",
+      "weight": 79,
       "primary_count": 14,
       "primary_bar_width": "10.0",
       "eligible_count": 157,
@@ -417403,6 +417679,9 @@
       ]
     },
     "84": {
+      "division": "Senior",
+      "division_slug": "senior",
+      "weight": 84,
       "primary_count": 33,
       "primary_bar_width": "23.6",
       "eligible_count": 223,
@@ -422376,6 +422655,9 @@
       ]
     },
     "90": {
+      "division": "Senior",
+      "division_slug": "senior",
+      "weight": 90,
       "primary_count": 78,
       "primary_bar_width": "55.7",
       "eligible_count": 281,
@@ -428625,6 +428907,9 @@
       ]
     },
     "96": {
+      "division": "Senior",
+      "division_slug": "senior",
+      "weight": 96,
       "primary_count": 89,
       "primary_bar_width": "63.6",
       "eligible_count": 278,
@@ -434796,6 +435081,9 @@
       ]
     },
     "103": {
+      "division": "Senior",
+      "division_slug": "senior",
+      "weight": 103,
       "primary_count": 86,
       "primary_bar_width": "61.4",
       "eligible_count": 307,
@@ -441645,6 +441933,9 @@
       ]
     },
     "110": {
+      "division": "Senior",
+      "division_slug": "senior",
+      "weight": 110,
       "primary_count": 115,
       "primary_bar_width": "82.1",
       "eligible_count": 325,
@@ -448870,6 +449161,9 @@
       ]
     },
     "118": {
+      "division": "Senior",
+      "division_slug": "senior",
+      "weight": 118,
       "primary_count": 140,
       "primary_bar_width": "100.0",
       "eligible_count": 343,
@@ -456463,6 +456757,9 @@
       ]
     },
     "126": {
+      "division": "Senior",
+      "division_slug": "senior",
+      "weight": 126,
       "primary_count": 126,
       "primary_bar_width": "90.0",
       "eligible_count": 309,
@@ -463296,6 +463593,9 @@
       ]
     },
     "135": {
+      "division": "Senior",
+      "division_slug": "senior",
+      "weight": 135,
       "primary_count": 136,
       "primary_bar_width": "97.1",
       "eligible_count": 281,
@@ -469501,6 +469801,9 @@
       ]
     },
     "144": {
+      "division": "Senior",
+      "division_slug": "senior",
+      "weight": 144,
       "primary_count": 92,
       "primary_bar_width": "65.7",
       "eligible_count": 199,
@@ -473894,6 +474197,9 @@
       ]
     },
     "154": {
+      "division": "Senior",
+      "division_slug": "senior",
+      "weight": 154,
       "primary_count": 84,
       "primary_bar_width": "60.0",
       "eligible_count": 160,
@@ -477437,6 +477743,9 @@
       ]
     },
     "164": {
+      "division": "Senior",
+      "division_slug": "senior",
+      "weight": 164,
       "primary_count": 52,
       "primary_bar_width": "37.1",
       "eligible_count": 106,
@@ -479796,6 +480105,9 @@
       ]
     },
     "176": {
+      "division": "Senior",
+      "division_slug": "senior",
+      "weight": 176,
       "primary_count": 43,
       "primary_bar_width": "30.7",
       "eligible_count": 94,
@@ -481879,6 +482191,9 @@
       ]
     },
     "188": {
+      "division": "Senior",
+      "division_slug": "senior",
+      "weight": 188,
       "primary_count": 37,
       "primary_bar_width": "26.4",
       "eligible_count": 75,
@@ -483548,6 +483863,9 @@
       ]
     },
     "215": {
+      "division": "Senior",
+      "division_slug": "senior",
+      "weight": 215,
       "primary_count": 39,
       "primary_bar_width": "27.9",
       "eligible_count": 66,
@@ -485019,6 +485337,9 @@
       ]
     },
     "275": {
+      "division": "Senior",
+      "division_slug": "senior",
+      "weight": 275,
       "primary_count": 26,
       "primary_bar_width": "18.6",
       "eligible_count": 29,

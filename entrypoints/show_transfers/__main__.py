@@ -17,10 +17,10 @@ class _ForbidExtra(pydantic.BaseModel):
 
 
 class _Transfer(_ForbidExtra):
-    usaw_number: str
-    current_club: str
-    previous_year_club: str
-    placement: str
+    usaw_number: str = pydantic.Field(alias="USAW Number")
+    current_club: str = pydantic.Field(alias="Current club")
+    previous_year_club: str = pydantic.Field(alias="Previous year club")
+    placement: str = pydantic.Field(alias="Placement")
 
 
 def _sort_transfer(transfer: _Transfer) -> tuple[str, str, str]:

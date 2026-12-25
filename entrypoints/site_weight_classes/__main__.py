@@ -11,6 +11,16 @@ import weight_util
 _HERE = pathlib.Path(__file__).resolve().parent
 _ROOT = _HERE.parent.parent
 _QUANTIZE_TENTH = decimal.Decimal("0.1")
+_DIVISIONS_ORDERED = (
+    bracket_util.Division.BANTAM,
+    bracket_util.Division.GIRLS_BANTAM,
+    bracket_util.Division.INTERMEDIATE,
+    bracket_util.Division.GIRLS_INTERMEDIATE,
+    bracket_util.Division.NOVICE,
+    bracket_util.Division.GIRLS_NOVICE,
+    bracket_util.Division.SENIOR,
+    bracket_util.Division.GIRLS_SENIOR,
+)
 
 
 class _ForbidExtra(pydantic.BaseModel):
@@ -52,36 +62,17 @@ _WeightMap = dict[int, _WeightClass]
 _WeightClassMap = dict[bracket_util.Division, _WeightMap]
 
 
-class _RootWeightClassMap(pydantic.RootModel[_WeightClassMap]):
-    pass
-
-
 def _athlete_key(athlete: _AthleteWinLoss) -> tuple[decimal.Decimal, str]:
     record_weighted_score = athlete.record_weighted_score
     return -record_weighted_score, athlete.name
 
 
-def _sort_weight_class(weight_class: _WeightClass) -> _WeightClass:
-    weight_class.athletes = sorted(weight_class.athletes, key=_athlete_key)
-    return weight_class
+class _RootWeightClasses(pydantic.RootModel[list[_WeightClass]]):
+    pass
 
 
-def _sort_weight_map(weight_map: _WeightMap) -> _WeightMap:
-    sorted_weights = sorted(weight_map.keys())
-    return {key: _sort_weight_class(weight_map[key]) for key in sorted_weights}
-
-
-def _division_key(division: bracket_util.Division) -> str:
-    return division.value
-
-
-def _save_all_weights(weight_class_map: _WeightClassMap) -> None:
-    sorted_keys = sorted(weight_class_map.keys(), key=_division_key)
-    sorted_output = {
-        key: _sort_weight_map(weight_class_map[key]) for key in sorted_keys
-    }
-
-    as_root = _RootWeightClassMap(root=sorted_output)
+def _save_all_weights(weight_classes: list[_WeightClass]) -> None:
+    as_root = _RootWeightClasses(root=weight_classes)
     as_json = as_root.model_dump_json(indent=2)
 
     filename = _ROOT / "_parsed-data" / "classes-for-site.json"
@@ -244,7 +235,31 @@ def main() -> None:
                 primary_bar_width
             ).quantize(_QUANTIZE_TENTH)
 
-    _save_all_weights(weight_class_map)
+    # Convert into a list (in specific order) and ensure athletes are sorted
+    # in every weight class
+
+    weight_classes: list[_WeightClass] = []
+    for division in _DIVISIONS_ORDERED:
+        weights = weight_util.get_weight_classes(division)
+        weight_map = weight_class_map.pop(division, None)
+        if weight_map is None:
+            raise NotImplementedError("Missing key invariant violation")
+
+        for weight in weights:
+            weight_class = weight_map.pop(weight, None)
+            if weight_class is None:
+                raise ValueError("Missing weight class", division, weight)
+
+            weight_class.athletes = sorted(weight_class.athletes, key=_athlete_key)
+            weight_classes.append(weight_class)
+
+        if weight_map:
+            raise ValueError("Not all weights were used", division)
+
+    if weight_class_map:
+        raise ValueError("Not all divisions were used")
+
+    _save_all_weights(weight_classes)
 
 
 if __name__ == "__main__":

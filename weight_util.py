@@ -219,7 +219,7 @@ def _get_age_groups(
     raise NotImplementedError("Unknown gender", gender)
 
 
-def _get_weight_classes(division: bracket_util.Division) -> tuple[int, ...]:
+def get_weight_classes(division: bracket_util.Division) -> tuple[int, ...]:
     if division == bracket_util.Division.BANTAM:
         return (43, 46, 49, 52, 55, 58, 62, 66, 70, 76, 84, 95, 120)
 
@@ -349,7 +349,7 @@ def _get_projected_weight_classes(
 
     projected_weight_classes: list[WeightClass] = []
     for division in divisions:
-        weight_classes = _get_weight_classes(division)
+        weight_classes = get_weight_classes(division)
         matched_weights = _match_weights(projected_weight, weight_classes)
         for weight in matched_weights:
             projected_weight_classes.append(

@@ -169,3 +169,6 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+
+# TODO: Print out a list of SQ transfers

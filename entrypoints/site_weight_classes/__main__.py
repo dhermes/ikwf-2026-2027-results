@@ -37,7 +37,11 @@ class _AthleteWinLoss(_ForbidExtra):
     previous_year_result: str | None
 
 
-_WeightMap = dict[int, list[_AthleteWinLoss]]
+class _WeightClass(_ForbidExtra):
+    athletes: list[_AthleteWinLoss]
+
+
+_WeightMap = dict[int, _WeightClass]
 _WeightClassMap = dict[bracket_util.Division, _WeightMap]
 
 
@@ -50,13 +54,14 @@ def _athlete_key(athlete: _AthleteWinLoss) -> tuple[decimal.Decimal, str]:
     return -record_weighted_score, athlete.name
 
 
-def _sort_athletes(athletes: list[_AthleteWinLoss]) -> list[_AthleteWinLoss]:
-    return sorted(athletes, key=_athlete_key)
+def _sort_weight_class(weight_class: _WeightClass) -> _WeightClass:
+    athletes = sorted(weight_class.athletes, key=_athlete_key)
+    return _WeightClass(athletes=athletes)
 
 
 def _sort_weight_map(weight_map: _WeightMap) -> _WeightMap:
     sorted_weights = sorted(weight_map.keys())
-    return {key: _sort_athletes(weight_map[key]) for key in sorted_weights}
+    return {key: _sort_weight_class(weight_map[key]) for key in sorted_weights}
 
 
 def _division_key(division: bracket_util.Division) -> str:
@@ -159,7 +164,7 @@ def main() -> None:
             within_division = weight_class_map[division]
             weight = projected_weight_class.weight
             if weight not in within_division:
-                within_division[weight] = []
+                within_division[weight] = _WeightClass(athletes=[])
 
             within_weight = within_division[weight]
 
@@ -167,7 +172,7 @@ def main() -> None:
                 division, records
             )
             winloss_by_division = _get_winloss_by_division(records)
-            within_weight.append(
+            within_weight.athletes.append(
                 _AthleteWinLoss(
                     name=athlete_info.name,
                     club_name=athlete_info.club_name,

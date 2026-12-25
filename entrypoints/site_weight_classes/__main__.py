@@ -21,6 +21,7 @@ _DIVISIONS_ORDERED = (
     bracket_util.Division.SENIOR,
     bracket_util.Division.GIRLS_SENIOR,
 )
+_WEIGHT_TOO_LOW_FRACTION = decimal.Decimal("0.8")
 
 
 class _ForbidExtra(pydantic.BaseModel):
@@ -34,7 +35,7 @@ class _DivisionWinLoss(_ForbidExtra):
     record: str
 
 
-class _AthleteWinLoss(_ForbidExtra):
+class _WeightClassEntry(_ForbidExtra):
     name: str
     club_name: str
     ikwf_age: int
@@ -43,6 +44,8 @@ class _AthleteWinLoss(_ForbidExtra):
     primary: bool
     win: int
     loss: int
+    age_below_division: bool
+    weight_threshold: int
     winloss_by_division: list[_DivisionWinLoss]
     record_weighted_score: decimal.Decimal
     previous_year_result: str | None
@@ -53,16 +56,16 @@ class _WeightClass(_ForbidExtra):
     primary_count: int
     primary_bar_width: decimal.Decimal
     eligible_count: int
-    athletes: list[_AthleteWinLoss]
+    athletes: list[_WeightClassEntry]
 
 
 _WeightMap = dict[int, _WeightClass]
 _WeightClassMap = dict[bracket_util.Division, _WeightMap]
 
 
-def _athlete_key(athlete: _AthleteWinLoss) -> tuple[decimal.Decimal, str]:
-    record_weighted_score = athlete.record_weighted_score
-    return -record_weighted_score, athlete.name
+def _entry_key(entry: _WeightClassEntry) -> tuple[decimal.Decimal, str]:
+    record_weighted_score = entry.record_weighted_score
+    return -record_weighted_score, entry.name
 
 
 class _WeightClassSummary(_ForbidExtra):
@@ -173,6 +176,46 @@ def _get_winloss_by_division(records: record_util.Records) -> list[_DivisionWinL
     return all_divisions
 
 
+def _get_age_below_division(division: bracket_util.Division, ikwf_age: int) -> bool:
+    if (
+        division in (bracket_util.Division.SENIOR, bracket_util.Division.GIRLS_SENIOR)
+        and ikwf_age < 13
+    ):
+        return True
+
+    if (
+        division in (bracket_util.Division.NOVICE, bracket_util.Division.GIRLS_NOVICE)
+        and ikwf_age < 11
+    ):
+        return True
+
+    if (
+        division
+        in (
+            bracket_util.Division.INTERMEDIATE,
+            bracket_util.Division.GIRLS_INTERMEDIATE,
+        )
+        and ikwf_age < 9
+    ):
+        return True
+
+    return (
+        division in (bracket_util.Division.BANTAM, bracket_util.Division.GIRLS_BANTAM)
+        and ikwf_age < 7
+    )
+
+
+def _get_weight_threshold(weight: int, projected_weight: decimal.Decimal) -> int:
+    if projected_weight > weight:
+        return 1
+
+    too_low = decimal.Decimal(weight) * _WEIGHT_TOO_LOW_FRACTION
+    if projected_weight < too_low:
+        return -1
+
+    return 0
+
+
 def main() -> None:
     usaw_roster_map = club_util.get_usaw_roster_map()
     record_by_usaw = record_util.load_records()
@@ -211,8 +254,15 @@ def main() -> None:
             within_weight.eligible_count += 1
             if projected_weight_class.primary:
                 within_weight.primary_count += 1
+
+            age_below_division = _get_age_below_division(
+                division, wrestler_info.ikwf_age
+            )
+            weight_threshold = _get_weight_threshold(
+                weight, wrestler_info.projected_weight
+            )
             within_weight.athletes.append(
-                _AthleteWinLoss(
+                _WeightClassEntry(
                     name=athlete_info.name,
                     club_name=athlete_info.club_name,
                     ikwf_age=wrestler_info.ikwf_age,
@@ -221,6 +271,8 @@ def main() -> None:
                     primary=projected_weight_class.primary,
                     win=records.win,
                     loss=records.loss,
+                    age_below_division=age_below_division,
+                    weight_threshold=weight_threshold,
                     winloss_by_division=winloss_by_division,
                     record_weighted_score=record_weighted_score,
                     previous_year_result=previous_year_result,
@@ -259,7 +311,7 @@ def main() -> None:
             if weight_class is None:
                 raise ValueError("Missing weight class", division, weight)
 
-            weight_class.athletes = sorted(weight_class.athletes, key=_athlete_key)
+            weight_class.athletes = sorted(weight_class.athletes, key=_entry_key)
             weight_class_summary.weight_classes.append(weight_class)
 
         if weight_map:

@@ -17,6 +17,7 @@ uv run python -m entrypoints.validate_age
 uv run python -m entrypoints.store_weigh_ins
 uv run python -m entrypoints.store_win_loss
 uv run python -m entrypoints.site_weight_classes
+# TODO: Print out a list of SQ transfers
 
 # Remaining tasks needed
 # - Validate gender against `division`

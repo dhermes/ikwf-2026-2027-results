@@ -42,6 +42,11 @@ def _get_usaw_roster_map() -> dict[str, _AthleteInfo]:
     return athlete_infos
 
 
+class _DivisionWinLoss(_ForbidExtra):
+    division: str
+    record: str
+
+
 class _AthleteWinLoss(_ForbidExtra):
     name: str
     club_name: str
@@ -49,7 +54,9 @@ class _AthleteWinLoss(_ForbidExtra):
     sectional: club_util.Sectional
     projected_weight: decimal.Decimal
     primary: bool
-    records: record_util.Records
+    win: int
+    loss: int
+    winloss_by_division: list[_DivisionWinLoss]
     record_weighted_score: decimal.Decimal
     previous_year_result: str | None
 
@@ -120,6 +127,66 @@ def _display_previous_year_result(
     return f"State Placer ({result_info.placement_state}), {bracket_str}"
 
 
+def _sort_division_win_loss(division_win_loss: _DivisionWinLoss) -> int:
+    division = division_win_loss.division
+    if division == "Overall":
+        return 0
+    if division == "Senior":
+        return 1
+    if division == "Girls Senior":
+        return 2
+    if division == "Girls Open":
+        return 3
+    if division == "Novice":
+        return 4
+    if division == "Girls Novice":
+        return 5
+    if division == "Intermediate":
+        return 6
+    if division == "Girls Intermediate":
+        return 7
+    if division == "Bantam":
+        return 8
+    if division == "Girls Bantam":
+        return 9
+    if division == "Tot":
+        return 10
+    if division == "Girls Tot":
+        return 11
+
+    raise NotImplementedError("Unknown division", division)
+
+
+def _extended_division_display(division: bracket_util.Division) -> str:
+    if division == bracket_util.Division.GIRLS_OPEN:
+        return "Girls Open"
+
+    if division == bracket_util.Division.GIRLS_TOT:
+        return "Girls Tot"
+
+    if division == bracket_util.Division.TOT:
+        return "Tot"
+
+    return bracket_util.division_display(division)
+
+
+def _get_winloss_by_division(records: record_util.Records) -> list[_DivisionWinLoss]:
+    all_divisions = [
+        _DivisionWinLoss(division="Overall", record=f"{records.win}-{records.loss}")
+    ]
+    for division, division_record in records.by_division.items():
+        division_str = _extended_division_display(division)
+        all_divisions.append(
+            _DivisionWinLoss(
+                division=division_str,
+                record=f"{division_record.win}-{division_record.loss}",
+            )
+        )
+
+    all_divisions.sort(key=_sort_division_win_loss)
+    return all_divisions
+
+
 def main() -> None:
     usaw_roster_map = _get_usaw_roster_map()
     record_by_usaw = record_util.load_records()
@@ -150,6 +217,7 @@ def main() -> None:
             record_weighted_score = record_util.get_record_weighted_score(
                 division, records
             )
+            winloss_by_division = _get_winloss_by_division(records)
             within_weight.append(
                 _AthleteWinLoss(
                     name=athlete_info.name,
@@ -158,7 +226,9 @@ def main() -> None:
                     sectional=sectional,
                     projected_weight=wrestler_info.projected_weight,
                     primary=projected_weight_class.primary,
-                    records=records,
+                    win=records.win,
+                    loss=records.loss,
+                    winloss_by_division=winloss_by_division,
                     record_weighted_score=record_weighted_score,
                     previous_year_result=previous_year_result,
                 )
@@ -169,6 +239,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-
-
-# TODO: Print out a list of SQ transfers

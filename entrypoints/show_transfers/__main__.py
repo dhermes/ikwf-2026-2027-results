@@ -18,13 +18,19 @@ class _ForbidExtra(pydantic.BaseModel):
 
 class _Transfer(_ForbidExtra):
     usaw_number: str = pydantic.Field(alias="USAW Number")
+    name: str = pydantic.Field(alias="Name")
     current_club: str = pydantic.Field(alias="Current club")
     previous_year_club: str = pydantic.Field(alias="Previous year club")
     placement: str = pydantic.Field(alias="Placement")
 
 
-def _sort_transfer(transfer: _Transfer) -> tuple[str, str, str]:
-    return transfer.current_club, transfer.previous_year_club, transfer.usaw_number
+def _sort_transfer(transfer: _Transfer) -> tuple[str, str, str, str]:
+    return (
+        transfer.current_club,
+        transfer.previous_year_club,
+        transfer.name,
+        transfer.usaw_number,
+    )
 
 
 class _Transfers(pydantic.RootModel[list[_Transfer]]):
@@ -66,6 +72,7 @@ def main() -> None:
         transfers.append(
             _Transfer(
                 usaw_number=usaw_number,
+                name=rostered_athlete.name,
                 current_club=current_club,
                 previous_year_club=previous_year_club,
                 placement=placement,

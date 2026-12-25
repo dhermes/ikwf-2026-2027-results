@@ -78,16 +78,6 @@ def _save_all_weights(weight_class_map: _WeightClassMap) -> None:
         file_obj.write("\n")
 
 
-def _display_previous_year_result(
-    usaw_number: str, previous_year_results: dict[str, record_util.PreviousYearResult]
-) -> str | None:
-    result_info = previous_year_results.get(usaw_number)
-    if result_info is None:
-        return None
-
-    return result_info.show_placement()
-
-
 def _sort_division_win_loss(division_win_loss: _DivisionWinLoss) -> int:
     division = division_win_loss.division
     if division == "Overall":
@@ -152,16 +142,14 @@ def main() -> None:
     usaw_roster_map = club_util.get_usaw_roster_map()
     record_by_usaw = record_util.load_records()
     wrestler_info_by_usaw = weight_util.load_wrestler_info()
-    previous_year_results = record_util.load_previous_year_results()
+    previous_year_info = record_util.load_previous_year_info()
 
     weight_class_map: _WeightClassMap = {}
     for usaw_number, wrestler_info in wrestler_info_by_usaw.items():
         records = record_by_usaw[usaw_number]
         athlete_info = usaw_roster_map[usaw_number]
         sectional = athlete_info.sectional
-        previous_year_result = _display_previous_year_result(
-            usaw_number, previous_year_results
-        )
+        previous_year_result = previous_year_info.get(usaw_number)
 
         for projected_weight_class in wrestler_info.projected_weight_classes:
             division = projected_weight_class.division

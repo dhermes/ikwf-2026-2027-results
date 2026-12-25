@@ -194,3 +194,16 @@ def load_previous_year_results() -> dict[str, PreviousYearResult]:
 
     validated = _PreviousYearResults.model_validate_json(as_json)
     return validated.root
+
+
+class _DictStrStr(pydantic.RootModel[dict[str, str]]):
+    pass
+
+
+def load_previous_year_info() -> dict[str, str]:
+    filename = _HERE / "_parsed-data" / "2026-info.json"
+    with open(filename, "rb") as file_obj:
+        as_json = file_obj.read()
+
+    validated = _DictStrStr.model_validate_json(as_json)
+    return validated.root

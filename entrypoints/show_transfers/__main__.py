@@ -9,6 +9,14 @@ import record_util
 _HERE = pathlib.Path(__file__).resolve().parent
 _ROOT = _HERE.parent.parent
 
+_RENAMES = {
+    "Aurora Wrestling Club": "Aurora Tomcat Wrestling Club",
+    "Combative Sports Athletic Center Wrestling": "Purler Athletic Center WC",
+    "Homewood-Flossmoor RTC": "HF Vikings WC",
+    "Midway WC": "EPTC Midway WC",
+    "Young Warrior Wrestling Academy": "Granite City Young Warriors Wrestling",
+}
+
 
 class _ForbidExtra(pydantic.BaseModel):
     model_config = pydantic.ConfigDict(
@@ -65,7 +73,8 @@ def main() -> None:
 
         current_club = rostered_athlete.club_name
         previous_year_club = previous_year_result.club
-        if current_club == previous_year_club:
+        previous_normalized = _RENAMES.get(previous_year_club, previous_year_club)
+        if current_club == previous_normalized:
             continue
 
         placement = previous_year_result.show_placement()

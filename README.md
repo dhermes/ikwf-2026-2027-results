@@ -21,8 +21,8 @@ uv run python -m entrypoints.show_transfers
 
 # Remaining tasks needed
 # - Validate gender against `division`
-# - Store a mapping from USAW number to SOS (strength of schedule); TBD how
 # - Try to deal with `GIRLS_OPEN` (define the classes)
+# - Store a mapping from USAW number to SOS (strength of schedule); TBD how
 ```
 
 Supporting data:

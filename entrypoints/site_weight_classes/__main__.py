@@ -18,30 +18,6 @@ class _ForbidExtra(pydantic.BaseModel):
     )
 
 
-class _AthleteInfo(_ForbidExtra):
-    name: str
-    club_name: str
-    sectional: club_util.Sectional
-
-
-def _get_usaw_roster_map() -> dict[str, _AthleteInfo]:
-    rosters = club_util.load_rosters()
-    athlete_infos: dict[str, _AthleteInfo] = {}
-    for club_info in rosters:
-        for athlete in club_info.athletes:
-            usaw_number = athlete.usaw_number
-            if usaw_number in athlete_infos:
-                raise KeyError("Duplicate athlete", usaw_number)
-
-            athlete_infos[usaw_number] = _AthleteInfo(
-                name=athlete.name,
-                club_name=club_info.club_name,
-                sectional=club_info.sectional,
-            )
-
-    return athlete_infos
-
-
 class _DivisionWinLoss(_ForbidExtra):
     division: str
     record: str
@@ -109,22 +85,7 @@ def _display_previous_year_result(
     if result_info is None:
         return None
 
-    division_str = bracket_util.division_display(result_info.division)
-    bracket_str = f"{division_str} {result_info.weight}"
-
-    if result_info.placement_state == "":
-        if result_info.placement_sectional == "1st":
-            return f"Sectional Champion, {bracket_str}"
-
-        return f"State Qualifier, {bracket_str}"
-
-    if result_info.placement_state == "1st":
-        return f"State Champion, {bracket_str}"
-
-    if result_info.placement_state == "2nd":
-        return f"State Finalist (2nd), {bracket_str}"
-
-    return f"State Placer ({result_info.placement_state}), {bracket_str}"
+    return result_info.show_placement()
 
 
 def _sort_division_win_loss(division_win_loss: _DivisionWinLoss) -> int:
@@ -188,7 +149,7 @@ def _get_winloss_by_division(records: record_util.Records) -> list[_DivisionWinL
 
 
 def main() -> None:
-    usaw_roster_map = _get_usaw_roster_map()
+    usaw_roster_map = club_util.get_usaw_roster_map()
     record_by_usaw = record_util.load_records()
     wrestler_info_by_usaw = weight_util.load_wrestler_info()
     previous_year_results = record_util.load_previous_year_results()

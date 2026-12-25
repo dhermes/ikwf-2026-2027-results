@@ -164,6 +164,24 @@ class PreviousYearResult(_ForbidExtra):
     usaw_number: str
     placement_state: str
 
+    def show_placement(self) -> str:
+        division_str = bracket_util.division_display(self.division)
+        bracket_str = f"{division_str} {self.weight}"
+
+        if self.placement_state == "":
+            if self.placement_sectional == "1st":
+                return f"Sectional Champion, {bracket_str}"
+
+            return f"State Qualifier, {bracket_str}"
+
+        if self.placement_state == "1st":
+            return f"State Champion, {bracket_str}"
+
+        if self.placement_state == "2nd":
+            return f"State Finalist (2nd), {bracket_str}"
+
+        return f"State Placer ({self.placement_state}), {bracket_str}"
+
 
 class _PreviousYearResults(pydantic.RootModel[dict[str, PreviousYearResult]]):
     pass

@@ -50,6 +50,30 @@ def load_rosters() -> list[ClubInfo]:
     return validated.root
 
 
+class AthleteInfo(_ForbidExtra):
+    name: str
+    club_name: str
+    sectional: Sectional
+
+
+def get_usaw_roster_map() -> dict[str, AthleteInfo]:
+    rosters = load_rosters()
+    athlete_infos: dict[str, AthleteInfo] = {}
+    for club_info in rosters:
+        for athlete in club_info.athletes:
+            usaw_number = athlete.usaw_number
+            if usaw_number in athlete_infos:
+                raise KeyError("Duplicate athlete", usaw_number)
+
+            athlete_infos[usaw_number] = AthleteInfo(
+                name=athlete.name,
+                club_name=club_info.club_name,
+                sectional=club_info.sectional,
+            )
+
+    return athlete_infos
+
+
 def save_rosters(rosters: list[ClubInfo]) -> None:
     validated = _Clubs(root=rosters)
     as_json = validated.model_dump_json(indent=2)

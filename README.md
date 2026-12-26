@@ -1,23 +1,47 @@
 ```
 uv run python -m entrypoints.determine_club_ids
+# ^ Produces: _parsed-data/club-ids.json
 uv run python -m entrypoints.rosters_raw_html
+# ^ Produces: _raw-data/ikwf-rosters/{ID}.html
 uv run python -m entrypoints.parse_rosters
+# ^ Produces: _parsed-data/rosters.json
 uv run python -m entrypoints.save_flowrestling_participants
+# ^ Produces: _raw-data/flowrestling/{EVENT_ID}.json
 uv run python -m entrypoints.save_flowrestling_result_csvs
+# ^ Produces: _raw-data/flowrestling/{EVENT_ID}.csv
 uv run python -m entrypoints.save_usabracketing_participants
+# ^ Produces: _raw-data/usabracketing/{EVENT_ID}.participants-html.json
 uv run python -m entrypoints.transform_usabracketing_participants
+# ^ Produces: _raw-data/usabracketing/{EVENT_ID}.participants.json
 uv run python -m entrypoints.save_usabracketing_result_html
+# ^ Produces: _raw-data/usabracketing/{EVENT_ID}.results-html.json
 uv run python -m entrypoints.match_teams
+# ^ Produces / iterates on: _parsed-data/event-teams.json
 uv run python -m entrypoints.match_athletes
+# ^ Produces / iterates on: _parsed-data/event-athletes.json
 uv run python -m entrypoints.transform_matches
+# ^ Produces: _parsed-data/event-matches.json
 uv run python -m entrypoints.update_matched_athletes
+# ^ Updates: _parsed-data/event-athletes.json
 uv run python -m entrypoints.match_athlete_any_club
+# ^ Updates: _parsed-data/event-athletes.json
 uv run python -m entrypoints.join_matches
+# ^ Produces: _parsed-data/all-results.json
 uv run python -m entrypoints.validate_age
+# ^ Produces: _parsed-data/age-infractions.csv
 uv run python -m entrypoints.store_weigh_ins
+# ^ Produces: _parsed-data/weigh-ins.json
 uv run python -m entrypoints.store_win_loss
+# ^ Produces: _parsed-data/win-loss.json
 uv run python -m entrypoints.site_weight_classes
-uv run python -m entrypoints.show_transfers
+# ^ Produces: _parsed-data/classes-for-site.json
+# ^ Uses:
+#   - _parsed-data/rosters.json
+#   - _parsed-data/win-loss.json
+#   - _parsed-data/weigh-ins.json
+#   - _parsed-data/2026-info.json
+uv run python -m entrypoints.
+# ^ Produces: _parsed-data/transfers.csv
 
 # Remaining tasks needed
 # - Validate gender against `division`

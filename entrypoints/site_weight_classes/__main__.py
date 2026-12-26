@@ -1,3 +1,4 @@
+import datetime
 import decimal
 import pathlib
 
@@ -41,6 +42,7 @@ class _WeightClassEntry(_ForbidExtra):
     ikwf_age: int
     sectional: club_util.Sectional
     projected_weight: decimal.Decimal
+    weigh_ins: list[weight_util.WeighIn]
     primary: bool
     win: int
     loss: int
@@ -268,6 +270,7 @@ def main() -> None:
                     ikwf_age=wrestler_info.ikwf_age,
                     sectional=sectional,
                     projected_weight=wrestler_info.projected_weight,
+                    weigh_ins=wrestler_info.weigh_ins,
                     primary=projected_weight_class.primary,
                     win=records.win,
                     loss=records.loss,

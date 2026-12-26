@@ -21,7 +21,7 @@ WeighInKey = tuple[datetime.date, decimal.Decimal]
 
 class WeighIn(_ForbidExtra):
     event_date: datetime.date
-    weight: decimal.Decimal
+    weight: decimal.Decimal  # TODO: Allow `| None` to capture everything
 
     def to_key(self) -> WeighInKey:
         return self.event_date, self.weight

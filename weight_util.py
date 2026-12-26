@@ -311,8 +311,11 @@ def _match_weights(
     return []
 
 
-def _set_primary_weight(weight_classes: list[WeightClass]) -> None:
+def _set_primary_weight(ikwf_age: int, weight_classes: list[WeightClass]) -> None:
     if not weight_classes:
+        return
+
+    if ikwf_age < 7:
         return
 
     min_index: int | None = None
@@ -356,6 +359,6 @@ def _get_projected_weight_classes(
                 WeightClass(division=division, weight=weight, primary=False)
             )
 
-    _set_primary_weight(projected_weight_classes)
+    _set_primary_weight(ikwf_age, projected_weight_classes)
 
     return projected_weight_classes

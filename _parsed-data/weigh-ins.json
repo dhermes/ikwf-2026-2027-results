@@ -44807,7 +44807,7 @@
       {
         "division": "girls_bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -75839,7 +75839,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -76741,7 +76741,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -80555,7 +80555,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -82014,7 +82014,7 @@
       {
         "division": "girls_bantam",
         "weight": 50,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -84704,7 +84704,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -85291,7 +85291,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -86618,7 +86618,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -88444,7 +88444,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -91428,7 +91428,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -101434,7 +101434,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -105951,7 +105951,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -106101,7 +106101,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -108844,7 +108844,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -112630,7 +112630,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -112992,7 +112992,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -113152,7 +113152,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -113419,7 +113419,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -113741,7 +113741,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -114217,7 +114217,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -114266,7 +114266,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -114341,7 +114341,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -114647,7 +114647,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -114701,7 +114701,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -115105,7 +115105,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -115158,7 +115158,7 @@
       {
         "division": "girls_bantam",
         "weight": 50,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -115185,7 +115185,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -115784,7 +115784,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -116168,7 +116168,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -116501,7 +116501,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -116555,7 +116555,7 @@
       {
         "division": "girls_bantam",
         "weight": 50,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -116683,7 +116683,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -116963,7 +116963,7 @@
       {
         "division": "girls_bantam",
         "weight": 45,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -117047,7 +117047,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -117178,7 +117178,7 @@
       {
         "division": "girls_bantam",
         "weight": 45,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -117276,7 +117276,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -117462,7 +117462,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -118181,7 +118181,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -118359,7 +118359,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -118407,7 +118407,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -118740,7 +118740,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -118940,7 +118940,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -119354,7 +119354,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -119550,7 +119550,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -119577,7 +119577,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -119873,7 +119873,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -119974,7 +119974,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -120213,7 +120213,7 @@
       {
         "division": "bantam",
         "weight": 70,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -120689,7 +120689,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -120829,7 +120829,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -121131,7 +121131,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -121236,7 +121236,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -121907,7 +121907,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -122260,7 +122260,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -122283,7 +122283,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -122426,7 +122426,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -122587,7 +122587,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -122610,7 +122610,7 @@
       {
         "division": "bantam",
         "weight": 76,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -122670,7 +122670,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -123803,7 +123803,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -124238,7 +124238,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -124291,7 +124291,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -124685,7 +124685,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -125702,7 +125702,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -125793,7 +125793,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -126290,7 +126290,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -126312,7 +126312,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -126914,7 +126914,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -127703,7 +127703,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -128912,7 +128912,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -129554,7 +129554,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -130197,7 +130197,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -130434,7 +130434,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -130465,7 +130465,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -130529,7 +130529,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -130664,7 +130664,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -130929,7 +130929,7 @@
       {
         "division": "girls_bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -131011,7 +131011,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -131042,7 +131042,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -131905,7 +131905,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -131950,7 +131950,7 @@
       {
         "division": "bantam",
         "weight": 95,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -132000,7 +132000,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -132054,7 +132054,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -132789,7 +132789,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -133253,7 +133253,7 @@
       {
         "division": "girls_bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -134122,7 +134122,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -134276,7 +134276,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -134303,7 +134303,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -134521,7 +134521,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -134575,7 +134575,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -134666,7 +134666,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -135046,7 +135046,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -135068,7 +135068,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -135278,7 +135278,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -135362,7 +135362,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -135415,7 +135415,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -135554,7 +135554,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -135608,7 +135608,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -135635,7 +135635,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -136225,7 +136225,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -136632,7 +136632,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -136668,7 +136668,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -136717,7 +136717,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -139282,7 +139282,7 @@
       {
         "division": "girls_bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -140117,7 +140117,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -140372,7 +140372,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -140511,7 +140511,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -140576,7 +140576,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -140806,7 +140806,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -140833,7 +140833,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -141209,7 +141209,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -141319,7 +141319,7 @@
       {
         "division": "bantam",
         "weight": 120,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -142594,7 +142594,7 @@
       {
         "division": "bantam",
         "weight": 70,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -143351,7 +143351,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -143455,7 +143455,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -143599,7 +143599,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -144982,7 +144982,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -145032,7 +145032,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -145355,7 +145355,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -146229,7 +146229,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -146260,7 +146260,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -146436,7 +146436,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -146649,7 +146649,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -147022,7 +147022,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -147221,7 +147221,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -147578,7 +147578,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -147605,7 +147605,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -148101,7 +148101,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -148590,7 +148590,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -148664,7 +148664,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -148950,7 +148950,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -149197,7 +149197,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -149879,7 +149879,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -150223,7 +150223,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -150451,7 +150451,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -150790,7 +150790,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -150958,7 +150958,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -150976,7 +150976,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -151348,7 +151348,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -151402,7 +151402,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -151564,7 +151564,7 @@
       {
         "division": "bantam",
         "weight": 76,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -151862,7 +151862,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -153195,7 +153195,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -154487,7 +154487,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -154518,7 +154518,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -155675,7 +155675,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -156107,7 +156107,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -156213,7 +156213,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -156340,7 +156340,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -156878,7 +156878,7 @@
       {
         "division": "bantam",
         "weight": 70,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -156977,7 +156977,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -157157,7 +157157,7 @@
       {
         "division": "girls_bantam",
         "weight": 85,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -157292,7 +157292,7 @@
       {
         "division": "girls_bantam",
         "weight": 61,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -157744,7 +157744,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -157827,7 +157827,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -157943,7 +157943,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -157997,7 +157997,7 @@
       {
         "division": "bantam",
         "weight": 76,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -158040,7 +158040,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -158278,7 +158278,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -158335,7 +158335,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -158492,7 +158492,7 @@
       {
         "division": "girls_bantam",
         "weight": 67,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -158637,7 +158637,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -158772,7 +158772,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -158795,7 +158795,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -158880,7 +158880,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -158902,7 +158902,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -158925,7 +158925,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -158972,7 +158972,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -159044,7 +159044,7 @@
       {
         "division": "bantam",
         "weight": 70,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -159117,7 +159117,7 @@
       {
         "division": "bantam",
         "weight": 70,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -159139,7 +159139,7 @@
       {
         "division": "girls_bantam",
         "weight": 115,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -159330,7 +159330,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -159353,7 +159353,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -159371,7 +159371,7 @@
       {
         "division": "bantam",
         "weight": 76,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -159435,7 +159435,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -159484,7 +159484,7 @@
       {
         "division": "girls_bantam",
         "weight": 50,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -159549,7 +159549,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -159567,7 +159567,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -159614,7 +159614,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -159660,7 +159660,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -159683,7 +159683,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -159709,7 +159709,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -159866,7 +159866,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -159960,7 +159960,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -160165,7 +160165,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -160222,7 +160222,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -160612,7 +160612,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -160748,7 +160748,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -160941,7 +160941,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -161044,7 +161044,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -161099,7 +161099,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -161126,7 +161126,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -161225,7 +161225,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -161256,7 +161256,7 @@
       {
         "division": "bantam",
         "weight": 95,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -161444,7 +161444,7 @@
       {
         "division": "bantam",
         "weight": 70,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -161467,7 +161467,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -161723,7 +161723,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -161746,7 +161746,7 @@
       {
         "division": "bantam",
         "weight": 70,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -161910,7 +161910,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -162200,7 +162200,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -162254,7 +162254,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -162277,7 +162277,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -162612,7 +162612,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -162743,7 +162743,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -162822,7 +162822,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -163138,7 +163138,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -163258,7 +163258,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -163394,7 +163394,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -163728,7 +163728,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -163746,7 +163746,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -163821,7 +163821,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -163877,7 +163877,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -163989,7 +163989,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -164242,7 +164242,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -164720,7 +164720,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -164784,7 +164784,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -164807,7 +164807,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -164910,7 +164910,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -165067,7 +165067,7 @@
       {
         "division": "girls_bantam",
         "weight": 85,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -165124,7 +165124,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -165207,7 +165207,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -165531,7 +165531,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -165762,7 +165762,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -165826,7 +165826,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -165857,7 +165857,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -165939,7 +165939,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -166003,7 +166003,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -166029,7 +166029,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -166047,7 +166047,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -166070,7 +166070,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -166120,7 +166120,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -166169,7 +166169,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -166191,7 +166191,7 @@
       {
         "division": "girls_bantam",
         "weight": 45,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -166307,7 +166307,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -166365,7 +166365,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -166483,7 +166483,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -166737,7 +166737,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -166760,7 +166760,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -166778,7 +166778,7 @@
       {
         "division": "bantam",
         "weight": 70,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -166913,7 +166913,7 @@
       {
         "division": "girls_bantam",
         "weight": 50,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -166998,7 +166998,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -167138,7 +167138,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -167341,7 +167341,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -167637,7 +167637,7 @@
       {
         "division": "girls_bantam",
         "weight": 50,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -167677,7 +167677,7 @@
       {
         "division": "girls_bantam",
         "weight": 45,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -167795,7 +167795,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -168019,7 +168019,7 @@
       {
         "division": "bantam",
         "weight": 84,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -168132,7 +168132,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -168155,7 +168155,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -168269,7 +168269,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -168292,7 +168292,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -168459,7 +168459,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -168601,7 +168601,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -168862,7 +168862,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -168981,7 +168981,7 @@
       {
         "division": "girls_bantam",
         "weight": 61,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -169016,7 +169016,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -169043,7 +169043,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -169065,7 +169065,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -169207,7 +169207,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -169229,7 +169229,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -169260,7 +169260,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -169383,7 +169383,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -169467,7 +169467,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -169580,7 +169580,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -169737,7 +169737,7 @@
       {
         "division": "girls_bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -169763,7 +169763,7 @@
       {
         "division": "girls_bantam",
         "weight": 50,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -169808,7 +169808,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -169831,7 +169831,7 @@
       {
         "division": "girls_bantam",
         "weight": 67,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -170028,7 +170028,7 @@
       {
         "division": "girls_bantam",
         "weight": 50,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -170248,7 +170248,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -170275,7 +170275,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -170506,7 +170506,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -170529,7 +170529,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -170719,7 +170719,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -170750,7 +170750,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -170868,7 +170868,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -171061,7 +171061,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -171156,7 +171156,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -171266,7 +171266,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -171325,7 +171325,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -171429,7 +171429,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -171514,7 +171514,7 @@
       {
         "division": "bantam",
         "weight": 95,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -171595,7 +171595,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -171645,7 +171645,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -171766,7 +171766,7 @@
       {
         "division": "bantam",
         "weight": 84,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -171896,7 +171896,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -172040,7 +172040,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -172058,7 +172058,7 @@
       {
         "division": "girls_bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -172367,7 +172367,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -172596,7 +172596,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -172876,7 +172876,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -173115,7 +173115,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -173133,7 +173133,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -173292,7 +173292,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -173489,7 +173489,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -173516,7 +173516,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -173572,7 +173572,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -173674,7 +173674,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -173701,7 +173701,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -173765,7 +173765,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -173952,7 +173952,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -173970,7 +173970,7 @@
       {
         "division": "girls_bantam",
         "weight": 50,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -174248,7 +174248,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -174298,7 +174298,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -174457,7 +174457,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -174707,7 +174707,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -174917,7 +174917,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -174939,7 +174939,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -175181,7 +175181,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -175428,7 +175428,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -175765,7 +175765,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -175941,7 +175941,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -176163,7 +176163,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -176217,7 +176217,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -176359,7 +176359,7 @@
       {
         "division": "girls_bantam",
         "weight": 50,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -176446,7 +176446,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -176554,7 +176554,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -176581,7 +176581,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -176612,7 +176612,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -177127,7 +177127,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -177186,7 +177186,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -177368,7 +177368,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -177409,7 +177409,7 @@
       {
         "division": "bantam",
         "weight": 76,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -177629,7 +177629,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -177935,7 +177935,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -178048,7 +178048,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -178173,7 +178173,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -178553,7 +178553,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -178603,7 +178603,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -178803,7 +178803,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -178830,7 +178830,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -178941,7 +178941,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -178993,7 +178993,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -179038,7 +179038,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -179301,7 +179301,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -179599,7 +179599,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -179658,7 +179658,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -179735,7 +179735,7 @@
       {
         "division": "bantam",
         "weight": 84,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -179753,7 +179753,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -179788,7 +179788,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -180166,7 +180166,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -180189,7 +180189,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -180287,7 +180287,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -180571,7 +180571,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -180805,7 +180805,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -180823,7 +180823,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -180850,7 +180850,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -181018,7 +181018,7 @@
       {
         "division": "girls_bantam",
         "weight": 61,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -181153,7 +181153,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -181296,7 +181296,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -181467,7 +181467,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -181970,7 +181970,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -182052,7 +182052,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -182119,7 +182119,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -182173,7 +182173,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -182204,7 +182204,7 @@
       {
         "division": "girls_bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -182317,7 +182317,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -182421,7 +182421,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -182448,7 +182448,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -182540,7 +182540,7 @@
       {
         "division": "bantam",
         "weight": 70,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -182594,7 +182594,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -182638,7 +182638,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -182788,7 +182788,7 @@
       {
         "division": "bantam",
         "weight": 76,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -182928,7 +182928,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -183477,7 +183477,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -183571,7 +183571,7 @@
       {
         "division": "bantam",
         "weight": 76,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -183743,7 +183743,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -184020,7 +184020,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -184167,7 +184167,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -184216,7 +184216,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -184323,7 +184323,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -184468,7 +184468,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -184491,7 +184491,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -184545,7 +184545,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -184594,7 +184594,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -184748,7 +184748,7 @@
       {
         "division": "girls_bantam",
         "weight": 85,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -184887,7 +184887,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -184910,7 +184910,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -185033,7 +185033,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -185109,7 +185109,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -185195,7 +185195,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -185421,7 +185421,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -185497,7 +185497,7 @@
       {
         "division": "girls_bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -185523,7 +185523,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -185636,7 +185636,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -185679,7 +185679,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -185706,7 +185706,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -185878,7 +185878,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -185961,7 +185961,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -186086,7 +186086,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -186158,7 +186158,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -186185,7 +186185,7 @@
       {
         "division": "bantam",
         "weight": 76,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -186269,7 +186269,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -186445,7 +186445,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -186523,7 +186523,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -186718,7 +186718,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -186808,7 +186808,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -186944,7 +186944,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -186962,7 +186962,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -187045,7 +187045,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -187211,7 +187211,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -187234,7 +187234,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -187463,7 +187463,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -187622,7 +187622,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -187665,7 +187665,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -187809,7 +187809,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -188063,7 +188063,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -188141,7 +188141,7 @@
       {
         "division": "bantam",
         "weight": 76,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -188428,7 +188428,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -188645,7 +188645,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -188988,7 +188988,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -189099,7 +189099,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -189315,7 +189315,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -189654,7 +189654,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -189831,7 +189831,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -189995,7 +189995,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -190092,7 +190092,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -190155,7 +190155,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -190761,7 +190761,7 @@
       {
         "division": "girls_bantam",
         "weight": 67,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -190859,7 +190859,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -190905,7 +190905,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -191021,7 +191021,7 @@
       {
         "division": "bantam",
         "weight": 120,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -191048,7 +191048,7 @@
       {
         "division": "bantam",
         "weight": 84,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -191151,7 +191151,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -191174,7 +191174,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -191349,7 +191349,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -191484,7 +191484,7 @@
       {
         "division": "girls_bantam",
         "weight": 50,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -191542,7 +191542,7 @@
       {
         "division": "bantam",
         "weight": 84,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -191573,7 +191573,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -191630,7 +191630,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -192005,7 +192005,7 @@
       {
         "division": "girls_bantam",
         "weight": 45,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -192060,7 +192060,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -192086,7 +192086,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -192171,7 +192171,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -192956,7 +192956,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -193175,7 +193175,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -193266,7 +193266,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -193293,7 +193293,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -193400,7 +193400,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -193431,7 +193431,7 @@
       {
         "division": "girls_bantam",
         "weight": 50,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -193458,7 +193458,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -193579,7 +193579,7 @@
       {
         "division": "girls_bantam",
         "weight": 50,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -193664,7 +193664,7 @@
       {
         "division": "bantam",
         "weight": 70,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -193955,7 +193955,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -193994,7 +193994,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -194085,7 +194085,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -194159,7 +194159,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -194276,7 +194276,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -194644,7 +194644,7 @@
       {
         "division": "girls_bantam",
         "weight": 61,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -194701,7 +194701,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -194923,7 +194923,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -194954,7 +194954,7 @@
       {
         "division": "girls_bantam",
         "weight": 85,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -195038,7 +195038,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -195130,7 +195130,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -195188,7 +195188,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -195448,7 +195448,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -195497,7 +195497,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -195797,7 +195797,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -196001,7 +196001,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -196088,7 +196088,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -196287,7 +196287,7 @@
       {
         "division": "bantam",
         "weight": 95,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -196569,7 +196569,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -196776,7 +196776,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -196846,7 +196846,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -196946,7 +196946,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -197237,7 +197237,7 @@
       {
         "division": "bantam",
         "weight": 76,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -197282,7 +197282,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -197777,7 +197777,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -198182,7 +198182,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -198274,7 +198274,7 @@
       {
         "division": "bantam",
         "weight": 95,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -198429,7 +198429,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -198456,7 +198456,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -198505,7 +198505,7 @@
       {
         "division": "girls_bantam",
         "weight": 45,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -198778,7 +198778,7 @@
       {
         "division": "girls_bantam",
         "weight": 50,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -198863,7 +198863,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -198968,7 +198968,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -199116,7 +199116,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -199164,7 +199164,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -199346,7 +199346,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -199632,7 +199632,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -200023,7 +200023,7 @@
       {
         "division": "girls_bantam",
         "weight": 50,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -200108,7 +200108,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -200718,7 +200718,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -200741,7 +200741,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -200978,7 +200978,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -201106,7 +201106,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -202037,7 +202037,7 @@
       {
         "division": "girls_bantam",
         "weight": 61,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -202064,7 +202064,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -202481,7 +202481,7 @@
       {
         "division": "girls_bantam",
         "weight": 67,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -202512,7 +202512,7 @@
       {
         "division": "girls_bantam",
         "weight": 50,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -202539,7 +202539,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -202890,7 +202890,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -203090,7 +203090,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -203454,7 +203454,7 @@
       {
         "division": "bantam",
         "weight": 70,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -203472,7 +203472,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -203918,7 +203918,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -204389,7 +204389,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -204726,7 +204726,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -204949,7 +204949,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -205036,7 +205036,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -205067,7 +205067,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -205103,7 +205103,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -205655,7 +205655,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -205731,7 +205731,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -206151,7 +206151,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -206201,7 +206201,7 @@
       {
         "division": "girls_bantam",
         "weight": 50,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -206745,7 +206745,7 @@
       {
         "division": "girls_bantam",
         "weight": 67,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -207201,7 +207201,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -207416,7 +207416,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -207470,7 +207470,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -207560,7 +207560,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -207953,7 +207953,7 @@
       {
         "division": "girls_bantam",
         "weight": 50,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -208020,7 +208020,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -208081,7 +208081,7 @@
       {
         "division": "girls_bantam",
         "weight": 45,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -208535,7 +208535,7 @@
       {
         "division": "girls_bantam",
         "weight": 50,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -209391,7 +209391,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -209613,7 +209613,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -209731,7 +209731,7 @@
       {
         "division": "bantam",
         "weight": 70,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -209952,7 +209952,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -210177,7 +210177,7 @@
       {
         "division": "girls_bantam",
         "weight": 50,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -210363,7 +210363,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -210499,7 +210499,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -211240,7 +211240,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -212094,7 +212094,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -212242,7 +212242,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -212584,7 +212584,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -212893,7 +212893,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -212924,7 +212924,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -213060,7 +213060,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -213269,7 +213269,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -213295,7 +213295,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -213798,7 +213798,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -213892,7 +213892,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -214001,7 +214001,7 @@
       {
         "division": "girls_bantam",
         "weight": 61,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -214055,7 +214055,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -214143,7 +214143,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -214207,7 +214207,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -214487,7 +214487,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -214807,7 +214807,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -215207,7 +215207,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -215556,7 +215556,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -215642,7 +215642,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -215708,7 +215708,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -215877,7 +215877,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -215900,7 +215900,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -216001,7 +216001,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -216094,7 +216094,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -216348,7 +216348,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -216398,7 +216398,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -216437,7 +216437,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -216476,7 +216476,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -216569,7 +216569,7 @@
       {
         "division": "bantam",
         "weight": 70,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -216623,7 +216623,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -217033,7 +217033,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -217078,7 +217078,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -217182,7 +217182,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -217454,7 +217454,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -217531,7 +217531,7 @@
       {
         "division": "bantam",
         "weight": 120,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -217558,7 +217558,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -217793,7 +217793,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -217956,7 +217956,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -218194,7 +218194,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -218291,7 +218291,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -218496,7 +218496,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -218535,7 +218535,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -218589,7 +218589,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -218730,7 +218730,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -218839,7 +218839,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -218881,7 +218881,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -218920,7 +218920,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -218946,7 +218946,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -219157,7 +219157,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -219237,7 +219237,7 @@
       {
         "division": "girls_bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -219282,7 +219282,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -219333,7 +219333,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -219906,7 +219906,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -219929,7 +219929,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -220594,7 +220594,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -220621,7 +220621,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -220701,7 +220701,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -220724,7 +220724,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -220759,7 +220759,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -220810,7 +220810,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -220868,7 +220868,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -220991,7 +220991,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -221119,7 +221119,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -221448,7 +221448,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -221619,7 +221619,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -221646,7 +221646,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -221731,7 +221731,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -221805,7 +221805,7 @@
       {
         "division": "girls_bantam",
         "weight": 45,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -221866,7 +221866,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -221889,7 +221889,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -221931,7 +221931,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -222200,7 +222200,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -222249,7 +222249,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -222407,7 +222407,7 @@
       {
         "division": "bantam",
         "weight": 76,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -222451,7 +222451,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -222671,7 +222671,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -222698,7 +222698,7 @@
       {
         "division": "girls_bantam",
         "weight": 61,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -222748,7 +222748,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -222899,7 +222899,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -223058,7 +223058,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -223355,7 +223355,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -223389,7 +223389,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -223491,7 +223491,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -223522,7 +223522,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -223735,7 +223735,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -223877,7 +223877,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -223950,7 +223950,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -223973,7 +223973,7 @@
       {
         "division": "bantam",
         "weight": 76,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -224016,7 +224016,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -224318,7 +224318,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -224620,7 +224620,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -224892,7 +224892,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -224949,7 +224949,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -224967,7 +224967,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -225130,7 +225130,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -225474,7 +225474,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -225848,7 +225848,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -225964,7 +225964,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -226063,7 +226063,7 @@
       {
         "division": "bantam",
         "weight": 84,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -226120,7 +226120,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -226292,7 +226292,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -226323,7 +226323,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -226615,7 +226615,7 @@
       {
         "division": "girls_bantam",
         "weight": 50,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -227023,7 +227023,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -227145,7 +227145,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -227246,7 +227246,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -227354,7 +227354,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -227421,7 +227421,7 @@
       {
         "division": "girls_bantam",
         "weight": 61,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -227531,7 +227531,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -227659,7 +227659,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -227952,7 +227952,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -228046,7 +228046,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -228151,7 +228151,7 @@
       {
         "division": "bantam",
         "weight": 84,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -228305,7 +228305,7 @@
       {
         "division": "girls_bantam",
         "weight": 45,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -228454,7 +228454,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -228477,7 +228477,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -228817,7 +228817,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -228906,7 +228906,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -229244,7 +229244,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -229267,7 +229267,7 @@
       {
         "division": "bantam",
         "weight": 70,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -229285,7 +229285,7 @@
       {
         "division": "bantam",
         "weight": 76,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -229366,7 +229366,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -229389,7 +229389,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -229507,7 +229507,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -230085,7 +230085,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -230202,7 +230202,7 @@
       {
         "division": "bantam",
         "weight": 70,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -230313,7 +230313,7 @@
       {
         "division": "bantam",
         "weight": 70,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -230416,7 +230416,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -230439,7 +230439,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -230850,7 +230850,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -230932,7 +230932,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -231305,7 +231305,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -231459,7 +231459,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -231581,7 +231581,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -231730,7 +231730,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -231942,7 +231942,7 @@
       {
         "division": "bantam",
         "weight": 76,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -231993,7 +231993,7 @@
       {
         "division": "girls_bantam",
         "weight": 61,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -232046,7 +232046,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -232139,7 +232139,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -232271,7 +232271,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -232302,7 +232302,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -232647,7 +232647,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -232736,7 +232736,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -232767,7 +232767,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -232790,7 +232790,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -232975,7 +232975,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -233010,7 +233010,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -233371,7 +233371,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -233394,7 +233394,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -233417,7 +233417,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -233440,7 +233440,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -233563,7 +233563,7 @@
       {
         "division": "bantam",
         "weight": 84,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -233585,7 +233585,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -233789,7 +233789,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -233807,7 +233807,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -233914,7 +233914,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -234753,7 +234753,7 @@
       {
         "division": "girls_bantam",
         "weight": 50,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -235027,7 +235027,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -235170,7 +235170,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -235192,7 +235192,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -235219,7 +235219,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -235270,7 +235270,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -235545,7 +235545,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -235596,7 +235596,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -235715,7 +235715,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -235742,7 +235742,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -235889,7 +235889,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -236231,7 +236231,7 @@
       {
         "division": "bantam",
         "weight": 76,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -236481,7 +236481,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -236504,7 +236504,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -236562,7 +236562,7 @@
       {
         "division": "bantam",
         "weight": 120,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -236805,7 +236805,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -237188,7 +237188,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -237266,7 +237266,7 @@
       {
         "division": "girls_bantam",
         "weight": 50,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -237437,7 +237437,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -237603,7 +237603,7 @@
       {
         "division": "girls_bantam",
         "weight": 50,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -237680,7 +237680,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -238265,7 +238265,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -238358,7 +238358,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -238567,7 +238567,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -238616,7 +238616,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -238685,7 +238685,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -238871,7 +238871,7 @@
       {
         "division": "bantam",
         "weight": 120,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -239007,7 +239007,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -239522,7 +239522,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -239592,7 +239592,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -239630,7 +239630,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -239731,7 +239731,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -239754,7 +239754,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -239777,7 +239777,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -239800,7 +239800,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -239931,7 +239931,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -240105,7 +240105,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -240197,7 +240197,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -240262,7 +240262,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -240292,7 +240292,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -240442,7 +240442,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -240465,7 +240465,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -240488,7 +240488,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -240719,7 +240719,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -240990,7 +240990,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -241072,7 +241072,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -241182,7 +241182,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -241225,7 +241225,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -241298,7 +241298,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -241657,7 +241657,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -241790,7 +241790,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -241924,7 +241924,7 @@
       {
         "division": "bantam",
         "weight": 120,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -242064,7 +242064,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -242226,7 +242226,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -242264,7 +242264,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -242443,7 +242443,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -242521,7 +242521,7 @@
       {
         "division": "bantam",
         "weight": 70,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -242551,7 +242551,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -242592,7 +242592,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -242610,7 +242610,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -242726,7 +242726,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -242803,7 +242803,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -243076,7 +243076,7 @@
       {
         "division": "bantam",
         "weight": 76,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -243171,7 +243171,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -243334,7 +243334,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -243494,7 +243494,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -243655,7 +243655,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -243701,7 +243701,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -243728,7 +243728,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -243750,7 +243750,7 @@
       {
         "division": "girls_bantam",
         "weight": 61,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -243962,7 +243962,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -243980,7 +243980,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -244023,7 +244023,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -244197,7 +244197,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -244445,7 +244445,7 @@
       {
         "division": "girls_bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -244558,7 +244558,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -244642,7 +244642,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -244665,7 +244665,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -244848,7 +244848,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -244988,7 +244988,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -245044,7 +245044,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -245124,7 +245124,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -245512,7 +245512,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -245585,7 +245585,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -245641,7 +245641,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -245699,7 +245699,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -245762,7 +245762,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -245856,7 +245856,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -246194,7 +246194,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -246240,7 +246240,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -246290,7 +246290,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -246428,7 +246428,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -246619,7 +246619,7 @@
       {
         "division": "bantam",
         "weight": 70,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -246669,7 +246669,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -246691,7 +246691,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -246709,7 +246709,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -246768,7 +246768,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -247291,7 +247291,7 @@
       {
         "division": "girls_bantam",
         "weight": 61,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -247524,7 +247524,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -247633,7 +247633,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -247741,7 +247741,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -247764,7 +247764,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -247847,7 +247847,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -248211,7 +248211,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -248311,7 +248311,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -248329,7 +248329,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -248419,7 +248419,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -248466,7 +248466,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -248708,7 +248708,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -248749,7 +248749,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -248776,7 +248776,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -248799,7 +248799,7 @@
       {
         "division": "bantam",
         "weight": 76,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -248942,7 +248942,7 @@
       {
         "division": "bantam",
         "weight": 76,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -249597,7 +249597,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -249766,7 +249766,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -249922,7 +249922,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -250051,7 +250051,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -250268,7 +250268,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -250454,7 +250454,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -250607,7 +250607,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -250784,7 +250784,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -251802,7 +251802,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -251876,7 +251876,7 @@
       {
         "division": "bantam",
         "weight": 95,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -251943,7 +251943,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -252048,7 +252048,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -252440,7 +252440,7 @@
       {
         "division": "bantam",
         "weight": 70,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -252458,7 +252458,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -252566,7 +252566,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -252718,7 +252718,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -252804,7 +252804,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -252901,7 +252901,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -253064,7 +253064,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -253117,7 +253117,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -253318,7 +253318,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -253445,7 +253445,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -253499,7 +253499,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -253652,7 +253652,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -253813,7 +253813,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -254140,7 +254140,7 @@
       {
         "division": "bantam",
         "weight": 76,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -254212,7 +254212,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -254308,7 +254308,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -254326,7 +254326,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -254471,7 +254471,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -254547,7 +254547,7 @@
       {
         "division": "bantam",
         "weight": 76,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -254598,7 +254598,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -254621,7 +254621,7 @@
       {
         "division": "bantam",
         "weight": 76,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -254778,7 +254778,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -255018,7 +255018,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -255272,7 +255272,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -255508,7 +255508,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -255582,7 +255582,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -255664,7 +255664,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -255745,7 +255745,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -256225,7 +256225,7 @@
       {
         "division": "girls_bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -256297,7 +256297,7 @@
       {
         "division": "girls_bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -256377,7 +256377,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -256423,7 +256423,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -256468,7 +256468,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -256832,7 +256832,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -256895,7 +256895,7 @@
       {
         "division": "girls_bantam",
         "weight": 74,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -256913,7 +256913,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -257036,7 +257036,7 @@
       {
         "division": "girls_bantam",
         "weight": 50,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -257082,7 +257082,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -257223,7 +257223,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -257268,7 +257268,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -257396,7 +257396,7 @@
       {
         "division": "bantam",
         "weight": 84,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -257619,7 +257619,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -257770,7 +257770,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -258011,7 +258011,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -258274,7 +258274,7 @@
       {
         "division": "girls_bantam",
         "weight": 67,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -258780,7 +258780,7 @@
       {
         "division": "girls_bantam",
         "weight": 50,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -258807,7 +258807,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -258894,7 +258894,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -259035,7 +259035,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -259333,7 +259333,7 @@
       {
         "division": "bantam",
         "weight": 84,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -259359,7 +259359,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -259476,7 +259476,7 @@
       {
         "division": "girls_bantam",
         "weight": 85,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -259689,7 +259689,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -259813,7 +259813,7 @@
       {
         "division": "bantam",
         "weight": 70,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -259875,7 +259875,7 @@
       {
         "division": "bantam",
         "weight": 70,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -259951,7 +259951,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -260359,7 +260359,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -260398,7 +260398,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -260416,7 +260416,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -260576,7 +260576,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -260836,7 +260836,7 @@
       {
         "division": "girls_bantam",
         "weight": 45,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -260999,7 +260999,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -261226,7 +261226,7 @@
       {
         "division": "bantam",
         "weight": 76,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -261477,7 +261477,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -261572,7 +261572,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -261852,7 +261852,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -262231,7 +262231,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -262262,7 +262262,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -262375,7 +262375,7 @@
       {
         "division": "girls_bantam",
         "weight": 45,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -262670,7 +262670,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -262697,7 +262697,7 @@
       {
         "division": "bantam",
         "weight": 84,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -262865,7 +262865,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -263219,7 +263219,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -263585,7 +263585,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -263648,7 +263648,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -263722,7 +263722,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -264297,7 +264297,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -264496,7 +264496,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -264578,7 +264578,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -264619,7 +264619,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -264642,7 +264642,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -264669,7 +264669,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -264872,7 +264872,7 @@
       {
         "division": "bantam",
         "weight": 70,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -265026,7 +265026,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -265268,7 +265268,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -265291,7 +265291,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -265396,7 +265396,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -265606,7 +265606,7 @@
       {
         "division": "bantam",
         "weight": 95,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -266110,7 +266110,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -266371,7 +266371,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -266564,7 +266564,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -266781,7 +266781,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -266850,7 +266850,7 @@
       {
         "division": "bantam",
         "weight": 76,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -266877,7 +266877,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -266996,7 +266996,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -267344,7 +267344,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -267490,7 +267490,7 @@
       {
         "division": "bantam",
         "weight": 76,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -267838,7 +267838,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -267951,7 +267951,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -268912,7 +268912,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -268939,7 +268939,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -268962,7 +268962,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -268985,7 +268985,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -269007,7 +269007,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -269034,7 +269034,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -269516,7 +269516,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -269717,7 +269717,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -269925,7 +269925,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -270303,7 +270303,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -270326,7 +270326,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -270457,7 +270457,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -270480,7 +270480,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -270925,7 +270925,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -271001,7 +271001,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -271221,7 +271221,7 @@
       {
         "division": "bantam",
         "weight": 70,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -271402,7 +271402,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -271708,7 +271708,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -271963,7 +271963,7 @@
       {
         "division": "bantam",
         "weight": 76,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -272200,7 +272200,7 @@
       {
         "division": "bantam",
         "weight": 52,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -272258,7 +272258,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -273045,7 +273045,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -273263,7 +273263,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -273561,7 +273561,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -273690,7 +273690,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -274096,7 +274096,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -274150,7 +274150,7 @@
       {
         "division": "girls_bantam",
         "weight": 45,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -274217,7 +274217,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -274443,7 +274443,7 @@
       {
         "division": "bantam",
         "weight": 66,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -274887,7 +274887,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -274992,7 +274992,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -275109,7 +275109,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -275219,7 +275219,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -275719,7 +275719,7 @@
       {
         "division": "bantam",
         "weight": 49,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -276641,7 +276641,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -276668,7 +276668,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -276794,7 +276794,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -277002,7 +277002,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -277052,7 +277052,7 @@
       {
         "division": "bantam",
         "weight": 62,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -277386,7 +277386,7 @@
       {
         "division": "bantam",
         "weight": 55,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -277696,7 +277696,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -277950,7 +277950,7 @@
       {
         "division": "bantam",
         "weight": 46,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -278218,7 +278218,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -278435,7 +278435,7 @@
       {
         "division": "bantam",
         "weight": 43,
-        "primary": true
+        "primary": false
       }
     ]
   },
@@ -278504,7 +278504,7 @@
       {
         "division": "bantam",
         "weight": 58,
-        "primary": true
+        "primary": false
       }
     ]
   }

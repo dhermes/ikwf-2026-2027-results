@@ -44,7 +44,6 @@ uv run python -m entrypoints.show_transfers
 # ^ Produces: _parsed-data/transfers.csv
 
 # Remaining tasks needed
-# - Put USAW number in the HTML (classes-for-site.json)
 # - Validate gender against `division`
 # - Try to deal with `GIRLS_OPEN` (define the classes)
 # - Store a mapping from USAW number to SOS (strength of schedule); TBD how

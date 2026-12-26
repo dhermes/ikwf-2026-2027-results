@@ -37,6 +37,7 @@ class _DivisionWinLoss(_ForbidExtra):
 
 class _WeightClassEntry(_ForbidExtra):
     name: str
+    usaw_number: str
     club_name: str
     ikwf_age: int
     sectional: club_util.Sectional
@@ -265,6 +266,7 @@ def main() -> None:
             within_weight.athletes.append(
                 _WeightClassEntry(
                     name=athlete_info.name,
+                    usaw_number=usaw_number,
                     club_name=athlete_info.club_name,
                     ikwf_age=wrestler_info.ikwf_age,
                     sectional=sectional,

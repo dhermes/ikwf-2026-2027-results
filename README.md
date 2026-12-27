@@ -17,6 +17,8 @@ uv run python -m entrypoints.save_usabracketing_result_html
 # ^ Produces: _raw-data/usabracketing/{EVENT_ID}.results-html.json
 uv run python -m entrypoints.match_teams
 # ^ Produces / iterates on: _parsed-data/event-teams.json
+uv run python -m entrypoints.match_teams_prefix
+# ^ Updates: _parsed-data/event-teams.json
 uv run python -m entrypoints.match_athletes
 # ^ Produces / iterates on: _parsed-data/event-athletes.json
 uv run python -m entrypoints.transform_matches

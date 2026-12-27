@@ -5,8 +5,8 @@
     "weight_classes": [
       {
         "weight": 43,
-        "primary_count": 20,
-        "primary_bar_width": "6.6",
+        "primary_count": 22,
+        "primary_bar_width": "7.2",
         "eligible_count": 227,
         "athletes": [
           {
@@ -7902,8 +7902,8 @@
       },
       {
         "weight": 46,
-        "primary_count": 68,
-        "primary_bar_width": "22.6",
+        "primary_count": 75,
+        "primary_bar_width": "24.4",
         "eligible_count": 423,
         "athletes": [
           {
@@ -22567,8 +22567,8 @@
       },
       {
         "weight": 49,
-        "primary_count": 143,
-        "primary_bar_width": "47.5",
+        "primary_count": 146,
+        "primary_bar_width": "47.6",
         "eligible_count": 564,
         "athletes": [
           {
@@ -42083,8 +42083,8 @@
       },
       {
         "weight": 52,
-        "primary_count": 203,
-        "primary_bar_width": "67.4",
+        "primary_count": 208,
+        "primary_bar_width": "67.8",
         "eligible_count": 655,
         "athletes": [
           {
@@ -64840,8 +64840,8 @@
       },
       {
         "weight": 55,
-        "primary_count": 287,
-        "primary_bar_width": "95.3",
+        "primary_count": 292,
+        "primary_bar_width": "95.1",
         "eligible_count": 696,
         "athletes": [
           {
@@ -88972,8 +88972,8 @@
       },
       {
         "weight": 58,
-        "primary_count": 264,
-        "primary_bar_width": "87.7",
+        "primary_count": 268,
+        "primary_bar_width": "87.3",
         "eligible_count": 622,
         "athletes": [
           {
@@ -110382,7 +110382,7 @@
       },
       {
         "weight": 62,
-        "primary_count": 301,
+        "primary_count": 307,
         "primary_bar_width": "100.0",
         "eligible_count": 594,
         "athletes": [
@@ -130868,7 +130868,7 @@
       },
       {
         "weight": 66,
-        "primary_count": 244,
+        "primary_count": 249,
         "primary_bar_width": "81.1",
         "eligible_count": 453,
         "athletes": [
@@ -146523,8 +146523,8 @@
       },
       {
         "weight": 70,
-        "primary_count": 184,
-        "primary_bar_width": "61.1",
+        "primary_count": 187,
+        "primary_bar_width": "60.9",
         "eligible_count": 355,
         "athletes": [
           {
@@ -158752,8 +158752,8 @@
       },
       {
         "weight": 76,
-        "primary_count": 194,
-        "primary_bar_width": "64.5",
+        "primary_count": 200,
+        "primary_bar_width": "65.1",
         "eligible_count": 277,
         "athletes": [
           {
@@ -168231,8 +168231,8 @@
       },
       {
         "weight": 84,
-        "primary_count": 102,
-        "primary_bar_width": "33.9",
+        "primary_count": 105,
+        "primary_bar_width": "34.2",
         "eligible_count": 173,
         "athletes": [
           {
@@ -174178,8 +174178,8 @@
       },
       {
         "weight": 95,
-        "primary_count": 118,
-        "primary_bar_width": "39.2",
+        "primary_count": 124,
+        "primary_bar_width": "40.4",
         "eligible_count": 158,
         "athletes": [
           {
@@ -179620,8 +179620,8 @@
       },
       {
         "weight": 120,
-        "primary_count": 86,
-        "primary_bar_width": "28.6",
+        "primary_count": 91,
+        "primary_bar_width": "29.6",
         "eligible_count": 92,
         "athletes": [
           {
@@ -182735,7 +182735,7 @@
       {
         "weight": 45,
         "primary_count": 19,
-        "primary_bar_width": "23.8",
+        "primary_bar_width": "23.2",
         "eligible_count": 55,
         "athletes": [
           {
@@ -184779,8 +184779,8 @@
       },
       {
         "weight": 50,
-        "primary_count": 38,
-        "primary_bar_width": "47.5",
+        "primary_count": 41,
+        "primary_bar_width": "50.0",
         "eligible_count": 105,
         "athletes": [
           {
@@ -188594,8 +188594,8 @@
       },
       {
         "weight": 55,
-        "primary_count": 76,
-        "primary_bar_width": "95.0",
+        "primary_count": 77,
+        "primary_bar_width": "93.9",
         "eligible_count": 122,
         "athletes": [
           {
@@ -193056,7 +193056,7 @@
       },
       {
         "weight": 61,
-        "primary_count": 80,
+        "primary_count": 82,
         "primary_bar_width": "100.0",
         "eligible_count": 124,
         "athletes": [
@@ -197532,8 +197532,8 @@
       },
       {
         "weight": 67,
-        "primary_count": 48,
-        "primary_bar_width": "60.0",
+        "primary_count": 52,
+        "primary_bar_width": "63.4",
         "eligible_count": 79,
         "athletes": [
           {
@@ -200385,8 +200385,8 @@
       },
       {
         "weight": 74,
-        "primary_count": 50,
-        "primary_bar_width": "62.5",
+        "primary_count": 51,
+        "primary_bar_width": "62.2",
         "eligible_count": 72,
         "athletes": [
           {
@@ -203057,8 +203057,8 @@
       },
       {
         "weight": 85,
-        "primary_count": 41,
-        "primary_bar_width": "51.2",
+        "primary_count": 43,
+        "primary_bar_width": "52.4",
         "eligible_count": 57,
         "athletes": [
           {
@@ -205133,7 +205133,7 @@
       {
         "weight": 95,
         "primary_count": 18,
-        "primary_bar_width": "22.5",
+        "primary_bar_width": "22.0",
         "eligible_count": 22,
         "athletes": [
           {
@@ -205918,8 +205918,8 @@
       },
       {
         "weight": 115,
-        "primary_count": 12,
-        "primary_bar_width": "15.0",
+        "primary_count": 13,
+        "primary_bar_width": "15.9",
         "eligible_count": 13,
         "athletes": [
           {

@@ -251,6 +251,23 @@ def _allow_tot_primary(weight_class_summaries: list[_WeightClassSummary]) -> Non
                 #       under the weight limit.
                 entry.primary = True
 
+            # Re-compute the `primary_count` after updating the entries
+            weight_class.primary_count = sum(
+                1 for entry in weight_class.athletes if entry.primary
+            )
+
+        # Re-compute the `primary_bar_width` because each of the weight classes
+        # primary counts may (will) have updated
+        max_primary = max(
+            weight_class.primary_count
+            for weight_class in weight_class_summary.weight_classes
+        )
+        for weight_class in weight_class_summary.weight_classes:
+            primary_bar_width = (100.0 * weight_class.primary_count) / max_primary
+            weight_class.primary_bar_width = decimal.Decimal(
+                primary_bar_width
+            ).quantize(_QUANTIZE_TENTH)
+
 
 def main() -> None:
     usaw_roster_map = club_util.get_usaw_roster_map()

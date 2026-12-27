@@ -44,6 +44,7 @@ uv run python -m entrypoints.show_transfers
 # ^ Produces: _parsed-data/transfers.csv
 
 # Remaining tasks needed
+# - Allow tots to have a `primary` weight if they have wrestled some bantam
 # - Validate gender against `division`
 # - Store a mapping from USAW number to SOS (strength of schedule); TBD how
 ```

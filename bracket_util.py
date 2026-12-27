@@ -135,7 +135,9 @@ def load_mapped_results() -> dict[str, list[Result]]:
 
 
 def save_mapped_results(results: dict[str, list[Result]]) -> None:
-    validated = _MappedResults(root=results)
+    keys = sorted(results.keys())
+    as_sorted = {key: results[key] for key in keys}
+    validated = _MappedResults(root=as_sorted)
     as_json = validated.model_dump_json(indent=2)
 
     filename = _HERE / "_parsed-data" / "event-matches.json"

@@ -1152,9 +1152,6 @@ def _normalize_division(division_str: str) -> bracket_util.Division:
     if normalized == "girls senior":
         return bracket_util.Division.GIRLS_SENIOR
 
-    if normalized in ("1 girls group", "2 girls group"):
-        return bracket_util.Division.GIRLS_OPEN
-
     raise NotImplementedError("Unknown division", normalized, division_str)
 
 

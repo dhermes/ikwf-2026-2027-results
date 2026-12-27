@@ -121,9 +121,6 @@ def _sort_division_win_loss(division_win_loss: _DivisionWinLoss) -> int:
 
 
 def _extended_division_display(division: bracket_util.Division) -> str:
-    if division == bracket_util.Division.GIRLS_OPEN:
-        return "Girls Open"
-
     if division == bracket_util.Division.GIRLS_TOT:
         return "Girls Tot"
 

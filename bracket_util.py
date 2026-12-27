@@ -45,7 +45,6 @@ class Division(enum.Enum):
     GIRLS_INTERMEDIATE = "girls_intermediate"
     GIRLS_NOVICE = "girls_novice"
     GIRLS_SENIOR = "girls_senior"
-    GIRLS_OPEN = "girls_open"
 
 
 def division_display(division: Division) -> str:

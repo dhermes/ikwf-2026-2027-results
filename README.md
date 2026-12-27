@@ -44,8 +44,8 @@ uv run python -m entrypoints.show_transfers
 # ^ Produces: _parsed-data/transfers.csv
 
 # Remaining tasks needed
+# - Update `store_weigh_ins` to include `null` for events without a weight
 # - Validate gender against `division`
-# - Try to deal with `GIRLS_OPEN` (define the classes)
 # - Store a mapping from USAW number to SOS (strength of schedule); TBD how
 ```
 

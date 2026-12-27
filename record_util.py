@@ -121,12 +121,7 @@ def _division_weight(division: bracket_util.Division) -> float:
     ):
         return 5.0625
 
-    if division in (
-        bracket_util.Division.NOVICE,
-        bracket_util.Division.GIRLS_SENIOR,
-        # TODO: We really need to sort out `GIRLS_OPEN`
-        bracket_util.Division.GIRLS_OPEN,
-    ):
+    if division in (bracket_util.Division.NOVICE, bracket_util.Division.GIRLS_SENIOR):
         return 7.59375
 
     if division == bracket_util.Division.SENIOR:

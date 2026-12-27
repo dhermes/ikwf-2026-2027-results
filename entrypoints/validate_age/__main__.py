@@ -100,9 +100,6 @@ def _display_for_division(division: bracket_util.Division) -> str:
     if division == bracket_util.Division.GIRLS_SENIOR:
         return "Girls Senior"
 
-    if division == bracket_util.Division.GIRLS_OPEN:
-        return "Girls Open"
-
     raise NotImplementedError("Unsupported division", division)
 
 
@@ -110,9 +107,6 @@ def _determine_infraction_type(
     division: bracket_util.Division, ikwf_age: int | None
 ) -> str | None:
     if ikwf_age is None:
-        return None
-
-    if division == bracket_util.Division.GIRLS_OPEN:
         return None
 
     allowed_ages = _ages_for_division(division)

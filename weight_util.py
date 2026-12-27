@@ -16,12 +16,12 @@ class _ForbidExtra(pydantic.BaseModel):
     )
 
 
-WeighInKey = tuple[datetime.date, decimal.Decimal]
+WeighInKey = tuple[datetime.date, decimal.Decimal | None]
 
 
 class WeighIn(_ForbidExtra):
     event_date: datetime.date
-    weight: decimal.Decimal  # TODO: Allow `| None` to capture everything
+    weight: decimal.Decimal | None
 
     def to_key(self) -> WeighInKey:
         return self.event_date, self.weight
@@ -60,7 +60,7 @@ def add_weigh_in(
     *,
     male_female: dict[str, club_util.Gender],
 ) -> None:
-    if usaw_number is None or weight is None:
+    if usaw_number is None:
         return
 
     if ikwf_age is None:
@@ -97,6 +97,9 @@ def save_wrestler_info(wrestler_info_by_usaw: dict[str, MapWrestlerInfo]) -> Non
             wrestler_info.weigh_ins[weigh_in_key] for weigh_in_key in weigh_in_keys
         ]
         projected_weight = _project_weight(weigh_ins)
+        if projected_weight is None:
+            continue
+
         projected_weight_classes = _get_projected_weight_classes(
             wrestler_info.gender, wrestler_info.ikwf_age, projected_weight
         )
@@ -129,27 +132,32 @@ def load_wrestler_info() -> dict[str, WrestlerInfo]:
 
 def _project_weight(
     weigh_ins: list[WeighIn], *, _half_life_days: float = 30.0
-) -> decimal.Decimal:
-    if not weigh_ins:
-        raise ValueError("Need at least one weigh-in")
-
+) -> decimal.Decimal | None:
     latest_date = max(w.event_date for w in weigh_ins)
 
     weighted_sum = 0.0
-    weight_total = 0.0
+    half_life_weight_total = 0.0
 
     for weigh_in in weigh_ins:
+        if weigh_in.weight is None:
+            continue
+
         age_days = (latest_date - weigh_in.event_date).days
         half_life_period = age_days / _half_life_days
 
-        weight = 0.5**half_life_period
-        if not isinstance(weight, float):
-            raise NotImplementedError("Invariant violation", weight, half_life_period)
+        half_life_weight = 0.5**half_life_period
+        if not isinstance(half_life_weight, float):
+            raise NotImplementedError(
+                "Invariant violation", half_life_weight, half_life_period
+            )
 
-        weighted_sum += float(weigh_in.weight) * weight
-        weight_total += weight
+        weighted_sum += float(weigh_in.weight) * half_life_weight
+        half_life_weight_total += half_life_weight
 
-    weighted_projection = weighted_sum / weight_total
+    if half_life_weight_total == 0.0:
+        return None
+
+    weighted_projection = weighted_sum / half_life_weight_total
     projected_weight = decimal.Decimal(str(weighted_projection)).quantize(
         decimal.Decimal("0.01")
     )

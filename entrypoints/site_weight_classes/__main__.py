@@ -215,6 +215,43 @@ def _get_weight_threshold(weight: int, projected_weight: decimal.Decimal) -> int
     return 0
 
 
+def _allow_tot_primary(weight_class_summaries: list[_WeightClassSummary]) -> None:
+    """Allow final pass to allow some Tots to have a primary weight class.
+
+    Conditional only if they wrestle in Bantam brackets.
+    """
+    bantam_divisions = frozenset(
+        [
+            bracket_util.division_display(bracket_util.Division.BANTAM),
+            bracket_util.division_display(bracket_util.Division.GIRLS_BANTAM),
+        ]
+    )
+    for weight_class_summary in weight_class_summaries:
+        if weight_class_summary.division not in bantam_divisions:
+            continue
+
+        for weight_class in weight_class_summary.weight_classes:
+            for entry in weight_class.athletes:
+                if entry.ikwf_age >= 7:
+                    continue
+
+                if entry.projected_weight > weight_class.weight:
+                    continue
+
+                # Check if they have wrestled Bantam at any point
+                has_wrestled_bantam = any(
+                    division_win_loss.division in bantam_divisions
+                    for division_win_loss in entry.winloss_by_division
+                )
+                if not has_wrestled_bantam:
+                    continue
+
+                # NOTE: This relies on the fact that a Tot can only have two
+                #       weight classes and one of them they must already be
+                #       under the weight limit.
+                entry.primary = True
+
+
 def main() -> None:
     usaw_roster_map = club_util.get_usaw_roster_map()
     record_by_usaw = record_util.load_records()
@@ -320,6 +357,8 @@ def main() -> None:
 
     if weight_class_map:
         raise ValueError("Not all divisions were used")
+
+    _allow_tot_primary(weight_class_summaries)
 
     _save_all_weights(weight_class_summaries)
 

@@ -5128,7 +5128,7 @@
                 "weight": "37.3"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 1,
             "loss": 2,
             "age_below_division": true,
@@ -7436,7 +7436,7 @@
                 "weight": "42.3"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 1,
             "loss": 5,
             "age_below_division": true,
@@ -8185,7 +8185,7 @@
                 "weight": "45.8"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 9,
             "loss": 0,
             "age_below_division": true,
@@ -8645,7 +8645,7 @@
                 "weight": "46"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 7,
             "loss": 1,
             "age_below_division": true,
@@ -10230,7 +10230,7 @@
                 "weight": "44"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 5,
             "loss": 1,
             "age_below_division": true,
@@ -12056,7 +12056,7 @@
                 "weight": "44.9"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 5,
             "loss": 2,
             "age_below_division": true,
@@ -12880,7 +12880,7 @@
                 "weight": "43.2"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 4,
             "loss": 2,
             "age_below_division": true,
@@ -14210,7 +14210,7 @@
                 "weight": "43.9"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 2,
             "loss": 2,
             "age_below_division": true,
@@ -14840,7 +14840,7 @@
                 "weight": "45.8"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 4,
             "loss": 3,
             "age_below_division": true,
@@ -23910,7 +23910,7 @@
                 "weight": null
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 7,
             "loss": 1,
             "age_below_division": true,
@@ -25958,7 +25958,7 @@
                 "weight": "48"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 5,
             "loss": 1,
             "age_below_division": true,
@@ -27221,7 +27221,7 @@
                 "weight": null
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 10,
             "loss": 6,
             "age_below_division": true,
@@ -55601,7 +55601,7 @@
                 "weight": "50.2"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 3,
             "loss": 3,
             "age_below_division": true,
@@ -56349,7 +56349,7 @@
                 "weight": "50.7"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 1,
             "loss": 2,
             "age_below_division": true,
@@ -61027,7 +61027,7 @@
                 "weight": "51.2"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 0,
             "loss": 3,
             "age_below_division": true,
@@ -63066,7 +63066,7 @@
                 "weight": "51.3"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 1,
             "loss": 5,
             "age_below_division": true,
@@ -64366,7 +64366,7 @@
                 "weight": "51.9"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 2,
             "loss": 7,
             "age_below_division": true,
@@ -66935,7 +66935,7 @@
                 "weight": "54.6"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 5,
             "loss": 0,
             "age_below_division": true,
@@ -74195,7 +74195,7 @@
                 "weight": "52.6"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 4,
             "loss": 2,
             "age_below_division": true,
@@ -76714,7 +76714,7 @@
                 "weight": "53.8"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 2,
             "loss": 2,
             "age_below_division": true,
@@ -85290,7 +85290,7 @@
                 "weight": "55"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 0,
             "loss": 3,
             "age_below_division": true,
@@ -88755,7 +88755,7 @@
                 "weight": "52.3"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 1,
             "loss": 7,
             "age_below_division": true,
@@ -97134,7 +97134,7 @@
                 "weight": "56"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 6,
             "loss": 3,
             "age_below_division": true,
@@ -104301,7 +104301,7 @@
                 "weight": "54.7"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 4,
             "loss": 6,
             "age_below_division": true,
@@ -106300,7 +106300,7 @@
                 "weight": "57.3"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 0,
             "loss": 3,
             "age_below_division": true,
@@ -106765,7 +106765,7 @@
                 "weight": "57"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 0,
             "loss": 3,
             "age_below_division": true,
@@ -117669,7 +117669,7 @@
                 "weight": "60.4"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 2,
             "loss": 1,
             "age_below_division": true,
@@ -118438,7 +118438,7 @@
                 "weight": "58"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 5,
             "loss": 3,
             "age_below_division": true,
@@ -119232,7 +119232,7 @@
                 "weight": "61.9"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 1,
             "loss": 1,
             "age_below_division": true,
@@ -124420,7 +124420,7 @@
                 "weight": "61.2"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 2,
             "loss": 4,
             "age_below_division": true,
@@ -124634,7 +124634,7 @@
                 "weight": "58.3"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 3,
             "loss": 4,
             "age_below_division": true,
@@ -125034,7 +125034,7 @@
                 "weight": "59.4"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 0,
             "loss": 2,
             "age_below_division": true,
@@ -134431,7 +134431,7 @@
                 "weight": "63.8"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 6,
             "loss": 2,
             "age_below_division": true,
@@ -136169,7 +136169,7 @@
                 "weight": "66.3"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 4,
             "loss": 2,
             "age_below_division": true,
@@ -139324,7 +139324,7 @@
                 "weight": "62.3"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 4,
             "loss": 3,
             "age_below_division": true,
@@ -142149,7 +142149,7 @@
                 "weight": "64.9"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 0,
             "loss": 2,
             "age_below_division": true,
@@ -144221,7 +144221,7 @@
                 "weight": "63.7"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 0,
             "loss": 3,
             "age_below_division": true,
@@ -154319,7 +154319,7 @@
                 "weight": "68.8"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 2,
             "loss": 3,
             "age_below_division": true,
@@ -156941,7 +156941,7 @@
                 "weight": "68.9"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 0,
             "loss": 3,
             "age_below_division": true,
@@ -157690,7 +157690,7 @@
                 "weight": "69.7"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 2,
             "loss": 5,
             "age_below_division": true,
@@ -161695,7 +161695,7 @@
                 "weight": "80"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 3,
             "loss": 1,
             "age_below_division": true,
@@ -166137,7 +166137,7 @@
                 "weight": "76"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 1,
             "loss": 3,
             "age_below_division": true,
@@ -166813,7 +166813,7 @@
                 "weight": "72.7"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 0,
             "loss": 3,
             "age_below_division": true,
@@ -167216,7 +167216,7 @@
                 "weight": "71.6"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 0,
             "loss": 3,
             "age_below_division": true,
@@ -167816,7 +167816,7 @@
                 "weight": "75.3"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 1,
             "loss": 7,
             "age_below_division": true,
@@ -168100,7 +168100,7 @@
                 "weight": "75.6"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 0,
             "loss": 6,
             "age_below_division": true,
@@ -171174,7 +171174,7 @@
                 "weight": "78.4"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 1,
             "loss": 1,
             "age_below_division": true,
@@ -171796,7 +171796,7 @@
                 "weight": "78.5"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 1,
             "loss": 2,
             "age_below_division": true,
@@ -173247,7 +173247,7 @@
                 "weight": "77.5"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 0,
             "loss": 3,
             "age_below_division": true,
@@ -176657,7 +176657,7 @@
                 "weight": "85.8"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 4,
             "loss": 2,
             "age_below_division": true,
@@ -177380,7 +177380,7 @@
                 "weight": "85.5"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 3,
             "loss": 3,
             "age_below_division": true,
@@ -178231,7 +178231,7 @@
                 "weight": "88.1"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 0,
             "loss": 2,
             "age_below_division": true,
@@ -178669,7 +178669,7 @@
                 "weight": "93.2"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 1,
             "loss": 3,
             "age_below_division": true,
@@ -178743,7 +178743,7 @@
                 "weight": "91.5"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 1,
             "loss": 3,
             "age_below_division": true,
@@ -179154,7 +179154,7 @@
                 "weight": "84.3"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 1,
             "loss": 4,
             "age_below_division": true,
@@ -181203,7 +181203,7 @@
                 "weight": "98.8"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 1,
             "loss": 1,
             "age_below_division": true,
@@ -182014,7 +182014,7 @@
                 "weight": "100.4"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 0,
             "loss": 2,
             "age_below_division": true,
@@ -182045,7 +182045,7 @@
                 "weight": "100.3"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 0,
             "loss": 2,
             "age_below_division": true,
@@ -182076,7 +182076,7 @@
                 "weight": "102.3"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 0,
             "loss": 2,
             "age_below_division": true,
@@ -182375,7 +182375,7 @@
                 "weight": "104"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 0,
             "loss": 4,
             "age_below_division": true,
@@ -185459,7 +185459,7 @@
                 "weight": null
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 7,
             "loss": 2,
             "age_below_division": true,
@@ -187063,7 +187063,7 @@
                 "weight": "46.3"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 3,
             "loss": 4,
             "age_below_division": true,
@@ -187766,7 +187766,7 @@
                 "weight": "48.3"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 0,
             "loss": 2,
             "age_below_division": true,
@@ -191214,7 +191214,7 @@
                 "weight": "54.4"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 3,
             "loss": 3,
             "age_below_division": true,
@@ -194841,7 +194841,7 @@
                 "weight": "58"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 3,
             "loss": 2,
             "age_below_division": true,
@@ -196544,7 +196544,7 @@
                 "weight": "55.6"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 0,
             "loss": 2,
             "age_below_division": true,
@@ -197881,7 +197881,7 @@
                 "weight": "63.8"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 5,
             "loss": 0,
             "age_below_division": true,
@@ -199647,7 +199647,7 @@
                 "weight": "61.6"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 2,
             "loss": 3,
             "age_below_division": true,
@@ -200242,7 +200242,7 @@
                 "weight": "63.4"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 2,
             "loss": 6,
             "age_below_division": true,
@@ -200285,7 +200285,7 @@
                 "weight": "62.8"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 2,
             "loss": 6,
             "age_below_division": true,
@@ -201513,7 +201513,7 @@
                 "weight": "67.9"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 3,
             "loss": 2,
             "age_below_division": true,
@@ -203164,7 +203164,7 @@
                 "weight": "75.1"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 8,
             "loss": 2,
             "age_below_division": true,
@@ -203643,7 +203643,7 @@
                 "weight": "76.7"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 4,
             "loss": 1,
             "age_below_division": true,
@@ -206274,7 +206274,7 @@
                 "weight": "103.1"
               }
             ],
-            "primary": false,
+            "primary": true,
             "win": 1,
             "loss": 3,
             "age_below_division": true,

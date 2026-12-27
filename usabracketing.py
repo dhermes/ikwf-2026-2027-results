@@ -1160,6 +1160,7 @@ def _to_result(
     participant_keys: frozenset[str],
     *,
     invalid_athlete_text: dict[str, str],
+    custom_division_mapping: dict[tuple[str, str | None], bracket_util.Division],
 ) -> bracket_util.Result | None:
     split_parts = _split_match_line(match_entry.match_line)
     result_type, before, after = split_parts
@@ -1184,7 +1185,14 @@ def _to_result(
     if losing_participant not in participant_keys:
         raise ValueError("Unknown participant", loser_text, losing_participant)
 
-    division = _normalize_division(match_entry.division)
+    division = custom_division_mapping.get((match_entry.division, None))
+    if division is None:
+        division = custom_division_mapping.get(
+            (match_entry.division, match_entry.bracket)
+        )
+    if division is None:
+        division = _normalize_division(match_entry.division)
+
     return bracket_util.Result(
         weight=match_entry.bracket,
         round=match_entry.round_,
@@ -1202,6 +1210,7 @@ def parse_tournament_rounds(
     participants: list[bracket_util.AthleteWeight],
     *,
     invalid_athlete_text: dict[str, str],
+    custom_division_mapping: dict[tuple[str, str | None], bracket_util.Division],
 ) -> list[bracket_util.Result]:
     participant_keys: set[str] = set()
     for athlete_weight in participants:
@@ -1223,6 +1232,7 @@ def parse_tournament_rounds(
             match_entry,
             frozen_participant_keys,
             invalid_athlete_text=invalid_athlete_text,
+            custom_division_mapping=custom_division_mapping,
         )
         if mapped_result is None:
             continue

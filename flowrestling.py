@@ -702,13 +702,7 @@ def _normalize_division_part(part: str) -> str:
     return part
 
 
-def _normalize_division(
-    division_str: str, *, custom_division_mapping: dict[str, bracket_util.Division]
-) -> bracket_util.Division:
-    custom_mapped = custom_division_mapping.get(division_str)
-    if custom_mapped is not None:
-        return custom_mapped
-
+def _normalize_division(division_str: str) -> bracket_util.Division:
     normalized = division_str.lower()
 
     normalized = normalized.replace("6 & under", "tot")
@@ -789,16 +783,19 @@ def map_csv_result(
     csv_result: CSVResult,
     participant_map: dict[str, list[Participant]],
     *,
-    custom_division_mapping: dict[str, bracket_util.Division],
+    custom_division_mapping: dict[tuple[str, str | None], bracket_util.Division],
 ) -> bracket_util.Result | None:
     division_tuple = _get_division_from_csv(csv_result, participant_map)
     if division_tuple is None:
         return division_tuple
 
     winning_participant, losing_participant, division_str = division_tuple
-    division = _normalize_division(
-        division_str, custom_division_mapping=custom_division_mapping
-    )
+    division = custom_division_mapping.get((division_str, None))
+    if division is None:
+        division = custom_division_mapping.get((division_str, csv_result.weight))
+    if division is None:
+        division = _normalize_division(division_str)
+
     return bracket_util.Result(
         weight=csv_result.weight,
         round=csv_result.round,

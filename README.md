@@ -42,6 +42,8 @@ uv run python -m entrypoints.site_weight_classes
 #   - _parsed-data/win-loss.json
 #   - _parsed-data/weigh-ins.json
 #   - _parsed-data/2026-info.json
+uv run python -m entrypoints.site_events
+# ^ Produces: _parsed-data/events-for-site.json
 uv run python -m entrypoints.show_transfers
 # ^ Produces: _parsed-data/transfers.csv
 

@@ -52,10 +52,10 @@ uv run python -m entrypoints.show_transfers
 
 Supporting data:
 
-- `_parsed-data/2026-state-qualifiers.json`: List of all state qualifiers
-  (including placements) from 2026, indexed by USAW number
 - `_parsed-data/2026-info.json`: Simplified list of 2026 postseason results,
   indexed by USAW number
+  - Supported by `_parsed-data/2026-state-qualifiers.json`
+  - Supported by `_parsed-data/2026-iesa-placers.json`
 - `_parsed-data/male-female.json`: Mapping by USAW number to gender (Male /
   Female)
 - `_parsed-data/rosters.json`: "Living" document of club rosters throughout the

@@ -19,8 +19,8 @@ _HERE = pathlib.Path(__file__).resolve().parent
 _CONTENT_TYPE_HTML = "text/html; charset=utf-8"
 _CONTENT_TYPE_PLAINTEXT = "text/plain;charset=UTF-8"
 _CONTENT_TYPE_XCOMPONENT = "text/x-component"
-_NEXT_ACTION_PARTICIPANTS = "7fcfc2ea64337d1685f5d3030f3829078ca202e0a0"
-_NEXT_ACTION_RESULTS_CSV = "7f96692708298fa67ea05c07693a0b4e246576af09"
+_NEXT_ACTION_PARTICIPANTS = "7fbb614931bf71f4c4d33db262fb035016f0b68c16"
+_NEXT_ACTION_RESULTS_CSV = "7fbfdbe91456acc0ef0499313902c404f4c1227d1a"
 _FORFEIT_KEY = "Forfeit::"
 _EMPTY_LOSER_KEY = "::"
 
@@ -172,6 +172,24 @@ def get_events() -> list[Event]:
             event_id="28L783jFDRngpFoJ",
             name="Stillman Valley Holiday Tournament",
             event_date="2026-12-20",
+        ),
+        Event(
+            event_id="27aWUL29FDrsY1kG",
+            name="2026 Betty Martinez Memorial",
+            event_date="2026-12-27",
+        ),
+        Event(
+            event_id="2W01hytkGrJ0XdZP",
+            name="2026 Naperville Reindeer Rumble",
+            event_date="2026-12-27",
+        ),
+        Event(
+            event_id="25Q3CiwIfCaonS1H",
+            name="Crawford County Open",
+            event_date="2026-12-27",
+        ),
+        Event(
+            event_id="2CXZl4zCQ7RM7WmB", name="DC Bolts Bash", event_date="2026-12-27"
         ),
     ]
 

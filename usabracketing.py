@@ -33,6 +33,7 @@ _ALLOWED_TEAM_EXTRA = {
     "MO": "Missouri",
     "MO - Female": "Missouri",
     "TN": "Tennessee",
+    "VA": "Virginia",
     "WI": "Wisconsin",
 }
 _MATCH_RESULT_TYPES = (
@@ -251,6 +252,21 @@ def get_events() -> list[Event]:
             name="Spartan Beginner Tournament",
             event_date="2026-12-20",
         ),
+        Event(
+            event_id="da9f663c-d93c-4425-a725-93732bd1fb2c",
+            name="Granite City Kids Holiday Classic",
+            event_date="2026-12-27",
+        ),
+        # Event(
+        #     event_id="b1fa5dd4-4ba0-4b1d-ab94-5f263ca5d551",
+        #     name="Junior Midlands",
+        #     event_date="2026-12-28",
+        # ),
+        # Event(
+        #     event_id="2bb0f7cb-37d4-471b-af5f-3181642285f2",
+        #     name="Rockford Bad Boys & Girls Open",
+        #     event_date="2026-12-28",
+        # ),
     ]
 
 

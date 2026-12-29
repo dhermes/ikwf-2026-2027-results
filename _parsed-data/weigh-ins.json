@@ -7622,37 +7622,6 @@
       }
     ]
   },
-  "1904527701": {
-    "ikwf_age": 13,
-    "gender": "Male",
-    "weigh_ins": [
-      {
-        "event_date": "2026-12-06",
-        "weight": "134.6"
-      },
-      {
-        "event_date": "2026-12-13",
-        "weight": "137"
-      },
-      {
-        "event_date": "2026-12-20",
-        "weight": null
-      }
-    ],
-    "projected_weight": "135.90",
-    "projected_weight_classes": [
-      {
-        "division": "senior",
-        "weight": 135,
-        "primary": false
-      },
-      {
-        "division": "senior",
-        "weight": 144,
-        "primary": true
-      }
-    ]
-  },
   "1904528801": {
     "ikwf_age": 13,
     "gender": "Male",
@@ -139979,37 +139948,6 @@
       }
     ]
   },
-  "2503166601": {
-    "ikwf_age": 9,
-    "gender": "Male",
-    "weigh_ins": [
-      {
-        "event_date": "2026-12-06",
-        "weight": null
-      },
-      {
-        "event_date": "2026-12-13",
-        "weight": "56.8"
-      },
-      {
-        "event_date": "2026-12-20",
-        "weight": null
-      }
-    ],
-    "projected_weight": "56.80",
-    "projected_weight_classes": [
-      {
-        "division": "intermediate",
-        "weight": 55,
-        "primary": false
-      },
-      {
-        "division": "intermediate",
-        "weight": 59,
-        "primary": true
-      }
-    ]
-  },
   "2503168601": {
     "ikwf_age": 8,
     "gender": "Male",
@@ -152591,42 +152529,6 @@
       {
         "division": "novice",
         "weight": 69,
-        "primary": false
-      }
-    ]
-  },
-  "2504984201": {
-    "ikwf_age": 10,
-    "gender": "Male",
-    "weigh_ins": [
-      {
-        "event_date": "2026-12-06",
-        "weight": "96.2"
-      },
-      {
-        "event_date": "2026-12-13",
-        "weight": "95.1"
-      },
-      {
-        "event_date": "2026-12-20",
-        "weight": "97.1"
-      }
-    ],
-    "projected_weight": "96.19",
-    "projected_weight_classes": [
-      {
-        "division": "intermediate",
-        "weight": 98,
-        "primary": true
-      },
-      {
-        "division": "novice",
-        "weight": 93,
-        "primary": false
-      },
-      {
-        "division": "novice",
-        "weight": 100,
         "primary": false
       }
     ]
@@ -281699,34 +281601,6 @@
         "primary": true
       }
     ]
-  },
-  "2706182401": {
-    "ikwf_age": 5,
-    "gender": "Female",
-    "weigh_ins": [
-      {
-        "event_date": "2026-12-06",
-        "weight": null
-      },
-      {
-        "event_date": "2026-12-12",
-        "weight": "45.2"
-      },
-      {
-        "event_date": "2026-12-13",
-        "weight": "45.2"
-      },
-      {
-        "event_date": "2026-12-19",
-        "weight": "44.8"
-      },
-      {
-        "event_date": "2026-12-20",
-        "weight": null
-      }
-    ],
-    "projected_weight": "45.05",
-    "projected_weight_classes": []
   },
   "2706185401": {
     "ikwf_age": 13,

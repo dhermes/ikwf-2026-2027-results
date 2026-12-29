@@ -6491,7 +6491,7 @@
     "Alabama": {
       "event_team_name": "Alabama",
       "club_name": null,
-      "unmatched_reason": null
+      "unmatched_reason": "Out of State - Alabama"
     },
     "Antioch Predators": {
       "event_team_name": "Antioch Predators",
@@ -6615,7 +6615,7 @@
     },
     "Greg Gomez Wrestling GGT": {
       "event_team_name": "Greg Gomez Wrestling GGT",
-      "club_name": null,
+      "club_name": "Greg Gomez Trained Wrestling",
       "unmatched_reason": null
     },
     "Harvey Twisters WC": {
@@ -6640,7 +6640,7 @@
     },
     "JRW Jake Reicin Wrestling": {
       "event_team_name": "JRW Jake Reicin Wrestling",
-      "club_name": null,
+      "club_name": "JRW Wrestling",
       "unmatched_reason": null
     },
     "Junior Cougars Wrestling Club": {
@@ -6650,7 +6650,7 @@
     },
     "Kaneland Knights Wrestling Club": {
       "event_team_name": "Kaneland Knights Wrestling Club",
-      "club_name": null,
+      "club_name": "Knights Wrestling Club",
       "unmatched_reason": null
     },
     "Lake Zurich Cubs Wrestling Club": {
@@ -6675,12 +6675,12 @@
     },
     "Lil  Coalers WC": {
       "event_team_name": "Lil  Coalers WC",
-      "club_name": null,
+      "club_name": "Lil' Coalers Wrestling Club",
       "unmatched_reason": null
     },
     "Lincoln Way Wrestling Club": {
       "event_team_name": "Lincoln Way Wrestling Club",
-      "club_name": null,
+      "club_name": "Lincoln-Way Wrestling Club",
       "unmatched_reason": null
     },
     "MadDog Wrestling Academy": {
@@ -6710,7 +6710,7 @@
     },
     "Mustangs Wrestling Club": {
       "event_team_name": "Mustangs Wrestling Club",
-      "club_name": null,
+      "club_name": "Mustang Wrestling Club",
       "unmatched_reason": null
     },
     "Notre Dame Wrestling Club": {
@@ -6785,7 +6785,7 @@
     },
     "Woodstock Cyclones wrestling": {
       "event_team_name": "Woodstock Cyclones wrestling",
-      "club_name": null,
+      "club_name": "Woodstock Cyclones WC",
       "unmatched_reason": null
     },
     "Yorkville Wrestling Club": {
@@ -6812,7 +6812,7 @@
     },
     "Beat The Streets Midway": {
       "event_team_name": "Beat The Streets Midway",
-      "club_name": null,
+      "club_name": "Beat the Streets Chicago-Midway",
       "unmatched_reason": null
     },
     "Blue Line Training Academy": {
@@ -6828,7 +6828,7 @@
     "Brickfactory": {
       "event_team_name": "Brickfactory",
       "club_name": null,
-      "unmatched_reason": null
+      "unmatched_reason": "Out of State - Indiana"
     },
     "Built by Brunson": {
       "event_team_name": "Built by Brunson",
@@ -6922,7 +6922,7 @@
     },
     "Greg Gomez Trained, GGT": {
       "event_team_name": "Greg Gomez Trained, GGT",
-      "club_name": null,
+      "club_name": "Greg Gomez Trained Wrestling",
       "unmatched_reason": null
     },
     "HF Vikings WC": {
@@ -7008,7 +7008,7 @@
     "North Scott Wrestling Club": {
       "event_team_name": "North Scott Wrestling Club",
       "club_name": null,
-      "unmatched_reason": null
+      "unmatched_reason": "Out of State - Iowa"
     },
     "NYA Jr Rebels": {
       "event_team_name": "NYA Jr Rebels",
@@ -7077,7 +7077,7 @@
     },
     "Stanford Olympia": {
       "event_team_name": "Stanford Olympia",
-      "club_name": null,
+      "club_name": "Olympia Wrestling Club",
       "unmatched_reason": null
     },
     "Suplex WC": {
@@ -7133,7 +7133,7 @@
     "Viking Wrestling Club": {
       "event_team_name": "Viking Wrestling Club",
       "club_name": null,
-      "unmatched_reason": null
+      "unmatched_reason": "Out of State - Indiana"
     },
     "Villa Park Young Warriors": {
       "event_team_name": "Villa Park Young Warriors",
@@ -7230,7 +7230,7 @@
     "Rhyno Academy of Wrestling": {
       "event_team_name": "Rhyno Academy of Wrestling",
       "club_name": null,
-      "unmatched_reason": null
+      "unmatched_reason": "Out of State - Indiana"
     },
     "SJO Spartan YWC": {
       "event_team_name": "SJO Spartan YWC",
@@ -7257,7 +7257,7 @@
     "Best Trained Wrestling": {
       "event_team_name": "Best Trained Wrestling",
       "club_name": null,
-      "unmatched_reason": null
+      "unmatched_reason": "Out of State - Texas"
     },
     "Big Chief Wrestling Club": {
       "event_team_name": "Big Chief Wrestling Club",
@@ -7301,7 +7301,7 @@
     },
     "El Paso Gridley Youth Wrestlng": {
       "event_team_name": "El Paso Gridley Youth Wrestlng",
-      "club_name": null,
+      "club_name": "El Paso Gridley Youth Wrestling Club",
       "unmatched_reason": null
     },
     "Eureka Wrestling Club": {
@@ -7377,7 +7377,7 @@
     "Nolensville Wrestling Club": {
       "event_team_name": "Nolensville Wrestling Club",
       "club_name": null,
-      "unmatched_reason": null
+      "unmatched_reason": "Out of State - Tennessee"
     },
     "Pekin Boys & Girls Club WC": {
       "event_team_name": "Pekin Boys & Girls Club WC",
@@ -7397,7 +7397,7 @@
     "Phoenix": {
       "event_team_name": "Phoenix",
       "club_name": null,
-      "unmatched_reason": null
+      "unmatched_reason": "Out of State - Arizona"
     },
     "SOT-C WC": {
       "event_team_name": "SOT-C WC",
@@ -7488,7 +7488,7 @@
     },
     "EWC": {
       "event_team_name": "EWC",
-      "club_name": null,
+      "club_name": "Edwardsville Wrestling Club",
       "unmatched_reason": null
     },
     "Fisher WC": {
@@ -7548,7 +7548,7 @@
     },
     "Jerseyville": {
       "event_team_name": "Jerseyville",
-      "club_name": null,
+      "club_name": "Jersey Junior Panthers Wrestling",
       "unmatched_reason": null
     },
     "Jr. Cyclones": {
@@ -7583,12 +7583,12 @@
     },
     "Li'L Trojans WC": {
       "event_team_name": "Li'L Trojans WC",
-      "club_name": null,
+      "club_name": "Li'L Trojan Wrestling Club",
       "unmatched_reason": null
     },
     "Mattoon wrestling club": {
       "event_team_name": "Mattoon wrestling club",
-      "club_name": null,
+      "club_name": "Mattoon Youth Wrestling Club",
       "unmatched_reason": null
     },
     "Mt. Zion kids wrestling club": {
@@ -7785,7 +7785,7 @@
     },
     "Beat the Streets Chicago - Avondale": {
       "event_team_name": "Beat the Streets Chicago - Avondale",
-      "club_name": null,
+      "club_name": "Beat the Streets Chicago-Avondale",
       "unmatched_reason": null
     },
     "Bloomingdale Bears": {
@@ -7795,7 +7795,7 @@
     },
     "BTS Roseland": {
       "event_team_name": "BTS Roseland",
-      "club_name": null,
+      "club_name": "Beat the Streets Chicago-Roseland",
       "unmatched_reason": null
     },
     "Built By Brunson": {
@@ -7840,7 +7840,7 @@
     },
     "Englewood Livewire": {
       "event_team_name": "Englewood Livewire",
-      "club_name": null,
+      "club_name": "Englewood Live Wire Wrestling Club",
       "unmatched_reason": null
     },
     "Force Elite Wrestling": {
@@ -7905,7 +7905,7 @@
     },
     "Mat Rats": {
       "event_team_name": "Mat Rats",
-      "club_name": null,
+      "club_name": "Mat Rat Wrestling Club",
       "unmatched_reason": null
     },
     "Merrillville pirates wrestling club": {
@@ -7925,7 +7925,7 @@
     },
     "O'Fallon Panthers": {
       "event_team_name": "O'Fallon Panthers",
-      "club_name": null,
+      "club_name": "O'Fallon Little Panthers WC",
       "unmatched_reason": null
     },
     "Olney Cubs Wrestling Club": {
@@ -7990,7 +7990,7 @@
     },
     "Trevians Wrestling Club": {
       "event_team_name": "Trevians Wrestling Club",
-      "club_name": null,
+      "club_name": "Trevian Wrestling Club",
       "unmatched_reason": null
     },
     "Villa Park Young Warriors": {
@@ -8032,7 +8032,7 @@
     },
     "Alber Athletics Wrestling Club - Male": {
       "event_team_name": "Alber Athletics Wrestling Club - Male",
-      "club_name": null,
+      "club_name": "Alber Athletics Wrestling Club",
       "unmatched_reason": null
     },
     "Barrington Broncos Wrestling Club": {
@@ -8042,22 +8042,22 @@
     },
     "Belvidere Bandits Wrestling Club - Male": {
       "event_team_name": "Belvidere Bandits Wrestling Club - Male",
-      "club_name": null,
+      "club_name": "Belvidere Bandits Wrestling Club",
       "unmatched_reason": null
     },
     "Blue Line Training Academy WC - Male": {
       "event_team_name": "Blue Line Training Academy WC - Male",
-      "club_name": null,
+      "club_name": "Blue Line Training Academy WC",
       "unmatched_reason": null
     },
     "Crystal Lake Wizards Wrestling Club - Male": {
       "event_team_name": "Crystal Lake Wizards Wrestling Club - Male",
-      "club_name": null,
+      "club_name": "Crystal Lake Wizards Wrestling Club",
       "unmatched_reason": null
     },
     "Dakota Wrestling Club - Male": {
       "event_team_name": "Dakota Wrestling Club - Male",
-      "club_name": null,
+      "club_name": "Dakota Wrestling Club",
       "unmatched_reason": null
     },
     "DeKalb Wrestling Club": {
@@ -8067,7 +8067,7 @@
     },
     "Dundee Highlanders WC - Male": {
       "event_team_name": "Dundee Highlanders WC - Male",
-      "club_name": null,
+      "club_name": "Dundee Highlanders WC",
       "unmatched_reason": null
     },
     "Effingham Youth Wrestling Club": {
@@ -8082,7 +8082,7 @@
     },
     "Gomez Wrestling RTC - Male": {
       "event_team_name": "Gomez Wrestling RTC - Male",
-      "club_name": null,
+      "club_name": "Gomez Wrestling RTC",
       "unmatched_reason": null
     },
     "Grayslake Youth Wrestling Club": {
@@ -8092,12 +8092,12 @@
     },
     "Harlem Huskies WC - Male": {
       "event_team_name": "Harlem Huskies WC - Male",
-      "club_name": null,
+      "club_name": "Harlem Huskies WC",
       "unmatched_reason": null
     },
     "Harvard Wrestling Club - Male": {
       "event_team_name": "Harvard Wrestling Club - Male",
-      "club_name": null,
+      "club_name": "Harvard Wrestling Club",
       "unmatched_reason": null
     },
     "Hawk Wrestling Club": {
@@ -8112,12 +8112,12 @@
     },
     "Hononegah Wrestling Club - Male": {
       "event_team_name": "Hononegah Wrestling Club - Male",
-      "club_name": null,
+      "club_name": "Hononegah Wrestling Club",
       "unmatched_reason": null
     },
     "McHenry Wrestling Club - Male": {
       "event_team_name": "McHenry Wrestling Club - Male",
-      "club_name": null,
+      "club_name": "McHenry Wrestling Club",
       "unmatched_reason": null
     },
     "Oregon Wrestling Club": {
@@ -8132,22 +8132,22 @@
     },
     "Polo Wrestling Club - Male": {
       "event_team_name": "Polo Wrestling Club - Male",
-      "club_name": null,
+      "club_name": "Polo Wrestling Club",
       "unmatched_reason": null
     },
     "Red Raiders Wrestling Team - Male": {
       "event_team_name": "Red Raiders Wrestling Team - Male",
-      "club_name": null,
+      "club_name": "Red Raiders Wrestling Team",
       "unmatched_reason": null
     },
     "Riot Room Wrestling - Male": {
       "event_team_name": "Riot Room Wrestling - Male",
-      "club_name": null,
+      "club_name": "Riot Room Wrestling",
       "unmatched_reason": null
     },
     "Rochelle Wrestling Club - Male": {
       "event_team_name": "Rochelle Wrestling Club - Male",
-      "club_name": null,
+      "club_name": "Rochelle Wrestling Club",
       "unmatched_reason": null
     },
     "Rockets Wrestling Club": {
@@ -8167,7 +8167,7 @@
     },
     "Sauk Valley Wrestling Club - Male": {
       "event_team_name": "Sauk Valley Wrestling Club - Male",
-      "club_name": null,
+      "club_name": "Sauk Valley Wrestling Club",
       "unmatched_reason": null
     },
     "Spartan Wrestling Club": {
@@ -8182,27 +8182,27 @@
     },
     "Stillman Valley Wrestling Club - Male": {
       "event_team_name": "Stillman Valley Wrestling Club - Male",
-      "club_name": null,
+      "club_name": "Stillman Valley Wrestling Club",
       "unmatched_reason": null
     },
     "Stockton Renegades Wrestling Club - Male": {
       "event_team_name": "Stockton Renegades Wrestling Club - Male",
-      "club_name": null,
+      "club_name": "Stockton Renegades Wrestling Club",
       "unmatched_reason": null
     },
     "Sycamore Wrestling Club - Male": {
       "event_team_name": "Sycamore Wrestling Club - Male",
-      "club_name": null,
+      "club_name": "Sycamore Wrestling Club",
       "unmatched_reason": null
     },
     "TCS Wrestling Club - Male": {
       "event_team_name": "TCS Wrestling Club - Male",
-      "club_name": null,
+      "club_name": "TCS Wrestling Club",
       "unmatched_reason": null
     },
     "TJ Trained Wrestling - Male": {
       "event_team_name": "TJ Trained Wrestling - Male",
-      "club_name": null,
+      "club_name": "TJ Trained Wrestling",
       "unmatched_reason": null
     },
     "Vanguard Legacy Wrestling Academy": {
@@ -8217,7 +8217,7 @@
     },
     "Xtreme Wrestling Club - Male": {
       "event_team_name": "Xtreme Wrestling Club - Male",
-      "club_name": null,
+      "club_name": "Xtreme Wrestling Club",
       "unmatched_reason": null
     }
   }

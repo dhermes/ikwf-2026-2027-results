@@ -13585,7 +13585,13 @@
       "event_team_name": "Notre Dame Wrestling Club",
       "club_name": "Notre Dame Wrestling Club",
       "weight": "174.4",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2710775201",
+        "name": "Anthony AJ Licciardi",
+        "ikwf_age": 13,
+        "club_name": "Notre Dame Wrestling Club",
+        "sectional": "North Chicago"
+      },
       "unmatched_reason": null
     },
     "Anthony Lifonti::Izzy Style Wrestling": {
@@ -13747,7 +13753,13 @@
       "event_team_name": "Junior Cougars Wrestling Club",
       "club_name": "Junior Cougar Wrestling Club",
       "weight": "45.4",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2600339101",
+        "name": "Ariana Valle",
+        "ikwf_age": 6,
+        "club_name": "Junior Cougar Wrestling Club",
+        "sectional": "North Chicago"
+      },
       "unmatched_reason": null
     },
     "Aria Christou::Celtic Wrestling Academy": {
@@ -13881,7 +13893,13 @@
       "event_team_name": "Notre Dame Wrestling Club",
       "club_name": "Notre Dame Wrestling Club",
       "weight": "63.6",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2701795301",
+        "name": "Augustine Parilla",
+        "ikwf_age": 6,
+        "club_name": "Notre Dame Wrestling Club",
+        "sectional": "North Chicago"
+      },
       "unmatched_reason": null
     },
     "Auggie Simoncelli::St. Charles WC": {
@@ -22311,7 +22329,13 @@
       "event_team_name": "Lincoln Way Wrestling Club",
       "club_name": "Lincoln-Way Wrestling Club",
       "weight": "90.2",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2403753001",
+        "name": "Lucy Olszta",
+        "ikwf_age": 11,
+        "club_name": "Lincoln-Way Wrestling Club",
+        "sectional": "South Chicago"
+      },
       "unmatched_reason": null
     },
     "Luciano Ruiz::Sharks WC": {
@@ -23047,7 +23071,13 @@
       "event_team_name": "Junior Cougars Wrestling Club",
       "club_name": "Junior Cougar Wrestling Club",
       "weight": "54.2",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2708612401",
+        "name": "Patrick Ramelo Mendoza",
+        "ikwf_age": 6,
+        "club_name": "Junior Cougar Wrestling Club",
+        "sectional": "North Chicago"
+      },
       "unmatched_reason": null
     },
     "Mia Alvarez::Dundee Highlanders WC": {
@@ -119603,7 +119633,13 @@
       "event_team_name": "Thunder Wrestling Club",
       "club_name": "Thunder Wrestling Club",
       "weight": "69.4",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2406802601",
+        "name": "Aiden Owens",
+        "ikwf_age": 9,
+        "club_name": "Thunder Wrestling Club",
+        "sectional": "South Chicago"
+      },
       "unmatched_reason": null
     },
     "Aiden Ramey::Iguana Athletics": {
@@ -121285,7 +121321,13 @@
       "event_team_name": "Celtic Wrestling Academy",
       "club_name": "Celtic Wrestling Academy",
       "weight": "51.8",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2304708301",
+        "name": "Brady Fitzgerald",
+        "ikwf_age": 7,
+        "club_name": "Celtic Wrestling Academy",
+        "sectional": "South Chicago"
+      },
       "unmatched_reason": null
     },
     "Brant Wagner::Demolition Wrestling": {
@@ -121951,7 +121993,13 @@
       "event_team_name": "Celtic Wrestling Academy",
       "club_name": "Celtic Wrestling Academy",
       "weight": "74.8",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2006254301",
+        "name": "Camden Fitzgerald",
+        "ikwf_age": 11,
+        "club_name": "Celtic Wrestling Academy",
+        "sectional": "South Chicago"
+      },
       "unmatched_reason": null
     },
     "Camden Caifano::Villa Park Young Warriors": {
@@ -123271,7 +123319,13 @@
       "event_team_name": "Naperville Wrestling Club",
       "club_name": "Naperville Wrestling Club",
       "weight": "125.4",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2700386701",
+        "name": "Cuauhtemoc Zarate",
+        "ikwf_age": 10,
+        "club_name": "Naperville Wrestling Club",
+        "sectional": "West Chicago"
+      },
       "unmatched_reason": null
     },
     "Cynisca Ellis::Demolition Wrestling": {
@@ -129057,7 +129111,13 @@
       "event_team_name": "Naperville Wrestling Club",
       "club_name": "Naperville Wrestling Club",
       "weight": "61",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2300955501",
+        "name": "Lillian Hartwig",
+        "ikwf_age": 10,
+        "club_name": "Naperville Wrestling Club",
+        "sectional": "West Chicago"
+      },
       "unmatched_reason": null
     },
     "Lincoln Castaneda::Oak Forest PD Warriors": {
@@ -130599,7 +130659,13 @@
       "event_team_name": "Naperville Wrestling Club",
       "club_name": "Naperville Wrestling Club",
       "weight": "73.8",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2407392401",
+        "name": "Michael Dublinski",
+        "ikwf_age": 8,
+        "club_name": "Naperville Wrestling Club",
+        "sectional": "West Chicago"
+      },
       "unmatched_reason": null
     },
     "Michaelene Andler::Naperville Wrestling Club": {
@@ -133653,7 +133719,13 @@
       "event_team_name": "Lemont Bears",
       "club_name": "Lemont Bears WC",
       "weight": "56.2",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2404392301",
+        "name": "vincent Shermack",
+        "ikwf_age": 7,
+        "club_name": "Lemont Bears WC",
+        "sectional": "Central Chicago"
+      },
       "unmatched_reason": null
     },
     "Vincent Barajas::Vittum Cats": {
@@ -133941,7 +134013,13 @@
       "event_team_name": "Celtic Wrestling Academy",
       "club_name": "Celtic Wrestling Academy",
       "weight": "63.9",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2101271401",
+        "name": "William Fitzgerald",
+        "ikwf_age": 10,
+        "club_name": "Celtic Wrestling Academy",
+        "sectional": "South Chicago"
+      },
       "unmatched_reason": null
     },
     "Will Holley::Tinley Park Bulldogs Wrestling": {
@@ -342434,7 +342512,7 @@
       "club_name": null,
       "weight": null,
       "athlete": null,
-      "unmatched_reason": null
+      "unmatched_reason": "[ATHLETE]: Out of State - Missouri"
     },
     "Shelby Suits::PSF Wrestling Academy": {
       "event_athlete_name": "Shelby Suits",

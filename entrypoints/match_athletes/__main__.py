@@ -23,16 +23,19 @@ _CUSTOM_MATCHES = {
     "adilyn parino": "adilynn parino",
     "adolfo paniagua": "adolfo alfredo paniagua hernandez",
     "ahniya harris": "ah niya harris",
+    "aiden owens": "aiden r owens",
     "aiston mollett": "aistona mollett",
     "aldar uscheev": "alder uscheev",
     "alex long merideth": "alex long meredith",
     "alyse sp sparacino": "alyse sparacino",
     "alyse sparacino": "alyse sparcino",
     "andie anderson": "fancy anderson",
+    "anthony aj licciardi": "anthony liccardi",
     "anthony dicristina": "anthony di cristina",
     "anthony holman": "anthonyanthony holman",
     "anthony losurdo": "anthony lorusdo",
     "apollo sanchez berumen": "apollo sanchez",
+    "ariana valle": "ari valle",
     "arlo engelman": "arlo engelmann",
     "arturo ramirez": "aj ramirez",
     "atticus whittingotn": "atticus whittington",
@@ -46,6 +49,7 @@ _CUSTOM_MATCHES = {
     "bentley frederick": "bentley fredrick",
     "blake borus": "blake brous",
     "blakley richards": "blakely richards",
+    "brady fitzgerald": "brady fitzgerlad",
     "bransyn von behren": "bransyn vonbehren",
     "brant kratchovil": "brant kratochvil",
     "breckan tanner": "brecken tanner",
@@ -53,6 +57,7 @@ _CUSTOM_MATCHES = {
     "brooklyn sharwarko": "brookyln sharwarko",
     "byrce muniz": "bryce muniz",
     "cal thonpson": "cal thompson",
+    "cam fitzgerald": "camden fitzgerald",
     "cam fitzgerlad": "camden fitzgerald",
     "camila s rodriguez": "camila rodriguez",
     "carlos jr lopez": "carlos lopez jr",
@@ -67,6 +72,7 @@ _CUSTOM_MATCHES = {
     "colt bebout": "coltcolt bebout",
     "cooper alger": "cooper alger scott",
     "cooper whiting": "copper whiting",
+    "cuauhtemoc zarate": "cuauhtemoc temo zarate",
     "danielle wilson": "danni wilson",
     "darius jr thomas": "darius thomas",
     "darren washington jr": "darren dj washington",
@@ -161,10 +167,12 @@ _CUSTOM_MATCHES = {
     "lilian white": "lillian white",
     "lilian wilhelmi": "lillian wilhelmi",
     "lilianna perez": "liliana perez",
+    "lillian hartwig": "lily hartwig",
     "lillian trost": "lily trost",
     "logan santacaterina": "logan santacantarina",
     "louai s sulieman": "louai suleiman",
     "louis beeger": "louis berger",
+    "luciana olszta": "lucy olszta",
     "luis corey": "louie corey",
     "luis hernandez": "louis hernandez",
     "luna pineda": "luna pinedo",
@@ -183,8 +191,10 @@ _CUSTOM_MATCHES = {
     "max nickiele": "max nickele",
     "maximilano casillas": "maximiliano casillas",
     "maximus drako munoz": "maximus munoz",
+    "melo mendoza": "patrick ramelo mendoza",
     "miaysha mayberry": "mi aysha mayberry",
     "michael de avila": "michael deavila",
+    "michael dublinski": "michael drey dublinski",
     "michael duddleston": "mac duddleston",
     "michael jr giandonato": "michael giandonato jr",
     "michaelangelo estrada": "michealangelo estrada",
@@ -230,6 +240,7 @@ _CUSTOM_MATCHES = {
     "veda daughenbaugh": "veda daughenbauh",
     "victor wyttenbach": "victor levi wyttenbach",
     "vince bucaro": "vincent bucaro",
+    "william fitzgerald": "will fitzgerlad",
     "william will shemberger": "william shemberger",
     "woodrow cipolla": "woody cipolla",
     "wyatt witvoet": "wyattt witvoet",
@@ -274,7 +285,7 @@ def _expand_part(part: str) -> str:
     if part == "archie":
         return "archer"
 
-    if part in ("gus", "augie", "augustus"):
+    if part in ("gus", "augie", "auggie", "augustus", "augustine"):
         return "august"
 
     if part in ("ben", "benny"):
@@ -403,7 +414,7 @@ def _expand_part(part: str) -> str:
     if part in ("tim", "timmy"):
         return "timothy"
 
-    if part in ("vinny", "vin"):
+    if part in ("vinny", "vin", "vince"):
         return "vincent"
 
     if part in ("weston", "wesley"):

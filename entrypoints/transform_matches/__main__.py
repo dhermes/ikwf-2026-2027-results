@@ -42,6 +42,9 @@ _USABRACKETING_INVALID_ATHLETE_TEXT = {
     "Martin (MJ) Groark (Orland Park Pioneers)": (
         "Martin (MJ) Groark::Orland Park Pioneers"
     ),
+    "Oliver D\u2006erhake (Quincy Little Raiders Wrestling Club)  (N/A)": (
+        "Oliver D\u2006erhake::Quincy Little Raiders Wrestling Club"
+    ),
     "Peter (PJ) Willis (Arlington Cardinals Wrestling Club)": (
         "Peter (PJ) Willis::Arlington Cardinals Wrestling Club"
     ),
@@ -52,6 +55,7 @@ _USABRACKETING_INVALID_ATHLETE_TEXT = {
         "Ronnie Furman::Petersburg Wrestling Club (Central)"
     ),
     "Sage Aschbrenner": "Sage Aschbrenner::",
+    "Shane Allen  (4th)": "Shane Allen::",
     "VICTOR (LEVI) WYTTENBACH (Rockets Wrestling Club)": (
         "VICTOR (LEVI) WYTTENBACH::Rockets Wrestling Club"
     ),
@@ -173,6 +177,33 @@ _CUSTOM_DIVISION_MAPPINGS: dict[
         ("Girls Group 2", "X"): bracket_util.Division.GIRLS_NOVICE,
         ("Girls Group 2", "Y"): bracket_util.Division.GIRLS_SENIOR,
         ("Girls Group 2", "Z"): bracket_util.Division.GIRLS_SENIOR,
+    },
+    "usabracketing::da9f663c-d93c-4425-a725-93732bd1fb2c": {
+        ("Girls", "A"): bracket_util.Division.GIRLS_TOT,
+        ("Girls", "B"): bracket_util.Division.GIRLS_TOT,
+        ("Girls", "C"): bracket_util.Division.GIRLS_TOT,
+        ("Girls", "D"): bracket_util.Division.GIRLS_TOT,
+        ("Girls", "E"): bracket_util.Division.GIRLS_TOT,
+        ("Girls", "F"): bracket_util.Division.GIRLS_TOT,
+        ("Girls", "G"): bracket_util.Division.GIRLS_TOT,
+        ("Girls", "H"): bracket_util.Division.GIRLS_TOT,
+        ("Girls", "I"): bracket_util.Division.GIRLS_TOT,
+        ("Girls", "J"): bracket_util.Division.GIRLS_TOT,
+        ("Girls", "K"): bracket_util.Division.GIRLS_TOT,
+        ("Girls", "L"): bracket_util.Division.GIRLS_TOT,
+        ("Girls", "M"): bracket_util.Division.GIRLS_TOT,
+        ("Girls", "N"): bracket_util.Division.GIRLS_TOT,
+        ("Girls", "O"): bracket_util.Division.GIRLS_TOT,
+        ("Girls", "P"): bracket_util.Division.GIRLS_TOT,
+        ("Girls", "Q"): bracket_util.Division.GIRLS_TOT,
+        ("Girls", "R"): bracket_util.Division.GIRLS_TOT,
+        ("Girls", "S"): bracket_util.Division.GIRLS_TOT,
+        ("Girls", "T"): bracket_util.Division.GIRLS_TOT,
+        ("Girls", "U"): bracket_util.Division.GIRLS_TOT,
+        ("Girls", "V"): bracket_util.Division.GIRLS_TOT,
+        ("Girls", "W"): bracket_util.Division.GIRLS_TOT,
+        ("Girls", "X"): bracket_util.Division.GIRLS_TOT,
+        ("Girls", "Y"): bracket_util.Division.GIRLS_TOT,
     },
 }
 

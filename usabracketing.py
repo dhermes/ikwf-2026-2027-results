@@ -1198,8 +1198,12 @@ def _to_result(
     )
 
     if winning_participant not in participant_keys:
+        winning_participant = f"{winning_participant} - Male"
+    if winning_participant not in participant_keys:
         raise ValueError("Unknown participant", winner_text, winning_participant)
 
+    if losing_participant not in participant_keys:
+        losing_participant = f"{losing_participant} - Male"
     if losing_participant not in participant_keys:
         raise ValueError("Unknown participant", loser_text, losing_participant)
 

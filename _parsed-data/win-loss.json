@@ -26,7 +26,7 @@
     "loss": 0,
     "winning_percentage": "1.000",
     "by_division": {
-      "girls_tot": {
+      "girls_senior": {
         "win": 2,
         "loss": 0
       },
@@ -295,12 +295,8 @@
     "winning_percentage": "0.688",
     "by_division": {
       "girls_senior": {
-        "win": 9,
-        "loss": 1
-      },
-      "girls_tot": {
-        "win": 2,
-        "loss": 1
+        "win": 11,
+        "loss": 2
       },
       "senior": {
         "win": 0,
@@ -879,12 +875,8 @@
     "winning_percentage": "0.300",
     "by_division": {
       "girls_senior": {
-        "win": 2,
-        "loss": 5
-      },
-      "girls_tot": {
-        "win": 1,
-        "loss": 2
+        "win": 3,
+        "loss": 7
       }
     }
   },
@@ -4790,7 +4782,7 @@
     "loss": 4,
     "winning_percentage": "0.200",
     "by_division": {
-      "girls_tot": {
+      "girls_novice": {
         "win": 1,
         "loss": 1
       },
@@ -5773,12 +5765,8 @@
     "winning_percentage": "0.833",
     "by_division": {
       "girls_senior": {
-        "win": 9,
-        "loss": 1
-      },
-      "girls_tot": {
-        "win": 1,
-        "loss": 1
+        "win": 10,
+        "loss": 2
       }
     }
   },
@@ -7472,12 +7460,8 @@
     "winning_percentage": "0.900",
     "by_division": {
       "girls_senior": {
-        "win": 6,
+        "win": 9,
         "loss": 1
-      },
-      "girls_tot": {
-        "win": 3,
-        "loss": 0
       }
     }
   },
@@ -8595,12 +8579,8 @@
     "winning_percentage": "0.778",
     "by_division": {
       "girls_novice": {
-        "win": 6,
-        "loss": 1
-      },
-      "girls_tot": {
-        "win": 1,
-        "loss": 1
+        "win": 7,
+        "loss": 2
       }
     }
   },
@@ -9136,7 +9116,7 @@
         "win": 4,
         "loss": 0
       },
-      "girls_tot": {
+      "girls_senior": {
         "win": 2,
         "loss": 2
       },
@@ -9251,11 +9231,7 @@
     "winning_percentage": "0.923",
     "by_division": {
       "girls_senior": {
-        "win": 11,
-        "loss": 0
-      },
-      "girls_tot": {
-        "win": 1,
+        "win": 12,
         "loss": 1
       }
     }
@@ -10207,7 +10183,7 @@
     "loss": 1,
     "winning_percentage": "0.667",
     "by_division": {
-      "girls_tot": {
+      "girls_senior": {
         "win": 2,
         "loss": 1
       }
@@ -12473,7 +12449,7 @@
         "win": 6,
         "loss": 3
       },
-      "girls_tot": {
+      "girls_novice": {
         "win": 0,
         "loss": 2
       }
@@ -18314,12 +18290,8 @@
     "winning_percentage": "0.500",
     "by_division": {
       "girls_senior": {
-        "win": 10,
-        "loss": 9
-      },
-      "girls_tot": {
-        "win": 1,
-        "loss": 2
+        "win": 11,
+        "loss": 11
       }
     }
   },
@@ -21597,7 +21569,7 @@
         "win": 2,
         "loss": 1
       },
-      "girls_tot": {
+      "girls_senior": {
         "win": 0,
         "loss": 2
       }
@@ -22370,12 +22342,8 @@
         "loss": 2
       },
       "girls_senior": {
-        "win": 0,
-        "loss": 2
-      },
-      "girls_tot": {
         "win": 3,
-        "loss": 1
+        "loss": 3
       },
       "novice": {
         "win": 2,
@@ -22687,12 +22655,8 @@
         "loss": 1
       },
       "girls_senior": {
-        "win": 1,
-        "loss": 2
-      },
-      "girls_tot": {
-        "win": 3,
-        "loss": 1
+        "win": 4,
+        "loss": 3
       }
     }
   },
@@ -23430,12 +23394,8 @@
     "winning_percentage": "0.875",
     "by_division": {
       "girls_senior": {
-        "win": 9,
+        "win": 12,
         "loss": 1
-      },
-      "girls_tot": {
-        "win": 3,
-        "loss": 0
       },
       "senior": {
         "win": 2,
@@ -23452,7 +23412,7 @@
         "win": 5,
         "loss": 4
       },
-      "girls_tot": {
+      "girls_senior": {
         "win": 2,
         "loss": 2
       },
@@ -24478,13 +24438,13 @@
         "win": 5,
         "loss": 0
       },
+      "girls_intermediate": {
+        "win": 1,
+        "loss": 1
+      },
       "girls_novice": {
         "win": 1,
         "loss": 2
-      },
-      "girls_tot": {
-        "win": 1,
-        "loss": 1
       }
     }
   },
@@ -26521,12 +26481,8 @@
         "loss": 4
       },
       "girls_senior": {
-        "win": 2,
-        "loss": 4
-      },
-      "girls_tot": {
-        "win": 1,
-        "loss": 2
+        "win": 3,
+        "loss": 6
       }
     }
   },
@@ -27247,16 +27203,12 @@
     "winning_percentage": "0.857",
     "by_division": {
       "girls_novice": {
-        "win": 9,
+        "win": 12,
         "loss": 0
       },
       "girls_senior": {
         "win": 0,
         "loss": 2
-      },
-      "girls_tot": {
-        "win": 3,
-        "loss": 0
       }
     }
   },
@@ -27740,12 +27692,8 @@
     "winning_percentage": "0.562",
     "by_division": {
       "girls_intermediate": {
-        "win": 7,
+        "win": 9,
         "loss": 4
-      },
-      "girls_tot": {
-        "win": 2,
-        "loss": 0
       },
       "intermediate": {
         "win": 0,
@@ -27943,11 +27891,7 @@
         "loss": 0
       },
       "girls_intermediate": {
-        "win": 2,
-        "loss": 0
-      },
-      "girls_tot": {
-        "win": 3,
+        "win": 5,
         "loss": 1
       }
     }
@@ -28535,12 +28479,8 @@
     "winning_percentage": "0.182",
     "by_division": {
       "girls_intermediate": {
-        "win": 0,
-        "loss": 2
-      },
-      "girls_tot": {
         "win": 1,
-        "loss": 2
+        "loss": 4
       },
       "intermediate": {
         "win": 1,
@@ -29322,7 +29262,7 @@
     "loss": 3,
     "winning_percentage": "0.000",
     "by_division": {
-      "girls_tot": {
+      "girls_intermediate": {
         "win": 0,
         "loss": 3
       }
@@ -29867,7 +29807,7 @@
         "win": 3,
         "loss": 1
       },
-      "girls_tot": {
+      "girls_senior": {
         "win": 2,
         "loss": 2
       }
@@ -33227,12 +33167,8 @@
     "winning_percentage": "0.857",
     "by_division": {
       "girls_novice": {
-        "win": 10,
+        "win": 12,
         "loss": 2
-      },
-      "girls_tot": {
-        "win": 2,
-        "loss": 0
       }
     }
   },
@@ -34120,12 +34056,8 @@
     "winning_percentage": "0.273",
     "by_division": {
       "girls_novice": {
-        "win": 1,
-        "loss": 5
-      },
-      "girls_tot": {
-        "win": 2,
-        "loss": 1
+        "win": 3,
+        "loss": 6
       },
       "novice": {
         "win": 0,
@@ -36693,16 +36625,12 @@
     "winning_percentage": "0.667",
     "by_division": {
       "girls_novice": {
-        "win": 5,
+        "win": 7,
         "loss": 2
       },
       "girls_senior": {
         "win": 3,
         "loss": 3
-      },
-      "girls_tot": {
-        "win": 2,
-        "loss": 0
       }
     }
   },
@@ -36717,11 +36645,7 @@
       },
       "girls_senior": {
         "win": 3,
-        "loss": 4
-      },
-      "girls_tot": {
-        "win": 0,
-        "loss": 3
+        "loss": 7
       },
       "novice": {
         "win": 1,
@@ -36738,7 +36662,7 @@
         "win": 4,
         "loss": 0
       },
-      "girls_tot": {
+      "girls_novice": {
         "win": 0,
         "loss": 2
       }
@@ -36765,12 +36689,8 @@
         "loss": 3
       },
       "girls_novice": {
-        "win": 0,
-        "loss": 3
-      },
-      "girls_tot": {
         "win": 1,
-        "loss": 2
+        "loss": 5
       },
       "intermediate": {
         "win": 0,
@@ -37800,12 +37720,8 @@
         "loss": 3
       },
       "girls_bantam": {
-        "win": 4,
+        "win": 7,
         "loss": 2
-      },
-      "girls_tot": {
-        "win": 3,
-        "loss": 0
       }
     }
   },
@@ -37911,11 +37827,7 @@
     "winning_percentage": "1.000",
     "by_division": {
       "girls_bantam": {
-        "win": 8,
-        "loss": 0
-      },
-      "girls_tot": {
-        "win": 3,
+        "win": 11,
         "loss": 0
       }
     }
@@ -37931,11 +37843,7 @@
       },
       "girls_intermediate": {
         "win": 1,
-        "loss": 2
-      },
-      "girls_tot": {
-        "win": 0,
-        "loss": 2
+        "loss": 4
       }
     }
   },
@@ -40465,12 +40373,8 @@
         "loss": 1
       },
       "girls_bantam": {
-        "win": 8,
-        "loss": 2
-      },
-      "girls_tot": {
-        "win": 2,
-        "loss": 2
+        "win": 10,
+        "loss": 4
       }
     }
   },
@@ -41016,7 +40920,7 @@
     "loss": 5,
     "winning_percentage": "0.583",
     "by_division": {
-      "girls_tot": {
+      "girls_intermediate": {
         "win": 2,
         "loss": 1
       },
@@ -41893,12 +41797,8 @@
     "winning_percentage": "0.846",
     "by_division": {
       "girls_novice": {
-        "win": 9,
+        "win": 11,
         "loss": 2
-      },
-      "girls_tot": {
-        "win": 2,
-        "loss": 0
       }
     }
   },
@@ -43773,11 +43673,7 @@
         "loss": 0
       },
       "girls_senior": {
-        "win": 2,
-        "loss": 0
-      },
-      "girls_tot": {
-        "win": 3,
+        "win": 5,
         "loss": 0
       }
     }
@@ -46188,12 +46084,8 @@
     "winning_percentage": "0.750",
     "by_division": {
       "girls_senior": {
-        "win": 7,
-        "loss": 2
-      },
-      "girls_tot": {
-        "win": 2,
-        "loss": 1
+        "win": 9,
+        "loss": 3
       }
     }
   },
@@ -46416,7 +46308,7 @@
         "win": 4,
         "loss": 1
       },
-      "girls_tot": {
+      "girls_intermediate": {
         "win": 3,
         "loss": 1
       }
@@ -48284,12 +48176,8 @@
     "winning_percentage": "0.857",
     "by_division": {
       "girls_senior": {
-        "win": 4,
+        "win": 6,
         "loss": 1
-      },
-      "girls_tot": {
-        "win": 2,
-        "loss": 0
       }
     }
   },
@@ -48314,11 +48202,7 @@
     "winning_percentage": "1.000",
     "by_division": {
       "girls_senior": {
-        "win": 9,
-        "loss": 0
-      },
-      "girls_tot": {
-        "win": 2,
+        "win": 11,
         "loss": 0
       }
     }
@@ -53379,12 +53263,8 @@
     "winning_percentage": "0.600",
     "by_division": {
       "girls_bantam": {
-        "win": 4,
-        "loss": 2
-      },
-      "girls_tot": {
-        "win": 2,
-        "loss": 2
+        "win": 6,
+        "loss": 4
       }
     }
   },
@@ -53394,12 +53274,8 @@
     "winning_percentage": "0.667",
     "by_division": {
       "girls_senior": {
-        "win": 8,
+        "win": 11,
         "loss": 4
-      },
-      "girls_tot": {
-        "win": 3,
-        "loss": 0
       },
       "senior": {
         "win": 1,
@@ -54477,7 +54353,7 @@
         "win": 7,
         "loss": 4
       },
-      "girls_tot": {
+      "girls_novice": {
         "win": 2,
         "loss": 2
       },
@@ -54944,7 +54820,7 @@
     "loss": 1,
     "winning_percentage": "0.750",
     "by_division": {
-      "girls_tot": {
+      "girls_novice": {
         "win": 3,
         "loss": 1
       }
@@ -55393,12 +55269,8 @@
         "loss": 1
       },
       "girls_bantam": {
-        "win": 2,
-        "loss": 1
-      },
-      "girls_tot": {
-        "win": 3,
-        "loss": 1
+        "win": 5,
+        "loss": 2
       }
     }
   },
@@ -55411,7 +55283,7 @@
         "win": 1,
         "loss": 1
       },
-      "girls_tot": {
+      "girls_novice": {
         "win": 0,
         "loss": 3
       },
@@ -56059,12 +55931,8 @@
         "loss": 3
       },
       "girls_intermediate": {
-        "win": 1,
-        "loss": 2
-      },
-      "girls_tot": {
-        "win": 1,
-        "loss": 1
+        "win": 2,
+        "loss": 3
       }
     }
   },
@@ -56081,7 +55949,7 @@
         "win": 0,
         "loss": 2
       },
-      "girls_tot": {
+      "girls_intermediate": {
         "win": 1,
         "loss": 2
       }
@@ -56181,12 +56049,8 @@
     "winning_percentage": "0.500",
     "by_division": {
       "girls_bantam": {
-        "win": 2,
-        "loss": 4
-      },
-      "girls_tot": {
-        "win": 3,
-        "loss": 1
+        "win": 5,
+        "loss": 5
       }
     }
   },
@@ -56438,7 +56302,7 @@
     "loss": 6,
     "winning_percentage": "0.538",
     "by_division": {
-      "girls_tot": {
+      "girls_bantam": {
         "win": 2,
         "loss": 2
       },
@@ -56542,13 +56406,13 @@
     "loss": 5,
     "winning_percentage": "0.000",
     "by_division": {
+      "girls_novice": {
+        "win": 0,
+        "loss": 2
+      },
       "girls_senior": {
         "win": 0,
         "loss": 3
-      },
-      "girls_tot": {
-        "win": 0,
-        "loss": 2
       }
     }
   },
@@ -56572,7 +56436,7 @@
         "win": 3,
         "loss": 0
       },
-      "girls_tot": {
+      "girls_novice": {
         "win": 2,
         "loss": 1
       }
@@ -58191,7 +58055,7 @@
         "win": 0,
         "loss": 3
       },
-      "girls_tot": {
+      "girls_intermediate": {
         "win": 0,
         "loss": 3
       }
@@ -58290,7 +58154,7 @@
     "loss": 4,
     "winning_percentage": "0.556",
     "by_division": {
-      "girls_tot": {
+      "girls_intermediate": {
         "win": 1,
         "loss": 1
       },
@@ -60036,11 +59900,7 @@
       },
       "girls_intermediate": {
         "win": 0,
-        "loss": 3
-      },
-      "girls_tot": {
-        "win": 0,
-        "loss": 3
+        "loss": 6
       }
     }
   },
@@ -60086,7 +59946,7 @@
         "win": 4,
         "loss": 2
       },
-      "girls_tot": {
+      "girls_intermediate": {
         "win": 2,
         "loss": 2
       }
@@ -61442,12 +61302,8 @@
     "winning_percentage": "0.667",
     "by_division": {
       "girls_senior": {
-        "win": 8,
-        "loss": 4
-      },
-      "girls_tot": {
-        "win": 2,
-        "loss": 1
+        "win": 10,
+        "loss": 5
       },
       "senior": {
         "win": 2,
@@ -61461,12 +61317,8 @@
     "winning_percentage": "0.889",
     "by_division": {
       "girls_intermediate": {
-        "win": 14,
+        "win": 16,
         "loss": 2
-      },
-      "girls_tot": {
-        "win": 2,
-        "loss": 0
       }
     }
   },
@@ -61807,12 +61659,8 @@
     "winning_percentage": "0.571",
     "by_division": {
       "girls_intermediate": {
-        "win": 2,
-        "loss": 2
-      },
-      "girls_tot": {
-        "win": 2,
-        "loss": 1
+        "win": 4,
+        "loss": 3
       }
     }
   },
@@ -62872,7 +62720,7 @@
     "loss": 1,
     "winning_percentage": "0.500",
     "by_division": {
-      "girls_tot": {
+      "girls_senior": {
         "win": 1,
         "loss": 1
       }
@@ -62917,12 +62765,8 @@
     "winning_percentage": "0.500",
     "by_division": {
       "girls_senior": {
-        "win": 2,
-        "loss": 3
-      },
-      "girls_tot": {
-        "win": 2,
-        "loss": 1
+        "win": 4,
+        "loss": 4
       }
     }
   },
@@ -64438,12 +64282,8 @@
         "loss": 4
       },
       "girls_senior": {
-        "win": 1,
-        "loss": 2
-      },
-      "girls_tot": {
-        "win": 2,
-        "loss": 2
+        "win": 3,
+        "loss": 4
       }
     }
   },
@@ -64761,7 +64601,7 @@
         "win": 4,
         "loss": 3
       },
-      "girls_tot": {
+      "girls_novice": {
         "win": 1,
         "loss": 3
       }
@@ -65498,12 +65338,8 @@
     "winning_percentage": "0.200",
     "by_division": {
       "girls_senior": {
-        "win": 0,
-        "loss": 2
-      },
-      "girls_tot": {
         "win": 1,
-        "loss": 2
+        "loss": 4
       }
     }
   },
@@ -67105,12 +66941,8 @@
         "loss": 1
       },
       "girls_senior": {
-        "win": 8,
-        "loss": 1
-      },
-      "girls_tot": {
-        "win": 1,
-        "loss": 2
+        "win": 9,
+        "loss": 3
       }
     }
   },
@@ -67120,15 +66952,11 @@
     "winning_percentage": "0.895",
     "by_division": {
       "girls_intermediate": {
-        "win": 12,
+        "win": 14,
         "loss": 2
       },
       "girls_novice": {
         "win": 3,
-        "loss": 0
-      },
-      "girls_tot": {
-        "win": 2,
         "loss": 0
       }
     }
@@ -68062,12 +67890,8 @@
     "winning_percentage": "0.222",
     "by_division": {
       "girls_intermediate": {
-        "win": 0,
-        "loss": 2
-      },
-      "girls_tot": {
         "win": 1,
-        "loss": 3
+        "loss": 5
       },
       "intermediate": {
         "win": 1,
@@ -73106,7 +72930,7 @@
         "win": 2,
         "loss": 0
       },
-      "girls_tot": {
+      "girls_novice": {
         "win": 2,
         "loss": 1
       },
@@ -76590,12 +76414,8 @@
         "loss": 1
       },
       "girls_senior": {
-        "win": 2,
-        "loss": 1
-      },
-      "girls_tot": {
-        "win": 1,
-        "loss": 1
+        "win": 3,
+        "loss": 2
       },
       "intermediate": {
         "win": 2,
@@ -76859,12 +76679,8 @@
         "loss": 1
       },
       "girls_intermediate": {
-        "win": 1,
-        "loss": 8
-      },
-      "girls_tot": {
-        "win": 2,
-        "loss": 1
+        "win": 3,
+        "loss": 9
       }
     }
   },
@@ -76940,12 +76756,8 @@
     "winning_percentage": "0.167",
     "by_division": {
       "girls_novice": {
-        "win": 0,
-        "loss": 5
-      },
-      "girls_tot": {
         "win": 2,
-        "loss": 2
+        "loss": 7
       },
       "novice": {
         "win": 0,
@@ -79092,12 +78904,8 @@
         "loss": 4
       },
       "girls_intermediate": {
-        "win": 1,
-        "loss": 2
-      },
-      "girls_tot": {
-        "win": 1,
-        "loss": 2
+        "win": 2,
+        "loss": 4
       }
     }
   },
@@ -79397,12 +79205,8 @@
         "loss": 2
       },
       "girls_bantam": {
-        "win": 0,
-        "loss": 2
-      },
-      "girls_tot": {
         "win": 3,
-        "loss": 1
+        "loss": 3
       }
     }
   },
@@ -79460,12 +79264,8 @@
     "winning_percentage": "0.750",
     "by_division": {
       "girls_bantam": {
-        "win": 0,
-        "loss": 2
-      },
-      "girls_tot": {
         "win": 3,
-        "loss": 0
+        "loss": 2
       },
       "tot": {
         "win": 3,
@@ -79634,11 +79434,7 @@
     "by_division": {
       "girls_senior": {
         "win": 1,
-        "loss": 8
-      },
-      "girls_tot": {
-        "win": 0,
-        "loss": 2
+        "loss": 10
       }
     }
   },
@@ -81857,7 +81653,7 @@
         "win": 6,
         "loss": 2
       },
-      "girls_tot": {
+      "girls_intermediate": {
         "win": 1,
         "loss": 2
       }
@@ -82133,7 +81929,7 @@
         "win": 7,
         "loss": 0
       },
-      "girls_tot": {
+      "girls_intermediate": {
         "win": 3,
         "loss": 0
       }
@@ -82166,7 +81962,7 @@
     "loss": 2,
     "winning_percentage": "0.000",
     "by_division": {
-      "girls_tot": {
+      "girls_senior": {
         "win": 0,
         "loss": 2
       }
@@ -83315,12 +83111,8 @@
     "winning_percentage": "0.500",
     "by_division": {
       "girls_intermediate": {
-        "win": 3,
-        "loss": 2
-      },
-      "girls_tot": {
-        "win": 2,
-        "loss": 2
+        "win": 5,
+        "loss": 4
       },
       "intermediate": {
         "win": 1,
@@ -83334,12 +83126,8 @@
     "winning_percentage": "0.385",
     "by_division": {
       "girls_bantam": {
-        "win": 3,
-        "loss": 6
-      },
-      "girls_tot": {
-        "win": 2,
-        "loss": 2
+        "win": 5,
+        "loss": 8
       }
     }
   },
@@ -83909,11 +83697,7 @@
     "by_division": {
       "girls_novice": {
         "win": 0,
-        "loss": 2
-      },
-      "girls_tot": {
-        "win": 0,
-        "loss": 2
+        "loss": 4
       },
       "novice": {
         "win": 0,
@@ -84097,11 +83881,7 @@
       },
       "girls_intermediate": {
         "win": 0,
-        "loss": 3
-      },
-      "girls_tot": {
-        "win": 0,
-        "loss": 2
+        "loss": 5
       }
     }
   },
@@ -85845,7 +85625,7 @@
     "loss": 1,
     "winning_percentage": "0.500",
     "by_division": {
-      "girls_tot": {
+      "girls_senior": {
         "win": 1,
         "loss": 1
       }
@@ -86187,7 +85967,7 @@
         "win": 2,
         "loss": 0
       },
-      "girls_tot": {
+      "girls_intermediate": {
         "win": 1,
         "loss": 2
       }
@@ -86603,7 +86383,7 @@
         "win": 3,
         "loss": 4
       },
-      "girls_tot": {
+      "girls_senior": {
         "win": 0,
         "loss": 2
       }
@@ -88328,12 +88108,8 @@
         "loss": 2
       },
       "girls_intermediate": {
-        "win": 0,
-        "loss": 2
-      },
-      "girls_tot": {
         "win": 2,
-        "loss": 1
+        "loss": 3
       }
     }
   },
@@ -89541,11 +89317,11 @@
     "by_division": {
       "girls_bantam": {
         "win": 0,
-        "loss": 3
+        "loss": 5
       },
       "girls_tot": {
         "win": 2,
-        "loss": 5
+        "loss": 3
       }
     }
   },
@@ -91056,7 +90832,7 @@
         "win": 14,
         "loss": 1
       },
-      "girls_tot": {
+      "girls_intermediate": {
         "win": 2,
         "loss": 1
       }
@@ -91553,12 +91329,12 @@
     "winning_percentage": "0.250",
     "by_division": {
       "girls_bantam": {
-        "win": 0,
-        "loss": 3
+        "win": 1,
+        "loss": 6
       },
       "girls_tot": {
-        "win": 3,
-        "loss": 6
+        "win": 2,
+        "loss": 3
       }
     }
   },
@@ -91579,16 +91355,12 @@
     "winning_percentage": "0.375",
     "by_division": {
       "girls_novice": {
-        "win": 1,
-        "loss": 1
+        "win": 3,
+        "loss": 2
       },
       "girls_senior": {
         "win": 0,
         "loss": 3
-      },
-      "girls_tot": {
-        "win": 2,
-        "loss": 1
       }
     }
   },
@@ -92015,7 +91787,7 @@
     "loss": 2,
     "winning_percentage": "0.000",
     "by_division": {
-      "girls_tot": {
+      "girls_bantam": {
         "win": 0,
         "loss": 2
       }
@@ -92880,7 +92652,7 @@
         "win": 2,
         "loss": 1
       },
-      "girls_tot": {
+      "girls_intermediate": {
         "win": 1,
         "loss": 2
       }
@@ -93516,7 +93288,7 @@
         "win": 0,
         "loss": 6
       },
-      "girls_tot": {
+      "girls_novice": {
         "win": 0,
         "loss": 2
       }
@@ -94031,12 +93803,8 @@
     "winning_percentage": "0.684",
     "by_division": {
       "girls_intermediate": {
-        "win": 9,
+        "win": 12,
         "loss": 4
-      },
-      "girls_tot": {
-        "win": 3,
-        "loss": 0
       },
       "intermediate": {
         "win": 1,
@@ -94627,12 +94395,8 @@
     "winning_percentage": "0.462",
     "by_division": {
       "girls_novice": {
-        "win": 1,
-        "loss": 3
-      },
-      "girls_tot": {
-        "win": 3,
-        "loss": 1
+        "win": 4,
+        "loss": 4
       },
       "novice": {
         "win": 2,
@@ -96392,11 +96156,7 @@
     "by_division": {
       "girls_novice": {
         "win": 0,
-        "loss": 2
-      },
-      "girls_tot": {
-        "win": 0,
-        "loss": 2
+        "loss": 4
       },
       "novice": {
         "win": 1,
@@ -98299,13 +98059,9 @@
     "by_division": {
       "girls_bantam": {
         "win": 0,
-        "loss": 2
+        "loss": 5
       },
       "girls_intermediate": {
-        "win": 0,
-        "loss": 3
-      },
-      "girls_tot": {
         "win": 0,
         "loss": 3
       }
@@ -99453,11 +99209,7 @@
     "by_division": {
       "girls_bantam": {
         "win": 0,
-        "loss": 2
-      },
-      "girls_tot": {
-        "win": 0,
-        "loss": 2
+        "loss": 4
       }
     }
   },
@@ -101962,12 +101714,8 @@
     "winning_percentage": "0.727",
     "by_division": {
       "girls_intermediate": {
-        "win": 5,
-        "loss": 2
-      },
-      "girls_tot": {
-        "win": 3,
-        "loss": 1
+        "win": 8,
+        "loss": 3
       }
     }
   },
@@ -101987,9 +101735,13 @@
     "loss": 6,
     "winning_percentage": "0.625",
     "by_division": {
+      "girls_bantam": {
+        "win": 1,
+        "loss": 2
+      },
       "girls_tot": {
-        "win": 3,
-        "loss": 4
+        "win": 2,
+        "loss": 2
       },
       "tot": {
         "win": 7,
@@ -104320,7 +104072,7 @@
     "loss": 5,
     "winning_percentage": "0.500",
     "by_division": {
-      "girls_tot": {
+      "girls_intermediate": {
         "win": 2,
         "loss": 1
       },
@@ -104505,12 +104257,8 @@
     "winning_percentage": "0.600",
     "by_division": {
       "girls_intermediate": {
-        "win": 1,
+        "win": 4,
         "loss": 2
-      },
-      "girls_tot": {
-        "win": 3,
-        "loss": 0
       },
       "intermediate": {
         "win": 2,
@@ -105405,12 +105153,8 @@
     "winning_percentage": "0.250",
     "by_division": {
       "girls_senior": {
-        "win": 1,
-        "loss": 8
-      },
-      "girls_tot": {
-        "win": 2,
-        "loss": 1
+        "win": 3,
+        "loss": 9
       }
     }
   },
@@ -106246,11 +105990,7 @@
     "winning_percentage": "0.875",
     "by_division": {
       "girls_senior": {
-        "win": 2,
-        "loss": 0
-      },
-      "girls_tot": {
-        "win": 1,
+        "win": 3,
         "loss": 1
       },
       "senior": {
@@ -106903,7 +106643,7 @@
         "win": 4,
         "loss": 2
       },
-      "girls_tot": {
+      "girls_intermediate": {
         "win": 3,
         "loss": 1
       }
@@ -109178,12 +108918,8 @@
     "winning_percentage": "0.625",
     "by_division": {
       "girls_bantam": {
-        "win": 3,
-        "loss": 2
-      },
-      "girls_tot": {
-        "win": 2,
-        "loss": 1
+        "win": 5,
+        "loss": 3
       }
     }
   },
@@ -110255,7 +109991,7 @@
         "win": 0,
         "loss": 7
       },
-      "girls_tot": {
+      "girls_senior": {
         "win": 1,
         "loss": 2
       }
@@ -113257,7 +112993,7 @@
         "win": 2,
         "loss": 0
       },
-      "girls_tot": {
+      "girls_senior": {
         "win": 0,
         "loss": 2
       },
@@ -113383,11 +113119,7 @@
     "winning_percentage": "0.800",
     "by_division": {
       "girls_intermediate": {
-        "win": 2,
-        "loss": 0
-      },
-      "girls_tot": {
-        "win": 2,
+        "win": 4,
         "loss": 1
       }
     }
@@ -114718,7 +114450,7 @@
         "win": 0,
         "loss": 6
       },
-      "girls_tot": {
+      "girls_intermediate": {
         "win": 1,
         "loss": 3
       }
@@ -115751,7 +115483,7 @@
         "win": 5,
         "loss": 11
       },
-      "girls_tot": {
+      "girls_intermediate": {
         "win": 1,
         "loss": 2
       }
@@ -117702,12 +117434,8 @@
     "winning_percentage": "0.125",
     "by_division": {
       "girls_senior": {
-        "win": 0,
-        "loss": 6
-      },
-      "girls_tot": {
         "win": 1,
-        "loss": 1
+        "loss": 7
       }
     }
   },
@@ -118467,7 +118195,7 @@
     "loss": 4,
     "winning_percentage": "0.000",
     "by_division": {
-      "girls_tot": {
+      "girls_bantam": {
         "win": 0,
         "loss": 2
       },
@@ -118806,7 +118534,7 @@
         "win": 1,
         "loss": 1
       },
-      "girls_tot": {
+      "girls_intermediate": {
         "win": 1,
         "loss": 2
       }
@@ -118851,7 +118579,7 @@
         "win": 2,
         "loss": 1
       },
-      "girls_tot": {
+      "girls_novice": {
         "win": 1,
         "loss": 1
       }
@@ -118895,7 +118623,7 @@
     "loss": 2,
     "winning_percentage": "0.000",
     "by_division": {
-      "girls_tot": {
+      "girls_intermediate": {
         "win": 0,
         "loss": 2
       }
@@ -120022,7 +119750,7 @@
         "win": 0,
         "loss": 8
       },
-      "girls_tot": {
+      "girls_intermediate": {
         "win": 1,
         "loss": 2
       }
@@ -120045,12 +119773,8 @@
     "winning_percentage": "0.909",
     "by_division": {
       "girls_senior": {
-        "win": 8,
+        "win": 10,
         "loss": 1
-      },
-      "girls_tot": {
-        "win": 2,
-        "loss": 0
       }
     }
   },
@@ -120103,7 +119827,7 @@
     "loss": 2,
     "winning_percentage": "0.333",
     "by_division": {
-      "girls_tot": {
+      "girls_bantam": {
         "win": 1,
         "loss": 2
       }
@@ -120114,7 +119838,7 @@
     "loss": 3,
     "winning_percentage": "0.250",
     "by_division": {
-      "girls_tot": {
+      "girls_senior": {
         "win": 0,
         "loss": 3
       },
@@ -121108,11 +120832,7 @@
     "by_division": {
       "girls_senior": {
         "win": 7,
-        "loss": 10
-      },
-      "girls_tot": {
-        "win": 0,
-        "loss": 2
+        "loss": 12
       }
     }
   },
@@ -121243,12 +120963,8 @@
     "winning_percentage": "0.556",
     "by_division": {
       "girls_senior": {
-        "win": 4,
-        "loss": 2
-      },
-      "girls_tot": {
-        "win": 1,
-        "loss": 2
+        "win": 5,
+        "loss": 4
       }
     }
   },
@@ -121269,12 +120985,8 @@
     "winning_percentage": "0.333",
     "by_division": {
       "girls_senior": {
-        "win": 3,
-        "loss": 3
-      },
-      "girls_tot": {
-        "win": 1,
-        "loss": 3
+        "win": 4,
+        "loss": 6
       },
       "senior": {
         "win": 0,
@@ -123049,11 +122761,7 @@
     "by_division": {
       "girls_senior": {
         "win": 2,
-        "loss": 3
-      },
-      "girls_tot": {
-        "win": 0,
-        "loss": 2
+        "loss": 5
       }
     }
   },
@@ -123136,7 +122844,7 @@
     "loss": 2,
     "winning_percentage": "0.333",
     "by_division": {
-      "girls_tot": {
+      "girls_intermediate": {
         "win": 1,
         "loss": 2
       }
@@ -126224,13 +125932,13 @@
     "loss": 7,
     "winning_percentage": "0.364",
     "by_division": {
+      "girls_novice": {
+        "win": 1,
+        "loss": 1
+      },
       "girls_senior": {
         "win": 3,
         "loss": 6
-      },
-      "girls_tot": {
-        "win": 1,
-        "loss": 1
       }
     }
   },
@@ -127279,11 +126987,11 @@
     "loss": 6,
     "winning_percentage": "0.000",
     "by_division": {
-      "girls_intermediate": {
+      "girls_bantam": {
         "win": 0,
         "loss": 3
       },
-      "girls_tot": {
+      "girls_intermediate": {
         "win": 0,
         "loss": 3
       }
@@ -127625,7 +127333,7 @@
     "loss": 3,
     "winning_percentage": "0.250",
     "by_division": {
-      "girls_tot": {
+      "girls_intermediate": {
         "win": 1,
         "loss": 3
       }
@@ -127691,7 +127399,7 @@
     "loss": 7,
     "winning_percentage": "0.000",
     "by_division": {
-      "girls_tot": {
+      "girls_senior": {
         "win": 0,
         "loss": 2
       },
@@ -127895,11 +127603,7 @@
     "by_division": {
       "girls_senior": {
         "win": 1,
-        "loss": 2
-      },
-      "girls_tot": {
-        "win": 0,
-        "loss": 2
+        "loss": 4
       },
       "senior": {
         "win": 0,
@@ -128341,7 +128045,7 @@
     "loss": 2,
     "winning_percentage": "0.000",
     "by_division": {
-      "girls_tot": {
+      "girls_senior": {
         "win": 0,
         "loss": 2
       }

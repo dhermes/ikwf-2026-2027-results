@@ -128461,7 +128461,13 @@
       "event_team_name": "Young Guns",
       "club_name": "Young Guns Wrestling Club",
       "weight": "81.8",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2201345501",
+        "name": "Kye Dauber",
+        "ikwf_age": 9,
+        "club_name": "nWo Wrestling Club",
+        "sectional": "West"
+      },
       "unmatched_reason": null
     },
     "Kyle Escalona::Vittum Cats": {
@@ -130481,7 +130487,13 @@
       "event_team_name": "Demolition Wrestling",
       "club_name": "Demolition Wrestling Club",
       "weight": "47.9",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2605794201",
+        "name": "Micah Cook",
+        "ikwf_age": 6,
+        "club_name": "Doom Wrestling",
+        "sectional": "Central"
+      },
       "unmatched_reason": null
     },
     "Michael Donnahue::EPTC Midway WC": {

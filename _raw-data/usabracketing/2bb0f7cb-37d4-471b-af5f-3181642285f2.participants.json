@@ -1,0 +1,3285 @@
+[
+  {
+    "name": "Ace Earlywine",
+    "group": "B - SEN - 139.4-148.8",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "140.3"
+  },
+  {
+    "name": "Adalynn Gale",
+    "group": "B - TOT - B",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "34.9"
+  },
+  {
+    "name": "Adam Bell",
+    "group": "B - NOV - 111.2-120.7",
+    "team": "Stillman Valley Wrestling Club - Male",
+    "team_state": null,
+    "weight": "115.6"
+  },
+  {
+    "name": "Addisyn Capriola",
+    "group": "G - SEN - 102.3-106.2",
+    "team": "TCS Wrestling Club - Male",
+    "team_state": null,
+    "weight": "102.3"
+  },
+  {
+    "name": "Adler Eads",
+    "group": "B - BAN - V",
+    "team": "Stillman Valley Wrestling Club - Male",
+    "team_state": null,
+    "weight": "72.5"
+  },
+  {
+    "name": "Adric Becker",
+    "group": "B - SEN - 139.4-148.8",
+    "team": "Riot Room Wrestling - Male",
+    "team_state": null,
+    "weight": "139.4"
+  },
+  {
+    "name": "Aksel Edler",
+    "group": "B - INT - P",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "76.5"
+  },
+  {
+    "name": "Alban Becker",
+    "group": "B - NOV - 117.9-127.5",
+    "team": "Riot Room Wrestling - Male",
+    "team_state": null,
+    "weight": "122.5"
+  },
+  {
+    "name": "Alekai Olivares",
+    "group": "B - TOT - H",
+    "team": "Rockford Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "45.4"
+  },
+  {
+    "name": "Alexander Gohring",
+    "group": "B - BAN - O",
+    "team": "Sycamore Wrestling Club - Male",
+    "team_state": null,
+    "weight": "57"
+  },
+  {
+    "name": "Alexander Martinez",
+    "group": "B - NOV - 108.1-116.1",
+    "team": "Red Raiders Wrestling Team - Male",
+    "team_state": null,
+    "weight": "108.1"
+  },
+  {
+    "name": "Alexander Vingras",
+    "group": "B - BAN - S",
+    "team": "Gomez Wrestling RTC - Male",
+    "team_state": null,
+    "weight": "69.1"
+  },
+  {
+    "name": "Alexander Weaver",
+    "group": "B - INT - Z",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "106.5"
+  },
+  {
+    "name": "Alice Loebbaka",
+    "group": "G - NOV - 93.3-95.4",
+    "team": "Harvard Wrestling Club - Male",
+    "team_state": null,
+    "weight": "94.7"
+  },
+  {
+    "name": "Alister De la barrera",
+    "group": "B - INT - I",
+    "team": "Xtreme Wrestling Club - Male",
+    "team_state": null,
+    "weight": "70.3"
+  },
+  {
+    "name": "Amelia Woods",
+    "group": "G - BAN - E",
+    "team": "Harlem Huskies WC - Male",
+    "team_state": null,
+    "weight": "75.9"
+  },
+  {
+    "name": "Amos Andronic",
+    "group": "B - BAN - H",
+    "team": "Rochelle Wrestling Club - Male",
+    "team_state": null,
+    "weight": "51.6"
+  },
+  {
+    "name": "Andrew Jones",
+    "group": "B - NOV - 132-138.6",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "138.6"
+  },
+  {
+    "name": "Andrew Oliva",
+    "group": "B - INT - O",
+    "team": "Rochelle Wrestling Club - Male",
+    "team_state": null,
+    "weight": "74.3"
+  },
+  {
+    "name": "Annabelle Paggi",
+    "group": "G - SEN - 92.5-95",
+    "team": "Belvidere Bandits Wrestling Club - Male",
+    "team_state": null,
+    "weight": "95"
+  },
+  {
+    "name": "Anthony Aquino",
+    "group": "B - INT - L",
+    "team": "Harvard Wrestling Club - Male",
+    "team_state": null,
+    "weight": "72.1"
+  },
+  {
+    "name": "Anthony Capriola IV",
+    "group": "B - BAN - D",
+    "team": "TCS Wrestling Club - Male",
+    "team_state": null,
+    "weight": "48.4"
+  },
+  {
+    "name": "Anthony Palermo",
+    "group": "B - INT - P",
+    "team": "Red Raiders Wrestling Team - Male",
+    "team_state": null,
+    "weight": "80.4"
+  },
+  {
+    "name": "Apollo Sims",
+    "group": "B - TOT - A",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "36.3"
+  },
+  {
+    "name": "Archer Ferry",
+    "group": "B - TOT - D",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "39.7"
+  },
+  {
+    "name": "Archer Severson",
+    "group": "B - BAN - R",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "61.4"
+  },
+  {
+    "name": "Arlo Eads",
+    "group": "B - BAN - Y",
+    "team": "Stillman Valley Wrestling Club - Male",
+    "team_state": null,
+    "weight": "84.6"
+  },
+  {
+    "name": "Armani Renteria",
+    "group": "B - SEN - 125-135.8",
+    "team": "Harvard Wrestling Club - Male",
+    "team_state": null,
+    "weight": "135.1"
+  },
+  {
+    "name": "Asa Becker",
+    "group": "B - INT - W",
+    "team": "Riot Room Wrestling - Male",
+    "team_state": null,
+    "weight": "90.1"
+  },
+  {
+    "name": "Ashton Murphy",
+    "group": "B - SEN - 101-105.8",
+    "team": "Fox Valley Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "104.5"
+  },
+  {
+    "name": "Atlas Foster",
+    "group": "B - TOT - P",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "62"
+  },
+  {
+    "name": "Aurora Kadel",
+    "group": "G - NOV - 107.1-111",
+    "team": "Sauk Valley Wrestling Club - Male",
+    "team_state": null,
+    "weight": "107.1"
+  },
+  {
+    "name": "Austin Paulson-May",
+    "group": "B - SEN - 125-135.8",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "125"
+  },
+  {
+    "name": "Autumn Harris",
+    "group": "G - NOV - 93.3-95.4",
+    "team": "Crystal Lake Wizards Wrestling Club - Male",
+    "team_state": null,
+    "weight": "93.3"
+  },
+  {
+    "name": "Ava Barber",
+    "group": "G - INT - C",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "76.9"
+  },
+  {
+    "name": "Ava Hopper",
+    "group": "G - SEN - 92.5-95",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "89.9"
+  },
+  {
+    "name": "Avery Gray",
+    "group": "B - INT - E",
+    "team": "Stillman Valley Wrestling Club - Male",
+    "team_state": null,
+    "weight": "64.2"
+  },
+  {
+    "name": "Avery Powers",
+    "group": "G - BAN - D",
+    "team": "Sycamore Wrestling Club - Male",
+    "team_state": null,
+    "weight": "63.4"
+  },
+  {
+    "name": "Axel Flores",
+    "group": "B - TOT - E",
+    "team": "Crystal Lake Wizards Wrestling Club - Male",
+    "team_state": null,
+    "weight": "42.3"
+  },
+  {
+    "name": "Baron Stott",
+    "group": "B - BAN - G",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "55"
+  },
+  {
+    "name": "Barrett Carlson",
+    "group": "B - NOV - 117.9-127.5",
+    "team": "TCS Wrestling Club - Male",
+    "team_state": null,
+    "weight": "127.5"
+  },
+  {
+    "name": "Beau Baker",
+    "group": "B - BAN - C",
+    "team": "Stillman Valley Wrestling Club - Male",
+    "team_state": null,
+    "weight": "48.8"
+  },
+  {
+    "name": "Beau Collins",
+    "group": "B - BAN - U",
+    "team": "Stillman Valley Wrestling Club - Male",
+    "team_state": null,
+    "weight": "70.4"
+  },
+  {
+    "name": "Beau Miller",
+    "group": "B - INT - K",
+    "team": "McHenry Wrestling Club - Male",
+    "team_state": null,
+    "weight": "71.2"
+  },
+  {
+    "name": "Beckham Ludlum",
+    "group": "B - BAN - M",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "59"
+  },
+  {
+    "name": "Benjamin Parker",
+    "group": "B - SEN - 101-105.8",
+    "team": "Harvard Wrestling Club - Male",
+    "team_state": null,
+    "weight": "101"
+  },
+  {
+    "name": "Bennett Hawkins",
+    "group": "B - BAN - A",
+    "team": "TCS Wrestling Club - Male",
+    "team_state": null,
+    "weight": "46.7"
+  },
+  {
+    "name": "Benson Broshous",
+    "group": "B - INT - W",
+    "team": "Harlem Huskies WC - Male",
+    "team_state": null,
+    "weight": "94.4"
+  },
+  {
+    "name": "Berkley Hoffland",
+    "group": "G - INT - D",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "101.1"
+  },
+  {
+    "name": "Blakely Dumas",
+    "group": "B - TOT - B",
+    "team": "Sycamore Wrestling Club - Male",
+    "team_state": null,
+    "weight": "34.9"
+  },
+  {
+    "name": "Bo Downey",
+    "group": "B - BAN - Z",
+    "team": "Stockton Renegades Wrestling Club - Male",
+    "team_state": null,
+    "weight": "94.5"
+  },
+  {
+    "name": "Boston Blakely",
+    "group": "B - INT - J",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "65.1"
+  },
+  {
+    "name": "Brad Denny",
+    "group": "B - SEN - 83-90.6",
+    "team": "TCS Wrestling Club - Male",
+    "team_state": null,
+    "weight": "83"
+  },
+  {
+    "name": "Braxton Slack",
+    "group": "B - NOV - 117.9-127.5",
+    "team": "Belvidere Bandits Wrestling Club - Male",
+    "team_state": null,
+    "weight": "121.1"
+  },
+  {
+    "name": "Braxton Wecker",
+    "group": "B - INT - Y",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "97.4"
+  },
+  {
+    "name": "Braxton Wilmuth",
+    "group": "B - INT - B",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "59.5"
+  },
+  {
+    "name": "Braxton Yelland",
+    "group": "B - INT - H",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "69.8"
+  },
+  {
+    "name": "Brayden Behn",
+    "group": "B - SEN - 122.3-130.7",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "122.3"
+  },
+  {
+    "name": "Brayden Pina",
+    "group": "B - SEN - 180.2-221",
+    "team": "Harlem Huskies WC - Male",
+    "team_state": null,
+    "weight": "180.2"
+  },
+  {
+    "name": "Brayden Wrage",
+    "group": "B - INT - M",
+    "team": "Stillman Valley Wrestling Club - Male",
+    "team_state": null,
+    "weight": "73.1"
+  },
+  {
+    "name": "Brek Alexander",
+    "group": "B - INT - V",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "85.2"
+  },
+  {
+    "name": "Briggs Frederick",
+    "group": "B - BAN - H",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "55.2"
+  },
+  {
+    "name": "Brigson Decker",
+    "group": "B - INT - O",
+    "team": "Stockton Renegades Wrestling Club - Male",
+    "team_state": null,
+    "weight": "75"
+  },
+  {
+    "name": "Brinley Wrage",
+    "group": "G - NOV - 93.3-95.4",
+    "team": "Stillman Valley Wrestling Club - Male",
+    "team_state": null,
+    "weight": "95.4"
+  },
+  {
+    "name": "Brock Kirschke",
+    "group": "B - INT - P",
+    "team": "Crystal Lake Wizards Wrestling Club - Male",
+    "team_state": null,
+    "weight": "80"
+  },
+  {
+    "name": "Brody Flores",
+    "group": "B - NOV - 77.3-81.2",
+    "team": "Crystal Lake Wizards Wrestling Club - Male",
+    "team_state": null,
+    "weight": "77.3"
+  },
+  {
+    "name": "Brody Julian",
+    "group": "B - NOV - 143.6-148.8",
+    "team": "Dundee Highlanders WC - Male",
+    "team_state": null,
+    "weight": "143.6"
+  },
+  {
+    "name": "Brody Krause",
+    "group": "B - INT - R",
+    "team": "Barrington Broncos Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "78.8"
+  },
+  {
+    "name": "Brody Miller",
+    "group": "B - NOV - 86-92.9",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "92.9"
+  },
+  {
+    "name": "Brooklyn Allen",
+    "group": "B - TOT - N",
+    "team": "Belvidere Bandits Wrestling Club - Male",
+    "team_state": null,
+    "weight": "54.7"
+  },
+  {
+    "name": "Brooklynn Denton",
+    "group": "G - BAN - A",
+    "team": "Dundee Highlanders WC - Male",
+    "team_state": null,
+    "weight": "48.3"
+  },
+  {
+    "name": "Brycen Legue",
+    "group": "B - NOV - 68.7-70.6",
+    "team": "Stillman Valley Wrestling Club - Male",
+    "team_state": null,
+    "weight": "70.6"
+  },
+  {
+    "name": "Brylee Young",
+    "group": "G - BAN - A",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "47.5"
+  },
+  {
+    "name": "Bryson Vucsko",
+    "group": "B - INT - AA",
+    "team": "Xtreme Wrestling Club - Male",
+    "team_state": null,
+    "weight": "108.9"
+  },
+  {
+    "name": "Cade Whalen",
+    "group": "B - BAN - S",
+    "team": "Stillman Valley Wrestling Club - Male",
+    "team_state": null,
+    "weight": "63.8"
+  },
+  {
+    "name": "Caden Fuller",
+    "group": "B - BAN - L",
+    "team": "Harlem Huskies WC - Male",
+    "team_state": null,
+    "weight": "54.9"
+  },
+  {
+    "name": "Cael Ciepley",
+    "group": "B - NOV - 68.7-70.6",
+    "team": "Dundee Highlanders WC - Male",
+    "team_state": null,
+    "weight": "68.7"
+  },
+  {
+    "name": "Caius Perone",
+    "group": "B - NOV - 89-96.9",
+    "team": "Rockford Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "96.9"
+  },
+  {
+    "name": "Caleb Scott",
+    "group": "B - NOV - 68.7-70.6",
+    "team": "Crystal Lake Wizards Wrestling Club - Male",
+    "team_state": null,
+    "weight": "69.2"
+  },
+  {
+    "name": "Callan Madsen",
+    "group": "B - TOT - B",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "38"
+  },
+  {
+    "name": "Callan Wyatt",
+    "group": "B - BAN - Y",
+    "team": "Stillman Valley Wrestling Club - Male",
+    "team_state": null,
+    "weight": "78.7"
+  },
+  {
+    "name": "Calum Baker",
+    "group": "B - BAN - Y",
+    "team": "TCS Wrestling Club - Male",
+    "team_state": null,
+    "weight": "84.3"
+  },
+  {
+    "name": "Calvin Erwin",
+    "group": "B - BAN - E",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "52.8"
+  },
+  {
+    "name": "Camdyn Hataway",
+    "group": "B - NOV - 83.8-87.5",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "87.5"
+  },
+  {
+    "name": "Cameron Kreger",
+    "group": "B - BAN - E",
+    "team": "Belvidere Bandits Wrestling Club - Male",
+    "team_state": null,
+    "weight": "52"
+  },
+  {
+    "name": "Cameron Soto",
+    "group": "B - BAN - T",
+    "team": "Red Raiders Wrestling Team - Male",
+    "team_state": null,
+    "weight": "69.7"
+  },
+  {
+    "name": "Camryn Ciepley",
+    "group": "G - SEN - 75.2-81.6",
+    "team": "Dundee Highlanders WC - Male",
+    "team_state": null,
+    "weight": "81.6"
+  },
+  {
+    "name": "Canyon Fillers",
+    "group": "B - SEN - 162-177.7",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "162"
+  },
+  {
+    "name": "Carson Holme",
+    "group": "B - BAN - X",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "74.5"
+  },
+  {
+    "name": "Carter Auer",
+    "group": "B - INT - P",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "77"
+  },
+  {
+    "name": "Carter Sanders",
+    "group": "B - INT - E",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "60.6"
+  },
+  {
+    "name": "Carter Serban",
+    "group": "B - BAN - V",
+    "team": "Crystal Lake Wizards Wrestling Club - Male",
+    "team_state": null,
+    "weight": "70.9"
+  },
+  {
+    "name": "Carter Zabler",
+    "group": "B - SEN - 122.3-130.7",
+    "team": "Sycamore Wrestling Club - Male",
+    "team_state": null,
+    "weight": "123.3"
+  },
+  {
+    "name": "Cayden Druger",
+    "group": "B - NOV - 99.8-109.3",
+    "team": "Dundee Highlanders WC - Male",
+    "team_state": null,
+    "weight": "99.9"
+  },
+  {
+    "name": "Cecilia Nieves",
+    "group": "G - SEN - 92.5-95",
+    "team": "Crystal Lake Wizards Wrestling Club - Male",
+    "team_state": null,
+    "weight": "94.2"
+  },
+  {
+    "name": "Charlee Gautcher",
+    "group": "G - INT - C",
+    "team": "Sycamore Wrestling Club - Male",
+    "team_state": null,
+    "weight": "83.1"
+  },
+  {
+    "name": "Charlie Dockins",
+    "group": "B - NOV - 80.3-87.9",
+    "team": "Rochelle Wrestling Club - Male",
+    "team_state": null,
+    "weight": "80.3"
+  },
+  {
+    "name": "Chloe Finnegan",
+    "group": "G - NOV - 107.1-111",
+    "team": "Belvidere Bandits Wrestling Club - Male",
+    "team_state": null,
+    "weight": "111"
+  },
+  {
+    "name": "Christopher Arroyo II",
+    "group": "B - SEN - 107.3-115",
+    "team": "Belvidere Bandits Wrestling Club - Male",
+    "team_state": null,
+    "weight": "107.3"
+  },
+  {
+    "name": "Christopher Harris",
+    "group": "B - INT - U",
+    "team": "Crystal Lake Wizards Wrestling Club - Male",
+    "team_state": null,
+    "weight": "83.9"
+  },
+  {
+    "name": "Cody Eilts",
+    "group": "B - BAN - R",
+    "team": "Harvard Wrestling Club - Male",
+    "team_state": null,
+    "weight": "67.2"
+  },
+  {
+    "name": "Cohen Frederick",
+    "group": "B - INT - F",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "60.4"
+  },
+  {
+    "name": "Cohen Smith",
+    "group": "B - BAN - W",
+    "team": "Hawk Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "72.9"
+  },
+  {
+    "name": "Colby Baker",
+    "group": "B - TOT - M",
+    "team": "TCS Wrestling Club - Male",
+    "team_state": null,
+    "weight": "54.7"
+  },
+  {
+    "name": "Cole Lewis",
+    "group": "B - INT - O",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "78.9"
+  },
+  {
+    "name": "Colin Donley",
+    "group": "B - SEN - 180.2-221",
+    "team": "Rockford Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "215"
+  },
+  {
+    "name": "Colin Schmerse",
+    "group": "B - NOV - 77.4-84.4",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "77.4"
+  },
+  {
+    "name": "Colt Schlichting",
+    "group": "B - BAN - H",
+    "team": "Harlem Huskies WC - Male",
+    "team_state": null,
+    "weight": "52"
+  },
+  {
+    "name": "Conor Borntreger",
+    "group": "B - BAN - W",
+    "team": "Effingham Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "76.3"
+  },
+  {
+    "name": "Conrad Meyer",
+    "group": "B - INT - O",
+    "team": "Crystal Lake Wizards Wrestling Club - Male",
+    "team_state": null,
+    "weight": "76.8"
+  },
+  {
+    "name": "Cooper Beardsley",
+    "group": "B - INT - M",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "72.8"
+  },
+  {
+    "name": "Creedence Derr",
+    "group": "B - BAN - N",
+    "team": "Dakota Wrestling Club - Male",
+    "team_state": null,
+    "weight": "60.7"
+  },
+  {
+    "name": "Crew DiGiovanni",
+    "group": "B - TOT - D",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "40.6"
+  },
+  {
+    "name": "Crue Sheedy",
+    "group": "B - INT - D",
+    "team": "Sycamore Wrestling Club - Male",
+    "team_state": null,
+    "weight": "65.1"
+  },
+  {
+    "name": "Cyrus Houser",
+    "group": "B - NOV - 143.6-148.8",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "148.8"
+  },
+  {
+    "name": "Dante flores",
+    "group": "B - TOT - J",
+    "team": "Crystal Lake Wizards Wrestling Club - Male",
+    "team_state": null,
+    "weight": "50.4"
+  },
+  {
+    "name": "Dax Viederis",
+    "group": "B - BAN - E",
+    "team": "Harlem Huskies WC - Male",
+    "team_state": null,
+    "weight": "48.9"
+  },
+  {
+    "name": "Daxton Zimmerman",
+    "group": "B - TOT - J",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "49.5"
+  },
+  {
+    "name": "Deacon Dulceak",
+    "group": "B - TOT - P",
+    "team": "Gomez Wrestling RTC - Male",
+    "team_state": null,
+    "weight": "63.4"
+  },
+  {
+    "name": "Deacon Marquis",
+    "group": "B - NOV - 101.2-106.6",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "106.6"
+  },
+  {
+    "name": "Declan Druger",
+    "group": "B - INT - AA",
+    "team": "Dundee Highlanders WC - Male",
+    "team_state": null,
+    "weight": "105"
+  },
+  {
+    "name": "Delilah Holme",
+    "group": "G - INT - E",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "102.4"
+  },
+  {
+    "name": "Derek Flores",
+    "group": "B - SEN - 143.3-154.6",
+    "team": "Crystal Lake Wizards Wrestling Club - Male",
+    "team_state": null,
+    "weight": "154.6"
+  },
+  {
+    "name": "Deric Justen",
+    "group": "B - INT - D",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "62.6"
+  },
+  {
+    "name": "Deshawn Goseyun Bennett",
+    "group": "B - BAN - T",
+    "team": "Rockford Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "69.8"
+  },
+  {
+    "name": "Dex Eich",
+    "group": "B - BAN - L",
+    "team": "Polo Wrestling Club - Male",
+    "team_state": null,
+    "weight": "57.4"
+  },
+  {
+    "name": "Dexton Pontnack",
+    "group": "B - INT - BB",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "113.7"
+  },
+  {
+    "name": "Diego Garcia",
+    "group": "B - SEN - 78-80.4",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "80.4"
+  },
+  {
+    "name": "Dillon Garcia",
+    "group": "B - BAN - I",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "50.5"
+  },
+  {
+    "name": "Dolan Tiffany",
+    "group": "B - BAN - N",
+    "team": "Red Raiders Wrestling Team - Male",
+    "team_state": null,
+    "weight": "58.7"
+  },
+  {
+    "name": "Dominic Attilio",
+    "group": "B - TOT - O",
+    "team": "Belvidere Bandits Wrestling Club - Male",
+    "team_state": null,
+    "weight": "58.4"
+  },
+  {
+    "name": "Dominic Garcia",
+    "group": "B - BAN - D",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "50.3"
+  },
+  {
+    "name": "Dominic Justen",
+    "group": "B - SEN - 143.3-154.6",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "145.9"
+  },
+  {
+    "name": "Dominic Schuch",
+    "group": "B - BAN - Q",
+    "team": "Crystal Lake Wizards Wrestling Club - Male",
+    "team_state": null,
+    "weight": "61.9"
+  },
+  {
+    "name": "Dominic Warner",
+    "group": "B - SEN - 120.4-132.3",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "120.4"
+  },
+  {
+    "name": "Donavan Shelby",
+    "group": "B - INT - Z",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "108.6"
+  },
+  {
+    "name": "Easton Jansen",
+    "group": "B - INT - S",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "80"
+  },
+  {
+    "name": "Easton Rewerts",
+    "group": "B - SEN - 143.3-154.6",
+    "team": "TCS Wrestling Club - Male",
+    "team_state": null,
+    "weight": "152.2"
+  },
+  {
+    "name": "Eli Borntreger",
+    "group": "B - NOV - 86-92.9",
+    "team": "Effingham Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "86.9"
+  },
+  {
+    "name": "Eli Carter",
+    "group": "B - NOV - 77.3-81.2",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "81.2"
+  },
+  {
+    "name": "Eliana Tovar",
+    "group": "G - INT - E",
+    "team": "Harvard Wrestling Club - Male",
+    "team_state": null,
+    "weight": "108.5"
+  },
+  {
+    "name": "Elias Andronic",
+    "group": "B - INT - R",
+    "team": "Rochelle Wrestling Club - Male",
+    "team_state": null,
+    "weight": "76"
+  },
+  {
+    "name": "Elias North",
+    "group": "B - BAN - P",
+    "team": "TCS Wrestling Club - Male",
+    "team_state": null,
+    "weight": "60.7"
+  },
+  {
+    "name": "Elyanna Attilio",
+    "group": "G - BAN - E",
+    "team": "Belvidere Bandits Wrestling Club - Male",
+    "team_state": null,
+    "weight": "74.4"
+  },
+  {
+    "name": "Emmett Riportella",
+    "group": "B - NOV - 89-96.9",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "89.6"
+  },
+  {
+    "name": "Erik North",
+    "group": "B - SEN - 122.3-130.7",
+    "team": "TCS Wrestling Club - Male",
+    "team_state": null,
+    "weight": "130.7"
+  },
+  {
+    "name": "Ethan Eddy",
+    "group": "B - SEN - 83-90.6",
+    "team": "Harlem Huskies WC - Male",
+    "team_state": null,
+    "weight": "90.6"
+  },
+  {
+    "name": "Ethan Kotalik",
+    "group": "B - BAN - F",
+    "team": "Sandwich Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "52.8"
+  },
+  {
+    "name": "Ethan North",
+    "group": "B - INT - N",
+    "team": "TCS Wrestling Club - Male",
+    "team_state": null,
+    "weight": "76.6"
+  },
+  {
+    "name": "Ethan Wagner",
+    "group": "B - NOV - 77.8-84.2",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "77.8"
+  },
+  {
+    "name": "Everett Bennington",
+    "group": "B - BAN - X",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "76.9"
+  },
+  {
+    "name": "Everett Richardson",
+    "group": "B - INT - AA",
+    "team": "Polo Wrestling Club - Male",
+    "team_state": null,
+    "weight": "107.8"
+  },
+  {
+    "name": "Everett Schimmel",
+    "group": "B - NOV - 101.2-106.6",
+    "team": "Grayslake Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "106"
+  },
+  {
+    "name": "Ezekiel Alber",
+    "group": "B - TOT - C",
+    "team": "Dakota Wrestling Club - Male",
+    "team_state": null,
+    "weight": "39.3"
+  },
+  {
+    "name": "Ezekiel Garcia",
+    "group": "B - BAN - P",
+    "team": "DeKalb Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "59"
+  },
+  {
+    "name": "Ezequiel Maldonado",
+    "group": "B - INT - B",
+    "team": "Sycamore Wrestling Club - Male",
+    "team_state": null,
+    "weight": "59.6"
+  },
+  {
+    "name": "Felix Grinnell",
+    "group": "B - INT - G",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "69.1"
+  },
+  {
+    "name": "Florencio Pichardo-Oros",
+    "group": "B - SEN - 180.2-221",
+    "team": "Harvard Wrestling Club - Male",
+    "team_state": null,
+    "weight": "219.4"
+  },
+  {
+    "name": "Fowler Bielski",
+    "group": "B - TOT - A",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "36.4"
+  },
+  {
+    "name": "Francesca Yurs",
+    "group": "G - SEN - 150.4-158",
+    "team": "Riot Room Wrestling - Male",
+    "team_state": null,
+    "weight": "158"
+  },
+  {
+    "name": "Fulton Peters",
+    "group": "B - BAN - L",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "58.6"
+  },
+  {
+    "name": "Gable Ladd",
+    "group": "B - BAN - S",
+    "team": "TJ Trained Wrestling - Male",
+    "team_state": null,
+    "weight": "68.6"
+  },
+  {
+    "name": "Gabriel Alber",
+    "group": "B - INT - Q",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "74"
+  },
+  {
+    "name": "Gabriel Bartell",
+    "group": "B - SEN - 90.1-96.8",
+    "team": "Stockton Renegades Wrestling Club - Male",
+    "team_state": null,
+    "weight": "90.1"
+  },
+  {
+    "name": "Gabriel Iman",
+    "group": "B - SEN - 94.5-99.8",
+    "team": "Gomez Wrestling RTC - Male",
+    "team_state": null,
+    "weight": "99.8"
+  },
+  {
+    "name": "Gabriel Silva",
+    "group": "B - INT - W",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "90"
+  },
+  {
+    "name": "Gemma Benning",
+    "group": "G - INT - A",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "66.1"
+  },
+  {
+    "name": "Gianna Pariso",
+    "group": "B - SEN - 120.4-132.3",
+    "team": "Crystal Lake Wizards Wrestling Club - Male",
+    "team_state": null,
+    "weight": "129.2"
+  },
+  {
+    "name": "Gianni Sandoval",
+    "group": "B - TOT - E",
+    "team": "Harvard Wrestling Club - Male",
+    "team_state": null,
+    "weight": "39.9"
+  },
+  {
+    "name": "Gionni Zapf",
+    "group": "B - SEN - 107.3-115",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "112.9"
+  },
+  {
+    "name": "Giovanni Palermo",
+    "group": "B - BAN - O",
+    "team": "Red Raiders Wrestling Team - Male",
+    "team_state": null,
+    "weight": "61.9"
+  },
+  {
+    "name": "Grace Sinks",
+    "group": "G - INT - A",
+    "team": "TJ Trained Wrestling - Male",
+    "team_state": null,
+    "weight": "73.9"
+  },
+  {
+    "name": "Grady Kohlhorst",
+    "group": "B - INT - K",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "65.4"
+  },
+  {
+    "name": "Grayson Denton",
+    "group": "B - INT - H",
+    "team": "Dundee Highlanders WC - Male",
+    "team_state": null,
+    "weight": "67.6"
+  },
+  {
+    "name": "Grayson Loveland",
+    "group": "B - BAN - AA",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "94"
+  },
+  {
+    "name": "Grey Alber",
+    "group": "B - TOT - N",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "53.9"
+  },
+  {
+    "name": "Greyland Johnston",
+    "group": "B - INT - D",
+    "team": "TCS Wrestling Club - Male",
+    "team_state": null,
+    "weight": "61.3"
+  },
+  {
+    "name": "Griffin Decker",
+    "group": "B - INT - G",
+    "team": "Stockton Renegades Wrestling Club - Male",
+    "team_state": null,
+    "weight": "69.7"
+  },
+  {
+    "name": "Griffin McPeek",
+    "group": "B - INT - Y",
+    "team": "Stockton Renegades Wrestling Club - Male",
+    "team_state": null,
+    "weight": "101.6"
+  },
+  {
+    "name": "Hadley Slabaugh",
+    "group": "G - INT - B",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "75.1"
+  },
+  {
+    "name": "Haileigh Effler",
+    "group": "G - TOT - A",
+    "team": "TCS Wrestling Club - Male",
+    "team_state": null,
+    "weight": "64.2"
+  },
+  {
+    "name": "Hank Hoppes",
+    "group": "B - TOT - C",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "39.3"
+  },
+  {
+    "name": "Hannah Bonilla",
+    "group": "G - BAN - E",
+    "team": "Dundee Highlanders WC - Male",
+    "team_state": null,
+    "weight": "70.4"
+  },
+  {
+    "name": "Hannah Lingle",
+    "group": "G - INT - B",
+    "team": "Sycamore Wrestling Club - Male",
+    "team_state": null,
+    "weight": "77.5"
+  },
+  {
+    "name": "Harper Belohlavy",
+    "group": "G - INT - D",
+    "team": "Harvard Wrestling Club - Male",
+    "team_state": null,
+    "weight": "103"
+  },
+  {
+    "name": "Harper Hahn",
+    "group": "G - SEN - 102.3-106.2",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "106.2"
+  },
+  {
+    "name": "Henrik Anderson",
+    "group": "B - INT - P",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "73.1"
+  },
+  {
+    "name": "Henry Arriaga",
+    "group": "B - TOT - O",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "59.8"
+  },
+  {
+    "name": "Henry Champlain",
+    "group": "B - TOT - F",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "43.3"
+  },
+  {
+    "name": "Henry Danko",
+    "group": "B - NOV - 132-138.6",
+    "team": "TCS Wrestling Club - Male",
+    "team_state": null,
+    "weight": "134"
+  },
+  {
+    "name": "Henry Flodin",
+    "group": "B - BAN - M",
+    "team": "Rockford Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "57.7"
+  },
+  {
+    "name": "Henry Kownacki",
+    "group": "B - NOV - 101.2-106.6",
+    "team": "Belvidere Bandits Wrestling Club - Male",
+    "team_state": null,
+    "weight": "101.2"
+  },
+  {
+    "name": "Henry Payne",
+    "group": "B - NOV - 80.3-87.9",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "87.9"
+  },
+  {
+    "name": "Henry Stark",
+    "group": "B - INT - M",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "70.4"
+  },
+  {
+    "name": "Hiro Hongmoungkhoune",
+    "group": "B - NOV - 73.3-80.3",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "73.3"
+  },
+  {
+    "name": "Holland LeConte",
+    "group": "B - TOT - J",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "46.3"
+  },
+  {
+    "name": "Hudson Roser",
+    "group": "B - INT - A",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "51.3"
+  },
+  {
+    "name": "Hudsyn Pfanz",
+    "group": "B - NOV - 69.4-72.7",
+    "team": "TJ Trained Wrestling - Male",
+    "team_state": null,
+    "weight": "72.3"
+  },
+  {
+    "name": "Hunter Shomaker",
+    "group": "B - INT - W",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "89.6"
+  },
+  {
+    "name": "Ian Kuhn",
+    "group": "B - SEN - 136.3-139.3",
+    "team": "Belvidere Bandits Wrestling Club - Male",
+    "team_state": null,
+    "weight": "136.3"
+  },
+  {
+    "name": "Ian Lindvall-Shackleton",
+    "group": "B - INT - M",
+    "team": "Belvidere Bandits Wrestling Club - Male",
+    "team_state": null,
+    "weight": "73.9"
+  },
+  {
+    "name": "Ian Young",
+    "group": "B - SEN - 162-177.7",
+    "team": "Vanguard Legacy Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": "177.7"
+  },
+  {
+    "name": "Ireland ODonnell",
+    "group": "B - TOT - F",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "43.6"
+  },
+  {
+    "name": "Isabella Silva",
+    "group": "G - NOV - 90.3-97.6",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "90.3"
+  },
+  {
+    "name": "Isaiah Harper",
+    "group": "B - BAN - K",
+    "team": "Rochelle Wrestling Club - Male",
+    "team_state": null,
+    "weight": "52.3"
+  },
+  {
+    "name": "Isaiah Parra",
+    "group": "B - TOT - P",
+    "team": "Harvard Wrestling Club - Male",
+    "team_state": null,
+    "weight": "67.8"
+  },
+  {
+    "name": "Izak Jacobs",
+    "group": "B - NOV - 83.8-87.5",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "83.8"
+  },
+  {
+    "name": "Jace Biddick",
+    "group": "B - BAN - M",
+    "team": "Dakota Wrestling Club - Male",
+    "team_state": null,
+    "weight": "56.8"
+  },
+  {
+    "name": "Jace Nesemeier",
+    "group": "B - TOT - L",
+    "team": "Polo Wrestling Club - Male",
+    "team_state": null,
+    "weight": "49.2"
+  },
+  {
+    "name": "Jace Powers",
+    "group": "B - BAN - B",
+    "team": "Sycamore Wrestling Club - Male",
+    "team_state": null,
+    "weight": "48"
+  },
+  {
+    "name": "Jack DeGroot",
+    "group": "B - NOV - 87.3-95.7",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "89.7"
+  },
+  {
+    "name": "Jack Kapraun",
+    "group": "B - BAN - J",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "57.3"
+  },
+  {
+    "name": "Jack Mueller",
+    "group": "B - SEN - 83-90.6",
+    "team": "St. Charles WC",
+    "team_state": "Illinois",
+    "weight": "85.9"
+  },
+  {
+    "name": "Jackson Dulceak",
+    "group": "B - INT - BB",
+    "team": "Gomez Wrestling RTC - Male",
+    "team_state": null,
+    "weight": "116.6"
+  },
+  {
+    "name": "Jackson McLean",
+    "group": "B - NOV - 101.9-111.3",
+    "team": "Crystal Lake Wizards Wrestling Club - Male",
+    "team_state": null,
+    "weight": "104.6"
+  },
+  {
+    "name": "Jackson Moreno",
+    "group": "B - NOV - 96.3-105.5",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "96.3"
+  },
+  {
+    "name": "Jackson Olszewski",
+    "group": "B - SEN - 180.2-221",
+    "team": "Rochelle Wrestling Club - Male",
+    "team_state": null,
+    "weight": "220.7"
+  },
+  {
+    "name": "Jacob Graf",
+    "group": "B - INT - B",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "56"
+  },
+  {
+    "name": "Jacob Hernandez",
+    "group": "B - SEN - 162-177.7",
+    "team": "Harvard Wrestling Club - Male",
+    "team_state": null,
+    "weight": "166.5"
+  },
+  {
+    "name": "James Nesemeier",
+    "group": "B - BAN - AA",
+    "team": "Polo Wrestling Club - Male",
+    "team_state": null,
+    "weight": "92.2"
+  },
+  {
+    "name": "Jameson Mozal",
+    "group": "B - INT - T",
+    "team": "Crystal Lake Wizards Wrestling Club - Male",
+    "team_state": null,
+    "weight": "85.9"
+  },
+  {
+    "name": "Jameson Scherrer",
+    "group": "B - TOT - K",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "51.9"
+  },
+  {
+    "name": "Jameson Schlemmer",
+    "group": "B - BAN - J",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "53.1"
+  },
+  {
+    "name": "Jase Borntreger",
+    "group": "B - SEN - 136.3-139.3",
+    "team": "Effingham Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "139.3"
+  },
+  {
+    "name": "Jase Fanara",
+    "group": "B - NOV - 96.3-105.5",
+    "team": "Belvidere Bandits Wrestling Club - Male",
+    "team_state": null,
+    "weight": "105.5"
+  },
+  {
+    "name": "Jax Teran",
+    "group": "B - NOV - 108.1-116.1",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "110.3"
+  },
+  {
+    "name": "Jaxen Auer",
+    "group": "B - TOT - G",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "44.4"
+  },
+  {
+    "name": "Jaxson Allen",
+    "group": "B - INT - S",
+    "team": "Belvidere Bandits Wrestling Club - Male",
+    "team_state": null,
+    "weight": "78.6"
+  },
+  {
+    "name": "Jaxtyn LeConte",
+    "group": "B - INT - G",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "63.8"
+  },
+  {
+    "name": "Jaylen Kriebs",
+    "group": "B - BAN - F",
+    "team": "Stockton Renegades Wrestling Club - Male",
+    "team_state": null,
+    "weight": "50.8"
+  },
+  {
+    "name": "Jed Harper",
+    "group": "B - INT - C",
+    "team": "Rochelle Wrestling Club - Male",
+    "team_state": null,
+    "weight": "59.4"
+  },
+  {
+    "name": "Jesse Fanara",
+    "group": "B - INT - N",
+    "team": "Belvidere Bandits Wrestling Club - Male",
+    "team_state": null,
+    "weight": "73.1"
+  },
+  {
+    "name": "Jocelyn Perez",
+    "group": "G - SEN - 150.4-158",
+    "team": "Stillman Valley Wrestling Club - Male",
+    "team_state": null,
+    "weight": "150.4"
+  },
+  {
+    "name": "John Everson Gruben",
+    "group": "B - TOT - K",
+    "team": "Rochelle Wrestling Club - Male",
+    "team_state": null,
+    "weight": "48.1"
+  },
+  {
+    "name": "John Pieper",
+    "group": "B - INT - U",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "87.8"
+  },
+  {
+    "name": "John Siebert",
+    "group": "B - NOV - 96.3-105.5",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "102.4"
+  },
+  {
+    "name": "Johnathon Coulman",
+    "group": "B - INT - Q",
+    "team": "Crystal Lake Wizards Wrestling Club - Male",
+    "team_state": null,
+    "weight": "80.3"
+  },
+  {
+    "name": "Jonathon Krahl",
+    "group": "B - TOT - M",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "52.5"
+  },
+  {
+    "name": "Jordan Daehler",
+    "group": "B - BAN - F",
+    "team": "Belvidere Bandits Wrestling Club - Male",
+    "team_state": null,
+    "weight": "48.9"
+  },
+  {
+    "name": "Jordi Collins",
+    "group": "G - INT - A",
+    "team": "Stillman Valley Wrestling Club - Male",
+    "team_state": null,
+    "weight": "71.5"
+  },
+  {
+    "name": "Jordy Teran",
+    "group": "B - NOV - 108.1-116.1",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "110.1"
+  },
+  {
+    "name": "Joseph (JJ) Leopold",
+    "group": "B - TOT - G",
+    "team": "Rockford Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "45"
+  },
+  {
+    "name": "Joseph Belohlavy",
+    "group": "B - BAN - R",
+    "team": "Harvard Wrestling Club - Male",
+    "team_state": null,
+    "weight": "63.9"
+  },
+  {
+    "name": "Joseph McElyea",
+    "group": "B - BAN - C",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "48.5"
+  },
+  {
+    "name": "Joseph Zuehlke",
+    "group": "B - NOV - 99.8-109.3",
+    "team": "Crystal Lake Wizards Wrestling Club - Male",
+    "team_state": null,
+    "weight": "109.3"
+  },
+  {
+    "name": "Joshua Scott",
+    "group": "B - NOV - 69.8-75.8",
+    "team": "Crystal Lake Wizards Wrestling Club - Male",
+    "team_state": null,
+    "weight": "70.4"
+  },
+  {
+    "name": "Josie Coppes",
+    "group": "G - INT - D",
+    "team": "Stockton Renegades Wrestling Club - Male",
+    "team_state": null,
+    "weight": "96"
+  },
+  {
+    "name": "Jt Alba",
+    "group": "B - INT - Y",
+    "team": "Sycamore Wrestling Club - Male",
+    "team_state": null,
+    "weight": "98.3"
+  },
+  {
+    "name": "Jude Safe",
+    "group": "B - NOV - 69.4-72.7",
+    "team": "Belvidere Bandits Wrestling Club - Male",
+    "team_state": null,
+    "weight": "69.4"
+  },
+  {
+    "name": "Kaeden Martinez",
+    "group": "B - NOV - 77.4-84.4",
+    "team": "Red Raiders Wrestling Team - Male",
+    "team_state": null,
+    "weight": "81.2"
+  },
+  {
+    "name": "Kai Beardsley",
+    "group": "B - BAN - Z",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "87.2"
+  },
+  {
+    "name": "Kambrya Bergeron",
+    "group": "G - BAN - C",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "59.5"
+  },
+  {
+    "name": "Kamden Wenger",
+    "group": "B - TOT - I",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "45.9"
+  },
+  {
+    "name": "Kamry Eich",
+    "group": "G - BAN - A",
+    "team": "Polo Wrestling Club - Male",
+    "team_state": null,
+    "weight": "43.7"
+  },
+  {
+    "name": "Kaplan Keister",
+    "group": "B - NOV - 89-96.9",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "90.8"
+  },
+  {
+    "name": "Karlee Keys",
+    "group": "B - INT - CC",
+    "team": "Sycamore Wrestling Club - Male",
+    "team_state": null,
+    "weight": "127.9"
+  },
+  {
+    "name": "Karson McCaslin",
+    "group": "G - BAN - A",
+    "team": "Sandwich Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "50.9"
+  },
+  {
+    "name": "Kason Shambaugh",
+    "group": "B - BAN - M",
+    "team": "Polo Wrestling Club - Male",
+    "team_state": null,
+    "weight": "54.9"
+  },
+  {
+    "name": "Kayvinn Alexander",
+    "group": "B - TOT - L",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "51.3"
+  },
+  {
+    "name": "Keegan Bielski",
+    "group": "B - TOT - G",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "44.2"
+  },
+  {
+    "name": "Kellan McCarthy",
+    "group": "B - SEN - 92.7-98.1",
+    "team": "Riot Room Wrestling - Male",
+    "team_state": null,
+    "weight": "92.7"
+  },
+  {
+    "name": "Kellan Wenger",
+    "group": "B - BAN - P",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "57"
+  },
+  {
+    "name": "Kellen Krahl",
+    "group": "B - BAN - U",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "67.1"
+  },
+  {
+    "name": "Kennedy Collins",
+    "group": "B - SEN - 136.3-139.3",
+    "team": "Stillman Valley Wrestling Club - Male",
+    "team_state": null,
+    "weight": "139.1"
+  },
+  {
+    "name": "Kenton Raab",
+    "group": "B - NOV - 62.3-66.5",
+    "team": "Stockton Renegades Wrestling Club - Male",
+    "team_state": null,
+    "weight": "62.3"
+  },
+  {
+    "name": "Kenzie Bovinet",
+    "group": "G - INT - E",
+    "team": "Red Raiders Wrestling Team - Male",
+    "team_state": null,
+    "weight": "103.2"
+  },
+  {
+    "name": "Kevin Brogan",
+    "group": "B - TOT - I",
+    "team": "Crystal Lake Wizards Wrestling Club - Male",
+    "team_state": null,
+    "weight": "47.7"
+  },
+  {
+    "name": "Kevin Flores",
+    "group": "B - TOT - K",
+    "team": "Crystal Lake Wizards Wrestling Club - Male",
+    "team_state": null,
+    "weight": "52.5"
+  },
+  {
+    "name": "Khloe McCaslin",
+    "group": "B - NOV - 62.3-66.5",
+    "team": "Sandwich Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "63.4"
+  },
+  {
+    "name": "Kingston Taylor",
+    "group": "B - TOT - L",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "50"
+  },
+  {
+    "name": "Kinzleigh Kopka",
+    "group": "G - NOV - 112.7-122.1",
+    "team": "DeKalb Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "122.1"
+  },
+  {
+    "name": "Kiptyn Milks",
+    "group": "B - NOV - 99.8-109.3",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "99.8"
+  },
+  {
+    "name": "Knox Ferry",
+    "group": "B - NOV - 68.7-70.6",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "68.8"
+  },
+  {
+    "name": "Knox Myerson",
+    "group": "B - TOT - N",
+    "team": "Harvard Wrestling Club - Male",
+    "team_state": null,
+    "weight": "53.5"
+  },
+  {
+    "name": "Konner Jacobson",
+    "group": "B - NOV - 117.9-127.5",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "117.9"
+  },
+  {
+    "name": "Korbin Wirsing",
+    "group": "B - INT - D",
+    "team": "Polo Wrestling Club - Male",
+    "team_state": null,
+    "weight": "60.7"
+  },
+  {
+    "name": "Kory Myerson",
+    "group": "B - BAN - AA",
+    "team": "Harvard Wrestling Club - Male",
+    "team_state": null,
+    "weight": "94.6"
+  },
+  {
+    "name": "Kyler Gale",
+    "group": "B - BAN - C",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "46.2"
+  },
+  {
+    "name": "Kysen Bausman",
+    "group": "B - INT - C",
+    "team": "Hawk Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "61.4"
+  },
+  {
+    "name": "Lainey Brugger",
+    "group": "G - INT - D",
+    "team": "Harvard Wrestling Club - Male",
+    "team_state": null,
+    "weight": "98.8"
+  },
+  {
+    "name": "Landon Bieniek",
+    "group": "B - BAN - P",
+    "team": "Harvard Wrestling Club - Male",
+    "team_state": null,
+    "weight": "62.3"
+  },
+  {
+    "name": "Landon Kohlhorst",
+    "group": "B - SEN - 78-80.4",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "79.3"
+  },
+  {
+    "name": "Landon Sanders",
+    "group": "B - BAN - K",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "57.4"
+  },
+  {
+    "name": "Landyn Hedlund",
+    "group": "B - BAN - X",
+    "team": "Rockford Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "78.9"
+  },
+  {
+    "name": "Lane Graybill",
+    "group": "B - NOV - 87.3-95.7",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "95.7"
+  },
+  {
+    "name": "Leo Brolley",
+    "group": "B - BAN - Q",
+    "team": "TJ Trained Wrestling - Male",
+    "team_state": null,
+    "weight": "63.2"
+  },
+  {
+    "name": "Leo Carreno",
+    "group": "B - INT - Q",
+    "team": "Stillman Valley Wrestling Club - Male",
+    "team_state": null,
+    "weight": "80.6"
+  },
+  {
+    "name": "Leo Cruz",
+    "group": "B - TOT - K",
+    "team": "Polo Wrestling Club - Male",
+    "team_state": null,
+    "weight": "51.2"
+  },
+  {
+    "name": "Leonardo Perez Pena",
+    "group": "B - SEN - 107.3-115",
+    "team": "Riot Room Wrestling - Male",
+    "team_state": null,
+    "weight": "114.9"
+  },
+  {
+    "name": "Leonardo Prosser",
+    "group": "B - BAN - N",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "61.5"
+  },
+  {
+    "name": "Leonello Petty",
+    "group": "B - NOV - 87.3-95.7",
+    "team": "Belvidere Bandits Wrestling Club - Male",
+    "team_state": null,
+    "weight": "87.3"
+  },
+  {
+    "name": "Levi Borntreger",
+    "group": "B - TOT - M",
+    "team": "Effingham Youth Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "57.5"
+  },
+  {
+    "name": "Levi Flores",
+    "group": "B - BAN - I",
+    "team": "Crystal Lake Wizards Wrestling Club - Male",
+    "team_state": null,
+    "weight": "55.5"
+  },
+  {
+    "name": "Levi Kraft",
+    "group": "B - INT - X",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "95.2"
+  },
+  {
+    "name": "Levi Palmer",
+    "group": "B - NOV - 143.6-148.8",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "148.6"
+  },
+  {
+    "name": "Levi Stott",
+    "group": "B - NOV - 132-138.6",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "132"
+  },
+  {
+    "name": "Liam Raab",
+    "group": "B - SEN - 94.5-99.8",
+    "team": "Stockton Renegades Wrestling Club - Male",
+    "team_state": null,
+    "weight": "94.5"
+  },
+  {
+    "name": "Liam Slye",
+    "group": "B - NOV - 108.1-116.1",
+    "team": "Harlem Huskies WC - Male",
+    "team_state": null,
+    "weight": "116.1"
+  },
+  {
+    "name": "Lily Beach",
+    "group": "G - SEN - 92.5-95",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "92.5"
+  },
+  {
+    "name": "Lincoln Ackmann",
+    "group": "B - INT - J",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "70.8"
+  },
+  {
+    "name": "Lincoln Foster",
+    "group": "B - NOV - 99.8-109.3",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "106.2"
+  },
+  {
+    "name": "Lincoln Padolina",
+    "group": "B - NOV - 69.8-75.8",
+    "team": "Red Raiders Wrestling Team - Male",
+    "team_state": null,
+    "weight": "73.8"
+  },
+  {
+    "name": "Lincoln Purl",
+    "group": "B - INT - T",
+    "team": "Harlem Huskies WC - Male",
+    "team_state": null,
+    "weight": "85.8"
+  },
+  {
+    "name": "Lionel Perez",
+    "group": "B - INT - B",
+    "team": "Stillman Valley Wrestling Club - Male",
+    "team_state": null,
+    "weight": "60.1"
+  },
+  {
+    "name": "Logan Bieniek",
+    "group": "B - NOV - 69.8-75.8",
+    "team": "Harvard Wrestling Club - Male",
+    "team_state": null,
+    "weight": "69.8"
+  },
+  {
+    "name": "Logan Cauwels",
+    "group": "B - INT - C",
+    "team": "Stillman Valley Wrestling Club - Male",
+    "team_state": null,
+    "weight": "64.1"
+  },
+  {
+    "name": "Londyn Bellamy",
+    "group": "G - NOV - 90.3-97.6",
+    "team": "Fox Valley Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "95.3"
+  },
+  {
+    "name": "Lorenzo Oros",
+    "group": "B - BAN - F",
+    "team": "Harvard Wrestling Club - Male",
+    "team_state": null,
+    "weight": "51.4"
+  },
+  {
+    "name": "Luca Zapf",
+    "group": "B - BAN - U",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "69.1"
+  },
+  {
+    "name": "Lucas Auer",
+    "group": "B - BAN - I",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "54.1"
+  },
+  {
+    "name": "Lucas Cruz",
+    "group": "B - BAN - O",
+    "team": "Polo Wrestling Club - Male",
+    "team_state": null,
+    "weight": "57.5"
+  },
+  {
+    "name": "Lucas Lawson",
+    "group": "B - INT - W",
+    "team": "HF Vikings WC",
+    "team_state": "Illinois",
+    "weight": "89.1"
+  },
+  {
+    "name": "Luke Brogan",
+    "group": "B - NOV - 86-92.9",
+    "team": "Crystal Lake Wizards Wrestling Club - Male",
+    "team_state": null,
+    "weight": "88.9"
+  },
+  {
+    "name": "Luke Didier",
+    "group": "B - INT - U",
+    "team": "Panther Paw Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "87.1"
+  },
+  {
+    "name": "Luke Konz",
+    "group": "B - TOT - N",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "58.6"
+  },
+  {
+    "name": "Lyla Herold",
+    "group": "G - INT - C",
+    "team": "Stockton Renegades Wrestling Club - Male",
+    "team_state": null,
+    "weight": "83.9"
+  },
+  {
+    "name": "Maddox DiGiovanni",
+    "group": "B - TOT - J",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "48.7"
+  },
+  {
+    "name": "Maddox Lozdoski",
+    "group": "B - SEN - 125-135.8",
+    "team": "Belvidere Bandits Wrestling Club - Male",
+    "team_state": null,
+    "weight": "128.9"
+  },
+  {
+    "name": "Madelyn Krause",
+    "group": "G - BAN - B",
+    "team": "Barrington Broncos Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "58.4"
+  },
+  {
+    "name": "Madox Houser",
+    "group": "B - INT - R",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "83.3"
+  },
+  {
+    "name": "Marcelo Vazquez",
+    "group": "B - NOV - 69.4-72.7",
+    "team": "Rockford Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "72.7"
+  },
+  {
+    "name": "Marshall Bovinet",
+    "group": "B - SEN - 94.5-99.8",
+    "team": "Red Raiders Wrestling Team - Male",
+    "team_state": null,
+    "weight": "94.8"
+  },
+  {
+    "name": "Mason Aquino",
+    "group": "B - BAN - G",
+    "team": "Harvard Wrestling Club - Male",
+    "team_state": null,
+    "weight": "52.8"
+  },
+  {
+    "name": "Mason Jacobs",
+    "group": "B - SEN - 90.1-96.8",
+    "team": "Red Raiders Wrestling Team - Male",
+    "team_state": null,
+    "weight": "96.8"
+  },
+  {
+    "name": "Mason Langholf",
+    "group": "B - BAN - X",
+    "team": "TCS Wrestling Club - Male",
+    "team_state": null,
+    "weight": "76.5"
+  },
+  {
+    "name": "Mason Shomaker",
+    "group": "B - SEN - 139.4-148.8",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "148.8"
+  },
+  {
+    "name": "Mattix Leombruni",
+    "group": "B - INT - H",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "66.1"
+  },
+  {
+    "name": "Maverick Gissel",
+    "group": "B - INT - BB",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "112.7"
+  },
+  {
+    "name": "Max Schlichting",
+    "group": "B - NOV - 80.3-87.9",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "84.4"
+  },
+  {
+    "name": "Maximus Edler",
+    "group": "B - SEN - 78-80.4",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "78"
+  },
+  {
+    "name": "Maxwell Graf",
+    "group": "B - NOV - 80.3-87.9",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "86.2"
+  },
+  {
+    "name": "Meeka Bock",
+    "group": "G - NOV - 90.3-97.6",
+    "team": "Sycamore Wrestling Club - Male",
+    "team_state": null,
+    "weight": "97.6"
+  },
+  {
+    "name": "Merrick Milks",
+    "group": "B - INT - L",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "71"
+  },
+  {
+    "name": "Micah Vonsydanone",
+    "group": "B - BAN - B",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "44.6"
+  },
+  {
+    "name": "Milan Murdakes",
+    "group": "B - SEN - 92.7-98.1",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "93.1"
+  },
+  {
+    "name": "Miles Schulz",
+    "group": "B - INT - S",
+    "team": "Harlem Huskies WC - Male",
+    "team_state": null,
+    "weight": "78.6"
+  },
+  {
+    "name": "Miller Phillips",
+    "group": "G - TOT - A",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "67.6"
+  },
+  {
+    "name": "Molly Sieck",
+    "group": "G - BAN - D",
+    "team": "Harvard Wrestling Club - Male",
+    "team_state": null,
+    "weight": "68.6"
+  },
+  {
+    "name": "Myles Shipman",
+    "group": "B - NOV - 77.3-81.2",
+    "team": "Harlem Huskies WC - Male",
+    "team_state": null,
+    "weight": "80.5"
+  },
+  {
+    "name": "Myles Yoder",
+    "group": "B - TOT - A",
+    "team": "Sycamore Wrestling Club - Male",
+    "team_state": null,
+    "weight": "34"
+  },
+  {
+    "name": "Natalia Ortega-Willett",
+    "group": "G - NOV - 112.7-122.1",
+    "team": "Harvard Wrestling Club - Male",
+    "team_state": null,
+    "weight": "112.7"
+  },
+  {
+    "name": "Natalie Wagner",
+    "group": "G - BAN - C",
+    "team": "Barrington Broncos Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "60.1"
+  },
+  {
+    "name": "Nathan Gohring",
+    "group": "B - INT - Q",
+    "team": "Sycamore Wrestling Club - Male",
+    "team_state": null,
+    "weight": "79.4"
+  },
+  {
+    "name": "Nathaniel Meza",
+    "group": "B - BAN - T",
+    "team": "Harvard Wrestling Club - Male",
+    "team_state": null,
+    "weight": "68"
+  },
+  {
+    "name": "Nehemiah Andronic",
+    "group": "B - NOV - 96.3-105.5",
+    "team": "Rochelle Wrestling Club - Male",
+    "team_state": null,
+    "weight": "96.9"
+  },
+  {
+    "name": "Neil Hoppes",
+    "group": "B - BAN - H",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "54.4"
+  },
+  {
+    "name": "Nicholas Jones",
+    "group": "B - INT - N",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "74.9"
+  },
+  {
+    "name": "Nico De la barrera",
+    "group": "B - TOT - C",
+    "team": "Xtreme Wrestling Club - Male",
+    "team_state": null,
+    "weight": "39.1"
+  },
+  {
+    "name": "Nikolas Serban",
+    "group": "B - TOT - G",
+    "team": "Crystal Lake Wizards Wrestling Club - Male",
+    "team_state": null,
+    "weight": "43.8"
+  },
+  {
+    "name": "Noah Allison",
+    "group": "B - BAN - T",
+    "team": "Harlem Huskies WC - Male",
+    "team_state": null,
+    "weight": "66.2"
+  },
+  {
+    "name": "Noah Flores",
+    "group": "B - SEN - 106-108.7",
+    "team": "Crystal Lake Wizards Wrestling Club - Male",
+    "team_state": null,
+    "weight": "108.7"
+  },
+  {
+    "name": "Noah Gray",
+    "group": "B - BAN - D",
+    "team": "Stillman Valley Wrestling Club - Male",
+    "team_state": null,
+    "weight": "51.3"
+  },
+  {
+    "name": "Noah Thompson",
+    "group": "B - NOV - 77.4-84.4",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "84.4"
+  },
+  {
+    "name": "Noelle Kuhn",
+    "group": "G - INT - C",
+    "team": "Belvidere Bandits Wrestling Club - Male",
+    "team_state": null,
+    "weight": "85"
+  },
+  {
+    "name": "Nolan Camarena",
+    "group": "B - INT - R",
+    "team": "Wauconda Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "81.2"
+  },
+  {
+    "name": "Nolan Rodriguez",
+    "group": "B - NOV - 62.3-66.5",
+    "team": "Gomez Wrestling RTC - Male",
+    "team_state": null,
+    "weight": "66.5"
+  },
+  {
+    "name": "Odysseus Wagner",
+    "group": "B - INT - V",
+    "team": "Barrington Broncos Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "87"
+  },
+  {
+    "name": "Oliver Hughes",
+    "group": "B - BAN - D",
+    "team": "Sycamore Wrestling Club - Male",
+    "team_state": null,
+    "weight": "49.3"
+  },
+  {
+    "name": "Oliver Koch",
+    "group": "B - INT - CC",
+    "team": "Harlem Huskies WC - Male",
+    "team_state": null,
+    "weight": "135.6"
+  },
+  {
+    "name": "Oliver Munoz",
+    "group": "B - BAN - B",
+    "team": "Belvidere Bandits Wrestling Club - Male",
+    "team_state": null,
+    "weight": "45.9"
+  },
+  {
+    "name": "Oliver Rocha",
+    "group": "B - SEN - 120.4-132.3",
+    "team": "Harlem Huskies WC - Male",
+    "team_state": null,
+    "weight": "132.3"
+  },
+  {
+    "name": "Oliver Roser",
+    "group": "B - BAN - B",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "39.6"
+  },
+  {
+    "name": "Oliver Stolte",
+    "group": "B - BAN - R",
+    "team": "Rochelle Wrestling Club - Male",
+    "team_state": null,
+    "weight": "63.7"
+  },
+  {
+    "name": "Olivia Lassiter",
+    "group": "G - BAN - B",
+    "team": "Rochelle Wrestling Club - Male",
+    "team_state": null,
+    "weight": "58"
+  },
+  {
+    "name": "Osgar Perone",
+    "group": "B - INT - A",
+    "team": "Rockford Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "53.8"
+  },
+  {
+    "name": "Otto Champlin",
+    "group": "B - SEN - 101-105.8",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "105.8"
+  },
+  {
+    "name": "Owen Alberstett",
+    "group": "B - INT - G",
+    "team": "Rockford Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "65"
+  },
+  {
+    "name": "Owen Beach",
+    "group": "B - NOV - 86-92.9",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "86"
+  },
+  {
+    "name": "Owen Collins",
+    "group": "B - NOV - 89-96.9",
+    "team": "Stillman Valley Wrestling Club - Male",
+    "team_state": null,
+    "weight": "89"
+  },
+  {
+    "name": "Owen Olsen",
+    "group": "B - TOT - E",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "41.8"
+  },
+  {
+    "name": "Owen Sinks",
+    "group": "B - BAN - K",
+    "team": "TJ Trained Wrestling - Male",
+    "team_state": null,
+    "weight": "57.1"
+  },
+  {
+    "name": "Owen Slabaugh",
+    "group": "B - NOV - 69.8-75.8",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "75.8"
+  },
+  {
+    "name": "Oz Bellamy",
+    "group": "B - SEN - 92.7-98.1",
+    "team": "Fox Valley Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "98.1"
+  },
+  {
+    "name": "Parker Ebany",
+    "group": "B - BAN - S",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "67.1"
+  },
+  {
+    "name": "Parker Swanson",
+    "group": "B - INT - L",
+    "team": "Stillman Valley Wrestling Club - Male",
+    "team_state": null,
+    "weight": "72.3"
+  },
+  {
+    "name": "Patrick Lawlor",
+    "group": "B - SEN - 120.4-132.3",
+    "team": "Rockets Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "125.6"
+  },
+  {
+    "name": "Patton Reemtsma",
+    "group": "B - INT - T",
+    "team": "Stillman Valley Wrestling Club - Male",
+    "team_state": null,
+    "weight": "84.9"
+  },
+  {
+    "name": "Payton Willis",
+    "group": "B - BAN - A",
+    "team": "309 Wrestling",
+    "team_state": "Illinois",
+    "weight": "45"
+  },
+  {
+    "name": "Penelope Ebany",
+    "group": "G - BAN - B",
+    "team": "Belvidere Bandits Wrestling Club - Male",
+    "team_state": null,
+    "weight": "54.6"
+  },
+  {
+    "name": "Peyton Ladd",
+    "group": "B - INT - X",
+    "team": "TJ Trained Wrestling - Male",
+    "team_state": null,
+    "weight": "95.1"
+  },
+  {
+    "name": "Pierce Reemtsma",
+    "group": "B - BAN - N",
+    "team": "Stillman Valley Wrestling Club - Male",
+    "team_state": null,
+    "weight": "58.6"
+  },
+  {
+    "name": "Preston Serrano",
+    "group": "B - TOT - B",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "35.1"
+  },
+  {
+    "name": "Raelynn Ruiz",
+    "group": "G - BAN - C",
+    "team": "Rockford Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "59.2"
+  },
+  {
+    "name": "Raidin Ruiz",
+    "group": "B - NOV - 111.2-120.7",
+    "team": "Rockford Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "120.7"
+  },
+  {
+    "name": "Raynes Custer",
+    "group": "B - TOT - F",
+    "team": "Polo Wrestling Club - Male",
+    "team_state": null,
+    "weight": "44.6"
+  },
+  {
+    "name": "Reagan Capriola",
+    "group": "G - SEN - 75.2-81.6",
+    "team": "TCS Wrestling Club - Male",
+    "team_state": null,
+    "weight": "75.2"
+  },
+  {
+    "name": "Reese Vest",
+    "group": "G - SEN - 150.4-158",
+    "team": "Harvard Wrestling Club - Male",
+    "team_state": null,
+    "weight": "157.7"
+  },
+  {
+    "name": "Remington Jansen",
+    "group": "B - TOT - F",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "44.5"
+  },
+  {
+    "name": "Rey'Angel Maldonado",
+    "group": "B - INT - V",
+    "team": "Rockford Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "92.4"
+  },
+  {
+    "name": "Rhett Peters",
+    "group": "B - TOT - O",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "56.1"
+  },
+  {
+    "name": "Riley Halter Jr.",
+    "group": "B - TOT - H",
+    "team": "Crystal Lake Wizards Wrestling Club - Male",
+    "team_state": null,
+    "weight": "47.4"
+  },
+  {
+    "name": "Robert Kretchmer",
+    "group": "B - INT - Z",
+    "team": "Crystal Lake Wizards Wrestling Club - Male",
+    "team_state": null,
+    "weight": "103.7"
+  },
+  {
+    "name": "Robert Meyer jr.",
+    "group": "B - NOV - 87.3-95.7",
+    "team": "Crystal Lake Wizards Wrestling Club - Male",
+    "team_state": null,
+    "weight": "92.5"
+  },
+  {
+    "name": "Rocco Scimeca",
+    "group": "B - INT - J",
+    "team": "Red Raiders Wrestling Team - Male",
+    "team_state": null,
+    "weight": "70.3"
+  },
+  {
+    "name": "Roman Aguilar",
+    "group": "B - INT - S",
+    "team": "Sycamore Wrestling Club - Male",
+    "team_state": null,
+    "weight": "84"
+  },
+  {
+    "name": "Ronny Mastandrea",
+    "group": "B - INT - K",
+    "team": "Red Raiders Wrestling Team - Male",
+    "team_state": null,
+    "weight": "67.2"
+  },
+  {
+    "name": "Ryan Brogan",
+    "group": "B - INT - N",
+    "team": "Crystal Lake Wizards Wrestling Club - Male",
+    "team_state": null,
+    "weight": "76.9"
+  },
+  {
+    "name": "Ryan Dougherty",
+    "group": "B - NOV - 73.3-80.3",
+    "team": "Crystal Lake Wizards Wrestling Club - Male",
+    "team_state": null,
+    "weight": "80.3"
+  },
+  {
+    "name": "Ryder Carroll",
+    "group": "B - NOV - 77.8-84.2",
+    "team": "TJ Trained Wrestling - Male",
+    "team_state": null,
+    "weight": "84.2"
+  },
+  {
+    "name": "Rydge Carroll",
+    "group": "B - BAN - B",
+    "team": "TJ Trained Wrestling - Male",
+    "team_state": null,
+    "weight": "43.8"
+  },
+  {
+    "name": "Ryker Champlin",
+    "group": "B - NOV - 111.2-120.7",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "111.2"
+  },
+  {
+    "name": "Ryker Klein",
+    "group": "B - INT - AA",
+    "team": "Spartan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "110.6"
+  },
+  {
+    "name": "Ryver Custer",
+    "group": "B - TOT - H",
+    "team": "Polo Wrestling Club - Male",
+    "team_state": null,
+    "weight": "45.7"
+  },
+  {
+    "name": "Saul Ramirez",
+    "group": "B - INT - F",
+    "team": "Harvard Wrestling Club - Male",
+    "team_state": null,
+    "weight": "66.1"
+  },
+  {
+    "name": "Sean Woods",
+    "group": "B - BAN - J",
+    "team": "Harlem Huskies WC - Male",
+    "team_state": null,
+    "weight": "53.1"
+  },
+  {
+    "name": "Sebastian Cucul",
+    "group": "B - BAN - AA",
+    "team": "Rochelle Wrestling Club - Male",
+    "team_state": null,
+    "weight": "100.3"
+  },
+  {
+    "name": "Sergio Quiroz",
+    "group": "B - INT - BB",
+    "team": "Polo Wrestling Club - Male",
+    "team_state": null,
+    "weight": "123.8"
+  },
+  {
+    "name": "Severiano Bautista",
+    "group": "B - INT - CC",
+    "team": "Oregon Wrestling Club",
+    "team_state": "Wisconsin",
+    "weight": "137.1"
+  },
+  {
+    "name": "Shay Phillips",
+    "group": "B - TOT - E",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "40.1"
+  },
+  {
+    "name": "Shiloh Andronic",
+    "group": "B - TOT - I",
+    "team": "Rochelle Wrestling Club - Male",
+    "team_state": null,
+    "weight": "43.7"
+  },
+  {
+    "name": "Silas Bock",
+    "group": "B - BAN - K",
+    "team": "Sycamore Wrestling Club - Male",
+    "team_state": null,
+    "weight": "56.5"
+  },
+  {
+    "name": "Sophia Quiroz",
+    "group": "G - NOV - 90.3-97.6",
+    "team": "Polo Wrestling Club - Male",
+    "team_state": null,
+    "weight": "91.3"
+  },
+  {
+    "name": "Sophie Shomaker",
+    "group": "G - INT - B",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "75.3"
+  },
+  {
+    "name": "Steeley Jansen",
+    "group": "G - TOT - A",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "65.1"
+  },
+  {
+    "name": "Sylas Dumas",
+    "group": "B - BAN - C",
+    "team": "Sycamore Wrestling Club - Male",
+    "team_state": null,
+    "weight": "48.4"
+  },
+  {
+    "name": "TJ Engebretson",
+    "group": "B - SEN - 143.3-154.6",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "143.3"
+  },
+  {
+    "name": "Tavo Pelayo",
+    "group": "B - INT - I",
+    "team": "Harvard Wrestling Club - Male",
+    "team_state": null,
+    "weight": "69.4"
+  },
+  {
+    "name": "Tayden Ihrke",
+    "group": "B - INT - X",
+    "team": "Red Raiders Wrestling Team - Male",
+    "team_state": null,
+    "weight": "97.5"
+  },
+  {
+    "name": "Taye Lindvall-Shackleton",
+    "group": "B - INT - T",
+    "team": "Belvidere Bandits Wrestling Club - Male",
+    "team_state": null,
+    "weight": "85.8"
+  },
+  {
+    "name": "Tennyson Anderson",
+    "group": "B - BAN - Q",
+    "team": "TCS Wrestling Club - Male",
+    "team_state": null,
+    "weight": "63.1"
+  },
+  {
+    "name": "Terrance Branney",
+    "group": "B - SEN - 90.1-96.8",
+    "team": "Rockford Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "92.3"
+  },
+  {
+    "name": "Thalia Champlin",
+    "group": "B - TOT - D",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "40.2"
+  },
+  {
+    "name": "Theo Adolph",
+    "group": "B - BAN - E",
+    "team": "Rochelle Wrestling Club - Male",
+    "team_state": null,
+    "weight": "48.9"
+  },
+  {
+    "name": "Theo Wiegel",
+    "group": "B - BAN - A",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "44.9"
+  },
+  {
+    "name": "Theo Williams",
+    "group": "B - TOT - D",
+    "team": "Crystal Lake Wizards Wrestling Club - Male",
+    "team_state": null,
+    "weight": "42"
+  },
+  {
+    "name": "Theodore Graham",
+    "group": "B - BAN - A",
+    "team": "Sycamore Wrestling Club - Male",
+    "team_state": null,
+    "weight": "46.8"
+  },
+  {
+    "name": "Thomas Pollard Jr.",
+    "group": "B - NOV - 77.4-84.4",
+    "team": "Blue Line Training Academy WC - Male",
+    "team_state": null,
+    "weight": "81.8"
+  },
+  {
+    "name": "Timothy Stahl",
+    "group": "B - SEN - 106-108.7",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "106.8"
+  },
+  {
+    "name": "Timothy Vasquez",
+    "group": "B - INT - E",
+    "team": "Dundee Highlanders WC - Male",
+    "team_state": null,
+    "weight": "60.3"
+  },
+  {
+    "name": "Titan Stahl",
+    "group": "B - INT - X",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "91.9"
+  },
+  {
+    "name": "Titus Stahl",
+    "group": "B - INT - Y",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "97.2"
+  },
+  {
+    "name": "Tiziano Vazquez",
+    "group": "B - INT - I",
+    "team": "Rockford Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "70.4"
+  },
+  {
+    "name": "Topher Pollard",
+    "group": "B - INT - U",
+    "team": "Blue Line Training Academy WC - Male",
+    "team_state": null,
+    "weight": "83.7"
+  },
+  {
+    "name": "Trace Mueller",
+    "group": "B - BAN - J",
+    "team": "Belvidere Bandits Wrestling Club - Male",
+    "team_state": null,
+    "weight": "54.5"
+  },
+  {
+    "name": "Tre'Lyn Morrow",
+    "group": "B - INT - K",
+    "team": "Crystal Lake Wizards Wrestling Club - Male",
+    "team_state": null,
+    "weight": "70.1"
+  },
+  {
+    "name": "Ty Johnson",
+    "group": "B - BAN - I",
+    "team": "Rochelle Wrestling Club - Male",
+    "team_state": null,
+    "weight": "53"
+  },
+  {
+    "name": "Ty Shelby",
+    "group": "B - BAN - Z",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "87.6"
+  },
+  {
+    "name": "Tyler Vitucci",
+    "group": "B - BAN - Q",
+    "team": "Red Raiders Wrestling Team - Male",
+    "team_state": null,
+    "weight": "58.4"
+  },
+  {
+    "name": "Tyson Pollard",
+    "group": "B - INT - I",
+    "team": "Belvidere Bandits Wrestling Club - Male",
+    "team_state": null,
+    "weight": "70.6"
+  },
+  {
+    "name": "Van McCormac",
+    "group": "B - BAN - W",
+    "team": "Sandwich Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "74.4"
+  },
+  {
+    "name": "Vana Aguilar",
+    "group": "G - BAN - C",
+    "team": "Sycamore Wrestling Club - Male",
+    "team_state": null,
+    "weight": "61.3"
+  },
+  {
+    "name": "Vance Alexander",
+    "group": "B - NOV - 111.2-120.7",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "115.9"
+  },
+  {
+    "name": "Vaughn Eilts",
+    "group": "B - INT - Y",
+    "team": "Harvard Wrestling Club - Male",
+    "team_state": null,
+    "weight": "101.8"
+  },
+  {
+    "name": "Vera Collins",
+    "group": "B - TOT - O",
+    "team": "Stillman Valley Wrestling Club - Male",
+    "team_state": null,
+    "weight": "55.1"
+  },
+  {
+    "name": "Vicente Nieves",
+    "group": "B - BAN - V",
+    "team": "Crystal Lake Wizards Wrestling Club - Male",
+    "team_state": null,
+    "weight": "67.5"
+  },
+  {
+    "name": "Vincent Jimenez",
+    "group": "B - NOV - 83.8-87.5",
+    "team": "Crystal Lake Wizards Wrestling Club - Male",
+    "team_state": null,
+    "weight": "86"
+  },
+  {
+    "name": "Wade Walters",
+    "group": "B - SEN - 106-108.7",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "106"
+  },
+  {
+    "name": "Waylon Champlin",
+    "group": "B - BAN - O",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "57.1"
+  },
+  {
+    "name": "Wells Millard",
+    "group": "B - NOV - 77.8-84.2",
+    "team": "Rochelle Wrestling Club - Male",
+    "team_state": null,
+    "weight": "77.9"
+  },
+  {
+    "name": "Wesley Nichols",
+    "group": "B - BAN - G",
+    "team": "Rockford Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "54.8"
+  },
+  {
+    "name": "Weston Atkinson",
+    "group": "B - SEN - 125-135.8",
+    "team": "Crystal Lake Wizards Wrestling Club - Male",
+    "team_state": null,
+    "weight": "135.8"
+  },
+  {
+    "name": "Weston Lane",
+    "group": "B - INT - L",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "72.2"
+  },
+  {
+    "name": "Weston Padolina",
+    "group": "B - INT - E",
+    "team": "Red Raiders Wrestling Team - Male",
+    "team_state": null,
+    "weight": "65.7"
+  },
+  {
+    "name": "Weston Smith",
+    "group": "B - INT - J",
+    "team": "Hawk Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "70.8"
+  },
+  {
+    "name": "Will Austin",
+    "group": "B - TOT - L",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "53.1"
+  },
+  {
+    "name": "William Connors",
+    "group": "B - SEN - 107.3-115",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "115"
+  },
+  {
+    "name": "William Zapf",
+    "group": "B - SEN - 136.3-139.3",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "138.7"
+  },
+  {
+    "name": "Wyatt Chambers",
+    "group": "B - NOV - 101.9-111.3",
+    "team": "Belvidere Bandits Wrestling Club - Male",
+    "team_state": null,
+    "weight": "111.3"
+  },
+  {
+    "name": "Wyatt Hedman",
+    "group": "B - BAN - Y",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "79.8"
+  },
+  {
+    "name": "Wyatt Hughes",
+    "group": "B - INT - C",
+    "team": "Sycamore Wrestling Club - Male",
+    "team_state": null,
+    "weight": "58.8"
+  },
+  {
+    "name": "Wyatt Kohlhorst",
+    "group": "B - INT - H",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "63.7"
+  },
+  {
+    "name": "Wyatt Nerby",
+    "group": "B - BAN - V",
+    "team": "Belvidere Bandits Wrestling Club - Male",
+    "team_state": null,
+    "weight": "71.3"
+  },
+  {
+    "name": "Xander Webb",
+    "group": "B - INT - F",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "65"
+  },
+  {
+    "name": "Xavier Humphrey",
+    "group": "B - BAN - W",
+    "team": "Sycamore Wrestling Club - Male",
+    "team_state": null,
+    "weight": "75.7"
+  },
+  {
+    "name": "Xavier Munoz",
+    "group": "B - BAN - L",
+    "team": "Belvidere Bandits Wrestling Club - Male",
+    "team_state": null,
+    "weight": "58.3"
+  },
+  {
+    "name": "Zander Graika",
+    "group": "B - NOV - 101.9-111.3",
+    "team": "Alber Athletics Wrestling Club - Male",
+    "team_state": null,
+    "weight": "101.9"
+  },
+  {
+    "name": "Zayd Safe",
+    "group": "B - NOV - 73.3-80.3",
+    "team": "Belvidere Bandits Wrestling Club - Male",
+    "team_state": null,
+    "weight": "77.4"
+  },
+  {
+    "name": "Zayden DesRoberts",
+    "group": "B - INT - V",
+    "team": "Hononegah Wrestling Club - Male",
+    "team_state": null,
+    "weight": "85.8"
+  },
+  {
+    "name": "Zoey Willis",
+    "group": "B - INT - F",
+    "team": "309 Wrestling",
+    "team_state": "Illinois",
+    "weight": "60.4"
+  }
+]

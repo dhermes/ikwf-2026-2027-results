@@ -25,6 +25,7 @@ _ENV_PASSWORD = "USA_BRACKETING_PASSWORD"
 _P_STYLE_DIVISION = "margin-top: 10px; font-weight: bold;"
 _P_STYLE_ROUND_OR_BRACKET = "margin-top: 5px; font-weight: bold;"
 _ALLOWED_TEAM_EXTRA = {
+    "CA": "California",
     "IL": "Illinois",
     "IL - Male": "Illinois",
     "IN": "Indiana",
@@ -35,6 +36,7 @@ _ALLOWED_TEAM_EXTRA = {
     "TN": "Tennessee",
     "VA": "Virginia",
     "WI": "Wisconsin",
+    "WI - Male": "Wisconsin",
 }
 _MATCH_RESULT_TYPES = (
     "Dec.",
@@ -257,16 +259,16 @@ def get_events() -> list[Event]:
             name="Granite City Kids Holiday Classic",
             event_date="2026-12-27",
         ),
-        # Event(
-        #     event_id="b1fa5dd4-4ba0-4b1d-ab94-5f263ca5d551",
-        #     name="Junior Midlands",
-        #     event_date="2026-12-28",
-        # ),
-        # Event(
-        #     event_id="2bb0f7cb-37d4-471b-af5f-3181642285f2",
-        #     name="Rockford Bad Boys & Girls Open",
-        #     event_date="2026-12-28",
-        # ),
+        Event(
+            event_id="b1fa5dd4-4ba0-4b1d-ab94-5f263ca5d551",
+            name="Junior Midlands",
+            event_date="2026-12-28",
+        ),
+        Event(
+            event_id="2bb0f7cb-37d4-471b-af5f-3181642285f2",
+            name="Rockford Bad Boys & Girls Open",
+            event_date="2026-12-28",
+        ),
     ]
 
 

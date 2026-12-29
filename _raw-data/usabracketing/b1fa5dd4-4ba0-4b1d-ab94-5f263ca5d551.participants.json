@@ -1,0 +1,2718 @@
+[
+  {
+    "name": "AJ Triner",
+    "group": "BSEN - 79-85.4",
+    "team": "Yorkville Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "79"
+  },
+  {
+    "name": "Abigail Beltran",
+    "group": "GNOV - 73-77.8",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "77.8"
+  },
+  {
+    "name": "Adam Long",
+    "group": "BINT - 51.6-57",
+    "team": "Spartan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "51.6"
+  },
+  {
+    "name": "Addison Thomas",
+    "group": "BTOT - 30-37.5",
+    "team": "Built By Brunson",
+    "team_state": "Illinois",
+    "weight": "36.4"
+  },
+  {
+    "name": "Aero Aguinaldo",
+    "group": "BINT - 59.8-66.7",
+    "team": "JRW",
+    "team_state": "Illinois",
+    "weight": "63.4"
+  },
+  {
+    "name": "Aidan O'Keefe",
+    "group": "BINT - 71.8-79",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "74.8"
+  },
+  {
+    "name": "Aidan Wheadon",
+    "group": "BINT - 62.8-70",
+    "team": "Wolves Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "70"
+  },
+  {
+    "name": "Aisha Khan",
+    "group": "GINT - 67.7-80",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "71.6"
+  },
+  {
+    "name": "Alex Martinez",
+    "group": "BSEN - 79.2-86.5",
+    "team": "JRW",
+    "team_state": "Illinois",
+    "weight": "83.2"
+  },
+  {
+    "name": "Alexander Anderson",
+    "group": "BBAN - 44-49.2",
+    "team": "Antioch Predators Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "47.1"
+  },
+  {
+    "name": "Alexander Teafoe",
+    "group": "BNOV - 108-114.1",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "108.1"
+  },
+  {
+    "name": "Alexander Zielinski",
+    "group": "BINT - 76.8-84.2",
+    "team": "Lake Zurich Cubs",
+    "team_state": "Illinois",
+    "weight": "76.8"
+  },
+  {
+    "name": "Alexi Stellatos",
+    "group": "BINT - 54-58.9",
+    "team": "JRW",
+    "team_state": "Illinois",
+    "weight": "54.5"
+  },
+  {
+    "name": "Alyce Stone",
+    "group": "GNOV - 73-77.8",
+    "team": "GE JR Rams",
+    "team_state": "Illinois",
+    "weight": "73"
+  },
+  {
+    "name": "Anastasia Morales",
+    "group": "GINT - 80.3-88.2",
+    "team": "Antioch Predators Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "87.7"
+  },
+  {
+    "name": "Anders Murchie",
+    "group": "BNOV - 72.4-78.2",
+    "team": "Maine eagles WC",
+    "team_state": "Illinois",
+    "weight": "72.4"
+  },
+  {
+    "name": "Andy Castillo",
+    "group": "BINT - 59.5-66.6",
+    "team": "Spartan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "60.2"
+  },
+  {
+    "name": "Angel Barrera",
+    "group": "BSEN - 106.4-116.6",
+    "team": "Toss em up wrestling academy",
+    "team_state": "Illinois",
+    "weight": "107.8"
+  },
+  {
+    "name": "Angelo Palazzolo",
+    "group": "BNOV - 93.6-103.5",
+    "team": "Headlock",
+    "team_state": "Illinois",
+    "weight": "93.6"
+  },
+  {
+    "name": "Annabelle Steele",
+    "group": "GNOV - 108-113.5",
+    "team": "Antioch Predators Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "112.4"
+  },
+  {
+    "name": "Annebelle Duller",
+    "group": "GSEN - 120.3-126",
+    "team": "Antioch Predators Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "121.5"
+  },
+  {
+    "name": "Anthony Freeman",
+    "group": "BBAN - 78-87.2",
+    "team": "Headlock",
+    "team_state": "Illinois",
+    "weight": "87.2"
+  },
+  {
+    "name": "Anthony Macchione",
+    "group": "BINT - 70.5-75.6",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "71.2"
+  },
+  {
+    "name": "Anthony Pepsnik",
+    "group": "BSEN - 91.1-102",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "102"
+  },
+  {
+    "name": "Anthony Poro",
+    "group": "BINT - 109.8-122.6",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "118.8"
+  },
+  {
+    "name": "Antonio Medina",
+    "group": "BNOV - 80.2-89",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "80.2"
+  },
+  {
+    "name": "Anya Rossi",
+    "group": "GNOV - 67.7-74.2",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "67.7"
+  },
+  {
+    "name": "Archie Pawielski",
+    "group": "BBAN - 68-73.2",
+    "team": "Lake Zurich Cubs",
+    "team_state": "Illinois",
+    "weight": "68"
+  },
+  {
+    "name": "Aria Paradise",
+    "group": "GINT - 67.7-80",
+    "team": "Merrillville pirates wrestling club",
+    "team_state": "Indiana",
+    "weight": "80"
+  },
+  {
+    "name": "Ariadne Galindo",
+    "group": "",
+    "team": "Toss em up wrestling academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Ariel Woods",
+    "group": "GNOV - 95.6-104.7",
+    "team": "Toss em up wrestling academy",
+    "team_state": "Illinois",
+    "weight": "96.6"
+  },
+  {
+    "name": "Arlo Lake",
+    "group": "BNOV - 76.8-84.8",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "80"
+  },
+  {
+    "name": "Ashton Esho",
+    "group": "",
+    "team": "Headlock",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Augie Graves",
+    "group": "BTOT - 46.2-50.5",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "47.2"
+  },
+  {
+    "name": "Autumn Natalino",
+    "group": "GSEN - 120.3-126",
+    "team": "Force Elite Wrestling",
+    "team_state": "Illinois",
+    "weight": "126"
+  },
+  {
+    "name": "Avery McCabe",
+    "group": "GINT - 80.3-88.2",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "86.4"
+  },
+  {
+    "name": "Axel Ramos",
+    "group": "BNOV - 173-193",
+    "team": "Toss em up wrestling academy",
+    "team_state": "Illinois",
+    "weight": "176"
+  },
+  {
+    "name": "Benjamin Johnston",
+    "group": "BBAN - 57.9-63.8",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "61"
+  },
+  {
+    "name": "Benjamin Klopack",
+    "group": "BNOV - 81.9-88.5",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "86.5"
+  },
+  {
+    "name": "Benson Graves",
+    "group": "BINT - 59.8-66.7",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "66"
+  },
+  {
+    "name": "Bentley Folkes",
+    "group": "BINT - 87.2-95.8",
+    "team": "Antioch Predators Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "87.2"
+  },
+  {
+    "name": "Billy Hohenadel",
+    "group": "BINT - 62.8-70",
+    "team": "Lake Zurich Cubs",
+    "team_state": "Illinois",
+    "weight": "62.8"
+  },
+  {
+    "name": "Blake Henrich",
+    "group": "BBAN - 45.3-48.2",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "45.3"
+  },
+  {
+    "name": "Blake Olsen",
+    "group": "BINT - 64.3-70.8",
+    "team": "Wolves Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "68.2"
+  },
+  {
+    "name": "Bodhi Volpi",
+    "group": "BINT - 67-74",
+    "team": "Yorkville Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "67"
+  },
+  {
+    "name": "Boland Gregory",
+    "group": "GSEN - 120.3-126",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "120.3"
+  },
+  {
+    "name": "Brandon Painter",
+    "group": "BTOT - 42.2-46.1",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "43.6"
+  },
+  {
+    "name": "Brandon Poulos Jr.",
+    "group": "BBAN - 71.8-76.8",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "76.8"
+  },
+  {
+    "name": "Braxton baum",
+    "group": "BNOV - 80.2-89",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "89"
+  },
+  {
+    "name": "Brock Fleming",
+    "group": "BBAN - 57.9-63.4",
+    "team": "Tinley Park Bulldogs",
+    "team_state": "Illinois",
+    "weight": "63.3"
+  },
+  {
+    "name": "Broderick Gregory",
+    "group": "BTOT - 48.3-51.7",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "49.2"
+  },
+  {
+    "name": "Brody Czarnecki",
+    "group": "BINT - 67-74",
+    "team": "Lake Zurich Cubs",
+    "team_state": "Illinois",
+    "weight": "69.8"
+  },
+  {
+    "name": "Bruce Guaman",
+    "group": "BTOT - 50.9-56",
+    "team": "Wheeling Wildcats",
+    "team_state": "Illinois",
+    "weight": "54.8"
+  },
+  {
+    "name": "Bryce Fleming",
+    "group": "BBAN - 56.3-62.5",
+    "team": "Tinley Park Bulldogs",
+    "team_state": "Illinois",
+    "weight": "61.3"
+  },
+  {
+    "name": "Bryce Hoffman",
+    "group": "BNOV - 122-130.6",
+    "team": "Built By Brunson",
+    "team_state": "Illinois",
+    "weight": "128.4"
+  },
+  {
+    "name": "Bryson Wilkinson",
+    "group": "BSEN - 105.2-115",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "105.2"
+  },
+  {
+    "name": "Cade Post",
+    "group": "BTOT - 48.3-51.7",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "49.5"
+  },
+  {
+    "name": "Caleb Jacob",
+    "group": "BTOT - 30-37.5",
+    "team": "Greg Gomez Trained Wrestling",
+    "team_state": "Illinois",
+    "weight": "30"
+  },
+  {
+    "name": "Callum Steele",
+    "group": "BTOT - 30-37.5",
+    "team": "Antioch Predators Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "37.1"
+  },
+  {
+    "name": "Camden Behm",
+    "group": "BINT - 72.2-80.3",
+    "team": "Wolves Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "72.2"
+  },
+  {
+    "name": "Camden Caifano",
+    "group": "BSEN - 105.2-115",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "115"
+  },
+  {
+    "name": "Cameron Gurtler",
+    "group": "BBAN - 56.5-62.8",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "58.4"
+  },
+  {
+    "name": "Carmine Robles",
+    "group": "BBAN - 56.5-62.8",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "57.4"
+  },
+  {
+    "name": "Carrie Larsen",
+    "group": "BSEN - 79-85.4",
+    "team": "Fox lake Wrestling club",
+    "team_state": "Illinois",
+    "weight": "83.2"
+  },
+  {
+    "name": "Carsen Unruh",
+    "group": "GNOV - 108-113.5",
+    "team": "Wolves Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "113.5"
+  },
+  {
+    "name": "Carson Kukulski",
+    "group": "BINT - 109.8-122.6",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "115.8"
+  },
+  {
+    "name": "Carson Toma",
+    "group": "BINT - 87.2-95.8",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "87.7"
+  },
+  {
+    "name": "Carter Wyman",
+    "group": "BBAN - 68-73.2",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "69.1"
+  },
+  {
+    "name": "Casen Martin",
+    "group": "BNOV - 108-114.1",
+    "team": "Western Wrestling Club",
+    "team_state": "Indiana",
+    "weight": "110.4"
+  },
+  {
+    "name": "Charlie Cantal",
+    "group": "BBAN - 57.9-63.8",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "60.1"
+  },
+  {
+    "name": "Chase Pool",
+    "group": "BNOV - 71-76",
+    "team": "GE JR Rams",
+    "team_state": "Illinois",
+    "weight": "71.6"
+  },
+  {
+    "name": "Chase Wunderle",
+    "group": "BINT - 75-80.9",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "80"
+  },
+  {
+    "name": "Christian Winters",
+    "group": "BNOV - 92.4-102.1",
+    "team": "Wolves Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "102.1"
+  },
+  {
+    "name": "Christopher Borders",
+    "group": "BBAN - 77.8-85.2",
+    "team": "Carbondale Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "77.8"
+  },
+  {
+    "name": "Claud Gregory",
+    "group": "BINT - 59.6-64.8",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "64.8"
+  },
+  {
+    "name": "Clyde Mills",
+    "group": "BSEN - 111.1-122.7",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "117.8"
+  },
+  {
+    "name": "Colin Potempa",
+    "group": "BBAN - 68.2-73.4",
+    "team": "JRW",
+    "team_state": "Illinois",
+    "weight": "71.2"
+  },
+  {
+    "name": "Collin O'Keefe",
+    "group": "BNOV - 93.2-104",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "104"
+  },
+  {
+    "name": "Colt Monson",
+    "group": "BTOT - 42.6-47.1",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "42.6"
+  },
+  {
+    "name": "Colton Campese",
+    "group": "BBAN - 78-87.2",
+    "team": "Antioch Predators Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "78"
+  },
+  {
+    "name": "Colton Copstead",
+    "group": "BSEN - 79-85.4",
+    "team": "St. Charles wrestling club",
+    "team_state": "Illinois",
+    "weight": "80.6"
+  },
+  {
+    "name": "Coltyn Montgomery",
+    "group": "BSEN - 111.1-122.7",
+    "team": "Yorkville Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "111.1"
+  },
+  {
+    "name": "Connor Boll",
+    "group": "BNOV - 108-114.1",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "114.1"
+  },
+  {
+    "name": "Connor Check",
+    "group": "BINT - 59.8-66.7",
+    "team": "Lake Zurich Cubs",
+    "team_state": "Illinois",
+    "weight": "59.8"
+  },
+  {
+    "name": "Conor Glowacz",
+    "group": "BNOV - 93.2-104",
+    "team": "Lake Zurich Cubs",
+    "team_state": "Illinois",
+    "weight": "102.3"
+  },
+  {
+    "name": "Conor Mathesius",
+    "group": "BNOV - 122-130.6",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "125"
+  },
+  {
+    "name": "Conrad Walsh",
+    "group": "BSEN - 94.4-101.7",
+    "team": "Cory Clark Wrestling",
+    "team_state": "Illinois",
+    "weight": "94.4"
+  },
+  {
+    "name": "Corbin Spiniolas",
+    "group": "BINT - 73.6-80.3",
+    "team": "Fox lake Wrestling club",
+    "team_state": "Illinois",
+    "weight": "73.6"
+  },
+  {
+    "name": "Crew Madsen",
+    "group": "BBAN - 49.5-52.2",
+    "team": "Lake Zurich Cubs",
+    "team_state": "Illinois",
+    "weight": "49.5"
+  },
+  {
+    "name": "Cruz Edgcomb",
+    "group": "BBAN - 56.3-62.5",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "62.5"
+  },
+  {
+    "name": "Damin Nagel",
+    "group": "BNOV - 81.2-86.8",
+    "team": "Wolves Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "81.2"
+  },
+  {
+    "name": "Damon Llanuza",
+    "group": "BSEN - 105.2-115",
+    "team": "St. Charles wrestling club",
+    "team_state": "Illinois",
+    "weight": "108.8"
+  },
+  {
+    "name": "Daniel Clarke",
+    "group": "BINT - 59.5-66.6",
+    "team": "Antioch Predators Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "63.2"
+  },
+  {
+    "name": "Daniel Jimenez",
+    "group": "BNOV - 116.1-128",
+    "team": "JRW",
+    "team_state": "Illinois",
+    "weight": "121.5"
+  },
+  {
+    "name": "Daniel Swensen IV",
+    "group": "BNOV - 76.8-84.8",
+    "team": "Spartan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "84.6"
+  },
+  {
+    "name": "Daquain Hubbard Jr.",
+    "group": "BNOV - 122-130.6",
+    "team": "Hf Vikings wrestling club",
+    "team_state": "Illinois",
+    "weight": "122"
+  },
+  {
+    "name": "Darian Martinez-Williams",
+    "group": "BNOV - 62.2-69.3",
+    "team": "St. Charles wrestling club",
+    "team_state": "Illinois",
+    "weight": "64"
+  },
+  {
+    "name": "David Boll Jr",
+    "group": "BINT - 54-58.9",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "56"
+  },
+  {
+    "name": "David Harris",
+    "group": "BNOV - 97-105",
+    "team": "Toss em up wrestling academy",
+    "team_state": "Illinois",
+    "weight": "103"
+  },
+  {
+    "name": "Deaclan Fanning",
+    "group": "BSEN - 111.1-122.7",
+    "team": "Wolves Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "121.1"
+  },
+  {
+    "name": "Declan Jaszczolt",
+    "group": "BBAN - 51.6-55.2",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "53.1"
+  },
+  {
+    "name": "Declan Jones",
+    "group": "BNOV - 92.2-100.2",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "100.2"
+  },
+  {
+    "name": "Declan Potempa",
+    "group": "BNOV - 78.8-88",
+    "team": "JRW",
+    "team_state": "Illinois",
+    "weight": "88"
+  },
+  {
+    "name": "Deegan Hefner",
+    "group": "BNOV - 71.8-73.4",
+    "team": "St. Charles wrestling club",
+    "team_state": "Illinois",
+    "weight": "73"
+  },
+  {
+    "name": "Delbert Keffer",
+    "group": "BNOV - 137.4-149.3",
+    "team": "Toss em up wrestling academy",
+    "team_state": "Illinois",
+    "weight": "149.3"
+  },
+  {
+    "name": "Derek Hayes",
+    "group": "BNOV - 72.4-78.2",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "75"
+  },
+  {
+    "name": "Derek Yockey",
+    "group": "BTOT - 46.2-50.5",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "46.2"
+  },
+  {
+    "name": "Dominic Gurtler",
+    "group": "BINT - 76.8-84.2",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "84.2"
+  },
+  {
+    "name": "Dominic Iacullo",
+    "group": "BSEN - 111.1-122.7",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "117.2"
+  },
+  {
+    "name": "Dominic Spejcher",
+    "group": "BINT - 71.8-79",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "74"
+  },
+  {
+    "name": "Donny Grieco",
+    "group": "BNOV - 78.8-88",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "87.1"
+  },
+  {
+    "name": "Drake Zimmerman",
+    "group": "BSEN - 106.4-116.6",
+    "team": "Fox lake Wrestling club",
+    "team_state": "Illinois",
+    "weight": "116.6"
+  },
+  {
+    "name": "Dylan Abbs",
+    "group": "BNOV - 71.8-73.4",
+    "team": "Orland Park Pioneers",
+    "team_state": "Illinois",
+    "weight": "71.8"
+  },
+  {
+    "name": "Dylan Boll",
+    "group": "BTOT - 46.2-50.5",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "46.5"
+  },
+  {
+    "name": "Dylan Rifkin",
+    "group": "BINT - 64.3-70.8",
+    "team": "JRW",
+    "team_state": "Illinois",
+    "weight": "68"
+  },
+  {
+    "name": "Dylan Thomas",
+    "group": "BBAN - 51.6-55.2",
+    "team": "Built By Brunson",
+    "team_state": "Illinois",
+    "weight": "54.5"
+  },
+  {
+    "name": "Ean Campos",
+    "group": "BSEN - 94.4-101.7",
+    "team": "Fox lake Wrestling club",
+    "team_state": "Illinois",
+    "weight": "100"
+  },
+  {
+    "name": "Easton Adamson",
+    "group": "BINT - 75-80.9",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "75.5"
+  },
+  {
+    "name": "Easton Doyle",
+    "group": "BINT - 59.5-66.6",
+    "team": "Wolves Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "59.5"
+  },
+  {
+    "name": "Easton Sumila",
+    "group": "BINT - 87.2-95.8",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "95.8"
+  },
+  {
+    "name": "Eleanor Idzik",
+    "group": "BNOV - 62.2-69.3",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "62.2"
+  },
+  {
+    "name": "Elena Amendola",
+    "group": "GINT - 47-57.1",
+    "team": "Greg Gomez Trained Wrestling",
+    "team_state": "Illinois",
+    "weight": "47"
+  },
+  {
+    "name": "Eli Rodriguez",
+    "group": "BBAN - 68.2-73.4",
+    "team": "Region Wrestling Academy",
+    "team_state": "Indiana",
+    "weight": "70"
+  },
+  {
+    "name": "Elijah Schmitt",
+    "group": "BINT - 51.6-57",
+    "team": "Wolves Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "57"
+  },
+  {
+    "name": "Elizabeth Kustok",
+    "group": "GINT - 67.7-80",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "67.7"
+  },
+  {
+    "name": "Elizabeth Rustemeyer",
+    "group": "GNOV - 92.8-95.1",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "95.1"
+  },
+  {
+    "name": "Elliott Josue",
+    "group": "BNOV - 81.2-86.8",
+    "team": "Wolves Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "86.7"
+  },
+  {
+    "name": "Emersyn McCabe",
+    "group": "GNOV - 95.6-104.7",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "95.6"
+  },
+  {
+    "name": "Emmett Staar",
+    "group": "BTOT - 42.6-47.1",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "45.5"
+  },
+  {
+    "name": "Evan Schwartz",
+    "group": "BINT - 62-67",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "67"
+  },
+  {
+    "name": "Everett Steele",
+    "group": "BBAN - 57.9-63.4",
+    "team": "Antioch Predators Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "63.4"
+  },
+  {
+    "name": "Ezekiel Banda",
+    "group": "BNOV - 93.2-104",
+    "team": "Toss em up wrestling academy",
+    "team_state": "Illinois",
+    "weight": "97.6"
+  },
+  {
+    "name": "Ezequiel Rodriguez",
+    "group": "BBAN - 49.5-52.2",
+    "team": "JRW",
+    "team_state": "Illinois",
+    "weight": "50.9"
+  },
+  {
+    "name": "Finn Clarke",
+    "group": "BBAN - 45-49.1",
+    "team": "Antioch Predators Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "49.1"
+  },
+  {
+    "name": "Finn Eckardt",
+    "group": "BBAN - 45.6-47.6",
+    "team": "Lake Zurich Cubs",
+    "team_state": "Illinois",
+    "weight": "47.6"
+  },
+  {
+    "name": "Finn Jones",
+    "group": "BNOV - 137.4-149.3",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "137.4"
+  },
+  {
+    "name": "Finn Montanye",
+    "group": "BINT - 71.8-79",
+    "team": "Wolves Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "79"
+  },
+  {
+    "name": "Finnegan Campbell",
+    "group": "BNOV - 62.2-69.3",
+    "team": "Headlock",
+    "team_state": "Illinois",
+    "weight": "66.7"
+  },
+  {
+    "name": "Florence Hildreth",
+    "group": "GSEN - 103-115.3",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "103"
+  },
+  {
+    "name": "Francesca Herling",
+    "group": "GNOV - 67.7-74.2",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "72"
+  },
+  {
+    "name": "Francesco Biundo",
+    "group": "BNOV - 173-193",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "192.4"
+  },
+  {
+    "name": "Frank Coniglio",
+    "group": "BINT - 62.8-70",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "67.1"
+  },
+  {
+    "name": "Gabriel Sponsel",
+    "group": "",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Gavin Garrity",
+    "group": "BINT - 94-98.4",
+    "team": "Orland Park Pioneers",
+    "team_state": "Illinois",
+    "weight": "94.7"
+  },
+  {
+    "name": "Gavin Olenek",
+    "group": "BSEN - 143.1-151.6",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "143.1"
+  },
+  {
+    "name": "Gemma Luebke",
+    "group": "GSEN - 91.8-102.9",
+    "team": "Wolves Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "102.9"
+  },
+  {
+    "name": "Genevieve Forsberg",
+    "group": "BBAN - 45.3-48.2",
+    "team": "Wolves Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "48.2"
+  },
+  {
+    "name": "Georgia Jenisch",
+    "group": "BBAN - 77.8-85.2",
+    "team": "MadDog Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": "84.4"
+  },
+  {
+    "name": "Gianfranco Greco",
+    "group": "BBAN - 49.5-52.2",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "52.2"
+  },
+  {
+    "name": "Gideon Ayers",
+    "group": "BSEN - 128-136.7",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "128"
+  },
+  {
+    "name": "Graham Gabler",
+    "group": "BSEN - 79-85.4",
+    "team": "Alber Athletics Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "80.2"
+  },
+  {
+    "name": "Graham JACOBS",
+    "group": "BINT - 64.3-70.8",
+    "team": "Lake Zurich Cubs",
+    "team_state": "Illinois",
+    "weight": "70.8"
+  },
+  {
+    "name": "Grant Cole",
+    "group": "BNOV - 92.4-102.1",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "92.4"
+  },
+  {
+    "name": "Grayson Gildon",
+    "group": "BSEN - 106.4-116.6",
+    "team": "O'Fallon Panthers",
+    "team_state": "Illinois",
+    "weight": "106.4"
+  },
+  {
+    "name": "Grayson Grubba",
+    "group": "BBAN - 71.8-76.8",
+    "team": "Cogs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "73.4"
+  },
+  {
+    "name": "Grayson Sondelski",
+    "group": "BNOV - 71.8-73.4",
+    "team": "Yorkville Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "73"
+  },
+  {
+    "name": "Grayson Sramek",
+    "group": "BNOV - 71.8-73.4",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "72.5"
+  },
+  {
+    "name": "Greyson Goodwin",
+    "group": "BSEN - 79.2-86.5",
+    "team": "CICS Wrightwood Wildcats WC",
+    "team_state": "Illinois",
+    "weight": "79.2"
+  },
+  {
+    "name": "Gunnar Anderson",
+    "group": "BSEN - 106.4-116.6",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "111.9"
+  },
+  {
+    "name": "Gunnar Rohde",
+    "group": "BINT - 64.2-68.7",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "68.7"
+  },
+  {
+    "name": "Hadley Young",
+    "group": "GSEN - 103-115.3",
+    "team": "Knights Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "115.3"
+  },
+  {
+    "name": "Harrison Sellers",
+    "group": "BBAN - 62.3-65.3",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "65.3"
+  },
+  {
+    "name": "Hawkins Edgcomb",
+    "group": "BINT - 109.8-122.6",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "109.8"
+  },
+  {
+    "name": "Hayes Adamson",
+    "group": "BBAN - 56.5-62.8",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "62.8"
+  },
+  {
+    "name": "Hayes Kustok",
+    "group": "BNOV - 97-105",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "105"
+  },
+  {
+    "name": "Henry Williams",
+    "group": "BINT - 73.6-80.3",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "78"
+  },
+  {
+    "name": "Hudson Garcia",
+    "group": "BTOT - 61.8-69.7",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "61.8"
+  },
+  {
+    "name": "Hudson Ludwig",
+    "group": "BSEN - 91.1-102",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "91.1"
+  },
+  {
+    "name": "Hudson Perry",
+    "group": "BINT - 54-58.9",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "54"
+  },
+  {
+    "name": "Hudson Silvetti",
+    "group": "BNOV - 159-177",
+    "team": "Toss em up wrestling academy",
+    "team_state": "Illinois",
+    "weight": "177"
+  },
+  {
+    "name": "Hugh Hopkins",
+    "group": "BBAN - 78-87.2",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "78.3"
+  },
+  {
+    "name": "Hunter Custable",
+    "group": "BINT - 87.2-95.8",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "87.5"
+  },
+  {
+    "name": "Isabella Jimenez",
+    "group": "GINT - 47-57.1",
+    "team": "JRW",
+    "team_state": "Illinois",
+    "weight": "57.1"
+  },
+  {
+    "name": "Jace Flahive",
+    "group": "BINT - 76.8-84.2",
+    "team": "JRW",
+    "team_state": "Illinois",
+    "weight": "77.4"
+  },
+  {
+    "name": "Jace Tomaselli",
+    "group": "BINT - 76.8-84.2",
+    "team": "Headlock",
+    "team_state": "Illinois",
+    "weight": "78.9"
+  },
+  {
+    "name": "Jack Bowes",
+    "group": "BINT - 72.2-80.3",
+    "team": "Antioch Predators Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "80.3"
+  },
+  {
+    "name": "Jack Glowacz",
+    "group": "BINT - 73.6-80.3",
+    "team": "Lake Zurich Cubs",
+    "team_state": "Illinois",
+    "weight": "80.3"
+  },
+  {
+    "name": "Jack Henry",
+    "group": "BINT - 62-67",
+    "team": "Headlock",
+    "team_state": "Illinois",
+    "weight": "62.7"
+  },
+  {
+    "name": "Jackson Denlea",
+    "group": "BINT - 94-98.4",
+    "team": "Wolves Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "96.5"
+  },
+  {
+    "name": "Jackson Miculinich",
+    "group": "BBAN - 62.3-65.3",
+    "team": "Spartan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "64.6"
+  },
+  {
+    "name": "Jackson Toma",
+    "group": "BSEN - 89.3-96.1",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "89.3"
+  },
+  {
+    "name": "Jacob Booth",
+    "group": "BNOV - 92.2-100.2",
+    "team": "Spartan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "92.2"
+  },
+  {
+    "name": "Jacob Jr Staar",
+    "group": "BBAN - 49.5-52.2",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "52.2"
+  },
+  {
+    "name": "Jacob Muro",
+    "group": "BSEN - 128-136.7",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "131"
+  },
+  {
+    "name": "Jake Lauesen",
+    "group": "BBAN - 68.2-73.4",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "73.4"
+  },
+  {
+    "name": "James Forsberg",
+    "group": "BINT - 70.5-75.6",
+    "team": "Wolves Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "70.5"
+  },
+  {
+    "name": "Jameson Winters",
+    "group": "BTOT - 42.2-46.1",
+    "team": "Wolves Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "46.1"
+  },
+  {
+    "name": "Jason Caudill",
+    "group": "BSEN - 89.3-96.1",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "92.9"
+  },
+  {
+    "name": "Jax Wiatr",
+    "group": "BSEN - 118-128.9",
+    "team": "Antioch Predators Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "118.7"
+  },
+  {
+    "name": "Jaxson Christian-Dirks",
+    "group": "BINT - 70.5-75.6",
+    "team": "Antioch Predators Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "75.6"
+  },
+  {
+    "name": "Jayden Valle",
+    "group": "BNOV - 72.4-78.2",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "78.2"
+  },
+  {
+    "name": "Jaylen Wheeler",
+    "group": "BSEN - 91.1-102",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "96.4"
+  },
+  {
+    "name": "Jayson Folkes",
+    "group": "BNOV - 137.4-149.3",
+    "team": "Antioch Predators Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "145"
+  },
+  {
+    "name": "Jeffrey Forsberg",
+    "group": "BNOV - 81.9-88.5",
+    "team": "Wolves Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "81.9"
+  },
+  {
+    "name": "Jersi Cooper",
+    "group": "BINT - 75-80.9",
+    "team": "Englewood Livewire",
+    "team_state": "Illinois",
+    "weight": "75"
+  },
+  {
+    "name": "Joel Hernandez",
+    "group": "BSEN - 128-136.7",
+    "team": "Headlock",
+    "team_state": "Illinois",
+    "weight": "136.7"
+  },
+  {
+    "name": "Joey Raimondi",
+    "group": "BINT - 75-80.9",
+    "team": "Headlock",
+    "team_state": "Illinois",
+    "weight": "80.9"
+  },
+  {
+    "name": "John Simon",
+    "group": "BINT - 59.5-66.6",
+    "team": "Lake Zurich Cubs",
+    "team_state": "Illinois",
+    "weight": "66.6"
+  },
+  {
+    "name": "Johnathan Weaver",
+    "group": "BNOV - 97-105",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "101.1"
+  },
+  {
+    "name": "Johnny Stellatos",
+    "group": "BTOT - 42.6-47.1",
+    "team": "JRW",
+    "team_state": "Illinois",
+    "weight": "47.1"
+  },
+  {
+    "name": "Jonathan Maki",
+    "group": "BINT - 93.7-102",
+    "team": "Headlock",
+    "team_state": "Illinois",
+    "weight": "95.9"
+  },
+  {
+    "name": "Jordan Caudill",
+    "group": "BNOV - 78.8-88",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "84.1"
+  },
+  {
+    "name": "Joseph Durante",
+    "group": "BTOT - 50.9-56",
+    "team": "Headlock",
+    "team_state": "Illinois",
+    "weight": "54.8"
+  },
+  {
+    "name": "Joshua Gildon",
+    "group": "BINT - 72.2-80.3",
+    "team": "O'Fallon Panthers",
+    "team_state": "Illinois",
+    "weight": "76.2"
+  },
+  {
+    "name": "Judah Recinos",
+    "group": "BBAN - 45.3-48.2",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "47.5"
+  },
+  {
+    "name": "Justin-Carter Jones",
+    "group": "BNOV - 72.4-78.2",
+    "team": "Toss em up wrestling academy",
+    "team_state": "Illinois",
+    "weight": "74.9"
+  },
+  {
+    "name": "Kaden Musinski",
+    "group": "BNOV - 81.2-86.8",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "84.8"
+  },
+  {
+    "name": "Kayden Kosnik",
+    "group": "BNOV - 122-130.6",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "130.6"
+  },
+  {
+    "name": "Kayden Thurman",
+    "group": "BTOT - 48.3-51.7",
+    "team": "Spartan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "48.3"
+  },
+  {
+    "name": "Kellan Smadi",
+    "group": "BNOV - 92.2-100.2",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "93.2"
+  },
+  {
+    "name": "Kelley Cirks",
+    "group": "BINT - 79.8-85",
+    "team": "Crystal lake Wizards",
+    "team_state": "Illinois",
+    "weight": "79.8"
+  },
+  {
+    "name": "Kendall Young",
+    "group": "BNOV - 137.4-149.3",
+    "team": "Knights Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "147.2"
+  },
+  {
+    "name": "Kennedy Estrada",
+    "group": "BBAN - 56.5-62.8",
+    "team": "Antioch Predators Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "56.5"
+  },
+  {
+    "name": "Kenneth Johnson III",
+    "group": "BBAN - 45.6-47.6",
+    "team": "Jr Patriots Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "45.6"
+  },
+  {
+    "name": "Knox Thorn",
+    "group": "BBAN - 56.3-62.5",
+    "team": "Antioch Predators Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "56.3"
+  },
+  {
+    "name": "Kolby Thurman",
+    "group": "BTOT - 30-37.5",
+    "team": "Spartan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "35.5"
+  },
+  {
+    "name": "Kosta Stellatos",
+    "group": "BINT - 79.8-85",
+    "team": "JRW",
+    "team_state": "Illinois",
+    "weight": "80.6"
+  },
+  {
+    "name": "Kya Cirks",
+    "group": "GBAN - 68.7-73.3",
+    "team": "Crystal lake Wizards",
+    "team_state": "Illinois",
+    "weight": "68.7"
+  },
+  {
+    "name": "Lady Harris",
+    "group": "GINT - 80.3-88.2",
+    "team": "Toss em up wrestling academy",
+    "team_state": "Illinois",
+    "weight": "80.3"
+  },
+  {
+    "name": "Lainey Fiordirosa",
+    "group": "GINT - 47-57.1",
+    "team": "Spartan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "49.4"
+  },
+  {
+    "name": "Landen Maloney",
+    "group": "BNOV - 76.8-84.8",
+    "team": "Lake Zurich Cubs",
+    "team_state": "Illinois",
+    "weight": "84.8"
+  },
+  {
+    "name": "Lane Young",
+    "group": "BINT - 93.7-102",
+    "team": "Knights Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "101.5"
+  },
+  {
+    "name": "Larson Murchie",
+    "group": "BBAN - 62.3-65.3",
+    "team": "Maine eagles WC",
+    "team_state": "Illinois",
+    "weight": "62.5"
+  },
+  {
+    "name": "Lee Pitts",
+    "group": "BINT - 94-98.4",
+    "team": "Revival",
+    "team_state": "California",
+    "weight": "98.4"
+  },
+  {
+    "name": "Leo Bays",
+    "group": "BBAN - 68.2-73.4",
+    "team": "Headlock",
+    "team_state": "Illinois",
+    "weight": "68.2"
+  },
+  {
+    "name": "Leo Hobday",
+    "group": "BINT - 62-67",
+    "team": "Mat Rats",
+    "team_state": "Illinois",
+    "weight": "63.4"
+  },
+  {
+    "name": "Leo Penna",
+    "group": "BINT - 64.3-70.8",
+    "team": "Headlock",
+    "team_state": "Illinois",
+    "weight": "64.3"
+  },
+  {
+    "name": "Leo Schmeling",
+    "group": "BINT - 79.8-85",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "83.8"
+  },
+  {
+    "name": "Leo Shabad",
+    "group": "BBAN - 45-49.1",
+    "team": "Trevians Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "48.1"
+  },
+  {
+    "name": "Leonardo Frometa",
+    "group": "BSEN - 118-128.9",
+    "team": "JRW",
+    "team_state": "Illinois",
+    "weight": "122"
+  },
+  {
+    "name": "Levi Lynch",
+    "group": "BBAN - 50.1-54.8",
+    "team": "Antioch Predators Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "54.8"
+  },
+  {
+    "name": "Levi Wyatt",
+    "group": "BTOT - 50.9-56",
+    "team": "Wolves Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "50.9"
+  },
+  {
+    "name": "Leyton Wicinski",
+    "group": "BBAN - 45-49.1",
+    "team": "Fox lake Wrestling club",
+    "team_state": "Illinois",
+    "weight": "46.6"
+  },
+  {
+    "name": "Liam Beatty",
+    "group": "BNOV - 93.2-104",
+    "team": "Wolves Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "93.2"
+  },
+  {
+    "name": "Liam Potempa",
+    "group": "BNOV - 137.6-150.7",
+    "team": "JRW",
+    "team_state": "Illinois",
+    "weight": "150.7"
+  },
+  {
+    "name": "Liam Ross",
+    "group": "BSEN - 89.3-96.1",
+    "team": "Maine eagles WC",
+    "team_state": "Illinois",
+    "weight": "91.5"
+  },
+  {
+    "name": "Liam Sondelski",
+    "group": "BSEN - 128-136.7",
+    "team": "Yorkville Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "129"
+  },
+  {
+    "name": "Liliana Perez",
+    "group": "BNOV - 159-177",
+    "team": "Knights Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "170.2"
+  },
+  {
+    "name": "Lincoln Ryan",
+    "group": "BNOV - 72.4-78.2",
+    "team": "Wolves Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "74.6"
+  },
+  {
+    "name": "Llewyn Opels",
+    "group": "BNOV - 80.2-89",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "88"
+  },
+  {
+    "name": "Logan Check",
+    "group": "BNOV - 71-76",
+    "team": "Lake Zurich Cubs",
+    "team_state": "Illinois",
+    "weight": "76"
+  },
+  {
+    "name": "Logan Clark",
+    "group": "BBAN - 45.3-48.2",
+    "team": "Spartan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "48"
+  },
+  {
+    "name": "Logan Hruska",
+    "group": "BNOV - 137.6-150.7",
+    "team": "Antioch Predators Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "137.6"
+  },
+  {
+    "name": "Logan Lynch",
+    "group": "BINT - 59.6-64.8",
+    "team": "Antioch Predators Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "59.6"
+  },
+  {
+    "name": "Logan Skupien",
+    "group": "BSEN - 128-136.7",
+    "team": "Headlock",
+    "team_state": "Illinois",
+    "weight": "133.6"
+  },
+  {
+    "name": "Lorenzo Caponigri",
+    "group": "BSEN - 91.1-102",
+    "team": "Headlock",
+    "team_state": "Illinois",
+    "weight": "99.6"
+  },
+  {
+    "name": "Louisa Kustok",
+    "group": "GBAN - 68.7-73.3",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "70.1"
+  },
+  {
+    "name": "Luca Fiordirosa",
+    "group": "BBAN - 50.1-54.8",
+    "team": "Spartan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "50.1"
+  },
+  {
+    "name": "Lucas Cortez",
+    "group": "BNOV - 78.8-88",
+    "team": "Elmhurst Titans Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": "87.4"
+  },
+  {
+    "name": "Lucas Hensley",
+    "group": "BINT - 64.2-68.7",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "65"
+  },
+  {
+    "name": "Lucas Simkowski",
+    "group": "BBAN - 57.9-63.4",
+    "team": "Lake Zurich Cubs",
+    "team_state": "Illinois",
+    "weight": "57.9"
+  },
+  {
+    "name": "Lucian Dickison",
+    "group": "BSEN - 105.2-115",
+    "team": "Western Wrestling Club",
+    "team_state": "Indiana",
+    "weight": "110.6"
+  },
+  {
+    "name": "Lucian Muniz",
+    "group": "BTOT - 46.2-50.5",
+    "team": "Bloomingdale Bears",
+    "team_state": "Illinois",
+    "weight": "48.3"
+  },
+  {
+    "name": "Luciano Caponigri",
+    "group": "BNOV - 71-76",
+    "team": "Headlock",
+    "team_state": "Illinois",
+    "weight": "74.1"
+  },
+  {
+    "name": "Luciano Stasinopoulos",
+    "group": "BTOT - 48.3-51.7",
+    "team": "Headlock",
+    "team_state": "Illinois",
+    "weight": "48.6"
+  },
+  {
+    "name": "Lukas Nowak",
+    "group": "BNOV - 116.1-128",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "126.5"
+  },
+  {
+    "name": "Luke Jacob",
+    "group": "BBAN - 49-54",
+    "team": "Greg Gomez Trained Wrestling",
+    "team_state": "Illinois",
+    "weight": "54"
+  },
+  {
+    "name": "Luke Sponsel",
+    "group": "BSEN - 94.4-101.7",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "101.7"
+  },
+  {
+    "name": "Luke Wyatt",
+    "group": "BINT - 73.6-80.3",
+    "team": "Wolves Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "74"
+  },
+  {
+    "name": "Lyndon Abrantes",
+    "group": "BNOV - 97-105",
+    "team": "Lake Zurich Cubs",
+    "team_state": "Illinois",
+    "weight": "104.5"
+  },
+  {
+    "name": "Lyra Sklenar",
+    "group": "GBAN - 68.7-73.3",
+    "team": "Beat the Streets Chicago - Avondale",
+    "team_state": "Illinois",
+    "weight": "70.2"
+  },
+  {
+    "name": "Mack Kauffman",
+    "group": "BNOV - 92.2-100.2",
+    "team": "Region Wrestling Academy",
+    "team_state": "Indiana",
+    "weight": "93"
+  },
+  {
+    "name": "Mack Ryan",
+    "group": "BBAN - 57.9-63.8",
+    "team": "Wolves Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "63.8"
+  },
+  {
+    "name": "Malachi Larsen",
+    "group": "BINT - 64.2-68.7",
+    "team": "Fox lake Wrestling club",
+    "team_state": "Illinois",
+    "weight": "68.4"
+  },
+  {
+    "name": "Marah Mayfield",
+    "group": "GBAN - 58.5-60",
+    "team": "Toss em up wrestling academy",
+    "team_state": "Illinois",
+    "weight": "59.7"
+  },
+  {
+    "name": "Marcelo Malik",
+    "group": "BBAN - 57.9-63.8",
+    "team": "Headlock",
+    "team_state": "Illinois",
+    "weight": "57.9"
+  },
+  {
+    "name": "Mariella Howard",
+    "group": "GINT - 80.3-88.2",
+    "team": "Toss em up wrestling academy",
+    "team_state": "Illinois",
+    "weight": "88.2"
+  },
+  {
+    "name": "Marshall Forsberg",
+    "group": "BNOV - 78.8-88",
+    "team": "Wolves Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "78.8"
+  },
+  {
+    "name": "Martino Loconte",
+    "group": "BTOT - 30-37.5",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "37.5"
+  },
+  {
+    "name": "Mason Burgess",
+    "group": "BBAN - 49-54",
+    "team": "Antioch Predators Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "50.9"
+  },
+  {
+    "name": "Mason Morrison",
+    "group": "BNOV - 93.2-104",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "97.8"
+  },
+  {
+    "name": "Mason Potts",
+    "group": "BNOV - 81.9-88.5",
+    "team": "Fox lake Wrestling club",
+    "team_state": "Illinois",
+    "weight": "88.5"
+  },
+  {
+    "name": "Mateo Avila",
+    "group": "BTOT - 42.6-47.1",
+    "team": "Cory Clark Wrestling",
+    "team_state": "Illinois",
+    "weight": "46.8"
+  },
+  {
+    "name": "Mateo Gomez",
+    "group": "BBAN - 44-49.2",
+    "team": "Greg Gomez Trained Wrestling",
+    "team_state": "Illinois",
+    "weight": "44"
+  },
+  {
+    "name": "Matthew Henry",
+    "group": "BINT - 51.6-57",
+    "team": "Headlock",
+    "team_state": "Illinois",
+    "weight": "52.1"
+  },
+  {
+    "name": "Matthew Pate",
+    "group": "BSEN - 89.3-96.1",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "96.1"
+  },
+  {
+    "name": "Matvey Matviychuk",
+    "group": "BSEN - 143.1-151.6",
+    "team": "Wolves Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "145"
+  },
+  {
+    "name": "Maverick Gray",
+    "group": "BBAN - 84.5-89",
+    "team": "Lake Zurich Cubs",
+    "team_state": "Illinois",
+    "weight": "89"
+  },
+  {
+    "name": "Maverick Miller",
+    "group": "BTOT - 46.2-50.5",
+    "team": "Wolves Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "50.5"
+  },
+  {
+    "name": "Max Sellers",
+    "group": "BTOT - 48.3-51.7",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "51.7"
+  },
+  {
+    "name": "Maxwell Gray",
+    "group": "BINT - 94-98.4",
+    "team": "Lake Zurich Cubs",
+    "team_state": "Illinois",
+    "weight": "94"
+  },
+  {
+    "name": "Mayari Aranda",
+    "group": "GBAN - 68.7-73.3",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "73.3"
+  },
+  {
+    "name": "McGregor Gray",
+    "group": "BTOT - 42.2-46.1",
+    "team": "Lake Zurich Cubs",
+    "team_state": "Illinois",
+    "weight": "46"
+  },
+  {
+    "name": "Mia Penna",
+    "group": "GSEN - 91.8-102.9",
+    "team": "Headlock",
+    "team_state": "Illinois",
+    "weight": "97.3"
+  },
+  {
+    "name": "Michael Avila",
+    "group": "BBAN - 71.8-76.8",
+    "team": "Cory Clark Wrestling",
+    "team_state": "Illinois",
+    "weight": "71.8"
+  },
+  {
+    "name": "Michael Gray",
+    "group": "BNOV - 108-114.1",
+    "team": "Lake Zurich Cubs",
+    "team_state": "Illinois",
+    "weight": "108"
+  },
+  {
+    "name": "Michael Heilmann",
+    "group": "BBAN - 77.8-85.2",
+    "team": "Mission Wrestling",
+    "team_state": "Illinois",
+    "weight": "83.2"
+  },
+  {
+    "name": "Michael Poro",
+    "group": "BINT - 67-74",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "74"
+  },
+  {
+    "name": "Miles Miculinich",
+    "group": "BINT - 109.8-122.6",
+    "team": "Spartan Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "122.6"
+  },
+  {
+    "name": "Molly Flahive",
+    "group": "",
+    "team": "JRW",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Musa Khan",
+    "group": "BBAN - 71.8-76.8",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "75.7"
+  },
+  {
+    "name": "Nash Post",
+    "group": "BINT - 67-74",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "70.5"
+  },
+  {
+    "name": "Nathan Abbs",
+    "group": "BNOV - 62.2-69.3",
+    "team": "Orland Park Pioneers",
+    "team_state": "Illinois",
+    "weight": "69.3"
+  },
+  {
+    "name": "Nathan Painter",
+    "group": "BINT - 51.6-57",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "54"
+  },
+  {
+    "name": "Nathan Simons",
+    "group": "BNOV - 173-193",
+    "team": "Saber Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "173"
+  },
+  {
+    "name": "Nichole Gaskill",
+    "group": "GSEN - 91.8-102.9",
+    "team": "Elk Grove Junior Grens Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "91.8"
+  },
+  {
+    "name": "Nick Turacek",
+    "group": "BNOV - 159-177",
+    "team": "Bloomingdale Bears",
+    "team_state": "Illinois",
+    "weight": "159"
+  },
+  {
+    "name": "Nickolas Zielinski",
+    "group": "BINT - 54-58.9",
+    "team": "Lake Zurich Cubs",
+    "team_state": "Illinois",
+    "weight": "58.9"
+  },
+  {
+    "name": "Nico Debuono",
+    "group": "BBAN - 51.6-55.2",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "55.2"
+  },
+  {
+    "name": "Niko Tatic",
+    "group": "BNOV - 173-193",
+    "team": "Elmhurst Titans Wrestling Academy",
+    "team_state": "Illinois",
+    "weight": "193"
+  },
+  {
+    "name": "Nikolaki Floros",
+    "group": "",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Nikolas Banda",
+    "group": "BNOV - 93.6-103.5",
+    "team": "Toss em up wrestling academy",
+    "team_state": "Illinois",
+    "weight": "100.7"
+  },
+  {
+    "name": "Noah Reyes",
+    "group": "BINT - 64.2-68.7",
+    "team": "Beat the Streets Chicago - Avondale",
+    "team_state": "Illinois",
+    "weight": "64.2"
+  },
+  {
+    "name": "Noah Wheadon",
+    "group": "BNOV - 80.2-89",
+    "team": "Wolves Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "83"
+  },
+  {
+    "name": "Nolan Fleischmann",
+    "group": "BNOV - 116.1-128",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "116.1"
+  },
+  {
+    "name": "Nolan Lee",
+    "group": "BBAN - 57.9-63.4",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "63"
+  },
+  {
+    "name": "Nolan Madsen",
+    "group": "BINT - 62-67",
+    "team": "Lake Zurich Cubs",
+    "team_state": "Illinois",
+    "weight": "62"
+  },
+  {
+    "name": "Oliver Garcia",
+    "group": "BTOT - 61.8-69.7",
+    "team": "Notre Dame Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "69.7"
+  },
+  {
+    "name": "Oliver Jones",
+    "group": "BINT - 93.7-102",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "102"
+  },
+  {
+    "name": "Oliver Larson",
+    "group": "BSEN - 143.1-151.6",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "151.6"
+  },
+  {
+    "name": "Olivia Anderson",
+    "group": "GBAN - 58.5-60",
+    "team": "Antioch Predators Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "58.5"
+  },
+  {
+    "name": "Olivia Clarke",
+    "group": "GNOV - 67.7-74.2",
+    "team": "Antioch Predators Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "74.2"
+  },
+  {
+    "name": "Olivia Guerra",
+    "group": "GSEN - 103-115.3",
+    "team": "Wolves Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "114.1"
+  },
+  {
+    "name": "Owen Garrity",
+    "group": "BNOV - 92.4-102.1",
+    "team": "Orland Park Pioneers",
+    "team_state": "Illinois",
+    "weight": "98.5"
+  },
+  {
+    "name": "Owen Palumbo",
+    "group": "BINT - 71.8-79",
+    "team": "Villa Park Young Warriors",
+    "team_state": "Illinois",
+    "weight": "71.8"
+  },
+  {
+    "name": "Palmer Miller",
+    "group": "GNOV - 92.8-95.1",
+    "team": "Wolves Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "93"
+  },
+  {
+    "name": "Parker Estrada",
+    "group": "BBAN - 68-73.2",
+    "team": "Antioch Predators Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "73.2"
+  },
+  {
+    "name": "Pascal Waller",
+    "group": "BNOV - 81.2-86.8",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "86.8"
+  },
+  {
+    "name": "Pasquale Greco",
+    "group": "BSEN - 94.4-101.7",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "96.8"
+  },
+  {
+    "name": "Paxton Colby",
+    "group": "BTOT - 50.9-56",
+    "team": "Greg Gomez Trained Wrestling",
+    "team_state": "Illinois",
+    "weight": "56"
+  },
+  {
+    "name": "Payson Hines",
+    "group": "BNOV - 97-105",
+    "team": "Knights Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "97"
+  },
+  {
+    "name": "Payton Campese",
+    "group": "GNOV - 108-113.5",
+    "team": "Antioch Predators Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "108"
+  },
+  {
+    "name": "Peter (PJ) Willis",
+    "group": "BSEN - 79.2-86.5",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "86.5"
+  },
+  {
+    "name": "Peter Baker",
+    "group": "BBAN - 45-49.1",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "45"
+  },
+  {
+    "name": "Philip Cusumano",
+    "group": "BBAN - 45.6-47.6",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "47"
+  },
+  {
+    "name": "Piper Ayala",
+    "group": "GNOV - 73-77.8",
+    "team": "Team Nazar",
+    "team_state": "Wisconsin",
+    "weight": "75.5"
+  },
+  {
+    "name": "Preston Sayre",
+    "group": "BNOV - 62.2-69.3",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "66.3"
+  },
+  {
+    "name": "Preston Weer",
+    "group": "BBAN - 49-54",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "53"
+  },
+  {
+    "name": "Pryce Hendriksen",
+    "group": "BNOV - 71.8-73.4",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "73.4"
+  },
+  {
+    "name": "Quinn McCrum",
+    "group": "BSEN - 118-128.9",
+    "team": "Team El1te Wrestling",
+    "team_state": "Illinois",
+    "weight": "124"
+  },
+  {
+    "name": "Quinn Ridley",
+    "group": "GBAN - 58.5-60",
+    "team": "Antioch Predators Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "58.9"
+  },
+  {
+    "name": "Raylan LeSage",
+    "group": "BSEN - 106.4-116.6",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "107.5"
+  },
+  {
+    "name": "Reece Pavlick",
+    "group": "BINT - 59.6-64.8",
+    "team": "Mat Rats",
+    "team_state": "Illinois",
+    "weight": "62.9"
+  },
+  {
+    "name": "Reid Wikierak",
+    "group": "BNOV - 93.6-103.5",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "102.7"
+  },
+  {
+    "name": "Remington Perry",
+    "group": "BBAN - 50.1-54.8",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "53.8"
+  },
+  {
+    "name": "Remy Rivera",
+    "group": "BBAN - 56.3-62.5",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "59.2"
+  },
+  {
+    "name": "Renzo Cobian",
+    "group": "BBAN - 77.8-85.2",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "85.2"
+  },
+  {
+    "name": "Rhys Aguinaldo",
+    "group": "BNOV - 71-76",
+    "team": "JRW",
+    "team_state": "Illinois",
+    "weight": "73.4"
+  },
+  {
+    "name": "Rocco Edgcomb",
+    "group": "BSEN - 118-128.9",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "128.9"
+  },
+  {
+    "name": "Ronin Aranda",
+    "group": "BNOV - 76.8-84.8",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "83.8"
+  },
+  {
+    "name": "Ronin Pavlick",
+    "group": "BINT - 59.8-66.7",
+    "team": "Mat Rats",
+    "team_state": "Illinois",
+    "weight": "66.7"
+  },
+  {
+    "name": "Ryan Campos",
+    "group": "BINT - 70.5-75.6",
+    "team": "Fox lake Wrestling club",
+    "team_state": "Illinois",
+    "weight": "74"
+  },
+  {
+    "name": "Ryan Dehlinger",
+    "group": "BSEN - 143.1-151.6",
+    "team": "Olney Cubs Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "144.6"
+  },
+  {
+    "name": "Ryan Winterhalter",
+    "group": "BNOV - 81.2-86.8",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "81.2"
+  },
+  {
+    "name": "Ryker Cole",
+    "group": "BBAN - 68-73.2",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "70.1"
+  },
+  {
+    "name": "Rys Tijerina",
+    "group": "BNOV - 93.6-103.5",
+    "team": "St. Charles wrestling club",
+    "team_state": "Illinois",
+    "weight": "101"
+  },
+  {
+    "name": "Santino Campeglia",
+    "group": "BBAN - 84.5-89",
+    "team": "Headlock",
+    "team_state": "Illinois",
+    "weight": "84.5"
+  },
+  {
+    "name": "Sean Herling",
+    "group": "BINT - 62.8-70",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "68.9"
+  },
+  {
+    "name": "Sebastian Galindo",
+    "group": "",
+    "team": "Toss em up wrestling academy",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Shane Herling",
+    "group": "BBAN - 45.6-47.6",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "46"
+  },
+  {
+    "name": "Shane Klopack",
+    "group": "BINT - 71.8-79",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "73.3"
+  },
+  {
+    "name": "Smith Karalis",
+    "group": "BSEN - 105.2-115",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "109.4"
+  },
+  {
+    "name": "Steven Gaytan",
+    "group": "BNOV - 92.2-100.2",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "98.3"
+  },
+  {
+    "name": "Sutton Sturma",
+    "group": "BNOV - 71-76",
+    "team": "Whitnall Youth Wrestling",
+    "team_state": "Wisconsin",
+    "weight": "71"
+  },
+  {
+    "name": "Syncere Spivy",
+    "group": "BBAN - 84.5-89",
+    "team": "Toss em up wrestling academy",
+    "team_state": "Illinois",
+    "weight": "87"
+  },
+  {
+    "name": "Tamyrion Baker",
+    "group": "BSEN - 143.1-151.6",
+    "team": "GE JR Rams",
+    "team_state": "Illinois",
+    "weight": "148"
+  },
+  {
+    "name": "Tate Adamson",
+    "group": "BSEN - 79.2-86.5",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "84.3"
+  },
+  {
+    "name": "Taylan Morandi",
+    "group": "BINT - 72.2-80.3",
+    "team": "Orland Park Pioneers",
+    "team_state": "Illinois",
+    "weight": "73.2"
+  },
+  {
+    "name": "Taylor Wicinski",
+    "group": "",
+    "team": "Fox lake Wrestling club",
+    "team_state": "Illinois",
+    "weight": null
+  },
+  {
+    "name": "Teddy Ducommun",
+    "group": "BBAN - 44-49.2",
+    "team": "Trevians Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "44.5"
+  },
+  {
+    "name": "Terrel Hinton",
+    "group": "BNOV - 137.6-150.7",
+    "team": "Toss em up wrestling academy",
+    "team_state": "Illinois",
+    "weight": "146.6"
+  },
+  {
+    "name": "Theodore Miller",
+    "group": "BINT - 93.7-102",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "93.7"
+  },
+  {
+    "name": "Thor Rohde",
+    "group": "BNOV - 92.4-102.1",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "101"
+  },
+  {
+    "name": "Tillman Stransky",
+    "group": "BSEN - 118-128.9",
+    "team": "Yorkville Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "118"
+  },
+  {
+    "name": "Timothy Rustemeyer",
+    "group": "BBAN - 44-49.2",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "49.2"
+  },
+  {
+    "name": "Tommy Grieco",
+    "group": "BNOV - 81.9-88.5",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "86.8"
+  },
+  {
+    "name": "Tommy Hohenadel",
+    "group": "BBAN - 50.1-54.8",
+    "team": "Lake Zurich Cubs",
+    "team_state": "Illinois",
+    "weight": "52.6"
+  },
+  {
+    "name": "TrinityGrace Larsen",
+    "group": "GNOV - 92.8-95.1",
+    "team": "Fox lake Wrestling club",
+    "team_state": "Illinois",
+    "weight": "92.8"
+  },
+  {
+    "name": "Trust Seay",
+    "group": "BBAN - 49-54",
+    "team": "BTS Roseland",
+    "team_state": "Illinois",
+    "weight": "49"
+  },
+  {
+    "name": "Tucker Wyman",
+    "group": "BTOT - 42.2-46.1",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "42.2"
+  },
+  {
+    "name": "Tyler Nelson",
+    "group": "BSEN - 79-85.4",
+    "team": "JRW",
+    "team_state": "Illinois",
+    "weight": "85.4"
+  },
+  {
+    "name": "Tyler Senese",
+    "group": "BSEN - 89.3-96.1",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "93.4"
+  },
+  {
+    "name": "Tyler Winterhalter",
+    "group": "BINT - 59.6-64.8",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "61.4"
+  },
+  {
+    "name": "Vada Jo Riley",
+    "group": "GNOV - 95.6-104.7",
+    "team": "Antioch Predators Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "104.7"
+  },
+  {
+    "name": "Vincent Poro",
+    "group": "BSEN - 94.4-101.7",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "95"
+  },
+  {
+    "name": "Vincenzo Tomaselli",
+    "group": "BTOT - 61.8-69.7",
+    "team": "Headlock",
+    "team_state": "Illinois",
+    "weight": "62.3"
+  },
+  {
+    "name": "Vincenzo Waller",
+    "group": "BBAN - 78-87.2",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "80.6"
+  },
+  {
+    "name": "Vladimir Dvoryannikov",
+    "group": "BNOV - 108-114.1",
+    "team": "Toss em up wrestling academy",
+    "team_state": "Illinois",
+    "weight": "109"
+  },
+  {
+    "name": "Wells Kustok",
+    "group": "BNOV - 93.6-103.5",
+    "team": "Arlington Cardinals Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "103.5"
+  },
+  {
+    "name": "Will Pitts",
+    "group": "BBAN - 84.5-89",
+    "team": "Revival",
+    "team_state": "California",
+    "weight": "87"
+  },
+  {
+    "name": "William Behm",
+    "group": "BNOV - 80.2-89",
+    "team": "Wolves Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "81.1"
+  },
+  {
+    "name": "Willy Coughlin",
+    "group": "BNOV - 76.8-84.8",
+    "team": "Wolves Wrestling Club",
+    "team_state": "Illinois",
+    "weight": "76.8"
+  },
+  {
+    "name": "Wyatt Muetze",
+    "group": "BNOV - 116.1-128",
+    "team": "St. Charles wrestling club",
+    "team_state": "Illinois",
+    "weight": "128"
+  },
+  {
+    "name": "Wyett Brewick",
+    "group": "BSEN - 111.1-122.7",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "122.7"
+  },
+  {
+    "name": "Xander Aufmann",
+    "group": "BBAN - 51.6-55.2",
+    "team": "Lake Zurich Cubs",
+    "team_state": "Illinois",
+    "weight": "51.6"
+  },
+  {
+    "name": "Zachariah Gregory",
+    "group": "BBAN - 62.3-65.3",
+    "team": "SCN",
+    "team_state": "Illinois",
+    "weight": "62.3"
+  },
+  {
+    "name": "Zariyah Abitua",
+    "group": "GBAN - 58.5-60",
+    "team": "Greg Gomez Trained Wrestling",
+    "team_state": "Illinois",
+    "weight": "60"
+  },
+  {
+    "name": "Zion Abitua",
+    "group": "BINT - 79.8-85",
+    "team": "Greg Gomez Trained Wrestling",
+    "team_state": "Illinois",
+    "weight": "85"
+  }
+]

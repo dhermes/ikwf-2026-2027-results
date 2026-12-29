@@ -7473,8 +7473,8 @@
     },
     "Clinton wrestling club": {
       "event_team_name": "Clinton wrestling club",
-      "club_name": "Clinton Wrestling Club",
-      "unmatched_reason": null
+      "club_name": null,
+      "unmatched_reason": "Out of State - Indiana"
     },
     "Dupo quarterback club": {
       "event_team_name": "Dupo quarterback club",
@@ -7693,8 +7693,8 @@
     },
     "Spartan Wrestling Club": {
       "event_team_name": "Spartan Wrestling Club",
-      "club_name": "Spartan Wrestling Club",
-      "unmatched_reason": null
+      "club_name": null,
+      "unmatched_reason": "Out of State - Missouri"
     },
     "St. Charles Wrestling Club": {
       "event_team_name": "St. Charles Wrestling Club",

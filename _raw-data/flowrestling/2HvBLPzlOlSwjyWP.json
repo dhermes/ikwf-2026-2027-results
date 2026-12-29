@@ -308,7 +308,7 @@
   {
     "id_": "1DrjaEhpUxQsdopHy",
     "person_id": "0DLiu8Tigd6bLWgPG",
-    "image_url": "https://s3-us-west-2.amazonaws.com/flosports-identity-images/person/a85c6cf7-8b45-4d3c-8168-feaf34ce75be.png",
+    "image_url": "https://flosports-identity-images.s3.us-west-2.amazonaws.com/person/a85c6cf7-8b45-4d3c-8168-feaf34ce75be.png",
     "first_name": "Clayton",
     "last_name": "Aleksick",
     "grade": "3rd",
@@ -887,7 +887,7 @@
     "bracket_name": "20",
     "legacy_core_person_id": null,
     "is_bracket_available": true,
-    "claimed_by_user_id": null
+    "claimed_by_user_id": "26801536"
   },
   {
     "id_": "1D0icr74FSTDGJcIl",
@@ -3506,7 +3506,7 @@
     "bracket_ids": [
       "32DYHALoS9bja2vtQp"
     ],
-    "bracket_name": "134",
+    "bracket_name": "34",
     "legacy_core_person_id": null,
     "is_bracket_available": true,
     "claimed_by_user_id": null
@@ -4322,7 +4322,7 @@
   {
     "id_": "1D0ryC7x8tRHAcnFe",
     "person_id": "0DgMkfbd4jkEiP9vt",
-    "image_url": null,
+    "image_url": "https://d2779tscntxxsw.cloudfront.net/6b318a7b34139.jpeg",
     "first_name": "Isaac",
     "last_name": "Davis",
     "grade": "1st",
@@ -4345,7 +4345,7 @@
     "bracket_name": "30",
     "legacy_core_person_id": null,
     "is_bracket_available": true,
-    "claimed_by_user_id": null
+    "claimed_by_user_id": "26791685"
   },
   {
     "id_": "1DPiDshTxKG1rFCtQ",
@@ -4455,7 +4455,7 @@
     "bracket_name": "129",
     "legacy_core_person_id": null,
     "is_bracket_available": true,
-    "claimed_by_user_id": null
+    "claimed_by_user_id": "21155068"
   },
   {
     "id_": "1DAkJzOfimkQvZQgm",
@@ -7129,7 +7129,7 @@
     "bracket_name": "101",
     "legacy_core_person_id": null,
     "is_bracket_available": true,
-    "claimed_by_user_id": null
+    "claimed_by_user_id": "22270154"
   },
   {
     "id_": "1DWRoBWb3XrfrTwUg",
@@ -9082,7 +9082,7 @@
   {
     "id_": "1D7zSMMsBEOgWmls4",
     "person_id": "0DQirJufkmCHnHVqJ",
-    "image_url": null,
+    "image_url": "https://d2779tscntxxsw.cloudfront.net/6b2ff5784e3a7.jpeg",
     "first_name": "Quinlan",
     "last_name": "Houbion",
     "grade": "6th",
@@ -9110,7 +9110,7 @@
   {
     "id_": "1DKM5jUCB19N0rcat",
     "person_id": "0DepNUsaNqPcqyHxH",
-    "image_url": null,
+    "image_url": "https://d2779tscntxxsw.cloudfront.net/6b32f148acb4f.jpeg",
     "first_name": "Dalton",
     "last_name": "Howard",
     "grade": "4th",
@@ -9133,7 +9133,7 @@
     "bracket_name": "63",
     "legacy_core_person_id": "10143386",
     "is_bracket_available": true,
-    "claimed_by_user_id": null
+    "claimed_by_user_id": "13555708"
   },
   {
     "id_": "1DoBX37Zq0LNCQcm7",
@@ -14679,7 +14679,7 @@
     "bracket_name": null,
     "legacy_core_person_id": null,
     "is_bracket_available": false,
-    "claimed_by_user_id": null
+    "claimed_by_user_id": "26547984"
   },
   {
     "id_": "1DAXQMEiN0KILFECc",
@@ -17525,7 +17525,7 @@
     "bracket_name": "12",
     "legacy_core_person_id": null,
     "is_bracket_available": true,
-    "claimed_by_user_id": null
+    "claimed_by_user_id": "10390601"
   },
   {
     "id_": "1DeyY8pXTGSmLbLqA",
@@ -18893,9 +18893,9 @@
     "division": "Senior (13-14 year olds)",
     "weight_class": "130",
     "state": null,
-    "team_id": "14Dd5bZ7wdFbqrqflO",
-    "team_name": "Edwardsville Wrestling Club",
-    "team_abbreviation": "EWC",
+    "team_id": "14brZrUXrDksbMxrt",
+    "team_name": "Fort Zumwalt Wrestling",
+    "team_abbreviation": "FtZ",
     "is_unattached": false,
     "current_placement": "3",
     "current_placement_status": "final",

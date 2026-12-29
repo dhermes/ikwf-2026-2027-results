@@ -21481,7 +21481,13 @@
       "event_team_name": "Celtic Wrestling Academy",
       "club_name": "Celtic Wrestling Academy",
       "weight": "63",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2303301701",
+        "name": "Leonidas Christou",
+        "ikwf_age": 8,
+        "club_name": "Celtic Wrestling Academy",
+        "sectional": "South Chicago"
+      },
       "unmatched_reason": null
     },
     "Leo Floreani::MadDog Wrestling Academy": {
@@ -24311,7 +24317,13 @@
       "event_team_name": "Junior Cougars Wrestling Club",
       "club_name": "Junior Cougar Wrestling Club",
       "weight": "128.1",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2707439601",
+        "name": "Oscar Guerrero",
+        "ikwf_age": 12,
+        "club_name": "Junior Cougar Wrestling Club",
+        "sectional": "North Chicago"
+      },
       "unmatched_reason": null
     },
     "Osmar Acosta::Mat Rat Wrestling Club": {
@@ -67265,7 +67277,13 @@
       "event_team_name": "TJ Trained Wrestling",
       "club_name": "TJ Trained Wrestling",
       "weight": "71.7",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2305158101",
+        "name": "Jeremy Creasy",
+        "ikwf_age": 11,
+        "club_name": "TJ Trained Wrestling",
+        "sectional": "West"
+      },
       "unmatched_reason": null
     },
     "Jesse Jones::Pekin Boys & Girls Club WC": {
@@ -81942,13 +81960,13 @@
       "athlete": null,
       "unmatched_reason": "[TEAM]: Out of State - Missouri"
     },
-    "Evan Swagman::Edwardsville Wrestling Club": {
+    "Evan Swagman::Fort Zumwalt Wrestling": {
       "event_athlete_name": "Evan Swagman",
-      "event_team_name": "Edwardsville Wrestling Club",
-      "club_name": "Edwardsville Wrestling Club",
+      "event_team_name": "Fort Zumwalt Wrestling",
+      "club_name": null,
       "weight": "95.8",
       "athlete": null,
-      "unmatched_reason": null
+      "unmatched_reason": "[TEAM]: Out of State - Missouri"
     },
     "Everett Farmer::O`Fallon Little Panthers WC": {
       "event_athlete_name": "Everett Farmer",
@@ -120529,7 +120547,13 @@
       "event_team_name": "Morris Wrestling Club",
       "club_name": "Morris Wrestling Club",
       "weight": "92.1",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2611896101",
+        "name": "Audrey Cryder",
+        "ikwf_age": 11,
+        "club_name": "Morris Wrestling Club",
+        "sectional": "West"
+      },
       "unmatched_reason": null
     },
     "Augie Pentzien::Greg Gomez Trained, GGT": {
@@ -122953,7 +122977,13 @@
       "event_team_name": "Vittum Cats",
       "club_name": "Vittum Cats Wrestling Club",
       "weight": "55.2",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2611103201",
+        "name": "Colton Klinger",
+        "ikwf_age": 6,
+        "club_name": "Vittum Cats Wrestling Club",
+        "sectional": "Central Chicago"
+      },
       "unmatched_reason": null
     },
     "Colt Nagle::Dungeon Wrestling Club": {
@@ -255976,7 +256006,7 @@
       "club_name": "Alber Athletics Wrestling Club",
       "weight": "78.9",
       "athlete": null,
-      "unmatched_reason": null
+      "unmatched_reason": "[ATHLETE]: Out of State - Wisconsin"
     },
     "Colin Donley::Rockford Wrestling Club": {
       "event_athlete_name": "Colin Donley",
@@ -326732,7 +326762,7 @@
       "club_name": "Toss Em Up Wrestling Academy",
       "weight": "96.6",
       "athlete": null,
-      "unmatched_reason": null
+      "unmatched_reason": "[ATHLETE]: Out of State - Wisconsin"
     },
     "Arlo Lake::SCN": {
       "event_athlete_name": "Arlo Lake",
@@ -327335,7 +327365,13 @@
       "event_team_name": "SCN",
       "club_name": "SCN Youth Wrestling Club",
       "weight": "64.8",
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2405162801",
+        "name": "Claudian Gregory",
+        "ikwf_age": 8,
+        "club_name": "SCN Youth Wrestling Club",
+        "sectional": "West Chicago"
+      },
       "unmatched_reason": null
     },
     "Clyde Mills::Villa Park Young Warriors": {
@@ -327750,7 +327786,7 @@
       "club_name": "Toss Em Up Wrestling Academy",
       "weight": "149.3",
       "athlete": null,
-      "unmatched_reason": null
+      "unmatched_reason": "[ATHLETE]: Out of State - Wisconsin"
     },
     "Derek Hayes::SCN": {
       "event_athlete_name": "Derek Hayes",
@@ -334743,10 +334779,10 @@
     "Annamae Ziegemeier::Spartan Wrestling Club": {
       "event_athlete_name": "Annamae Ziegemeier",
       "event_team_name": "Spartan Wrestling Club",
-      "club_name": "Spartan Wrestling Club",
+      "club_name": null,
       "weight": null,
       "athlete": null,
-      "unmatched_reason": null
+      "unmatched_reason": "[TEAM]: Out of State - Missouri"
     },
     "Anthony Nichols JR::Mattoon wrestling club": {
       "event_athlete_name": "Anthony Nichols JR",
@@ -334991,7 +335027,13 @@
       "event_team_name": "O'Fallon Little Panthers WC",
       "club_name": "O'Fallon Little Panthers WC",
       "weight": null,
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2503950301",
+        "name": "Aurie Muyleart",
+        "ikwf_age": 12,
+        "club_name": "O'Fallon Little Panthers WC",
+        "sectional": "South"
+      },
       "unmatched_reason": null
     },
     "Austin Allaria::EWC": {
@@ -335215,10 +335257,10 @@
     "Ben Lehman::Spartan Wrestling Club": {
       "event_athlete_name": "Ben Lehman",
       "event_team_name": "Spartan Wrestling Club",
-      "club_name": "Spartan Wrestling Club",
+      "club_name": null,
       "weight": null,
       "athlete": null,
-      "unmatched_reason": null
+      "unmatched_reason": "[TEAM]: Out of State - Missouri"
     },
     "Benjamin Allen::Taylorville wrestling club": {
       "event_athlete_name": "Benjamin Allen",
@@ -335357,10 +335399,10 @@
     "Bentlee McIntyre::Clinton wrestling club": {
       "event_athlete_name": "Bentlee McIntyre",
       "event_team_name": "Clinton wrestling club",
-      "club_name": "Clinton Wrestling Club",
+      "club_name": null,
       "weight": null,
       "athlete": null,
-      "unmatched_reason": null
+      "unmatched_reason": "[TEAM]: Out of State - Indiana"
     },
     "Bentlee Porter::Hannibal Wrestling Club": {
       "event_athlete_name": "Bentlee Porter",
@@ -336945,10 +336987,10 @@
     "Dean Stewart::Spartan Wrestling Club": {
       "event_athlete_name": "Dean Stewart",
       "event_team_name": "Spartan Wrestling Club",
-      "club_name": "Spartan Wrestling Club",
+      "club_name": null,
       "weight": null,
       "athlete": null,
-      "unmatched_reason": null
+      "unmatched_reason": "[TEAM]: Out of State - Missouri"
     },
     "Declan Isringhausen::EWC": {
       "event_athlete_name": "Declan Isringhausen",
@@ -337803,10 +337845,10 @@
     "Gregory Scoles::Spartan Wrestling Club": {
       "event_athlete_name": "Gregory Scoles",
       "event_team_name": "Spartan Wrestling Club",
-      "club_name": "Spartan Wrestling Club",
+      "club_name": null,
       "weight": null,
       "athlete": null,
-      "unmatched_reason": null
+      "unmatched_reason": "[TEAM]: Out of State - Missouri"
     },
     "Greyson Weischedel::Vandalia Jr WC": {
       "event_athlete_name": "Greyson Weischedel",
@@ -337881,10 +337923,10 @@
     "Gunner Leitner::Clinton wrestling club": {
       "event_athlete_name": "Gunner Leitner",
       "event_team_name": "Clinton wrestling club",
-      "club_name": "Clinton Wrestling Club",
+      "club_name": null,
       "weight": null,
       "athlete": null,
-      "unmatched_reason": null
+      "unmatched_reason": "[TEAM]: Out of State - Indiana"
     },
     "Hadley Zumwalt::Alton Little Redbirds Wrestling Club": {
       "event_athlete_name": "Hadley Zumwalt",
@@ -338683,7 +338725,13 @@
       "event_team_name": "Highland Bulldogs Jr",
       "club_name": "Highland Bulldog Jr. Wrestling Club",
       "weight": null,
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2709678401",
+        "name": "Jaxton Durbin",
+        "ikwf_age": 6,
+        "club_name": "Highland Bulldog Jr. Wrestling Club",
+        "sectional": "South"
+      },
       "unmatched_reason": null
     },
     "Jaxx Gray::CICC": {
@@ -338833,7 +338881,13 @@
       "event_team_name": "EWC",
       "club_name": "Edwardsville Wrestling Club",
       "weight": null,
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2706496601",
+        "name": "Jhordyn Kulasza",
+        "ikwf_age": 12,
+        "club_name": "Edwardsville Wrestling Club",
+        "sectional": "South"
+      },
       "unmatched_reason": null
     },
     "Johanna Daugherty::Taylorville wrestling club": {
@@ -339435,7 +339489,13 @@
       "event_team_name": "Petersburg Wrestling Club",
       "club_name": "Petersburg Wrestling Club",
       "weight": null,
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2006897301",
+        "name": "Keaton Lauer",
+        "ikwf_age": 13,
+        "club_name": "Petersburg Wrestling Club",
+        "sectional": "Central"
+      },
       "unmatched_reason": null
     },
     "Keira Degler::Triad Knights Wrestling Club": {
@@ -340291,10 +340351,10 @@
     "Liliana Gomez::Spartan Wrestling Club": {
       "event_athlete_name": "Liliana Gomez",
       "event_team_name": "Spartan Wrestling Club",
-      "club_name": "Spartan Wrestling Club",
+      "club_name": null,
       "weight": null,
       "athlete": null,
-      "unmatched_reason": null
+      "unmatched_reason": "[TEAM]: Out of State - Missouri"
     },
     "Lilly Emerson::Belleville Little Devils": {
       "event_athlete_name": "Lilly Emerson",
@@ -340937,10 +340997,10 @@
     "Max Narrow::Spartan Wrestling Club": {
       "event_athlete_name": "Max Narrow",
       "event_team_name": "Spartan Wrestling Club",
-      "club_name": "Spartan Wrestling Club",
+      "club_name": null,
       "weight": null,
       "athlete": null,
-      "unmatched_reason": null
+      "unmatched_reason": "[TEAM]: Out of State - Missouri"
     },
     "Maxwell Decker::EWC": {
       "event_athlete_name": "Maxwell Decker",
@@ -341505,7 +341565,13 @@
       "event_team_name": "Quincy Little Raiders Wrestling Club",
       "club_name": "Quincy Little Raiders Wrestling Club",
       "weight": null,
-      "athlete": null,
+      "athlete": {
+        "usaw_number": "2505765601",
+        "name": "Oliver Derhake",
+        "ikwf_age": 13,
+        "club_name": "Quincy Little Raiders Wrestling Club",
+        "sectional": "West"
+      },
       "unmatched_reason": null
     },
     "Oliver Heyen::Triad Knights Wrestling Club": {
@@ -343247,10 +343313,10 @@
     "Wyatt Riggen::Clinton wrestling club": {
       "event_athlete_name": "Wyatt Riggen",
       "event_team_name": "Clinton wrestling club",
-      "club_name": "Clinton Wrestling Club",
+      "club_name": null,
       "weight": null,
       "athlete": null,
-      "unmatched_reason": null
+      "unmatched_reason": "[TEAM]: Out of State - Indiana"
     },
     "Wyatt Schmieding::O'Fallon Little Panthers WC": {
       "event_athlete_name": "Wyatt Schmieding",
@@ -343325,10 +343391,10 @@
     "Xander Pine::Clinton wrestling club": {
       "event_athlete_name": "Xander Pine",
       "event_team_name": "Clinton wrestling club",
-      "club_name": "Clinton Wrestling Club",
+      "club_name": null,
       "weight": null,
       "athlete": null,
-      "unmatched_reason": null
+      "unmatched_reason": "[TEAM]: Out of State - Indiana"
     },
     "Zachary Porch::PSF Wrestling Academy": {
       "event_athlete_name": "Zachary Porch",

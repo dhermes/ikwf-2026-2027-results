@@ -19,7 +19,7 @@ _HERE = pathlib.Path(__file__).resolve().parent
 _CONTENT_TYPE_HTML = "text/html; charset=utf-8"
 _CONTENT_TYPE_PLAINTEXT = "text/plain;charset=UTF-8"
 _CONTENT_TYPE_XCOMPONENT = "text/x-component"
-_NEXT_ACTION_PARTICIPANTS = "7fbb614931bf71f4c4d33db262fb035016f0b68c16"
+_NEXT_ACTION_PARTICIPANTS = "7f5e33c5e57ed3b7fbd97433a559bcc7de85f860ed"
 _NEXT_ACTION_RESULTS_CSV = "7fbfdbe91456acc0ef0499313902c404f4c1227d1a"
 _FORFEIT_KEY = "Forfeit::"
 _EMPTY_LOSER_KEY = "::"

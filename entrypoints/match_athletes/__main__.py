@@ -7,14 +7,28 @@ import usabracketing
 
 _OUT_OF_STATE = {
     "Alber Athletics Wrestling Club": {
+        "cole lewis": "Wisconsin",
         "ellie treuthardt": "Wisconsin",
     },
     "Purler Athletic Center WC": {
         "waylon koester": "Missouri",
         "weston koester": "Missouri",
     },
+    "Toss Em Up Wrestling Academy": {
+        "ariel woods": "Wisconsin",
+        "delbert keffer": "Wisconsin",
+    },
 }
 _CUSTOM_MATCHES = {
+    "oliver derhake": "oliver d erhake",
+    "jaxton durbin": "jaxton durbon",
+    "keatonkeaton lauer": "keaton lauer",
+    "jhordynjhordyn kulasza": "jhordyn kulasza",
+    "aurieaurie muyleart": "aurie muyleart",
+    "claudian gregory": "claud gregory",
+    "audry cryder": "audrey cryder",
+    "jeremy creasy": "jeremy creasey",
+    "oscar aparicio guerrero": "oscar guerrero",
     "aaron deavila": "aaron de avila",
     "abdal mahmoud": "abood mahmoud",
     "ada jaber": "adam jaber",
@@ -306,6 +320,9 @@ def _expand_part(part: str) -> str:
     if part == "collin":
         return "colin"
 
+    if part in ("colton", "coltin", "colten"):
+        return "colt"
+
     if part == "damien":
         return "damian"
 
@@ -363,7 +380,7 @@ def _expand_part(part: str) -> str:
     if part in ("katherine", "katharine", "katie"):
         return "kate"
 
-    if part in ("leonardo", "leonello"):
+    if part in ("leonardo", "leonello", "leonidas"):
         return "leo"
 
     if part in ("lou", "louie"):

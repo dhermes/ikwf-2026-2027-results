@@ -33,6 +33,10 @@ class _ForbidExtra(pydantic.BaseModel):
 class _DivisionWinLoss(_ForbidExtra):
     division: str
     record: str
+    decision_count: int
+    major_decision_count: int
+    tech_fall_count: int
+    fall_count: int
 
 
 class _WeightClassEntry(_ForbidExtra):
@@ -159,17 +163,41 @@ def _get_division_slug(division: bracket_util.Division) -> str:
 
 
 def _get_winloss_by_division(records: record_util.Records) -> list[_DivisionWinLoss]:
-    all_divisions = [
-        _DivisionWinLoss(division="Overall", record=f"{records.win}-{records.loss}")
-    ]
+    overall_decision_count = 0
+    overall_major_decision_count = 0
+    overall_tech_fall_count = 0
+    overall_fall_count = 0
+
+    all_divisions: list[_DivisionWinLoss] = []
     for division, division_record in records.by_division.items():
         division_str = _extended_division_display(division)
+
+        overall_decision_count += division_record.decision_count
+        overall_major_decision_count += division_record.major_decision_count
+        overall_tech_fall_count += division_record.tech_fall_count
+        overall_fall_count += division_record.fall_count
+
         all_divisions.append(
             _DivisionWinLoss(
                 division=division_str,
                 record=f"{division_record.win}-{division_record.loss}",
+                decision_count=division_record.decision_count,
+                major_decision_count=division_record.major_decision_count,
+                tech_fall_count=division_record.tech_fall_count,
+                fall_count=division_record.fall_count,
             )
         )
+
+    all_divisions.append(
+        _DivisionWinLoss(
+            division="Overall",
+            record=f"{records.win}-{records.loss}",
+            decision_count=overall_decision_count,
+            major_decision_count=overall_major_decision_count,
+            tech_fall_count=overall_tech_fall_count,
+            fall_count=overall_fall_count,
+        )
+    )
 
     all_divisions.sort(key=_sort_division_win_loss)
     return all_divisions

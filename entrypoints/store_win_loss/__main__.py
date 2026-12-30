@@ -11,12 +11,14 @@ def main() -> None:
             joined_result.division,
             joined_result.winner_usaw_number,
             win=True,
+            win_type=joined_result.win_type,
         )
         record_util.add_result(
             record_by_usaw,
             joined_result.division,
             joined_result.loser_usaw_number,
             win=False,
+            win_type=joined_result.win_type,
         )
 
     record_util.save_records(record_by_usaw)

@@ -17,12 +17,15 @@ class _ForbidExtra(pydantic.BaseModel):
 class DivisionRecord(_ForbidExtra):
     win: int
     loss: int
+    decision_count: int
+    major_decision_count: int
+    tech_fall_count: int
+    fall_count: int
 
 
 class Records(_ForbidExtra):
     win: int
     loss: int
-    winning_percentage: decimal.Decimal
     by_division: dict[bracket_util.Division, DivisionRecord]
 
 
@@ -36,23 +39,39 @@ def add_result(
     usaw_number: str | None,
     *,
     win: bool,
+    win_type: bracket_util.WinType,
 ) -> None:
     if usaw_number is None:
         return
 
     if usaw_number not in record_by_usaw:
-        record_by_usaw[usaw_number] = Records(
-            win=0, loss=0, winning_percentage="0", by_division={}
-        )
+        record_by_usaw[usaw_number] = Records(win=0, loss=0, by_division={})
 
     wrestler_records = record_by_usaw[usaw_number]
     if division not in wrestler_records.by_division:
-        wrestler_records.by_division[division] = DivisionRecord(win=0, loss=0)
+        wrestler_records.by_division[division] = DivisionRecord(
+            win=0,
+            loss=0,
+            decision_count=0,
+            major_decision_count=0,
+            tech_fall_count=0,
+            fall_count=0,
+        )
 
     division_record = wrestler_records.by_division[division]
     if win:
         wrestler_records.win += 1
         division_record.win += 1
+        if win_type == bracket_util.WinType.DECISION:
+            division_record.decision_count += 1
+        elif win_type == bracket_util.WinType.MAJOR_DECISION:
+            division_record.major_decision_count += 1
+        elif win_type == bracket_util.WinType.TECH_FALL:
+            division_record.tech_fall_count += 1
+        elif win_type == bracket_util.WinType.FALL:
+            division_record.fall_count += 1
+        else:
+            raise NotImplementedError("Unknown win type", win_type)
     else:
         wrestler_records.loss += 1
         division_record.loss += 1
@@ -65,16 +84,7 @@ def _division_sort(division: bracket_util.Division) -> str:
 def _sort_records(records: Records) -> Records:
     sorted_keys = sorted(records.by_division.keys(), key=_division_sort)
     by_division = {key: records.by_division[key] for key in sorted_keys}
-    winning_percentage_float = records.win / (records.win + records.loss)
-    winning_percentage = decimal.Decimal(str(winning_percentage_float)).quantize(
-        decimal.Decimal("0.001")
-    )
-    return Records(
-        win=records.win,
-        loss=records.loss,
-        winning_percentage=winning_percentage,
-        by_division=by_division,
-    )
+    return Records(win=records.win, loss=records.loss, by_division=by_division)
 
 
 def save_records(record_by_usaw: dict[str, Records]) -> None:

@@ -6,6 +6,10 @@ import pydantic
 import bracket_util
 
 _HERE = pathlib.Path(__file__).resolve().parent
+_DOMINANCE_DECISION = 1.0
+_DOMINANCE_MAJOR_DECISION = 1.25
+_DOMINANCE_TECH_FALL = 1.5
+_DOMINANCE_FALL = 1.5
 
 
 class _ForbidExtra(pydantic.BaseModel):
@@ -112,30 +116,30 @@ def load_records() -> dict[str, Records]:
     return validated.root
 
 
-def _division_weight(division: bracket_util.Division) -> float:
+def _get_division_multiplier(division: bracket_util.Division) -> float:
     if division == bracket_util.Division.GIRLS_TOT:
-        return 1.5
+        return 1.25
 
     if division in (bracket_util.Division.TOT, bracket_util.Division.GIRLS_BANTAM):
-        return 2.25
+        return 1.5625
 
     if division in (
         bracket_util.Division.BANTAM,
         bracket_util.Division.GIRLS_INTERMEDIATE,
     ):
-        return 3.375
+        return 1.953125
 
     if division in (
         bracket_util.Division.INTERMEDIATE,
         bracket_util.Division.GIRLS_NOVICE,
     ):
-        return 5.0625
+        return 2.44140625
 
     if division in (bracket_util.Division.NOVICE, bracket_util.Division.GIRLS_SENIOR):
-        return 7.59375
+        return 3.0517578125
 
     if division == bracket_util.Division.SENIOR:
-        return 11.390625
+        return 3.814697265625
 
     raise NotImplementedError("Unsupported division", division)
 
@@ -145,12 +149,23 @@ def get_record_weighted_score(
 ) -> float:
     weighted_win = 5.0
     weighted_loss = 5.0
-    weight = _division_weight(division)
+    division_multiplier = _get_division_multiplier(division)
     for target_division, division_record in records.by_division.items():
-        target_weight = _division_weight(target_division)
-        multiplier = target_weight / weight
-        weighted_win += multiplier * division_record.win
-        weighted_loss += division_record.loss / multiplier
+        target_multiplier = _get_division_multiplier(target_division)
+        result_weight = target_multiplier / division_multiplier
+        weighted_win += (
+            _DOMINANCE_DECISION * result_weight * division_record.decision_count
+        )
+        weighted_win += (
+            _DOMINANCE_MAJOR_DECISION
+            * result_weight
+            * division_record.major_decision_count
+        )
+        weighted_win += (
+            _DOMINANCE_TECH_FALL * result_weight * division_record.tech_fall_count
+        )
+        weighted_win += _DOMINANCE_FALL * result_weight * division_record.fall_count
+        weighted_loss += division_record.loss / result_weight
 
     total_score = weighted_win / (weighted_win + weighted_loss)
     total_score_decimal = decimal.Decimal(str(total_score)).quantize(
